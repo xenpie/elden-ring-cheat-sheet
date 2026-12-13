@@ -1,0 +1,259 @@
+page: farming
+title: Farming Guide
+nav: Farming
+kind: list
+tab_order: 140
+overall: false
+intro: >-
+  Where to farm runes, Smithing Stones, Gloveworts, Rune Arcs and crafting materials, and how item
+  discovery works. Each entry is a spot or a material you can tick off once you have used it.
+  Numbers (runes per kill, drop chances) are only given where two independent sources agree;
+  most rune totals online vary with build, patch and the Gold Scarab, so treat the rest as rough.
+  Below the hand-written sections, this tab also lists automatically every item on the other tabs
+  that carries a farm note (enemy drops that need repeated kills), so you can plan all your
+  farming in one place. Ticks on this tab are a planning aid and do not count toward the overall
+  progress in the header.
+sections:
+
+  - id: runes
+    title: Rune Farming Spots
+    wiki: Runes
+    order: 10
+    note: "Wear the Gold Scarab and eat a Gold-Pickled Fowl Foot before a long session (see the last group). Every spot below resets when you rest at the nearby Site of Grace."
+    groups:
+      - id: runes-early
+        title: Early game
+        items:
+          - name: "Limgrave Trolls"
+            text: "[[Limgrave]]: the [[Troll|Trolls]] in the field south-east of [[Warmaster's Shack]], and the lone one near the [[Third Church of Marika]], are worth about 1,000 runes each. They hit hard but slowly; take them one at a time from [[Torrent]] and rest to respawn them."
+          - name: "Bestial Sanctum Vulgar Militia"
+            text: "[[Greyoll's Dragonbarrow]]: take the waygate hidden in the trees at the east end of the pond north of the [[Third Church of Marika]] to reach the [[Bestial Sanctum]]. The small [[Vulgar Militia]] between the Bestial Sanctum and Farum Greatbridge graces give 1,094 runes each. They hit hard for an early character, so strike from behind or from horseback, and leave the boss on the sanctum stairs alone."
+          - name: "Lenne's Rise Rolling Balls"
+            text: "[[Greyoll's Dragonbarrow]]: from the Lenne's Rise grace ride down the path that leads under the bridge. A magic ball appears and rolls at you; dodge it at the cliff edge so it rolls into the abyss and dies for 1,952 runes. Warp back and repeat; a run takes under half a minute. Reach the grace by day: a boss guards the bridge at night."
+          - name: "Impassable Greatbridge Battle"
+            text: "[[Caelid]]: next to the Impassable Greatbridge grace, [[Radahn Soldier|Radahn soldiers]] and giant dogs start fighting as soon as you approach. Watch from the rocks by the broken wall, collect the runes from every kill, finish off the survivors and rest to repeat. The soldiers also drop [[Smithing Stone [2]]] to [[Smithing Stone [4]]]."
+
+      - id: runes-mid
+        title: Mid game
+        items:
+          - name: "Windmill Village Dancers"
+            text: "[[Dominula, Windmill Village]] ([[Altus Plateau]]): the [[Dominula Dancer|dancing villagers]] are weak and grouped together. Clear them and rest at the Windmill Village grace to repeat."
+          - name: "Mohgwyn Palace Giant Crow"
+            text: "[[Mohgwyn Palace]]: stand at the cliff edge by the Palace Approach Ledge-Road grace and hit the [[Giant Crow]] by the tree in the blood lake with one arrow or bolt. It charges, falls off the cliff and dies for 11,038 runes; rest and repeat. Damage does not matter, so any bow works. Reach the palace early with the [[Pureblood Knight's Medal]] from [[White Mask Varré]]'s questline, or later through the waygate in the west of the [[Consecrated Snowfield]]."
+
+      - id: runes-late
+        title: Late game
+        items:
+          - name: "Mohgwyn Palace Albinaurics"
+            text: "[[Mohgwyn Palace]]: the sleeping [[Second-Generation Albinauric|Albinaurics]] on the slope next to the Palace Approach Ledge-Road grace give about 2,000 runes each and only wake when hit; the red-faced guards further down are dangerous. A wide area skill clears them in seconds; the [[Sacred Relic Sword]]'s Wave of Gold (from the [[Elden Remembrance]]) is the usual choice. Combine with the Giant Crow for the best rate in the base game."
+          - name: "Haligtree Prayer Room Loop"
+            text: "[[Elphael, Brace of the Haligtree]]: from the Prayer Room grace take the northern door and work down the walls, killing the knights and soldiers; many stand looking out to sea and can be backstabbed. Warp back and repeat. A good loop if you prefer fighting to shooting a bird."
+
+      - id: runes-dlc
+        title: Shadow of the Erdtree
+        dlc: true
+        items:
+          - name: "Sunken Chapel Church"
+            text: "[[Shadow Keep, Church District]]: from the Sunken Chapel grace go round to the large church to the north-east. Burning undead keep spawning inside and explode when hit, often taking their neighbours with them. Keep the red-robed mage alive: killing it stops the spawns."
+          - name: "Specimen Storehouse First Floor"
+            text: "[[Specimen Storehouse]] ([[Shadow Keep]]): from the Storehouse, First Floor grace kill the spectral scholars (about 1,500 runes each) and the [[Vulgar Militia|Vulgar Militiamen]] (close to 3,000 each) among the shelves, then warp back before the tougher Messmer soldiers."
+          - name: "Rauh Furnace Golem Bridge"
+            text: "[[Ancient Ruins of Rauh]]: at the Rauh Ancient Ruins, East grace, wait at the ledge above the bridge. A [[Furnace Golem]] wakes up and burns the crowd of enemies on the bridge, and you collect every kill. Resting just as its attack starts respawns the crowd while the attack still lands. Do not kill the golem."
+
+      - id: runes-boosts
+        title: Boosting rune gain
+        items:
+          - name: "Rune Boost: Gold Scarab"
+            wiki: Gold Scarab
+            text: "[[Abandoned Cave]] ([[Caelid]]): reward for defeating the two [[Cleanrot Knight|Cleanrot Knights]]. While worn, the [[Gold Scarab]] raises runes from defeated enemies by 20%."
+          - name: "Rune Boost: Gold-Pickled Fowl Foot"
+            wiki: Gold-Pickled Fowl Foot
+            text: "Raises runes from kills by 30% for 3 minutes. [[Patches]] sells three for 600 runes each once he has set up shop in [[Murkwater Cave]]; craft more with [[Missionary's Cookbook [2]]] (also sold by Patches) from 3 [[Rowa Fruit]], a [[Four-Toed Fowl Foot]] and a [[Gold Firefly]] (see Materials)."
+          - name: "Rune Boost: Golden Horn Tender"
+            wiki: Golden Horn Tender
+            dlc: true
+            text: "[[Realm of Shadow]]: a stronger version of the [[Gold-Pickled Fowl Foot]], found in a handful of places; the first is dropped by the pot-carrying shadow in [[Belurat, Tower Settlement]] that also drops a Revered Spirit Ash. Save them for a long farming run."
+
+  - id: smithing-stones
+    title: Smithing Stones and Miner's Bell Bearings
+    wiki: Smithing Stones
+    order: 20
+    note: "Give a Miner's Bell Bearing to the [[Twin Maiden Husks]] at the [[Roundtable Hold]] and they sell the matching stones in unlimited numbers, which is far faster than farming. Use the enemy spots below until you have the bearing you need. Ancient Dragon stones (regular and Somber) cannot be bought or farmed; see the Upgrades tab."
+    groups:
+      - id: smithing-stones-bearings
+        title: Smithing-Stone Miner's Bell Bearings
+        wiki: Smithing-Stone Miner's Bell Bearing
+        items:
+          - name: "Unlimited Smithing Stones [1] and [2]"
+            wiki: "Smithing-Stone Miner's Bell Bearing [1]"
+            text: "[[Raya Lucaria Crystal Tunnel]] ([[Liurnia of the Lakes]]): the [[Crystalian]] boss at the end of the tunnel drops the [[Smithing-Stone Miner's Bell Bearing [1]]], which unlocks [[Smithing Stone [1]]] and [[Smithing Stone [2]]]."
+          - name: "Unlimited Smithing Stones [3] and [4]"
+            wiki: "Smithing-Stone Miner's Bell Bearing [2]"
+            text: "[[Sealed Tunnel]] ([[Capital Outskirts]], at the southern end of the Outskirts' lake): the [[Smithing-Stone Miner's Bell Bearing [2]]] is in a chest behind the illusory wall just before the lift. Unlocks [[Smithing Stone [3]]] and [[Smithing Stone [4]]]."
+          - name: "Unlimited Smithing Stones [5] and [6]"
+            wiki: "Smithing-Stone Miner's Bell Bearing [3]"
+            text: "[[Zamor Ruins]] ([[Mountaintops of the Giants]]): the [[Smithing-Stone Miner's Bell Bearing [3]]] is in a chest in the basement near the south end of the ruins. Unlocks [[Smithing Stone [5]]] and [[Smithing Stone [6]]]."
+          - name: "Unlimited Smithing Stones [7] and [8]"
+            wiki: "Smithing-Stone Miner's Bell Bearing [4]"
+            text: "[[Crumbling Farum Azula]]: the [[Godskin Duo]] drop the [[Smithing-Stone Miner's Bell Bearing [4]]], which unlocks [[Smithing Stone [7]]] and [[Smithing Stone [8]]]."
+
+      - id: smithing-stones-somber-bearings
+        title: Somberstone Miner's Bell Bearings
+        wiki: Somberstone Miner's Bell Bearing
+        items:
+          - name: "Unlimited Somber Smithing Stones [1] and [2]"
+            wiki: "Somberstone Miner's Bell Bearing [1]"
+            text: "[[Sellia Crystal Tunnel]] ([[Caelid]]): the [[Fallingstar Beast]] boss drops the [[Somberstone Miner's Bell Bearing [1]]]. The trap chest in the cellar of the Dragon-Burnt Ruins in [[Limgrave]] teleports you into the tunnel. Unlocks [[Somber Smithing Stone [1]]] and [[Somber Smithing Stone [2]]]."
+          - name: "Unlimited Somber Smithing Stones [3] and [4]"
+            wiki: "Somberstone Miner's Bell Bearing [2]"
+            text: "[[Altus Tunnel]] ([[Altus Plateau]]): the Crystalian (Spear) and Crystalian (Ringblade) boss pair drop the [[Somberstone Miner's Bell Bearing [2]]], which unlocks [[Somber Smithing Stone [3]]] and [[Somber Smithing Stone [4]]]."
+          - name: "Unlimited Somber Smithing Stones [5] and [6]"
+            wiki: "Somberstone Miner's Bell Bearing [3]"
+            text: "[[First Church of Marika]] ([[Mountaintops of the Giants]]): the [[Somberstone Miner's Bell Bearing [3]]] is on a corpse at the church. Unlocks [[Somber Smithing Stone [5]]] and [[Somber Smithing Stone [6]]]."
+          - name: "Unlimited Somber Smithing Stones [7] and [8]"
+            wiki: "Somberstone Miner's Bell Bearing [4]"
+            text: "[[Crumbling Farum Azula]]: the [[Somberstone Miner's Bell Bearing [4]]] is on a corpse at the cliff edge just past the Tempest-Facing Balcony grace. Unlocks [[Somber Smithing Stone [7]]] and [[Somber Smithing Stone [8]]]."
+          - name: "Unlimited Somber Smithing Stone [9]"
+            wiki: "Somberstone Miner's Bell Bearing [5]"
+            text: "[[Crumbling Farum Azula]]: the [[Somberstone Miner's Bell Bearing [5]]] is on a corpse by an altar attended by Beastmen, past the [[Ancient Dragon]] that rests beyond the Dragon Temple Rooftop grace (close to the Beside the Great Bridge grace). Unlocks [[Somber Smithing Stone [9]]]."
+
+      - id: smithing-stones-farming
+        title: Enemy farming spots
+        items:
+          - name: "Limgrave Tunnels and Morne Tunnel Miners"
+            text: "[[Limgrave Tunnels]] and [[Morne Tunnel]] ([[Weeping Peninsula]]): the miners drop [[Smithing Stone [1]]] (8% each)."
+          - name: "Bellum Church Miners"
+            text: "[[Liurnia of the Lakes]]: from the [[Bellum Church]] grace ride down the ramp past the Nomadic Merchant; the miners at the camp below drop [[Smithing Stone [2]]]."
+          - name: "South Raya Lucaria Gate Soldiers"
+            text: "[[Liurnia of the Lakes]]: the [[Raya Lucaria Soldier|Raya Lucaria soldiers]] on the bridge below the South Raya Lucaria Gate grace drop [[Smithing Stone [2]]] and [[Smithing Stone [3]]]. The lone ones by the barricades are easy to ride down; warp back to reset."
+          - name: "Radahn Soldiers"
+            text: "[[Caelid]]: [[Radahn Soldier|Radahn soldiers]] drop [[Smithing Stone [2]]] to [[Smithing Stone [4]]]. Farm them at the Impassable Greatbridge battle (see Rune Farming Spots) or in [[Gael Tunnel]], whose miners also drop [4]."
+          - name: "Ruin-Strewn Precipice Miners"
+            text: "[[Ruin-Strewn Precipice]]: enter the cave below the Ruin-Strewn Precipice grace. The working miners ignore combat and can be backstabbed one by one; the patrolling one with the lantern can notice you. They drop [[Smithing Stone [4]]]; warp back and repeat."
+          - name: "Old Altus Tunnel and Sealed Tunnel Miners"
+            text: "[[Old Altus Tunnel]] and [[Sealed Tunnel]]: the miners drop [[Smithing Stone [5]]] (8% each)."
+          - name: "Yelough Anix Tunnel Miners"
+            text: "[[Yelough Anix Tunnel]] ([[Consecrated Snowfield]]): the miners drop [[Smithing Stone [6]]] (4%), [[Smithing Stone [7]]] (3%) and [[Smithing Stone [8]]] (1%), a base-game source of the top stones before you own Bell Bearing [4]."
+
+  - id: gloveworts
+    title: Gloveworts and Picker's Bell Bearings
+    wiki: Grave Glovewort
+    order: 30
+    note: "[[Roderika]] upgrades Spirit Ashes at the [[Roundtable Hold]] once her questline has progressed: Grave Gloveworts for ordinary ashes, Ghost Gloveworts for renowned (named) ashes. Give a Picker's Bell Bearing to the [[Twin Maiden Husks]] and they sell the matching gloveworts. The Great Grave Glovewort and Great Ghost Glovewort for +10 are never sold; they are fixed pickups and late-game boss drops, so choose carefully which ashes to max."
+    groups:
+      - id: gloveworts-grave-bearings
+        title: Glovewort Picker's Bell Bearings
+        wiki: Glovewort Picker's Bell Bearing
+        items:
+          - name: "Unlimited Grave Gloveworts [1] to [3]"
+            wiki: "Glovewort Picker's Bell Bearing [1]"
+            text: "[[Wyndham Catacombs]] ([[Altus Plateau]]): the lightning [[Erdtree Burial Watchdog]] boss drops the [[Glovewort Picker's Bell Bearing [1]]], which unlocks [[Grave Glovewort [1]]] to [[Grave Glovewort [3]]]."
+          - name: "Unlimited Grave Gloveworts [4] to [6]"
+            wiki: "Glovewort Picker's Bell Bearing [2]"
+            text: "[[Giants' Mountaintop Catacombs]] ([[Mountaintops of the Giants]]): the [[Ulcerated Tree Spirit]] boss drops the [[Glovewort Picker's Bell Bearing [2]]], which unlocks [[Grave Glovewort [4]]] to [[Grave Glovewort [6]]]."
+          - name: "Unlimited Grave Gloveworts [7] to [9]"
+            wiki: "Glovewort Picker's Bell Bearing [3]"
+            text: "[[Crumbling Farum Azula]]: the [[Glovewort Picker's Bell Bearing [3]]] is in a gazebo in a pond watched by several [[Wormface|Wormfaces]], at the bottom of a lift near the Tempest-Facing Balcony grace. Unlocks [[Grave Glovewort [7]]] to [[Grave Glovewort [9]]]."
+
+      - id: gloveworts-ghost-bearings
+        title: Ghost-Glovewort Picker's Bell Bearings
+        wiki: Ghost-Glovewort Picker's Bell Bearing
+        items:
+          - name: "Unlimited Ghost Gloveworts [1] to [3]"
+            wiki: "Ghost-Glovewort Picker's Bell Bearing [1]"
+            text: "[[Nokron, Eternal City]]: the [[Ghost-Glovewort Picker's Bell Bearing [1]]] is at a gazebo just past the Nokron, Eternal City grace. Unlocks [[Ghost Glovewort [1]]] to [[Ghost Glovewort [3]]]."
+          - name: "Unlimited Ghost Gloveworts [4] to [6]"
+            wiki: "Ghost-Glovewort Picker's Bell Bearing [2]"
+            text: "[[Nokstella, Eternal City]]: the [[Ghost-Glovewort Picker's Bell Bearing [2]]] is in a chest in a side room full of [[Silver Tear|Silver Tears]], past the stairs west of the Nokstella, Eternal City grace. Unlocks [[Ghost Glovewort [4]]] to [[Ghost Glovewort [6]]]."
+          - name: "Unlimited Ghost Gloveworts [7] to [9]"
+            wiki: "Ghost-Glovewort Picker's Bell Bearing [3]"
+            text: "[[Elphael, Brace of the Haligtree]]: the [[Ghost-Glovewort Picker's Bell Bearing [3]]] lies by a grave at the north-western end of the graveyard near the church at the far end of Elphael, where [[Kindred of Rot]] gather. Unlocks [[Ghost Glovewort [7]]] to [[Ghost Glovewort [9]]]."
+
+      - id: gloveworts-farming
+        title: Farming
+        items:
+          - name: "Spirit Jellyfish Gloveworts"
+            text: "[[Spirit Jellyfish]] enemies can drop Grave Gloveworts, a slow but repeatable source before you own the matching bell bearing."
+          - name: "Cerulean Coast Spirit Eels"
+            dlc: true
+            text: "[[Cerulean Coast]]: Spirit Eels drop both Grave and Ghost Gloveworts."
+
+  - id: rune-arcs-and-golden-runes
+    title: Rune Arcs and Golden Runes
+    wiki: Rune Arc
+    order: 40
+    note: "A [[Rune Arc]] activates your equipped, restored Great Rune until you die. Golden Runes and the larger Hero's, Lord's and Numen's Runes are consumables that sit in your inventory, so they are never lost on death; use them when you need a level or a purchase."
+    items:
+      - name: "Rune Arcs from the Twin Maiden Husks"
+        text: "[[Roundtable Hold]]: the [[Twin Maiden Husks]] sell five [[Rune Arc|Rune Arcs]] for 4,000 runes each."
+      - name: "Rune Arcs from the Bellum Church Merchant"
+        text: "[[Bellum Church]] ([[Liurnia of the Lakes]]): the Nomadic Merchant here sells Rune Arcs for 4,000 runes each."
+      - name: "Giant Rats in Earthbore Cave and Castle Morne"
+        text: "[[Earthbore Cave]] and the Rampart Gaol tower in [[Castle Morne]] (Beside the Rampart Gaol grace), both in the [[Weeping Peninsula]]: [[Giant Rat|Giant Rats]] have a small chance to drop a Rune Arc and a better one to drop low-value Golden Runes. Both groups are a short loop from a grace; eat a Silver-Pickled Fowl Foot first (see Item Discovery)."
+      - name: "Rune Arcs from Multiplayer"
+        text: "Online: you earn a Rune Arc for helping a host defeat a boss as a summoned Furled Finger, for killing the host as an invader, or for defeating an invader as a summoned Hunter (Blue Cipher Ring)."
+      - name: "Lord's Rune Sources"
+        text: "Each [[Lord's Rune]] gives 50,000 runes. Guaranteed drops: the [[Erdtree Avatar]] patrolling the main road of [[Leyndell, Royal Capital]] and the [[Putrid Avatar]] guarding the way to the inner wall of [[Elphael, Brace of the Haligtree]]. More lie in the [[Mohgwyn Dynasty Mausoleum]], in Elphael and in [[Crumbling Farum Azula]]."
+
+  - id: materials
+    title: Crafting Materials Worth Farming
+    wiki: Crafting Materials
+    order: 50
+    note: "Plants, fireflies and other gathered materials respawn whenever you rest at a Site of Grace. Bell Bearings that make a material buyable are noted where they exist."
+    items:
+      - name: "Root Resin at Warmaster's Shack"
+        text: "[[Warmaster's Shack]] ([[Limgrave]]): three [[Root Resin]] grow under the tree right next to the grace. Used for greases such as [[Blood Grease]] and [[Fire Grease]]."
+      - name: "Gold Fireflies at Mistwood Outskirts"
+        text: "[[Limgrave]]: nine [[Gold Firefly|Gold Fireflies]] hover over the pond south-east of the Mistwood Outskirts grace. Needed for the [[Gold-Pickled Fowl Foot]]."
+      - name: "Four-Toed Fowl Feet from Guillemots"
+        text: "[[Weeping Peninsula]]: the beach west and north-west of the [[Fourth Church of Marika]] holds more than ten [[Guillemot|Guillemots]]. Kill them quietly with a bow or a frost sorcery for [[Four-Toed Fowl Foot|Four-Toed Fowl Feet]], the base of both pickled fowl feet."
+      - name: "Rowa Fruit in Jarburg"
+        text: "[[Jarburg]] ([[Liurnia of the Lakes]]): the main street is lined with [[Rowa Fruit]], Tarnished Golden Sunflowers, Grave Violets and Poisonblooms; a quick loop from the grace."
+      - name: "Bloodrose at Fort Haight and Rose Church"
+        text: "[[Fort Haight]] ([[Limgrave]]) and [[Rose Church]] ([[Liurnia of the Lakes]]) both have several [[Bloodrose]] bushes. The Imprisoned Merchant in the [[Mohgwyn Dynasty Mausoleum]] sells unlimited Bloodrose for 800 runes each."
+      - name: "Beast Bones from the Bone Peddler's Bell Bearing"
+        text: "[[Warmaster's Shack]] ([[Limgrave]]): the [[Bell Bearing Hunter]] who appears at the shack at night drops the [[Bone Peddler's Bell Bearing]]. Give it to the [[Twin Maiden Husks]] to buy unlimited [[Thin Beast Bones]] and [[Hefty Beast Bone|Hefty Beast Bones]] for arrows, bolts and darts."
+      - name: "Meat from the Meat Peddler's Bell Bearing"
+        text: "[[Church of Vows]] ([[Liurnia of the Lakes]]): the [[Bell Bearing Hunter]] inside the church at night drops the [[Meat Peddler's Bell Bearing]], which makes the [[Twin Maiden Husks]] sell [[Sliver of Meat]], [[Lump of Flesh]] and [[Turtle Neck Meat]]. Every turtle also drops Turtle Neck Meat."
+
+  - id: drop-rate
+    title: Item Discovery and Drop Rates
+    wiki: Discovery
+    order: 60
+    note: "Only boosts confirmed by two sources are listed. Crepus's Vial, sometimes mentioned in farming guides, only silences your movement and does not affect drops."
+    items:
+      - name: "How Discovery Works"
+        wiki: Discovery
+        text: "Your Discovery stat starts at 100 and each point of [[Arcane]] adds 1. Every item in an enemy's drop list is rolled separately, and higher Discovery raises each roll with diminishing returns: an item with a 10% base chance drops about 18% of the time at 200 Discovery, not 20%. Stack the boosts below for rare drops."
+      - name: "Discovery: Silver Scarab"
+        wiki: Silver Scarab
+        text: "[[Hidden Path to the Haligtree]]: in a chest behind an illusory wall. From the broken railing in the big central room drop onto an invisible platform and walk south to a small room; the wall is behind a [[Grave Glovewort [9]]]. The [[Silver Scarab]] adds 75 Discovery while worn."
+      - name: "Discovery: Silver-Pickled Fowl Foot"
+        wiki: Silver-Pickled Fowl Foot
+        text: "Adds 50 Discovery for 3 minutes. Craft it with [[Missionary's Cookbook [3]]] (in the [[Smoldering Church]], [[Caelid]]) from 3 [[Rowa Fruit]], a [[Four-Toed Fowl Foot]] and a [[Silver Firefly]]. [[Gatekeeper Gostoc]] sells three for 2,000 runes each, and two lie on a ledge below the cliff behind the building at the First Step grace (drop down carefully)."
+      - name: "Discovery: Silver Horn Tender"
+        wiki: Silver Horn Tender
+        dlc: true
+        text: "[[Realm of Shadow]]: adds 60 Discovery for 3 minutes and does not stack with the Silver-Pickled Fowl Foot. A handful lie around the DLC; one is dropped by the pot-carrying shadow in the [[Ancient Ruins of Rauh]] that also drops a Revered Spirit Ash (north-west of the gazebo west of the Rauh Ancient Ruins, West grace)."
+      - name: "Discovery: Silver Tear Mask"
+        wiki: Silver Tear Mask
+        text: "[[Nokron, Eternal City]]: reward for defeating the [[Mimic Tear]]. The [[Silver Tear Mask]] adds 8 Arcane, and with it 8 Discovery, at the cost of some physical attack."
+
+  - id: dlc
+    title: Shadow of the Erdtree Farming
+    order: 70
+    dlc: true
+    note: "DLC-only sources. The DLC rune spots are listed under Rune Farming Spots. The material Bell Bearings below hang in rope-strung pots; shoot the pot down with a bow or crossbow, then give the bearing to the [[Twin Maiden Husks]]."
+    items:
+      - name: "Fire Knights in Shadow Keep"
+        text: "[[Shadow Keep]]: [[Fire Knight|Fire Knights]] drop [[Smithing Stone [6]]], [[Smithing Stone [7]]] and [[Smithing Stone [8]]], plus pieces of their armor and weapons. Several stand in the Church District, on the Western Rampart and outside Messmer's Dark Chamber."
+      - name: "Black Knights in the Fort of Reprimand"
+        text: "[[Fort of Reprimand]] and [[Fog Rift Fort]]: [[Black Knight|Black Knights]] drop [[Smithing Stone [6]]] along with their armor set."
+      - name: "Rada Fruit (Herbalist's Bell Bearing)"
+        text: "[[Gravesite Plain]]: the Herbalist's Bell Bearing hangs in a pot on the west wall of the channel running south to the [[Dragon's Pit]], between the Pillar Path Waypoint and Dragon's Pit graces. Unlocks unlimited [[Rada Fruit]]."
+      - name: "String (String-Seller's Bell Bearing)"
+        text: "[[Gravesite Plain]]: the String-Seller's Bell Bearing hangs in a pot on the west side of the hill of [[Prospect Town]], south-west of the Cliffroad Terminus grace. Unlocks unlimited [[String]]."
+      - name: "Root Resin and Knot Resin (Greasemonger's Bell Bearing)"
+        text: "[[Scadu Altus]]: the Greasemonger's Bell Bearing hangs in a pot on the rock wall west of the road between the Bridge Leading to the Village and Church District Highroad graces, below a ledge with a wolf pack. Unlocks unlimited [[Root Resin]] and [[Knot Resin]]."
+      - name: "Fly Mold (Moldmonger's Bell Bearing)"
+        text: "[[Recluses' River]] ([[Scadu Altus]]): the Moldmonger's Bell Bearing hangs in a pot on the rock wall right next to the Recluses' River Downstream grace; drop down from the graves sticking out of the waterfall to pick it up. Unlocks unlimited [[Fly Mold]]."

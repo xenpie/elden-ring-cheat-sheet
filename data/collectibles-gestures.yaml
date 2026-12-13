@@ -1,0 +1,199 @@
+page: collectibles
+kind: list
+sections:
+  - id: gestures
+    title: Gestures
+    wiki: Gestures
+    order: 80
+    note: >-
+      52 gestures (47 base game, 5 DLC), in the order of the in-game gesture menu. The first
+      twelve are known from the start. Fextralife has no page per gesture, so every entry
+      links to the Gestures page.
+    items:
+      - name: Point Forwards
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Point Upwards
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Point Downwards
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Wait!
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Calm Down!
+        wiki: Gestures
+        text: "[[Murkwater Cave]] (Limgrave): once [[Patches]] runs his shop, open his trapped chest (it teleports you away), then go back and confront him. Two later chances: confront him by the Scenic Isle grace after his tip gets you killed by the Abductor Virgin under the Academy, or west of the First Mt. Gelmir Campsite after he kicks you off the cliff."
+        missable: "Lost if you miss all three confrontations or kill Patches."
+      - name: Wave
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Beckon
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Casual Greeting
+        wiki: Gestures
+        text: "[[Ruin-Strewn Precipice]], [[Redmane Castle]] or the Capital Outskirts: summon [[Great Horned Tragoth]] against [[Magma Wyrm Makar]], [[Starscourge Radahn]] or the [[Draconic Tree Sentinel]]. He performs the gesture as he arrives; you may dismiss him afterwards."
+        missable: "Lost if you defeat all three bosses without summoning him, or kill him as a Volcano Manor target first."
+      - name: Warm Welcome
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Bravo!
+        wiki: Gestures
+        text: "[[Limgrave]]: after your first Great Rune, read the glowing message left where [[White Mask Varré]] stood by The First Step grace."
+        missable: "Lost if you progress Varré's quest at [[Rose Church]] before reading the message."
+      - name: Strength!
+        wiki: Gestures
+        text: "[[Stranded Graveyard]]: corpse on a ledge just past the [[Soldier of Godrick]] at the end of the Cave of Knowledge tutorial."
+      - name: Jump for Joy
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Triumphant Delight
+        wiki: Gestures
+        text: "[[Stormhill]]: strike [[Iron Fist Alexander]] where he is stuck in the ground to free him. If you missed him there, he is stuck again on the cliffs west of [[Jarburg]] in Liurnia."
+        missable: "Lost if the Radahn Festival starts before you free him in Stormhill and you then reach Mt. Gelmir before finding him by Jarburg."
+      - name: Fancy Spin
+        wiki: Gestures
+        text: "[[Stargazers' Ruins]] (Mountaintops of the Giants): summon the [[Spirit Jellyfish Ashes]] (Roderika's gift) beside the spirit jellyfish Aureliette to reunite the sisters."
+        missable: "Lost if you kill Aureliette."
+      - name: Nod In Thought
+        wiki: Gestures
+        text: "[[Waypoint Ruins]] (Limgrave): agree to become [[Sorceress Sellen]]'s apprentice in the cellar."
+        missable: "Lost if you kill the imprisoned Sellen at the Witchbane Ruins before becoming her apprentice. If you only angered her, absolve yourself with a [[Celestial Dew]] at the Church of Vows."
+      - name: Finger Snap
+        wiki: Gestures
+        text: "[[Church of Elleh]] (Limgrave): after hearing the strangely human howl at the [[Mistwood Ruins]], ask [[Merchant Kalé]] about it. You need it to recruit Blaidd against [[Bloodhound Knight Darriwil]]."
+        missable: "Lost if Kalé dies first, or if you reach the Altus Plateau without having heard the howl."
+      - name: Rallying Cry
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Heartening Cry
+        wiki: Gestures
+        text: "[[Redmane Castle]] (Caelid): talk to [[Witch-Hunter Jerren]] on the podium when the Radahn Festival begins, before the Radahn fight; speak to him again after his speech."
+      - name: Bow
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Polite Bow
+        wiki: Gestures
+        text: "[[Redmane Castle]] (Caelid): talk to [[Finger Maiden Therolina]] inside the castle before you fight Radahn."
+        missable: "Lost if you defeat [[Starscourge Radahn]] without speaking to her."
+      - name: As You Wish
+        wiki: Gestures
+        text: "[[Liurnia of the Lakes]]: give [[Hyetta|Lightseeker Hyetta]] her first [[Shabriri Grape]]; she waits near the Lake-Facing Cliffs grace by the [[Church of Irith]]."
+        missable: "Lost if you kill Hyetta before giving her a grape."
+      - name: My Thanks
+        wiki: Gestures
+        text: "[[Volcano Manor]]: after defeating [[Rykard, Lord of Blasphemy]], go to the end of the hallway where the manor's apparition stood."
+      - name: Curtsy
+        wiki: Gestures
+        text: "[[Roundtable Hold]]: once [[Roderika]] works as a spirit tuner, upgrade any spirit ash to +4 and talk to her."
+      - name: Reverential Bow
+        wiki: Gestures
+        text: "[[Roundtable Hold]]: drop over the balcony railing into the hall below, where [[Mad Tongue Alberich]] invades. Let him finish his bow before you attack."
+        missable: "Lost if you interrupt his gesture and kill him."
+      - name: My Lord
+        wiki: Gestures
+        text: "[[Leyndell, Royal Capital]]: give [[Boc the Seamster]] the [[Gold Sewing Needle]], have him alter a demigod's attire, then let him call you Lord at the East Capital Rampart grace."
+        missable: "Lost if Boc dies first."
+      - name: What Do You Want?
+        wiki: Gestures
+        text: "[[Roundtable Hold]]: try to talk to [[Ensha]], who stands beside Gideon's study."
+        missable: "Lost once you pick up either half of the Haligtree Secret Medallion; Ensha then turns hostile."
+      - name: By My Sword
+        wiki: Gestures
+        text: "[[Leyndell, Royal Capital]]: in a bedroom of the Fortified Manor, near the Fortified Manor, First Floor grace."
+        missable: "Lost once [[Maliketh, the Black Blade]] is defeated and Leyndell turns to ash."
+      - name: Hoslow's Oath
+        wiki: Gestures
+        text: "[[Mountaintops of the Giants]]: as the last Volcano Manor request, invade [[Juno Hoslow, Knight of Blood]] by the Shack of the Lofty. He performs the oath as he approaches; let him finish."
+        missable: "Lost if you interrupt the oath and kill him."
+      - name: Fire Spur Me
+        wiki: Gestures
+        text: "[[Liurnia of the Lakes]]: interact with the fire braziers in a Fire Monk camp, either the one southeast of the [[Church of Vows]] or the one in southern Liurnia below the Scenic Isle grace."
+      - name: Erudition
+        wiki: Gestures
+        text: "[[Church of Irith]] (Liurnia): give [[Thops]] your spare [[Academy Glintstone Key]]. Worn with a glintstone crown it solves the [[Converted Fringe Tower]] puzzle."
+        missable: "Lost if you kill Thops before giving him the key, which also locks [[Cannon of Haima]] and [[Gavel of Haima]]."
+      - name: Prayer
+        wiki: Gestures
+        text: "[[Roundtable Hold]]: when you first meet [[Brother Corhyn]], tell him you can still see the guidance of grace."
+        missable: "Lost if you light the [[Forge of the Giants]] before talking to him."
+      - name: Desperate Prayer
+        wiki: Gestures
+        text: "[[Gowry's Shack]] (Caelid): after [[Millicent]] receives the [[Valkyrie's Prosthesis]], buy [[Pest Threads]] from [[Gowry]] and exhaust his dialogue."
+        missable: "Lost if Millicent dies or her quest ends before you get it."
+      - name: Rapture
+        wiki: Gestures
+        text: "[[Roundtable Hold]]: interact with the [[Two Fingers]] beside [[Finger Reader Enia]]."
+      - name: Inner Order
+        wiki: Gestures
+        text: "[[Siofra Aqueduct]] (Nokron): talk to D's twin brother, [[D, Beholder of Death]], near the end of the aqueduct outside the [[Valiant Gargoyle|Valiant Gargoyles]] arena."
+      - name: Outer Order
+        wiki: Gestures
+        text: "Capital Outskirts: talk to [[Melina]] at the Minor Erdtree Church grace."
+        missable: "Melina leaves after you rest at a Leyndell grace and returns after [[Morgott, the Omen King]]; she is gone for good once you burn the Erdtree at the [[Forge of the Giants]] or take on the Frenzied Flame."
+      - name: Golden Order Totality
+        wiki: Gestures
+        text: "[[Leyndell, Royal Capital]]: past the lift west of the Erdtree Sanctuary grace, stand on the message facing the statue and cast [[Law of Regression]], then tell [[Goldmask]] the secret."
+        missable: "Lost if you light the [[Forge of the Giants]] first."
+      - name: Extreme Repentance
+        wiki: Gestures
+        text: "[[Murkwater Cave]] (Limgrave): once [[Patches]] is friendly, attack him again and let him knock you down to about half health; he then offers this gesture."
+        missable: "Lost if you kill Patches."
+      - name: Grovel for Mercy
+        wiki: Gestures
+        text: "[[Murkwater Cave]] (Limgrave): in your first fight with [[Patches]], stop attacking when he surrenders and spare him."
+        missable: "Lost if you kill Patches."
+      - name: Crossed Legs
+        wiki: Gestures
+        text: "[[Stormhill]]: corpse sitting on fallen ruins on the cliffs south of the [[Stormhill Shack]]."
+      - name: Dozing Cross-Legged
+        wiki: Gestures
+        text: "[[Stormveil Castle]]: corpse on a rooftop southwest of the Rampart Tower grace, up the spiral stairs; a warhawk guards it."
+      - name: Rest
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Sitting Sideways
+        wiki: Gestures
+        text: "[[Stormhill Shack]]: talk to [[Roderika]] until she teaches it."
+        missable: "Lost if you reach the Roundtable Hold before talking to her at the shack."
+      - name: Dejection
+        wiki: Gestures
+        text: "Known from the start of the game."
+      - name: Patches' Crouch
+        wiki: Gestures
+        text: "[[Murkwater Cave]] (Limgrave): after Patches leaves [[The Shaded Castle]], return to the cave, where the boss fog is back. Fight him until he surrenders again."
+        missable: "Lost if you kill Patches."
+      - name: Balled Up
+        wiki: Gestures
+        text: "[[Academy of Raya Lucaria]]: after defeating her, use [[Rennala, Queen of the Full Moon|Rennala]]'s rebirth or appearance change for the first time."
+      - name: Spread Out
+        wiki: Gestures
+        text: "[[Boilprawn Shack]] (Liurnia): buy a Boiled Prawn from [[Blackguard Big Boggart]], then walk away."
+        missable: "Boggart sells prawns only after you buy [[Rya's Necklace]] from him, which needs [[Rya]] to have asked for it while she is in Liurnia. Lost if you join Volcano Manor before that, or if Boggart dies first."
+      - name: The Ring
+        wiki: Gestures
+        text: "Pre-order bonus for the base game. Without it, defeat a boss in co-op together with a player who has it from the pre-order."
+        missable: "Without the pre-order it needs online play."
+      - name: Ring of Miquella
+        wiki: Gestures
+        dlc: true
+        text: "Pre-order bonus for Shadow of the Erdtree. Without it, defeat a boss in co-op together with a player who got it from the pre-order (not one who received it from someone else)."
+        missable: "Without the pre-order it needs online play."
+      - name: May the Best Win
+        wiki: Gestures
+        dlc: true
+        text: "[[Scadu Altus]]: on the ground near the Highroad Cross grace. Perform it next to [[Dryleaf Dane]] at the Moorth Ruins grace to challenge him."
+      - name: The Two Fingers
+        wiki: Gestures
+        dlc: true
+        text: "[[Hinterland]]: corpse at the bottom of the cliffs east of the crater northeast of the Fingerstone Hill grace, on the north side of the [[Finger Ruins of Dheo]]."
+      - name: Let Us Go Together
+        wiki: Gestures
+        dlc: true
+        text: "[[Enir-Ilim]]: die to [[Promised Consort Radahn]]'s grab attack, or pick it up in the arena after defeating him."
+      - name: O Mother
+        wiki: Gestures
+        dlc: true
+        text: "[[Bonny Village]]: headless corpse under a tree on the cliffs at the northeast edge of the village. Perform it before the Marika statue in the small church by the Shadow Keep, Back Gate grace to open the way to the [[Hinterland]]."

@@ -1,0 +1,1582 @@
+page: walkthrough
+title: Walkthrough
+nav: Walkthrough
+kind: steps
+tab_order: 10
+intro: >-
+  A full base-game route for a 100% run. The order is a recommendation, not a rule: sections are
+  regions in the order most players reach them, groups are the places inside a region (each dungeon
+  follows the area it sits in), and steps run in the order you meet them on the ground. Use the tag
+  filters to show only bosses, NPC steps, missables or a single item type. NPC questline steps sit
+  at the place and moment they have to happen; steps that need later progress start with
+  "Later" and name what you must do first. The biggest missables of the whole game:
+  Leyndell, Royal Capital is replaced by the Ashen Capital once the Erdtree is burned (after the
+  Fire Giant, at the Forge of the Giants), so finish the capital and every quest that passes
+  through it before that; several questlines end or fail once you reach Crumbling Farum Azula;
+  killing an NPC or merchant ends their questline (their shop can return through a Bell Bearing
+  given to the Twin Maiden Husks, their quest rewards cannot); the Limgrave invaders Bloody Finger
+  Nerijus and Recusant Henricus can stop appearing once the main Limgrave bosses and Margit are
+  dead; let Mad Tongue Alberich finish his bow in the Roundtable Hold for Reverential Bow; collect
+  Bravo! from Varré's message at The First Step before meeting him at the Rose Church; never give
+  Seluvis's potion to Nepheli; and the Shadow of the Erdtree DLC only opens after Starscourge Radahn
+  and Mohg, Lord of Blood are dead.
+sections:
+  - id: stranded
+    title: "Stranded Graveyard & Chapel of Anticipation"
+    wiki: Stranded Graveyard
+    order: 10
+    level: "RL 1-10, +0 / +0"
+    note: "The opening tutorial. You start in the Chapel of Anticipation, lose to the Grafted Scion and wake in the Stranded Graveyard, whose lift leads up to The First Step in Limgrave. Two parts wait for later: the sealed Fringefolk Hero's Grave next to the Stranded Graveyard grace (2 Stonesword Keys, listed under Limgrave) and a return to the Chapel through The Four Belfries in Liurnia."
+    groups:
+      - id: stranded-chapel-of-anticipation
+        title: Chapel of Anticipation
+        wiki: Chapel of Anticipation
+        items:
+          - id: 1
+            text: "[[Chapel of Anticipation]]: loot the glowing corpse to the right of where you start for a [[Tarnished's Wizened Finger]]."
+            tags: [key]
+            get: ["Tarnished's Wizened Finger"]
+          - id: 2
+            text: "Cross the wooden bridge and face the [[Grafted Scion]]. The fight is meant to be lost: dying sends you on to the Stranded Graveyard. If you do win, it drops the [[Ornamental Straight Sword]] and [[Golden Beast Crest Shield]] (tick the return-visit step below)."
+            tags: [boss]
+          - id: 3
+            text: "[[The Ring]] gesture cannot be found in the world: it was a pre-order bonus and can also be learned online."
+            tags: [gesture, misc]
+            get: ["The Ring"]
+            verify: "Fextralife lists it as a pre-order bonus only; Roundtable Hold says it can also be learned by helping another player who has it defeat a boss as a summoned phantom."
+      - id: stranded-graveyard
+        title: "Stranded Graveyard & Cave of Knowledge"
+        wiki: Stranded Graveyard
+        note: "Next to the Stranded Graveyard grace an imp statue seals the Fringefolk Hero's Grave (2 Stonesword Keys); it is covered near the end of the Limgrave section."
+        items:
+          - id: 1
+            text: "You wake with your first [[Flask of Crimson Tears]] and [[Flask of Cerulean Tears]]. Drop into the pit ahead to reach the [[Cave of Knowledge]] grace and play the optional tutorial; each message there adds an \"About ...\" note to your inventory."
+            tags: [misc]
+          - id: 2
+            text: "Defeat the [[Soldier of Godrick]] behind the fog gate at the end of the Cave of Knowledge."
+            tags: [boss]
+          - id: 3
+            text: "Past the boss arena, loot the corpse hanging over the ledge for the [[Strength!]] gesture, then drop back down to the start."
+            tags: [gesture]
+            get: ["Strength!"]
+          - id: 4
+            text: "Back at the start, go through the door toward the [[Stranded Graveyard]] grace: a corpse by the archway near the grace holds the [[Finger Severer]] and [[Tarnished's Furled Finger]]. Then take the lift up and open the door to Limgrave."
+            tags: [key]
+            get: ["Finger Severer", "Tarnished's Furled Finger"]
+      - id: stranded-chapel-return
+        title: "Chapel of Anticipation (return visit)"
+        wiki: Chapel of Anticipation
+        note: "Later: use the Chapel of Anticipation waygate at The Four Belfries in Liurnia (needs an Imbued Sword Key). Its loot is part of Nepheli's questline. The dead maiden in the chapel is one of the bodies that can soak Varré's Lord of Blood's Favor (the Church of Inhibition in Liurnia is the usual choice)."
+        items:
+          - id: 1
+            text: "Defeat the [[Grafted Scion]] again: it drops the [[Ornamental Straight Sword]] and [[Golden Beast Crest Shield]]."
+            tags: [boss, weapon]
+            get: ["Ornamental Straight Sword", "Golden Beast Crest Shield"]
+          - id: 2
+            text: "Go through the previously locked side door of the chapel up to the roof of the south wing: a corpse there holds [[The Stormhawk King]], which you later hand to [[Nepheli Loux]] at the Roundtable Hold."
+            tags: [key, npc]
+            get: ["The Stormhawk King"]
+          - id: 3
+            text: "On the upper wooden platform above the main hall (opposite the roof corpse), open the chest for [[Stormhawk Deenh]]."
+            tags: [spirit]
+            get: ["Stormhawk Deenh"]
+
+  - id: limgrave
+    title: Limgrave
+    wiki: Limgrave
+    order: 20
+    level: "RL 10-30, +0-5 / +0-2"
+    note: "The open starting region: west Limgrave, the Mistwood in the east, the south coast and Stormhill in the north. Get Torrent from Melina at your third grace, then explore freely. Do the two invasions (Bloody Finger Nerijus by Murkwater Cave and Recusant Henricus by the Limgrave Colosseum) before killing Margit and all the big Limgrave field bosses, or they may never appear. Two traps teleport you far away: the chest in the Dragon-Burnt Ruins (to Caelid) and Patches's chest in Murkwater Cave (harmless, to the Mistwood). Smoldering Church, Gael Tunnel and the Bestial Sanctum belong to the Caelid part; Siofra River below the Mistwood belongs to the Liurnia part."
+    groups:
+      - id: limgrave-first-step
+        title: The First Step
+        wiki: The First Step
+        items:
+          - id: 1
+            text: "Talk to [[White Mask Varré]] next to The First Step grace and exhaust his dialogue. He gets new lines after your first Roundtable Hold visit and after Godrick (see those sections)."
+            tags: [npc]
+          - id: 2
+            text: "Touch the first martyr effigy (summoning pool) you come across to receive the [[Small Golden Effigy]]."
+            tags: [misc]
+            get: ["Small Golden Effigy"]
+      - id: limgrave-church-of-elleh
+        title: Church of Elleh
+        wiki: Church of Elleh
+        items:
+          - id: 1
+            text: "[[Merchant Kalé]]: buy the [[Crafting Kit]] (300), [[Telescope]] (500) and [[Torch]] (200), plus [[Nomadic Warrior's Cookbook [1]]], [[Nomadic Warrior's Cookbook [2]]], [[Missionary's Cookbook [1]]], the [[Large Leather Shield]] and four pieces of the [[Chain Set]]: Chain Coif, Chain Armor, Gauntlets and Chain Leggings (4,500 for all four). He also sells three [[Cracked Pot|Cracked Pots]] (300 each)."
+            tags: [npc, key, cookbook, weapon, armor]
+            get: ["Crafting Kit", "Telescope", "Torch", "Nomadic Warrior's Cookbook [1]", "Nomadic Warrior's Cookbook [2]", "Missionary's Cookbook [1]", "Large Leather Shield", "Chain Coif", "Chain Armor", "Gauntlets", "Chain Leggings"]
+            missable: "Killing Kalé gives Kalé's Bell Bearing, but you need him alive to learn Finger Snap for Blaidd's questline."
+          - id: 2
+            text: "Defeat the [[Tree Sentinel]] patrolling on horseback south of the church: drops the [[Golden Halberd]]."
+            tags: [boss, weapon]
+            get: ["Golden Halberd"]
+            note: "One of the hardest early fights; easier with Torrent and a few levels."
+          - id: 3
+            text: "Optional, end of playthrough only: kill [[Merchant Kalé]] for [[Kalé's Bell Bearing]]; once you hand it over, the [[Twin Maiden Husks]] stock his goods."
+            tags: [bell, npc]
+            get: ["Kalé's Bell Bearing"]
+            missable: "Closes his shop at the church for good. Do it only after Blaidd's questline no longer needs him (he teaches Finger Snap) and after buying what you want."
+      - id: limgrave-gatefront-ruins
+        title: Gatefront Ruins
+        wiki: Gatefront Ruins
+        items:
+          - id: 1
+            text: "After you have rested at three overworld graces (usually the third is Gatefront), [[Melina]] appears when you rest. Accept her accord to unlock levelling up and receive the [[Spectral Steed Whistle]] (Torrent)."
+            tags: [npc, key]
+            get: ["Spectral Steed Whistle"]
+          - id: 2
+            text: "Now fast travel to the Church of Elleh at night: [[Renna]] sits in the ruined church and gives you the [[Spirit Calling Bell]] and [[Lone Wolf Ashes]]."
+            tags: [npc, spirit, key]
+            get: ["Spirit Calling Bell", "Lone Wolf Ashes"]
+          - id: 3
+            text: "Read the map stele by the Gatefront grace for [[Map: Limgrave, West]]."
+            tags: [map]
+            get: ["Map: Limgrave, West"]
+          - id: 4
+            text: "Open the chest on the wagon right next to the grace for the [[Lordsworn's Greatsword]], and the chest on the eastern wagon for the [[Flail]]."
+            tags: [weapon]
+            get: ["Lordsworn's Greatsword", "Flail"]
+          - id: 5
+            text: "Take the stairs down into the small cellar south-east of the grace: the chest holds the [[Whetstone Knife]] and [[Ash of War: Storm Stomp]]."
+            tags: [key, aow]
+            get: ["Whetstone Knife", "Ash of War: Storm Stomp"]
+          - id: 6
+            text: "Farm the camp's soldiers for gear: [[Godrick Soldier]]s drop the [[Godrick Soldier Set]], [[Lordsworn's Straight Sword]], [[Warpick]] and [[Heavy Crossbow]], the ones with a round shield the [[Brass Shield]] and the spear-and-greatshield ones the [[Lordsworn's Shield]]; the mounted [[Godrick Knight]] drops the [[Godrick Knight Set]] and the [[Gilded Greatshield]]; [[Godrick Foot Soldier]]s across Limgrave drop the [[Godrick Foot Soldier Set]]."
+            tags: [armor, weapon]
+            get: ["Godrick Soldier Set", "Lordsworn's Straight Sword", "Warpick", "Heavy Crossbow", "Brass Shield", "Lordsworn's Shield", "Gilded Greatshield", "Godrick Knight Set", "Godrick Foot Soldier Set"]
+            farm: "Gatefront Ruins, rest at the Gatefront grace to respawn the camp. Weapons are 2% drops from soldiers wielding them (Lordsworn's Shield 1.5-2%; four soldiers around the campfires south of the grace carry the Brass Shield; one greatshield soldier stands just south of the grace, others at the western and southern entrances); the Gilded Greatshield is 4% from the knight; armor pieces are low-chance drops."
+            verify: "Lordsworn's Shield drop chance: wiki.gg says 2%, Fextralife 1.5%."
+      - id: limgrave-agheel-lake-north
+        title: Agheel Lake North
+        wiki: Limgrave
+        items:
+          - id: 1
+            text: "By the road just south-east of the Agheel Lake North grace, a talking bush hides someone: hit or roll into it to free [[Boc the Seamster]]. Talk to him until he says he will head for the Coastal Cave."
+            tags: [npc]
+          - id: 2
+            text: "Kill the [[Scarab]] on the stone bridge north of Agheel Lake for [[Ash of War: Determination]]."
+            tags: [aow]
+            get: ["Ash of War: Determination"]
+          - id: 3
+            text: "At night, the [[Night's Cavalry]] patrols that same bridge road: it drops [[Ash of War: Repeating Thrust]]."
+            tags: [boss, aow]
+            get: ["Ash of War: Repeating Thrust"]
+          - id: 4
+            text: "In the small [[Kaiden Sellsword]] camp north-east of the grace (south-south-west of the Murkwater Coast grace), loot [[Armorer's Cookbook [1]]] from the camp. The mercenaries drop the [[Kaiden Set]] and the [[Dismounter]]."
+            tags: [cookbook, armor, weapon]
+            get: ["Armorer's Cookbook [1]", "Kaiden Set", "Dismounter"]
+            farm: "Kaiden Sellswords between the Agheel Lake North and Murkwater Coast graces (two in the camp, two riding around it); low drop chance per armor piece, Dismounter 4%. Two more stand apart on the path between the Stormhill Shack and the Warmaster's Shack."
+      - id: limgrave-groveside-cave
+        title: Groveside Cave
+        wiki: Groveside Cave
+        note: "North of the Church of Elleh, in the cliffs."
+        items:
+          - id: 1
+            text: "Near the entrance, a corpse holds a [[Cracked Pot]]."
+            tags: [misc]
+          - id: 2
+            text: "Defeat the [[Beastman of Farum Azula]] at the end: drops the [[Flamedrake Talisman]]."
+            tags: [boss, talisman]
+            get: ["Flamedrake Talisman"]
+      - id: limgrave-stormfoot-catacombs
+        title: Stormfoot Catacombs
+        wiki: Stormfoot Catacombs
+        note: "West and north of the Church of Elleh, by the coast."
+        items:
+          - id: 1
+            text: "Behind the first flame-spewing pillar, pick up [[Prattling Pate \"Hello\"]]."
+            tags: [misc]
+            get: ["Prattling Pate \"Hello\""]
+          - id: 2
+            text: "Up the ladder in a dead-end room guarded by imps, a corpse leaning on a coffin holds the [[Wandering Noble Ashes]]."
+            tags: [spirit]
+            get: ["Wandering Noble Ashes"]
+          - id: 3
+            text: "Defeat the [[Erdtree Burial Watchdog]]: drops the [[Noble Sorcerer Ashes]]."
+            tags: [boss, spirit]
+            get: ["Noble Sorcerer Ashes"]
+          - id: 4
+            text: "The cat-headed [[Imp]]s here can drop the [[Imp Head (Cat)]]."
+            tags: [armor]
+            get: ["Imp Head (Cat)"]
+            farm: "Cat-headed imps, 0.5% base drop; rest at the Stormfoot Catacombs grace to respawn them. Use Silver-Pickled Fowl Foot or Discovery for better odds."
+          - id: 5
+            text: "In the small side room right after the entrance grace, the two hatchet-wielding [[Fanged Imp]]s can drop the [[Forked Hatchet]]."
+            tags: [weapon]
+            get: ["Forked Hatchet"]
+            farm: "2% per kill; rest at the Stormfoot Catacombs grace to respawn them. Murkwater Catacombs has another pair in the corridor just past its entrance."
+      - id: limgrave-west-coast
+        title: "Western coast & Seaside Ruins"
+        wiki: Limgrave
+        items:
+          - id: 1
+            text: "On the western beach north-west of The First Step, near the Stormfoot Catacombs, kill the invisible [[Scarab]] on the shore for [[Ash of War: Stamp (Sweep)]]."
+            tags: [aow]
+            get: ["Ash of War: Stamp (Sweep)"]
+          - id: 2
+            text: "From the [[Seaside Ruins]] grace, work down the cliffs to the beach toward the Stranded Graveyard and kill the gravity-casting [[Alabaster Lord]] there for [[Ash of War: Gravitas]]."
+            tags: [aow]
+            get: ["Ash of War: Gravitas"]
+          - id: 3
+            text: "On the same beach a cave leads back into the [[Stranded Graveyard]]: the corpse on the ledge behind the spot where you first woke holds the [[Haligdrake Talisman]]."
+            tags: [talisman]
+            get: ["Haligdrake Talisman"]
+      - id: limgrave-coastal-cave
+        title: Coastal Cave
+        wiki: Coastal Cave
+        note: "On the south part of the western beach. The far exit leads to the Church of Dragon Communion."
+        items:
+          - id: 1
+            text: "Talk to [[Boc the Seamster]] inside the cave."
+            tags: [npc]
+          - id: 2
+            text: "Defeat the two [[Demi-Human Chief]]s (the gold sign of [[Old Knight Istvan]] outside the fog can be used for help): they drop the [[Sewing Needle]] and [[Tailoring Tools]]."
+            tags: [boss, key]
+            get: ["Sewing Needle", "Tailoring Tools"]
+          - id: 3
+            text: "Talk to Boc again and give him the Sewing Needle. He moves on to the Lake-Facing Cliffs grace in Liurnia, where he starts altering armor."
+            tags: [npc]
+          - id: 4
+            text: "The large club-wielding [[Demi-Human]]s in the pit can drop the [[Spiked Club]]."
+            tags: [weapon]
+            get: ["Spiked Club"]
+            farm: "2% from large club-wielding Demi-Humans; rest at the Coastal Cave grace to respawn."
+      - id: limgrave-church-of-dragon-communion
+        title: Church of Dragon Communion
+        wiki: Church of Dragon Communion
+        note: "On the island reached through the back of the Coastal Cave."
+        items:
+          - id: 1
+            text: "At the altar, trade one [[Dragon Heart]] each for the incantations [[Dragonfire]], [[Dragonclaw]] and [[Dragonmaw]] (the first heart comes from Flying Dragon Agheel)."
+            tags: [incantation]
+            get: ["Dragonfire", "Dragonclaw", "Dragonmaw"]
+      - id: limgrave-west-merchant
+        title: "Nomadic Merchant (West Limgrave)"
+        wiki: Nomadic Merchant West Limgrave
+        note: "South-east of the Coastal Cave entrance, under a collapsed stone ruin."
+        items:
+          - id: 1
+            text: "Buy [[Armorer's Cookbook [2]]] (600), the [[Broadsword]] (1,800), [[Club]] (600), [[Shortbow]] (600) and [[Iron Roundshield]] (900)."
+            tags: [cookbook, weapon]
+            get: ["Armorer's Cookbook [2]", "Broadsword", "Club", "Shortbow", "Iron Roundshield"]
+          - id: 2
+            text: "Optional, end of playthrough only: kill this merchant for [[Nomadic Merchant's Bell Bearing [3]]], which moves his stock to the [[Twin Maiden Husks]]."
+            tags: [bell, npc]
+            get: ["Nomadic Merchant's Bell Bearing [3]"]
+            missable: "Closes his shop here for good; buy what you need first."
+      - id: limgrave-waypoint-ruins
+        title: Waypoint Ruins
+        wiki: Waypoint Ruins
+        note: "East of Agheel Lake."
+        items:
+          - id: 1
+            text: "On the road west of the ruins, catch the carriage pulled by [[Troll]]s and open the chest on it for the [[Greataxe]]."
+            tags: [weapon]
+            get: ["Greataxe"]
+          - id: 2
+            text: "Just south of the ruins, kill the lone [[Noble Sorcerer]]: a one-time guaranteed [[Glintstone Staff]]."
+            tags: [weapon]
+            get: ["Glintstone Staff"]
+          - id: 3
+            text: "Open the cellar door in the ruins and defeat the [[Mad Pumpkin Head]]."
+            tags: [boss]
+          - id: 4
+            text: "Behind the boss, talk to [[Sorceress Sellen]] and accept her offer to become her apprentice: you get the [[Nod In Thought]] gesture and her shop opens."
+            tags: [npc, gesture]
+            get: ["Nod In Thought"]
+          - id: 5
+            text: "Buy Sellen's sorceries: [[Glintstone Pebble]], [[Glintstone Stars]], [[Glintstone Arc]], [[Crystal Barrage]], [[Scholar's Armament]] and [[Scholar's Shield]]. Show her the [[Royal House Scroll]] (Agheel Lake South) to add [[Glintblade Phalanx]] and [[Carian Slicer]]; scrolls found in Liurnia add more later."
+            tags: [npc, sorcery]
+            get: ["Glintstone Pebble", "Glintstone Stars", "Glintstone Arc", "Crystal Barrage", "Scholar's Armament", "Scholar's Shield", "Glintblade Phalanx", "Carian Slicer"]
+            missable: "Do not attack Sellen; her questline continues at the Witchbane Ruins in the Weeping Peninsula."
+      - id: limgrave-agheel-lake-south
+        title: Agheel Lake South
+        wiki: Limgrave
+        items:
+          - id: 1
+            text: "In the camp by the fallen ruins east of the Agheel Lake South grace, open the chest for the [[Great Epee]]."
+            tags: [weapon]
+            get: ["Great Epee"]
+          - id: 2
+            text: "On the hill directly east of the grace, a corpse on top of a small stone ruin holds the [[Royal House Scroll]]; give it to Sellen."
+            tags: [key]
+            get: ["Royal House Scroll"]
+          - id: 3
+            text: "On the raised ledge east of the grace, kill the lone [[Wandering Noble]]: it turns into a [[Runebear]] and drops a [[Larval Tear]]."
+            tags: [upgrade]
+          - id: 4
+            text: "Kill the [[Scarab]] in the water at the south-east corner of Agheel Lake, among the giant crabs north-west of the grace, for [[Ash of War: Unsheathe]]."
+            tags: [aow]
+            get: ["Ash of War: Unsheathe"]
+          - id: 5
+            text: "The horn- and banner-carrying Wandering Nobles near the grace drop the [[Old Aristocrat Set]]; the Noble Sorcerers here drop the [[Aristocrat Set]]."
+            tags: [armor]
+            get: ["Old Aristocrat Set", "Aristocrat Set"]
+            farm: "Nobles around the Agheel Lake South grace; rest there to respawn them. Low drop chance."
+      - id: limgrave-dragon-burnt-ruins
+        title: "Dragon-Burnt Ruins & Flying Dragon Agheel"
+        wiki: Dragon-Burnt Ruins
+        note: "On the south shore of Agheel Lake, north of the Seaside Ruins."
+        items:
+          - id: 1
+            text: "Talk to [[Bloody Finger Hunter Yura]] at his campfire under the stone overpass just outside the ruins (south-east end of the lake). He warns you about the dragon."
+            tags: [npc]
+          - id: 2
+            text: "In a tiny intact room in the middle of the ruins, a corpse guarded by a single rat holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 3
+            text: "Jump the crumbled wall with Torrent into the walled enclosure in the south-east and go down to its cellar (the one without rats): the chest holds the [[Twinblade]]."
+            tags: [weapon]
+            get: ["Twinblade"]
+          - id: 4
+            text: "Warning: the chest in the rat-filled cellar is a trap that teleports you to the [[Sellia Crystal Tunnel]] in Caelid, far too dangerous at this point. Leave it for the Caelid part."
+            tags: [misc]
+          - id: 5
+            text: "Fight [[Flying Dragon Agheel]] over the lake once without killing it, then talk to Yura again for extra dialogue. Defeat it next (after talking to Yura you can summon him for this fight): drops a [[Dragon Heart]]. Talk to Yura afterwards."
+            tags: [boss, npc, upgrade]
+            missable: "Killing Agheel is one of the kills that can stop the Nerijus invasion; do the Murkwater river steps first if you have not."
+      - id: limgrave-limgrave-tunnels
+        title: Limgrave Tunnels
+        wiki: Limgrave Tunnels
+        note: "On the north side of Agheel Lake, just south of the Agheel Lake North grace."
+        items:
+          - id: 1
+            text: "Defeat the [[Stonedigger Troll]] at the end: drops the [[Roar Medallion]]."
+            tags: [boss, talisman]
+            get: ["Roar Medallion"]
+          - id: 2
+            text: "The [[Miner]]s in the first room drop the [[Pickaxe]]."
+            tags: [weapon]
+            get: ["Pickaxe"]
+            farm: "Miners inside Limgrave Tunnels; rest at the Limgrave Tunnels grace to respawn them. Low drop chance."
+      - id: limgrave-murkwater-river
+        title: "Murkwater river (Nerijus & Yura)"
+        wiki: Limgrave
+        note: "The stream that runs north from Agheel Lake toward Murkwater Cave."
+        items:
+          - id: 1
+            text: "Walk up the stream north of the lake: [[Bloody Finger Nerijus]] invades. Survive until Yura arrives to help, then kill Nerijus: drops [[Reduvia]] and a [[Furlcalling Finger Remedy]]."
+            tags: [boss, npc, weapon]
+            get: ["Reduvia"]
+            missable: "Nerijus may never invade once Flying Dragon Agheel, the Mad Pumpkin Head, the Tibia Mariner, the Tree Sentinel and Margit are all dead."
+          - id: 2
+            text: "Continue north up the stream and talk to Yura under the next overpass. His questline continues in Liurnia (Raya Lucaria bridge) and Altus Plateau."
+            tags: [npc]
+            missable: "Keep Yura alive during the Nerijus fight; his Nagakiba also comes from finishing his questline."
+      - id: limgrave-murkwater-cave
+        title: Murkwater Cave
+        wiki: Murkwater Cave
+        note: "Halfway up the Murkwater river."
+        items:
+          - id: 1
+            text: "The [[Highwayman]] bandits in the cave drop the [[Highwayman Set]]."
+            tags: [armor]
+            get: ["Highwayman Set"]
+            farm: "Highwaymen inside Murkwater Cave; rest at the Murkwater Cave grace to respawn them. Low drop chance."
+          - id: 2
+            text: "In the last room, open the chest for the [[Cloth Garb]] and [[Cloth Trousers]]: [[Patches]] attacks. Bring him to about half health and stop when he grovels: you get [[Grovel for Mercy]]."
+            tags: [boss, npc, armor, gesture]
+            get: ["Cloth Garb", "Cloth Trousers", "Grovel for Mercy"]
+            missable: "Do not kill him: that ends his questline (he then drops Patches' Bell Bearing, a Spear and the Leather armor, which you can still collect at the very end of his quest)."
+          - id: 3
+            text: "Before talking to him, hit him once more and let him bring you to about half health: he teaches [[Extreme Repentance]]. Perform it to make peace, then talk to him."
+            tags: [npc, gesture]
+            get: ["Extreme Repentance"]
+          - id: 4
+            text: "Rest or reload and talk to Patches again: his shop opens. Buy [[Margit's Shackle]] (5,000), the [[Parrying Dagger]], [[Estoc]], [[Horse Crest Wooden Shield]] and [[Missionary's Cookbook [2]]]; he also stocks a [[Stonesword Key]], a [[Sacrificial Twig]] (5,000), [[Grace Mimic]] and [[Fan Daggers]]."
+            tags: [npc, weapon, cookbook, key]
+            get: ["Margit's Shackle", "Parrying Dagger", "Estoc", "Horse Crest Wooden Shield", "Missionary's Cookbook [2]", "Sacrificial Twig"]
+          - id: 5
+            text: "Reload once more and he points you to a chest: open it and you are teleported into the Mistwood next to a bear (by [[Nomadic Warrior's Cookbook [4]]], see Mistwood). Travel back and talk to Patches for the [[Calm Down!]] gesture."
+            tags: [npc, gesture]
+            get: ["Calm Down!"]
+            note: "If he does not hand it over (Roundtable Hold says this happens once you have been to Liurnia), you can still get it from him later at the Scenic Isle in Liurnia or in Mt. Gelmir."
+      - id: limgrave-murkwater-catacombs
+        title: Murkwater Catacombs
+        wiki: Murkwater Catacombs
+        note: "On the north-east side of Agheel Lake."
+        items:
+          - id: 1
+            text: "Defeat the [[Grave Warden Duelist]] at the end: drops the [[Banished Knight Engvall Ashes]]."
+            tags: [boss, spirit]
+            get: ["Banished Knight Engvall Ashes"]
+      - id: limgrave-artists-shack
+        title: "Artist's Shack"
+        wiki: Artist's Shack (Limgrave)
+        note: "South-west of Summonwater Village and north-east of the Murkwater Coast grace; reach it with the nearby spiritspring."
+        items:
+          - id: 1
+            text: "Examine the painting in the shack for the [[Homing Instinct Painting]]."
+            tags: [key]
+            get: ["Homing Instinct Painting"]
+          - id: 2
+            text: "Take it to the painter's spirit beside the gravestones west of the Dragon-Burnt Ruins (north-west of the Seaside Ruins grace) to claim the [[Incantation Scarab]]."
+            tags: [armor]
+            get: ["Incantation Scarab"]
+      - id: limgrave-mistwood-outskirts
+        title: "Mistwood Outskirts (Kenneth Haight)"
+        wiki: Mistwood
+        items:
+          - id: 1
+            text: "On top of the ruin north of the Mistwood Outskirts grace, [[Kenneth Haight]] calls for help. He asks you to free [[Fort Haight]] from the knight at its top."
+            tags: [npc]
+            missable: "Do not kill Kenneth (he only drops a Golden Seed): he is needed for the end of Nepheli's questline."
+          - id: 2
+            text: "The fallen bridge-like structure by Kenneth's tower leads to the graveyard south of Summonwater Village: a corpse there holds [[Fevor's Cookbook [1]]]."
+            tags: [cookbook]
+            get: ["Fevor's Cookbook [1]"]
+          - id: 3
+            text: "The falchion-wielding [[Demi-Human]]s under the ruin drop the [[Falchion]]."
+            tags: [weapon]
+            get: ["Falchion"]
+            farm: "Demi-Humans below Kenneth's ruin, nearest grace Mistwood Outskirts; low drop chance."
+      - id: limgrave-mistwood
+        title: "Mistwood & Mistwood Ruins"
+        wiki: Mistwood
+        note: "The Siofra River Well lift in the eastern Mistwood leads underground (Liurnia part). After Radahn is defeated a meteor crater opens in the south-east of the forest (later sections)."
+        items:
+          - id: 1
+            text: "Read the map stele north-east of the Mistwood Ruins for [[Map: Limgrave, East]]."
+            tags: [map]
+            get: ["Map: Limgrave, East"]
+          - id: 2
+            text: "Near the map stele, next to a [[Runebear]], a corpse holds [[Nomadic Warrior's Cookbook [4]]] (Patches's trap chest drops you right here)."
+            tags: [cookbook]
+            get: ["Nomadic Warrior's Cookbook [4]"]
+          - id: 3
+            text: "Mistwood Ruins: open the chest in the cellar (a Runebear roams nearby) for the [[Axe Talisman]]."
+            tags: [talisman]
+            get: ["Axe Talisman"]
+          - id: 4
+            text: "In the Mistwood Ruins you hear a strange, almost human howl. Ride back to [[Merchant Kalé]] at the Church of Elleh and ask him about it: he teaches you [[Finger Snap]]."
+            tags: [npc, gesture]
+            get: ["Finger Snap"]
+          - id: 5
+            text: "Return to the north part of the Mistwood Ruins (do not wake the bear) and use Finger Snap: [[Blaidd]] appears. Talk to him; he sends you to the Forlorn Hound Evergaol. Then talk to Kalé once more."
+            tags: [npc]
+          - id: 6
+            text: "On a cliff west of the Mistwood Ruins, a corpse lying in front of a large gravestone holds a [[Sacrificial Twig]]."
+            tags: [misc]
+          - id: 7
+            text: "Kill the [[Scarab]] south-west of the Minor Erdtree for [[Ash of War: Ground Slam]]."
+            tags: [aow]
+            get: ["Ash of War: Ground Slam"]
+          - id: 8
+            text: "At the altar by the [[Minor Erdtree (Mistwood)|Minor Erdtree]], pick up the [[Spiked Cracked Tear]] and [[Greenspill Crystal Tear]]."
+            tags: [crystal]
+            get: ["Spiked Cracked Tear", "Greenspill Crystal Tear"]
+          - id: 9
+            text: "[[Nomadic Merchant East Limgrave|Nomadic Merchant (East Limgrave)]], on the south edge of the forest north-west of Fort Haight: buy [[Nomadic Warrior's Cookbook [5]]] (1,500), [[Armorer's Cookbook [3]]] (2,000), the [[Hand Axe]] (600), [[Riveted Wooden Shield]] (600) and [[Blue-Gold Kite Shield]] (1,000)."
+            tags: [cookbook, weapon]
+            get: ["Nomadic Warrior's Cookbook [5]", "Armorer's Cookbook [3]", "Hand Axe", "Riveted Wooden Shield", "Blue-Gold Kite Shield"]
+          - id: 11
+            tp: true
+            text: "The same merchant also sells the [[Hefty Scimitar]] (2,400)."
+            tags: [weapon]
+            get: ["Hefty Scimitar"]
+          - id: 10
+            text: "Optional, end of playthrough only: kill this merchant for [[Nomadic Merchant's Bell Bearing [2]]], which moves his stock to the [[Twin Maiden Husks]]."
+            tags: [bell, npc]
+            get: ["Nomadic Merchant's Bell Bearing [2]"]
+            missable: "Closes his shop here for good; buy what you need first."
+      - id: limgrave-fort-haight
+        title: Fort Haight
+        wiki: Fort Haight
+        note: "On the cliffs in south-east Limgrave."
+        items:
+          - id: 1
+            text: "Pick up the [[Golden Seed]] under the golden sapling by the fort entrance."
+            tags: [upgrade]
+          - id: 2
+            text: "The [[Mad Pumpkin Head]] guarding the entrance can drop the [[Chainlink Flail]] and [[Pumpkin Helm]]."
+            tags: [weapon, armor]
+            get: ["Chainlink Flail", "Pumpkin Helm"]
+            farm: "Chainlink Flail 4%, Pumpkin Helm 3% base; rest at a nearby grace to respawn him."
+          - id: 3
+            text: "In a room on the lower level (under the stairs), a corpse holds [[Nomadic Warrior's Cookbook [6]]]."
+            tags: [cookbook]
+            get: ["Nomadic Warrior's Cookbook [6]"]
+          - id: 4
+            text: "Defeat the blood-crazed [[Godrick Knight]] on top of the fort: drops [[Ash of War: Bloody Slash]]."
+            tags: [boss, aow]
+            get: ["Ash of War: Bloody Slash"]
+          - id: 5
+            text: "Climb the ladder of the tower next to him: the chest at the top holds the [[Dectus Medallion (Left)]]."
+            tags: [key]
+            get: ["Dectus Medallion (Left)"]
+          - id: 6
+            text: "Return to Kenneth Haight on his ruin: he gives you the [[Erdsteel Dagger]]. Accept his offer to serve as his knight."
+            tags: [npc, weapon]
+            get: ["Erdsteel Dagger"]
+          - id: 7
+            text: "Meet Kenneth again on top of Fort Haight, where the knight stood: he cannot knight you until Limgrave has a new lord. His story continues much later in Godrick's throne room (Stormveil section)."
+            tags: [npc]
+      - id: limgrave-third-church-of-marika
+        title: Third Church of Marika
+        wiki: Third Church of Marika
+        note: "In the north-east of the Mistwood."
+        items:
+          - id: 1
+            text: "In the stone bowl in the church, pick up the [[Flask of Wondrous Physick]] and the [[Crimson Crystal Tear]]."
+            tags: [key, crystal]
+            get: ["Flask of Wondrous Physick", "Crimson Crystal Tear (Third Church of Marika)"]
+          - id: 2
+            text: "Collect the [[Sacred Tear]] at the statue."
+            tags: [upgrade]
+          - id: 3
+            text: "Rest here and talk to [[Melina]] for extra dialogue (optional)."
+            tags: [npc]
+          - id: 4
+            text: "On the hill past the pond north-west of the church, kill the [[Scarab]] for [[Ash of War: Sacred Blade]]."
+            tags: [aow]
+            get: ["Ash of War: Sacred Blade"]
+          - id: 5
+            text: "The waygate in the water north of the church leads to the [[Bestial Sanctum]] in Dragonbarrow, where [[Gurranq, Beast Clergyman]] trades for Deathroot (covered in the Caelid part; D marks it on your map in Summonwater Village)."
+            tags: [npc, misc]
+      - id: limgrave-forlorn-hound-evergaol
+        title: Forlorn Hound Evergaol
+        wiki: Forlorn Hound Evergaol
+        note: "At the very south of Limgrave. A hidden Torrent jump on the cliffs near the evergaol crosses into the Weeping Peninsula."
+        items:
+          - id: 1
+            text: "Use Blaidd's summon sign at the evergaol (after meeting him in the Mistwood) and defeat [[Bloodhound Knight Darriwil]]: drops [[Bloodhound's Fang]]."
+            tags: [boss, weapon, npc]
+            get: ["Bloodhound's Fang"]
+          - id: 2
+            text: "Talk to Blaidd outside the evergaol for a reward. He continues in Siofra River (Liurnia part)."
+            tags: [npc]
+          - id: 3
+            text: "Take the spiritspring south-south-east of the evergaol and head west: a corpse near a group of Demi-Humans on the cliffs holds the [[Large Club]]."
+            tags: [weapon]
+            get: ["Large Club"]
+      - id: limgrave-saintsbridge
+        title: Saintsbridge
+        wiki: Limgrave
+        note: "North-east Limgrave, where the road crosses into Stormhill."
+        items:
+          - id: 1
+            text: "On the cliffs above the Saintsbridge grace, [[Iron Fist Alexander]] is stuck in the ground. Hit him until he pops free: [[Triumphant Delight]] gesture and an [[Exalted Flesh]]. He next appears at the Gael Tunnel (Caelid part)."
+            tags: [npc, gesture]
+            get: ["Triumphant Delight"]
+          - id: 2
+            text: "At the graves east of the Saintsbridge grace, talk to [[D, Hunter of the Dead]]: he warns you about the dead in Summonwater Village."
+            tags: [npc]
+          - id: 3
+            text: "[[Nomadic Merchant North Limgrave|Nomadic Merchant (North Limgrave)]], beside the road east of Saintsbridge: buy [[Nomadic Warrior's Cookbook [3]]] (500), the [[Short Sword]] (600), [[Halberd]] (1,200), [[Bandit Mask]] (1,500) and a [[Cracked Pot]] (600)."
+            tags: [cookbook, weapon, armor]
+            get: ["Nomadic Warrior's Cookbook [3]", "Short Sword", "Halberd", "Bandit Mask"]
+          - id: 4
+            text: "Optional, end of playthrough only: kill this merchant for [[Nomadic Merchant's Bell Bearing [1]]], which moves his stock to the [[Twin Maiden Husks]]."
+            tags: [bell, npc]
+            get: ["Nomadic Merchant's Bell Bearing [1]"]
+            missable: "Closes his shop here for good; buy what you need first."
+          - id: 5
+            text: "In the small lake just south of the Saintsbridge grace, about a dozen small [[Land Octopus|Land Octopuses]] (not the giant kind) can drop the [[Octopus Head]]."
+            tags: [armor]
+            get: ["Octopus Head"]
+            farm: "Land Octopuses in the lake south of the Saintsbridge grace; rest to respawn them. Low drop chance, use Discovery (Silver Scarab, Silver-Pickled Fowl Foot)."
+          - id: 6
+            text: "On the road from the Saintsbridge grace toward Summonwater Village, two red-caped [[Skeletons|skeleton]] soldiers rise beside the road: they can drop the [[Sun Realm Shield]]."
+            tags: [weapon]
+            get: ["Sun Realm Shield"]
+            farm: "2% per kill; rest at Saintsbridge or Summonwater Village Outskirts. Hit the bones on the ground (or use holy damage) so they stay dead. The graveyards at the Church of the Plague (Caelid) and the Hermit Merchant's Shack have more."
+      - id: limgrave-summonwater-village
+        title: Summonwater Village
+        wiki: Summonwater Village
+        items:
+          - id: 1
+            text: "Defeat the [[Tibia Mariner]] in the flooded village: drops a [[Deathroot]] and the [[Skeletal Militiaman Ashes]]."
+            tags: [boss, spirit, key]
+            get: ["Skeletal Militiaman Ashes"]
+          - id: 2
+            text: "Talk to D in the village: he marks the waygate to the Bestial Sanctum (north of the Third Church of Marika) on your map."
+            tags: [npc]
+          - id: 3
+            text: "Near the village, open the imp-statue seal of the cellar with 1 [[Stonesword Key]]: the chest holds the [[Green Turtle Talisman]]."
+            tags: [talisman, key]
+            get: ["Green Turtle Talisman"]
+      - id: limgrave-highroad-cave
+        title: Highroad Cave
+        wiki: Highroad Cave
+        note: "At the far north of Stormhill."
+        items:
+          - id: 1
+            text: "In the flooded chamber, a corpse on the biggest pillar (guarded by giant bats) holds the [[Shamshir]]."
+            tags: [weapon]
+            get: ["Shamshir"]
+          - id: 2
+            text: "Defeat the [[Guardian Golem]] at the end: drops the [[Blue Dancer Charm]]."
+            tags: [boss, talisman]
+            get: ["Blue Dancer Charm"]
+      - id: limgrave-stormhill-shack
+        title: Stormhill Shack
+        wiki: Stormhill Shack
+        note: "On the road from the Stormgate to Stormveil Castle. The Stormgate itself, the Castleward Tunnel and Margit are covered at the start of the Stormveil section."
+        items:
+          - id: 1
+            text: "On the road between the Stormgate and the shack, pick up the [[Golden Seed]] under the golden sapling."
+            tags: [upgrade]
+          - id: 2
+            text: "Talk to [[Roderika]] in the shack until her dialogue runs out: you get the [[Spirit Jellyfish Ashes]] and the [[Sitting Sideways]] gesture."
+            tags: [npc, spirit, gesture]
+            get: ["Spirit Jellyfish Ashes", "Sitting Sideways"]
+          - id: 3
+            text: "On the front of the shack, a corpse at the top of the little wooden stairs holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 4
+            text: "By the cliffs south of the shack, interact with the corpse sitting on top of the fallen ruins for the [[Crossed Legs]] gesture."
+            tags: [gesture]
+            get: ["Crossed Legs"]
+          - id: 5
+            text: "On the broken bridge north of the shack, talk to the [[Finger Reader Crone]]; a corpse at the very end of the bridge holds [[Nomadic Warrior's Cookbook [7]]]."
+            tags: [cookbook, npc]
+            get: ["Nomadic Warrior's Cookbook [7]"]
+          - id: 6
+            text: "Jump down from the end of the broken bridge onto the path below: in a dip along the cliffs, kill the [[Scarab]] for [[Ash of War: Storm Wall]]."
+            tags: [aow]
+            get: ["Ash of War: Storm Wall"]
+            note: "This path continues to the Lake-Facing Cliffs in Liurnia. Reaching Liurnia before Margit can make Melina take you to the Roundtable Hold early and Roderika leave the shack before her Stormveil step; turn back here if you want to keep things in order."
+      - id: limgrave-stormhill-west
+        title: "Western Stormhill"
+        wiki: Stormhill
+        items:
+          - id: 1
+            text: "In the cemetery full of [[Spirit Jellyfish]] at the west end of Stormhill, loot the [[Godrick Soldier Ashes]]."
+            tags: [spirit]
+            get: ["Godrick Soldier Ashes"]
+          - id: 2
+            text: "Stormhill Evergaol: defeat the [[Crucible Knight]] inside: drops [[Aspects of the Crucible: Tail]]."
+            tags: [boss, incantation]
+            get: ["Aspects of the Crucible: Tail"]
+            note: "A hard duel for this stage; it can wait until you are stronger."
+      - id: limgrave-warmasters-shack
+        title: "Warmaster's Shack"
+        wiki: Warmaster's Shack
+        note: "East of the Stormhill Shack along the Stormhill road."
+        items:
+          - id: 1
+            text: "Talk to [[Bernahl]] and buy his Ashes of War: [[Ash of War: Stamp (Upward Cut)]] (1,500), [[Ash of War: Kick]] (800), [[Ash of War: Endure]] (600), [[Ash of War: War Cry]] (800), [[Ash of War: Spinning Slash]] (1,200), [[Ash of War: Impaling Thrust]] (1,000), [[Ash of War: Quickstep]] (800), [[Ash of War: Storm Blade]] (1,800), [[Ash of War: Parry]] (600) and [[Ash of War: No Skill]] (600)."
+            tags: [npc, aow]
+            get: ["Ash of War: Stamp (Upward Cut)", "Ash of War: Kick", "Ash of War: Endure", "Ash of War: War Cry", "Ash of War: Spinning Slash", "Ash of War: Impaling Thrust", "Ash of War: Quickstep", "Ash of War: Storm Blade", "Ash of War: Parry", "Ash of War: No Skill"]
+            missable: "Killing Bernahl here is the only way to get Bernahl's Bell Bearing, but it ends his questline (Volcano Manor, Farum Azula) and costs his later rewards."
+          - id: 2
+            text: "After buying something from Bernahl, rest at the Warmaster's Shack grace at night (pass time if needed): the [[Bell Bearing Hunter]] attacks. It drops the [[Bone Peddler's Bell Bearing]]."
+            tags: [boss, bell]
+            get: ["Bone Peddler's Bell Bearing"]
+          - id: 3
+            text: "At night, a [[Deathbird]] appears east of the shack: drops the [[Blue-Feathered Branchsword]]."
+            tags: [boss, talisman]
+            get: ["Blue-Feathered Branchsword"]
+          - id: 4
+            text: "On the clifftop north-east of the Stormhill Shack (west of the Warmaster's Shack), a stone bowl guarded by a [[Troll]] holds the [[Strength-knot Crystal Tear]]."
+            tags: [crystal]
+            get: ["Strength-knot Crystal Tear"]
+          - id: 5
+            text: "In the [[Godrick Knight]]'s camp north-east of the shack (south-west of the Deathtouched Catacombs), open the chest for the [[Beast Crest Heater Shield]]."
+            tags: [weapon]
+            get: ["Beast Crest Heater Shield"]
+          - id: 6
+            text: "On top of the square ruin north-east of the shack, a corpse holds the [[Lance]]."
+            tags: [weapon]
+            get: ["Lance"]
+          - id: 7
+            text: "On the hill north-east of the shack, above the Deathtouched Catacombs, kill the mounted [[Godrick Knight]] for [[Ash of War: Golden Vow]]."
+            tags: [boss, aow]
+            get: ["Ash of War: Golden Vow"]
+          - id: 8
+            text: "Optional farm: in the soldier camp north-east of the shack (south-west of the Deathtouched Catacombs), the two sword-wielding [[Godrick Knight]]s drop the [[Knight's Greatsword]] and the [[Gilded Greatshield]]. On the cliff just east of the Deathtouched Catacombs, overlooking the Saintsbridge grace, two crossbow [[Godrick Foot Soldier]]s drop the [[Soldier's Crossbow]]."
+            tags: [weapon]
+            get: ["Knight's Greatsword", "Gilded Greatshield", "Soldier's Crossbow"]
+            farm: "4% per kill for each of the three; rest at Warmaster's Shack (knights) or Saintsbridge (crossbowmen) to respawn them. Use Discovery for better odds."
+      - id: limgrave-deathtouched-catacombs
+        title: Deathtouched Catacombs
+        wiki: Deathtouched Catacombs
+        note: "West of Saintsbridge, below the Golden Vow knight's hill."
+        items:
+          - id: 1
+            text: "On the raised platform with a skeleton archer near the lever, a corpse holds the [[Uchigatana]]."
+            tags: [weapon]
+            get: ["Uchigatana"]
+          - id: 2
+            text: "Defeat the [[Black Knife Assassin]]: drops the [[Assassin's Crimson Dagger]]."
+            tags: [boss, talisman]
+            get: ["Assassin's Crimson Dagger"]
+          - id: 3
+            text: "Before leaving, open the chest by the boss for a [[Deathroot]] (for Gurranq)."
+            tags: [key]
+          - id: 4
+            text: "The scimitar-and-shield [[Skeletons|skeletons]] near the start (the first enemy past the grace, and one around the corner by the second flight of stairs) can drop the [[Scripture Wooden Shield]], even the ones holding a different shield."
+            tags: [weapon]
+            get: ["Scripture Wooden Shield"]
+            farm: "2% per kill; rest at the Deathtouched Catacombs grace. Smash the bones while they lie on the ground so they do not get up. The same skeletons also appear in Auriza Hero's Grave, Black Knife Catacombs and Gelmir Hero's Grave."
+      - id: limgrave-stormhill-north
+        title: "Northern Stormhill & Limgrave Colosseum"
+        wiki: Stormhill
+        note: "The Limgrave Colosseum north of the Stormhill Shack has no items; it only opens for PvP. Do this group before killing Margit and the big Limgrave field bosses."
+        items:
+          - id: 1
+            text: "Ride toward the [[Limgrave Colosseum]]: [[Recusant Henricus]] invades. Kill him for the [[Hammer Talisman]] and a [[Furlcalling Finger Remedy]]."
+            tags: [boss, talisman]
+            get: ["Hammer Talisman"]
+            missable: "He does not invade once you have joined Volcano Manor, and may also stop appearing once the main Limgrave bosses and Margit are dead; do it early."
+          - id: 2
+            text: "At the northern tip of Limgrave, at the foot of the ruined round structure next to a ghost, loot the [[Duelist's Furled Finger]] and the [[Small Red Effigy]] from the same corpse."
+            tags: [misc]
+            get: ["Duelist's Furled Finger", "Small Red Effigy"]
+          - id: 3
+            text: "On the north-easternmost tip of Stormhill, directly west of the Divine Tower of Limgrave, a corpse holds the [[Lance Talisman]]."
+            tags: [talisman]
+            get: ["Lance Talisman"]
+      - id: limgrave-fringefolk-heros-grave
+        title: "Fringefolk Hero's Grave"
+        wiki: Fringefolk Hero's Grave
+        note: "Behind the imp statue next to the Stranded Graveyard grace; needs 2 Stonesword Keys (Dragon-Burnt Ruins and Stormhill Shack have one each). Poison swamps, a deadly chariot and a hard boss: easier after Stormveil. Hide from the chariot in the openings along the ramps."
+        items:
+          - id: 1
+            text: "At the top of the narrow ramp, drop off to the right onto the ledge below and follow the hallway past imps and a flame pillar (a bow shot stops it) to a candle-lit statue room: take [[Erdtree's Favor]] from the altar. Two [[Grafted Scion]]s drop from the ceiling."
+            tags: [talisman, boss]
+            get: ["Erdtree's Favor"]
+          - id: 2
+            text: "From that room drop down twice to the water and ride the lift up to the overlook above the chariot track: a corpse here holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 3
+            text: "From the south edge of the overlook, shoot the ropes of the hanging pots just as the chariot stops below: one hit destroys it for good and leaves the [[Erdtree Greatbow]] and arrows."
+            tags: [weapon]
+            get: ["Erdtree Greatbow"]
+            note: "You need a bow or crossbow. If all three pots miss, they come back after resting at a grace."
+          - id: 4
+            text: "Go down the narrow ramp and turn right (west) up the ramp past the spectral guards: at the top a spectral knight with a shield and fire spells drops the [[Dragon Communion Seal]]."
+            tags: [weapon]
+            get: ["Dragon Communion Seal"]
+          - id: 5
+            text: "Defeat the [[Ulcerated Tree Spirit]] at the end: drops a [[Golden Seed]] and the [[Banished Knight Oleg Ashes]]."
+            tags: [boss, spirit, upgrade]
+            get: ["Banished Knight Oleg Ashes"]
+      - id: limgrave-divine-tower
+        title: Divine Tower of Limgrave
+        wiki: Divine Tower of Limgrave
+        note: "Reached from the Limgrave Tower Bridge grace inside Stormveil Castle (reach it from the Stormveil Main Gate through the ballista gauntlet, or later from inside the castle). Do the bridge while clearing Stormveil; the tower itself stays locked until Godrick is dead."
+        items:
+          - id: 1
+            text: "On the stairs up from the Limgrave Tower Bridge grace, a corpse holds the [[Boltdrake Talisman]]."
+            tags: [talisman]
+            get: ["Boltdrake Talisman"]
+          - id: 2
+            text: "Cross the long bridge past the [[Golem]]s (or run through them); they can drop the [[Golem's Halberd]] and the archer golems the [[Golem Greatbow]]."
+            tags: [weapon]
+            get: ["Golem's Halberd", "Golem Greatbow"]
+            farm: "Golems on the Divine Tower bridge, nearest grace Limgrave Tower Bridge. Low drop chance."
+          - id: 3
+            text: "Before using the waygate at the far end, drop down safely behind the ledge: a corpse there holds the [[Ash-of-War Scarab]] head."
+            tags: [armor]
+            get: ["Ash-of-War Scarab"]
+          - id: 4
+            text: "Later, after Godrick: take the waygate, step onto the lift in front of the tower, rest at the grace inside and climb the stairs to the top to restore [[Godrick's Great Rune]], so it can be equipped at a grace."
+            tags: [upgrade]
+      - id: limgrave-later
+        title: "Limgrave: later visits"
+        wiki: Limgrave
+        note: "Questline steps that bring you back to Limgrave much later. Each step names what must happen first."
+        items:
+          - id: 1
+            text: "Later (after defeating Starscourge Radahn, during Ranni's questline): read Blaidd's message at the Mistwood Ruins, then find him imprisoned in the [[Forlorn Hound Evergaol]] and decide whether to free him; ask [[Iji]] about it in Liurnia."
+            tags: [npc]
+          - id: 2
+            text: "Later (after joining Volcano Manor and receiving Tanith's first request): ride past the troll toward the Limgrave Colosseum in Stormhill, use the red summon sign there and kill [[Old Knight Istvan]] in his world: drops the [[Scaled Set]], a [[Rune Arc]] and a [[Furlcalling Finger Remedy]]. Report back to Tanith."
+            tags: [boss, npc, armor]
+            get: ["Scaled Set"]
+          - id: 3
+            text: "Later (end of Patches's questline, after his Shaded Castle step): he returns to Murkwater Cave. Rough him up there and accept his surrender for [[Patches' Crouch]]."
+            tags: [npc, gesture]
+            get: ["Patches' Crouch"]
+          - id: 4
+            text: "Optional, once his questline is finished: killing Patches drops the [[Leather Armor]], [[Leather Gloves]], [[Leather Boots]], a reinforced [[Spear]] and [[Patches' Bell Bearing]] (his shop moves to the Twin Maiden Husks)."
+            tags: [armor, weapon, bell]
+            get: ["Leather Armor", "Leather Gloves", "Leather Boots", "Spear", "Patches' Bell Bearing"]
+            missable: "These pieces only come from killing Patches; doing it before the end of his questline cuts his remaining steps."
+
+  - id: weeping
+    title: Weeping Peninsula
+    wiki: Weeping Peninsula
+    order: 30
+    level: "RL 20-35, +3-6 / +1-2"
+    note: "The peninsula south of Limgrave, reached over the Bridge of Sacrifice (or by a hidden Torrent jump near the Forlorn Hound Evergaol). The route enters in the north, sweeps the east and centre, then the west coast, and ends at Castle Morne in the south. Irina's letter, Edgar and Castle Morne form one questline: carry the letter before you clear the castle. Warning: the chest at the top of the Tower of Return teleports you into Leyndell, Royal Capital."
+    groups:
+      - id: weeping-bridge-of-sacrifice
+        title: Bridge of Sacrifice
+        wiki: Bridge of Sacrifice
+        items:
+          - id: 1
+            text: "On the [[Bridge of Sacrifice]], a corpse behind the ballista (next to a wooden barricade) holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 2
+            text: "Beside the road just past the bridge, [[Irina]] sits on a rock. Talk to her until she hands you [[Irina's Letter]] for her father Edgar in Castle Morne."
+            tags: [npc, key]
+            get: ["Irina's Letter"]
+      - id: weeping-forest-lookout-tower
+        title: Forest Lookout Tower
+        wiki: Weeping Peninsula
+        note: "West of the Bridge of Sacrifice, guarded by Godrick Foot Soldiers and a ballista on top."
+        items:
+          - id: 1
+            text: "Climb to the top of the lookout tower and open the chest for the [[Hand Ballista]]."
+            tags: [weapon]
+            get: ["Hand Ballista"]
+      - id: weeping-castle-morne-rampart
+        title: "Main road & Castle Morne Rampart"
+        wiki: Weeping Peninsula
+        note: "The main road runs south from the Bridge of Sacrifice to the Castle Morne Rampart grace and on to Castle Morne."
+        items:
+          - id: 1
+            text: "On the main road south of the Bridge of Sacrifice grace, open the chest on the big broken black carriage for the [[Morning Star]]."
+            tags: [weapon]
+            get: ["Morning Star"]
+          - id: 2
+            text: "Further south along the main road, in an open field, read the map stele for [[Map: Weeping Peninsula]]."
+            tags: [map]
+            get: ["Map: Weeping Peninsula"]
+          - id: 3
+            text: "Kill the [[Scarab]] at the crossroads north-west of the Castle Morne Rampart grace for [[Ash of War: Mighty Shot]]."
+            tags: [aow]
+            get: ["Ash of War: Mighty Shot"]
+          - id: 4
+            text: "[[Nomadic Merchant Castle Morne Rampart|Nomadic Merchant]] next to the Castle Morne Rampart grace: buy the [[Bastard Sword]] (3,000), [[Light Crossbow]] (1,500), [[Red Thorn Roundshield]] (600), [[Round Shield]] (1,000), [[Crimson Amber Medallion]] (1,500) and the [[Iron Set]] (Iron Helmet 1,500, Scale Armor 2,400, Iron Gauntlets 1,500, Leather Trousers 1,500). He also sells a [[Stonesword Key]] (2,000) and a [[Cracked Pot]]."
+            tags: [weapon, armor, talisman, key]
+            get: ["Bastard Sword", "Light Crossbow", "Red Thorn Roundshield", "Round Shield", "Crimson Amber Medallion", "Iron Set"]
+          - id: 10
+            text: "Optional, end of playthrough only: kill the merchant by the Castle Morne Rampart grace for [[Nomadic Merchant's Bell Bearing [4]]], which moves his stock to the [[Twin Maiden Husks]]."
+            tags: [bell, npc]
+            get: ["Nomadic Merchant's Bell Bearing [4]"]
+            missable: "Closes his shop here for good; buy what you need first."
+          - id: 5
+            text: "Pick up the [[Golden Seed]] under the golden sapling south of the Castle Morne Rampart grace."
+            tags: [upgrade]
+          - id: 6
+            text: "At night, the [[Night's Cavalry]] rides the road west of the Castle Morne Rampart grace: drops [[Ash of War: Barricade Shield]] and the [[Nightrider Flail]]."
+            tags: [boss, aow, weapon]
+            get: ["Ash of War: Barricade Shield", "Nightrider Flail"]
+          - id: 7
+            text: "Use the spiritspring near the merchant to jump onto the tower south of Oridys's Rise: the [[Great Turtle Shell]] lies on top."
+            tags: [weapon]
+            get: ["Great Turtle Shell"]
+          - id: 8
+            text: "South of the rampart grace (north-east of the Castle Morne Lift grace), kill the [[Scarab]] north of the small poisonous pond for the [[Poison Mist]] incantation."
+            tags: [incantation]
+            get: ["Poison Mist"]
+          - id: 9
+            text: "At night, a [[Deathbird]] appears just north of Castle Morne: drops the [[Sacrificial Axe]]."
+            tags: [boss, weapon]
+            get: ["Sacrificial Axe"]
+      - id: weeping-oridys-rise
+        title: "Oridys's Rise"
+        wiki: Oridys's Rise
+        note: "On the eastern rampart; jump up with the spiritspring east of the Castle Morne Rampart grace. The tower is sealed until you find the three ghostly tortoises nearby."
+        items:
+          - id: 1
+            text: "Kill the three ghostly tortoises: one just north of the tower entrance, one in the bushes left of the entrance steps, and an invisible one in the small pond south-west of the tower (hit where the water splashes)."
+            tags: [misc]
+          - id: 2
+            text: "With the seal broken, climb the tower and open the chest at the top for a [[Memory Stone]]."
+            tags: [upgrade]
+      - id: weeping-impalers-catacombs
+        title: "Impaler's Catacombs"
+        wiki: Impaler's Catacombs
+        note: "A door in the tall cliff wall on the north-east side of the peninsula."
+        items:
+          - id: 1
+            text: "In the room with the spiked ceiling, let the floor rise and step back off, then drop through the gap underneath to go deeper: pick up [[Prattling Pate \"Please help\"]] on the way."
+            tags: [misc]
+            get: ["Prattling Pate \"Please help\""]
+          - id: 2
+            text: "Defeat the [[Erdtree Burial Watchdog]] and its imps: drops the [[Demi-Human Ashes]]."
+            tags: [boss, spirit]
+            get: ["Demi-Human Ashes"]
+      - id: weeping-crater-pocked-glade
+        title: "Beside the Crater-Pocked Glade"
+        wiki: Weeping Peninsula
+        items:
+          - id: 1
+            text: "From the Beside the Crater-Pocked Glade grace, head north to the tip of the high ledge overlooking the Mistwood: a corpse sitting in a chair holds a [[Stonesword Key]]."
+            tags: [key]
+      - id: weeping-earthbore-cave
+        title: Earthbore Cave
+        wiki: Earthbore Cave
+        note: "On the north side of the peninsula, west of and below the Forest Lookout Tower, just east of the Demi-Human Forest Ruins."
+        items:
+          - id: 1
+            text: "Defeat the [[Runebear]] at the end of the cave: drops the [[Spelldrake Talisman]]."
+            tags: [boss, talisman]
+            get: ["Spelldrake Talisman"]
+      - id: weeping-demi-human-forest-ruins
+        title: Demi-Human Forest Ruins
+        wiki: Demi-Human Forest Ruins
+        note: "In the middle of the northern forest."
+        items:
+          - id: 1
+            text: "Defeat the [[Demi-Human Queen]] in the middle of the ruins: drops the [[Demi-Human Queen's Staff]] and [[Crystal Burst]]."
+            tags: [boss, weapon, sorcery]
+            get: ["Demi-Human Queen's Staff", "Crystal Burst"]
+          - id: 2
+            text: "In the ruins' cellar, open the chest for the [[Shield of the Guilty]]."
+            tags: [weapon]
+            get: ["Shield of the Guilty"]
+          - id: 3
+            text: "North of the ruins, under a tree surrounded by poisonous flowers, take the [[Faith-knot Crystal Tear]] from the stone basin."
+            tags: [crystal]
+            get: ["Faith-knot Crystal Tear"]
+      - id: weeping-morne-tunnel
+        title: "Morne Tunnel & the ravine"
+        wiki: Morne Tunnel
+        note: "The ravine splits the peninsula down the middle; Morne Tunnel opens on its side, reached past poisonous flowers."
+        items:
+          - id: 1
+            text: "Climb down the stone platforms to the bottom of the ravine (bats and constant lightning strikes) and kill the [[Scarab]] there for the [[Lightning Strike]] incantation."
+            tags: [incantation]
+            get: ["Lightning Strike"]
+          - id: 2
+            text: "Defeat the [[Scaly Misbegotten]] at the end of Morne Tunnel: drops the [[Rusted Anchor]]."
+            tags: [boss, weapon]
+            get: ["Rusted Anchor"]
+          - id: 3
+            text: "The [[Miner]]s in the tunnel can drop the [[Pickaxe]], if you did not get one in the Limgrave Tunnels."
+            tags: [weapon]
+            get: ["Pickaxe"]
+            farm: "Miners in Morne Tunnel, nearest grace Morne Tunnel. Low drop chance."
+      - id: weeping-church-of-pilgrimage
+        title: Church of Pilgrimage
+        wiki: Church of Pilgrimage
+        note: "On the northern peak of the western half, up the slope after the rope bridge."
+        items:
+          - id: 1
+            text: "Collect the [[Sacred Tear]] in the church."
+            tags: [upgrade]
+          - id: 2
+            text: "West of the church, a corpse holds the [[Gilded Iron Shield]]."
+            tags: [weapon]
+            get: ["Gilded Iron Shield"]
+          - id: 3
+            text: "Later, with the [[Prophecy Painting]] from Stormveil Castle: the painter's spirit sits in a chair on the cliff edge at the northern tip, north of the church. Find the view and claim the [[Warhawk Ashes]]."
+            tags: [spirit]
+            get: ["Warhawk Ashes"]
+          - id: 4
+            text: "The skeletal bandits around here drop the [[Bandit's Curved Sword]]."
+            tags: [weapon]
+            get: ["Bandit's Curved Sword"]
+            farm: "Skeletal bandits near the Church of Pilgrimage, 2% drop; kill them for good before they revive."
+      - id: weeping-tombsward-catacombs
+        title: Tombsward Catacombs
+        wiki: Tombsward Catacombs
+        note: "Directly south of the Church of Pilgrimage, toward the Minor Erdtree."
+        items:
+          - id: 1
+            text: "Pick up [[Prattling Pate \"Thank you\"]] inside the catacombs."
+            tags: [misc]
+            get: ["Prattling Pate \"Thank you\""]
+          - id: 2
+            text: "Open the imp-statue seal with 1 [[Stonesword Key]]: the room behind it holds [[Nomadic Warrior's Cookbook [9]]]."
+            tags: [cookbook, key]
+            get: ["Nomadic Warrior's Cookbook [9]"]
+          - id: 3
+            text: "Defeat the [[Cemetery Shade]]: drops [[Lhutel the Headless]]."
+            tags: [boss, spirit]
+            get: ["Lhutel the Headless"]
+          - id: 4
+            text: "The skeletal militiamen here can drop the [[Grossmesser]]."
+            tags: [weapon]
+            get: ["Grossmesser"]
+            farm: "Skeletal Militiamen in the Tombsward Catacombs, 2% drop."
+      - id: weeping-minor-erdtree
+        title: "Minor Erdtree (Weeping Peninsula)"
+        wiki: Minor Erdtree (Weeping Peninsula)
+        items:
+          - id: 1
+            text: "Defeat the [[Erdtree Avatar]] at the Minor Erdtree: drops the [[Opaline Bubbletear]] and [[Crimsonburst Crystal Tear]]."
+            tags: [boss, crystal]
+            get: ["Opaline Bubbletear", "Crimsonburst Crystal Tear"]
+          - id: 2
+            text: "Among the stone pillars north-west of the tree, drop from the northern of two hexagonal platforms joined by a stone bridge: a corpse on the large stone archway below holds the [[Eclipse Crest Heater Shield]]."
+            tags: [weapon]
+            get: ["Eclipse Crest Heater Shield"]
+          - id: 3
+            text: "[[Erdtree Guardian]]s in the area drop the [[Guardian Set]] (mask, garb, bracers and greaves; the Full Bloom garb only comes from the Leyndell Guardians) and the [[Guardian's Swordspear]]."
+            tags: [armor, weapon]
+            get: ["Guardian Mask", "Guardian Garb", "Guardian Bracers", "Guardian Greaves", "Guardian's Swordspear"]
+            farm: "Erdtree Guardians around the Weeping Peninsula Minor Erdtree; low drop chance."
+          - id: 4
+            text: "On the path from the [[South of the Lookout Tower]] grace west to the tree, a [[Demi-Human Chief]] sleeps beside a wooden bridge: it can drop the [[Bloodstained Dagger]]."
+            tags: [weapon]
+            get: ["Bloodstained Dagger"]
+            farm: "About 4% per kill; rest at South of the Lookout Tower to respawn it. Two more stand close together in Hermit Village (Mt. Gelmir)."
+      - id: weeping-tombsward-ruins
+        title: Tombsward Ruins
+        wiki: Tombsward Ruins
+        note: "In an open field in the north of the western landmass."
+        items:
+          - id: 1
+            text: "Go down into the underground room of the ruins and open the chest for the [[Winged Scythe]]."
+            tags: [weapon]
+            get: ["Winged Scythe"]
+          - id: 2
+            text: "Kill the [[Scarab]] on top of a collapsed, moss-covered ruin near the Tombsward Ruins for the [[Divine Fortification]] incantation."
+            tags: [incantation]
+            get: ["Divine Fortification"]
+          - id: 3
+            text: "The [[Page]]s around the ruins (two of them in the underground room) drop the [[Page Hood]] and the [[Red Branch Shortbow]]."
+            tags: [armor, weapon]
+            get: ["Page Hood", "Red Branch Shortbow"]
+            farm: "Pages around the Tombsward Ruins; low drop chance for the hood, 4% for the shortbow. Later the three Pages on the stairs up to the Royal Moongazing Grounds grace in Caria Manor are a quicker loop."
+      - id: weeping-ailing-village
+        title: "Ailing Village & Callu Baptismal Church"
+        wiki: Ailing Village
+        items:
+          - id: 1
+            text: "In the northern hut of [[Ailing Village]], a corpse holds the [[Flame Crest Wooden Shield]]."
+            tags: [weapon]
+            get: ["Flame Crest Wooden Shield"]
+          - id: 2
+            text: "In the ruined [[Callu Baptismal Church]] directly south of the village (rats and a Giant Rat), a corpse by a pillar on the left holds [[The Flame of Frenzy]]."
+            tags: [incantation]
+            get: ["The Flame of Frenzy"]
+          - id: 3
+            text: "Collect the [[Sacred Tear]] at the foot of the statue in Callu Baptismal Church."
+            tags: [upgrade]
+      - id: weeping-fourth-church
+        title: "Fourth Church of Marika & Weeping Evergaol"
+        wiki: Fourth Church of Marika
+        items:
+          - id: 1
+            text: "Collect the [[Sacred Tear]] in front of the altar of the [[Fourth Church of Marika]]."
+            tags: [upgrade]
+          - id: 2
+            text: "[[Weeping Evergaol]] (between the Fourth Church and the Tombsward Ruins): unlock it with 1 [[Stonesword Key]] and defeat the [[Ancient Hero of Zamor]]: drops [[Radagon's Scarseal]]."
+            tags: [boss, talisman, key]
+            get: ["Radagon's Scarseal"]
+      - id: weeping-tombsward-cave
+        title: Tombsward Cave
+        wiki: Tombsward Cave
+        note: "Just south of the Weeping Evergaol, hidden in a forested cliff face. Poison swamp inside."
+        items:
+          - id: 1
+            text: "Find [[Nomadic Warrior's Cookbook [8]]] in the cave."
+            tags: [cookbook]
+            get: ["Nomadic Warrior's Cookbook [8]"]
+          - id: 2
+            text: "Defeat [[Miranda the Blighted Bloom]]: drops the [[Viridian Amber Medallion]]."
+            tags: [boss, talisman]
+            get: ["Viridian Amber Medallion"]
+      - id: weeping-witchbane-ruins
+        title: Witchbane Ruins
+        wiki: Witchbane Ruins
+        note: "Directly south of the Fourth Church of Marika."
+        items:
+          - id: 1
+            text: "In the cellar under the ruins, a corpse holds the [[Ambush Shard]] sorcery."
+            tags: [sorcery]
+            get: ["Ambush Shard"]
+          - id: 2
+            text: "In the same cellar, [[Sorceress Sellen]]'s real body is pinned to the wall. Listen to her; she cannot trade here."
+            tags: [npc]
+            missable: "Do not attack her."
+          - id: 3
+            text: "[[Marionette Soldier]]s in the area drop the helm and armor of the [[Marionette Soldier Set]] (the Birdhelm comes from the winged Avionettes elsewhere); the spear-wielding one just outside the ruins drops the [[Spiked Spear]]."
+            tags: [armor, weapon]
+            get: ["Marionette Soldier Helm", "Marionette Soldier Armor", "Spiked Spear"]
+            farm: "Marionette soldiers around the Witchbane Ruins; low drop chance for the armor, 2% for the spear. For the spear, the six spear Marionettes around the Converted Tower in Liurnia are a better loop."
+      - id: weeping-isolated-merchant
+        title: "Isolated Merchant's Shack"
+        wiki: Isolated Merchant's Shack (Weeping Peninsula)
+        note: "On the far western beach. The peninsula's Wandering Mausoleum roams just east of the shack."
+        items:
+          - id: 1
+            text: "[[Isolated Merchant Weeping Peninsula|Isolated Merchant]]: buy the [[Lantern]] (1,800), [[Zweihander]] (3,500) and [[Note: Wandering Mausoleum]]; he also stocks three [[Stonesword Key|Stonesword Keys]] (2,000 each), [[Sacrificial Twig|Sacrificial Twigs]] (3,000) and [[Lost Ashes of War]] (3,000)."
+            tags: [weapon, key, misc]
+            get: ["Lantern", "Zweihander"]
+          - id: 4
+            tp: true
+            text: "The Isolated Merchant also sells the [[Steel Armor Set]]: helm, gauntlets and greaves (1,000 each) and armor (1,500)."
+            tags: [armor]
+            get: ["Steel Armor Set"]
+          - id: 3
+            text: "Optional, end of playthrough only: kill the [[Isolated Merchant Weeping Peninsula|Isolated Merchant]] for [[Isolated Merchant's Bell Bearing [1]]], which moves his stock to the [[Twin Maiden Husks]]."
+            tags: [bell, npc]
+            get: ["Isolated Merchant's Bell Bearing [1]"]
+            missable: "Closes his shop here for good; buy what you need first."
+          - id: 2
+            text: "Stop the [[Walking Mausoleum|Wandering Mausoleum]] east of the shack by breaking the skull-like growths on it. Inside, it duplicates one boss Remembrance of your choice (this one has a bell, so any Remembrance works), now or at any later time."
+            tags: [misc]
+      - id: weeping-tower-of-return
+        title: Tower of Return
+        wiki: Tower of Return
+        note: "In the south of the peninsula."
+        items:
+          - id: 1
+            text: "Warning: the chest at the top of the [[Tower of Return]] is a teleport trap to Leyndell, Royal Capital, far beyond this point of the game. Skip it for now."
+            tags: [misc]
+      - id: weeping-castle-morne
+        title: Castle Morne
+        wiki: Castle Morne
+        note: "At the southern tip. Enter from the Castle Morne Lift grace; Edgar waits on a non-hostile rampart inside."
+        items:
+          - id: 1
+            text: "From the main courtyard, hug the right wall past the burning corpses and harpies to a building to the north: the chest to the left inside holds the [[Claymore]]."
+            tags: [weapon]
+            get: ["Claymore"]
+          - id: 2
+            text: "Find [[Edgar]] sitting on a bench on a quiet part of the ramparts (after the lift, go right past the worshippers, through a room and up two ladders). He gives you a [[Sacrificial Twig]] at your first meeting; then give him Irina's Letter."
+            tags: [npc]
+          - id: 3
+            text: "On the upper ramparts, a corpse guarded by two [[Misbegotten]] holds the [[Steel-Wire Torch]]."
+            tags: [weapon]
+            get: ["Steel-Wire Torch"]
+          - id: 4
+            text: "Drop through an opening in a roof onto the wooden beams: the [[Whip]] lies on the ground floor of that building."
+            tags: [weapon]
+            get: ["Whip"]
+          - id: 5
+            text: "From the Behind the Castle grace, descend a couple of ledges to the first rooftop and drop onto the wooden platform halfway down: a corpse there holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 6
+            text: "Drop down to the west of the Behind the Castle grace to the top of a tower: the chest there holds the [[Twinblade Talisman]]."
+            tags: [talisman]
+            get: ["Twinblade Talisman"]
+          - id: 7
+            text: "Defeat the [[Leonine Misbegotten]] at the Beside the Rampart Gaol grace (Edgar's summon sign is outside the fog): drops the [[Grafted Blade Greatsword]]."
+            tags: [boss, weapon]
+            get: ["Grafted Blade Greatsword"]
+          - id: 8
+            text: "Return to Edgar on the ramparts and tell him, then go back to where Irina sat by the Bridge of Sacrifice: Edgar stands there swearing revenge. He returns as Edgar the Revenger in Liurnia."
+            tags: [npc]
+            missable: "Do not kill Irina or Edgar here. If you rest at the Revenger's Shack grace in Liurnia before this scene, his Shabriri Grape may be lost."
+          - id: 9
+            text: "The castle's soldiers and Misbegotten drop the [[Iron Cleaver]], [[Longhaft Axe]] and (winged Misbegotten) the [[Misbegotten Shortbow]]."
+            tags: [weapon]
+            get: ["Iron Cleaver", "Longhaft Axe", "Misbegotten Shortbow"]
+            farm: "Castle Morne, nearest graces Castle Morne Lift and Behind the Castle; about 2% each."
+      - id: weeping-later
+        title: "Weeping Peninsula: later visits"
+        wiki: Weeping Peninsula
+        note: "Sellen's questline brings you back to the Witchbane Ruins."
+        items:
+          - id: 1
+            text: "Later (Sellen's questline, after finding Primeval Sorcerer Azur in Mt. Gelmir and Master Lusat in the Sellia Hideaway in Caelid): talk to Sellen's body in the Witchbane Ruins cellar to receive [[Sellen's Primal Glintstone]]."
+            tags: [npc, key]
+            get: ["Sellen's Primal Glintstone"]
+          - id: 2
+            text: "Later (after defeating Starscourge Radahn and talking to Witch-Hunter Jerren at Redmane Castle): reload the area and talk to [[Witch-Hunter Jerren]] beside Sellen in the Witchbane cellar."
+            tags: [npc]
+
+  - id: stormveil
+    title: Stormveil Castle
+    wiki: Stormveil Castle
+    order: 40
+    level: "RL 25-40, +4-7 / +1-3"
+    note: "Godrick's castle and the first legacy dungeon. The route takes Gostoc's side path (Cliffside, wine cellar, Rampart Tower), clears the rooftops and the Grafted Scion's hall, then the courtyard, the Liftside Chamber, the Secluded Cell and the main grounds, and ends with Godrick. Bring two Stonesword Keys for the two imp seals (three more lie inside the castle). Many shortcuts link the graces; the crypt below the castle is optional but holds Rogier's quest step."
+    groups:
+      - id: stormveil-approach
+        title: "Stormgate, Castleward Tunnel & Margit"
+        wiki: Stormgate
+        items:
+          - id: 1
+            text: "At the Stormgate, kill the guards in the south-west tower and climb to the bridge over the gate entrance: the chest there holds the [[Arrow's Reach Talisman]]."
+            tags: [talisman]
+            get: ["Arrow's Reach Talisman"]
+          - id: 2
+            text: "On the road from the Stormhill Shack toward the Castleward Tunnel grace, kill the [[Scarab]] for [[Ash of War: Wild Strikes]]."
+            tags: [aow]
+            get: ["Ash of War: Wild Strikes"]
+          - id: 3
+            text: "Rest at the [[Castleward Tunnel]] grace. Outside the fog, [[Sorcerer Rogier]]'s summon sign can be used for Margit."
+            tags: [npc]
+          - id: 4
+            text: "Defeat [[Margit, the Fell Omen]] ([[Margit's Shackle]] from Patches pins him down briefly): drops a [[Talisman Pouch]]."
+            tags: [boss, upgrade]
+          - id: 5
+            text: "Once you have fought Margit (win or lose), rest at a grace in Limgrave: Melina offers to take you to the [[Roundtable Hold]]. Accept (see the Roundtable Hold section)."
+            tags: [npc]
+      - id: stormveil-main-gate
+        title: "Stormveil Main Gate (Gostoc)"
+        wiki: Gatekeeper Gostoc
+        items:
+          - id: 1
+            text: "Talk to [[Gatekeeper Gostoc]] in the gatehouse by the Stormveil Main Gate grace. Take his advice and use the side path on the left; refusing makes him open the main gate into a hail of ballista bolts."
+            tags: [npc]
+            missable: "Taking the side path lets you catch him stalking you for a Grace Mimic. Do not kill him: he is needed to buy a second Ancient Dragon Smithing Stone at the end of Nepheli's questline."
+          - id: 2
+            text: "Buy from Gostoc: the [[Caestus]] (800), [[Buckler]] (1,500), [[Bandit Garb]] (1,500), [[Bandit Manchettes]] (1,000) and [[Bandit Boots]] (1,000)."
+            tags: [npc, weapon, armor]
+            get: ["Caestus", "Buckler", "Bandit Garb", "Bandit Manchettes", "Bandit Boots"]
+            note: "He steals some runes when you die near him. His shop also opens if you go through the castle without his advice and open the main gate yourself."
+          - id: 3
+            text: "On the side path, turn around at the top of the stairs past the birds when entering the tower: Gostoc stands above the grace watching you. Talk to him to receive a [[Grace Mimic]]."
+            tags: [npc]
+      - id: stormveil-cliffside
+        title: "Stormveil Cliffside & wine cellar"
+        wiki: Stormveil Castle
+        items:
+          - id: 1
+            text: "Past the Stormveil Cliffside grace, halfway up the wooden steps on the right, a corpse holds the [[Marred Leather Shield]]."
+            tags: [weapon]
+            get: ["Marred Leather Shield"]
+          - id: 2
+            text: "In the wine cellar, break the barrels under the stairs: a corpse in the far left corner holds the [[Hookclaws]]."
+            tags: [weapon]
+            get: ["Hookclaws"]
+          - id: 3
+            text: "Defeat the [[Banished Knight]] in the pitch-black room (the door shuts behind you; bring a Torch): a corpse in the corner holds the [[Rusty Key]] and the chest beside it the [[Curved Sword Talisman]]."
+            tags: [key, talisman]
+            get: ["Rusty Key", "Curved Sword Talisman"]
+          - id: 4
+            text: "Open the locked door with the Rusty Key and climb the ladder; outside the archway turn left: past the guard in the tower, a corpse on the ledge holds the [[Brick Hammer]]."
+            tags: [weapon]
+            get: ["Brick Hammer"]
+          - id: 5
+            text: "Defeat the axe-wielding Banished Knight in the room up the outside steps and rest at the [[Rampart Tower]] grace one floor up."
+            tags: [misc]
+      - id: stormveil-rampart-tower
+        title: "Rampart Tower & rooftops"
+        wiki: Stormveil Castle
+        items:
+          - id: 1
+            text: "Head out of the Rampart Tower grace toward the Warhawks and fire barrels and drop from the outer wall onto the ledge on the west side: a corpse along it holds the [[Marred Wooden Shield]]."
+            tags: [weapon]
+            get: ["Marred Wooden Shield"]
+          - id: 2
+            text: "Keep following the ledge (break the crumbling floor if it does not fall on its own) and kill the [[Scarab]] below for [[Ash of War: Storm Assault]]."
+            tags: [aow]
+            get: ["Ash of War: Storm Assault"]
+          - id: 3
+            text: "A little further on, defeat the [[Crucible Knight]]: drops [[Aspects of the Crucible: Horns]]. Running past him first and riding the tower lift up gives you a short way back from the grace."
+            tags: [boss, incantation]
+            get: ["Aspects of the Crucible: Horns"]
+          - id: 4
+            text: "From the top floor of the Rampart Tower, cross the rooftops along the ledges to the crumbling tower and drop inside: a corpse holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 5
+            text: "Drop onto the roof next to it (a Warhawk attacks): the corpse sitting against the wall teaches the [[Dozing Cross-Legged]] gesture."
+            tags: [gesture]
+            get: ["Dozing Cross-Legged"]
+          - id: 6
+            text: "From the balcony at the top of the Rampart Tower, climb along the ledges and roofs to the ladder of the guarded watchtower: a corpse at the top holds the [[Claw Talisman]]."
+            tags: [talisman]
+            get: ["Claw Talisman"]
+      - id: stormveil-grafted-scion-hall
+        title: "Grafted Scion's hall & Rogier"
+        wiki: Stormveil Castle
+        note: "The lift down from the Rampart Tower grace leads straight into this hall. The Grafted Scion patrols it; you can sneak past or fight it."
+        items:
+          - id: 1
+            text: "Open the imp-statue seal of the armory beside the hall with 1 [[Stonesword Key]]: corpses inside hold the [[Hawk Crest Wooden Shield]], the [[Miséricorde]] and the [[Iron Whetblade]]."
+            tags: [weapon, key]
+            get: ["Hawk Crest Wooden Shield", "Miséricorde", "Iron Whetblade"]
+          - id: 2
+            text: "In the room next to the hall, take the [[Chrysalids' Memento]] from the top of the pile of wrapped bodies, then give it to Roderika at the Stormhill Shack and talk to her: she leaves for the Roundtable Hold."
+            tags: [npc, key]
+            get: ["Chrysalids' Memento"]
+            missable: "Do this before killing Godrick; otherwise her Golden Seed ends up at the Stormhill Shack instead of in her hands (it is not lost)."
+          - id: 3
+            text: "Under the large painting in the middle of the hall, a corpse leaning on the wall holds the [[Highland Axe]]."
+            tags: [weapon]
+            get: ["Highland Axe"]
+          - id: 4
+            text: "Defeat the [[Grafted Scion]] in the hall (optional; it cannot follow you through the archways)."
+            tags: [boss]
+          - id: 5
+            text: "Upstairs in the assembly room east of the hall, a Banished Knight guards a chest on the podium: it holds the [[Mimic's Veil]]."
+            tags: [key]
+            get: ["Mimic's Veil"]
+          - id: 6
+            text: "From that floor, hop the fence with the sacks, climb the ladder and drop onto the wooden platform above the hall: a corpse there holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 7
+            text: "Continue past the storeroom to the chapel: talk to [[Sorcerer Rogier]] at the altar and tell him you are here for Godrick. Buy his Ashes of War: [[Ash of War: Glintstone Pebble]] (1,500), [[Ash of War: Carian Greatsword]] (2,500) and [[Ash of War: Spinning Weapon]] (1,000)."
+            tags: [npc, aow]
+            get: ["Ash of War: Glintstone Pebble", "Ash of War: Carian Greatsword", "Ash of War: Spinning Weapon"]
+      - id: stormveil-courtyard
+        title: "Courtyard & Liftside Chamber"
+        wiki: Stormveil Castle
+        note: "The courtyard north-west of the Scion's hall is swarming with Exile Soldiers, crossbows and a flamethrower; the Omen and a Rotten Stray guard its north side."
+        items:
+          - id: 1
+            text: "Right after stepping into the courtyard, turn hard left down the stairs past the rats and open the imp-statue seal: the two chests hold the [[Godslayer's Seal]] and the [[Godskin Prayerbook]] (give the prayerbook to Brother Corhyn later)."
+            tags: [weapon, key]
+            get: ["Godslayer's Seal", "Godskin Prayerbook"]
+          - id: 2
+            text: "Behind the cellar, climb the ladders: past two Banished Knights and across a narrow bridge, the [[Arbalest]] is on a corpse along the path toward the ballista crew."
+            tags: [weapon]
+            get: ["Arbalest"]
+          - id: 3
+            text: "Keep climbing the same route: a corpse at the edge of a podium on the rampart above the courtyard holds [[Nomadic Warrior's Cookbook [10]]]."
+            tags: [cookbook]
+            get: ["Nomadic Warrior's Cookbook [10]"]
+          - id: 4
+            text: "Loot the courtyard corpses: one holds the [[Pike]]. Upstairs in the guardhouse on the right, a corpse holds the [[Wooden Greatshield]]."
+            tags: [weapon]
+            get: ["Pike", "Wooden Greatshield"]
+          - id: 5
+            text: "Rest at the Liftside Chamber grace, in the armory room up the steps beyond the Omen."
+            tags: [misc]
+          - id: 6
+            text: "Defeat the [[Omen]] in the courtyard: it can drop the [[Omen Cleaver]]."
+            tags: [boss, weapon]
+            get: ["Omen Cleaver"]
+            farm: "The Omen in the Stormveil courtyard, 4% drop; rest at the Liftside Chamber grace."
+          - id: 7
+            text: "In the study room on the west side of the courtyard, examine the glowing painting for the [[Prophecy Painting]] (its reward is in the Weeping Peninsula)."
+            tags: [key]
+            get: ["Prophecy Painting"]
+      - id: stormveil-crypt
+        title: "Crypt below Stormveil (Godwyn's face)"
+        wiki: Stormveil Castle
+        note: "From the Liftside Chamber grace go out the main doorway, turn right and drop off the ledge at the end of the path, then work your way down."
+        items:
+          - id: 1
+            text: "On the way down, kill the [[Scarab]] past the rats for the [[Rancorcall]] sorcery."
+            tags: [sorcery]
+            get: ["Rancorcall"]
+          - id: 2
+            text: "Drop into the pit and defeat the [[Ulcerated Tree Spirit]]: a [[Golden Seed]]."
+            tags: [boss, upgrade]
+          - id: 3
+            text: "In the pit, just past the first big roots on the left, a corpse holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 4
+            text: "By the giant face of roots, a corpse on the right holds the [[Prince of Death's Pustule]]."
+            tags: [talisman]
+            get: ["Prince of Death's Pustule"]
+          - id: 5
+            text: "Examine Rogier's bloodstain next to the face (part of his questline). The ladder on the left leads back up near the Grafted Scion's hall."
+            tags: [npc]
+      - id: stormveil-secluded-cell
+        title: Secluded Cell & Nepheli
+        wiki: Stormveil Castle
+        note: "Take the lift from the Liftside Chamber up to the upper castle."
+        items:
+          - id: 1
+            text: "Outside the lift, crouch and drop into the opening in the ground: kill the [[Scarab]] below for [[Ash of War: Stormcaller]]. Then rest at the Secluded Cell grace next to Godrick's golden fog."
+            tags: [aow]
+            get: ["Ash of War: Stormcaller"]
+          - id: 2
+            text: "Just outside, down the steps (a Troll guards this area), pick up the [[Golden Seed]] under the small golden tree."
+            tags: [upgrade]
+          - id: 3
+            text: "In a small side room on the way toward the main gate, talk to [[Nepheli Loux]] until her dialogue runs out: her summon sign appears at Godrick's fog."
+            tags: [npc]
+          - id: 4
+            text: "From the Secluded Cell grace, go back through the tunnel to the wooden platform where the Kukri lie, jump to the ledge on the north-east wall and through the window: in a room full of Commoners beyond, the [[Manor Towershield]] stands next to the stairs."
+            tags: [weapon]
+            get: ["Manor Towershield"]
+      - id: stormveil-main-grounds
+        title: "Main grounds, Lion Guardian & Gateside"
+        wiki: Stormveil Castle
+        note: "South-east of the courtyard, the main grounds lead down to the castle gate under ballista fire."
+        items:
+          - id: 1
+            text: "Run past the [[Lion Guardian]] into the room of kneeling knight statues to reach the Limgrave Tower Bridge grace first, then come back and defeat it (it cannot follow you through the archway)."
+            tags: [boss]
+          - id: 2
+            text: "In the Gateside Chamber near the main gate, a balcony corpse beyond the grace holds the [[Commoner's Simple Garb]]."
+            tags: [armor]
+            get: ["Commoner's Simple Garb"]
+          - id: 3
+            text: "Pull the lever in the Gateside Chamber to open the main gate: a shortcut from the Stormveil Main Gate grace. Then do the Divine Tower bridge (Limgrave section) from the Limgrave Tower Bridge grace."
+            tags: [misc]
+      - id: stormveil-godrick
+        title: Godrick the Grafted
+        wiki: Godrick the Grafted
+        items:
+          - id: 1
+            text: "Summon Nepheli at her sign by the golden fog and defeat [[Godrick the Grafted]]: drops [[Godrick's Great Rune]] and the [[Remembrance of the Grafted]]."
+            tags: [boss, upgrade]
+            get: ["Godrick's Great Rune", "Remembrance of the Grafted"]
+          - id: 4
+            tp: true
+            text: "In the room on the east side of the throne room, a chest holds the [[Spectral Steed Regalia: Tree Sentinel]] (a Torrent skin; switch it at any Site of Grace)."
+            tags: [misc]
+            get: ["Spectral Steed Regalia: Tree Sentinel"]
+          - id: 2
+            text: "In the west room past the throne, go down the steps and ladder: next to a praying spirit lies a [[Shabriri Grape]] (for Hyetta in Liurnia). The passage behind leads out to Liurnia of the Lakes."
+            tags: [npc, key]
+          - id: 3
+            text: "Restore the Great Rune at the Divine Tower of Limgrave (Limgrave section) and return to the Roundtable Hold: Nepheli, Rogier, Enia and others have new steps there."
+            tags: [misc]
+      - id: stormveil-farm
+        title: "Stormveil drops"
+        wiki: Stormveil Castle
+        note: "All of these respawn at the castle graces; use Silver-Pickled Fowl Foot or Discovery for better odds."
+        items:
+          - id: 1
+            text: "[[Exile Soldier]]s drop the [[Exile Set]]; [[Commoner]]s drop the Commoner's Garb and Commoner's Shoes of the [[Commoner's Set]]."
+            tags: [armor]
+            get: ["Exile Set", "Commoner's Garb", "Commoner's Shoes"]
+            farm: "Exile Soldiers in the courtyard (Liftside Chamber grace); Commoners in the wine cellar (Stormveil Cliffside grace). Low drop chance."
+          - id: 2
+            text: "[[Banished Knight]]s drop the gauntlets and greaves of the [[Banished Knight Set]] (the helm and armor they drop here are the Altered versions), the [[Banished Knight's Greatsword]] and the [[Banished Knight's Halberd]]."
+            tags: [armor, weapon]
+            get: ["Banished Knight Gauntlets", "Banished Knight Greaves", "Banished Knight's Greatsword", "Banished Knight's Halberd"]
+            farm: "Banished Knights around the Rampart Tower and the Grafted Scion's hall; the weapons drop from knights wielding them (greatsword about 4%)."
+          - id: 3
+            text: "The extra-large Exile Soldiers in the courtyard drop the [[Crescent Moon Axe]]; the bladed [[Warhawk]]s drop the [[Warhawk's Talon]]."
+            tags: [weapon]
+            get: ["Crescent Moon Axe", "Warhawk's Talon"]
+            farm: "Crescent Moon Axe 4% (courtyard, Liftside Chamber grace); Warhawk's Talon 2% (just north of the Rampart Tower grace)."
+          - id: 4
+            text: "[[Commoner]]s can drop the [[Weathered Straight Sword]], and the torch-carrying [[Exile Soldier]]s the [[Torchpole]]."
+            tags: [weapon]
+            get: ["Weathered Straight Sword", "Torchpole"]
+            farm: "Both about 2%. Commoners: from the Secluded Cell grace climb the ramp west toward the Living Jars, turn back along the wooden walkway on the wall, hop onto the thin golden ledge and go in through the window; a storeroom further on holds about ten sleeping Commoners. Torchpole: one torch soldier waits up the wooden stairs by the Stormveil Cliffside grace (fight him away from the edge), three more in the courtyard east of the Liftside Chamber grace."
+      - id: stormveil-later
+        title: "Stormveil Castle: later visits"
+        wiki: Stormveil Castle
+        items:
+          - id: 1
+            text: "Later (once Roderika has become the Spirit Tuner at the Roundtable Hold): return to the pile of bodies where you found the Chrysalids' Memento for the [[Crimson Hood]]."
+            tags: [armor, npc]
+            get: ["Crimson Hood"]
+          - id: 2
+            text: "Later (Kenneth Haight met at Fort Haight, The Stormhawk King given to Nepheli, and Morgott, the Omen King defeated): Nepheli, Kenneth and Gostoc gather in Godrick's throne room. Talk to Nepheli for an [[Ancient Dragon Smithing Stone]] and buy a second one from Gostoc (20,000)."
+            tags: [npc, smithing]
+            missable: "Lost if Nepheli is given Seluvis's potion, if Kenneth or Nepheli dies, or (for the second stone) if Gostoc is dead."
+          - id: 3
+            text: "Optional, end of playthrough only: kill [[Gatekeeper Gostoc]] for [[Gostoc's Bell Bearing]], which adds his wares to the [[Twin Maiden Husks]]."
+            tags: [bell, npc]
+            get: ["Gostoc's Bell Bearing"]
+            missable: "Ends his shop and his part in Nepheli's questline: wait until you have bought the Ancient Dragon Smithing Stone from him in the throne room (step 2)."
+
+  - id: roundtable
+    title: Roundtable Hold
+    wiki: Roundtable Hold
+    order: 50
+    level: "Hub (any level)"
+    note: "The hub you reach by fast travel only, after Melina's invitation (fight Margit or reach a grace outside Limgrave and the Weeping Peninsula). It holds the Twin Maiden Husks (who take every Bell Bearing), Smithing Master Hewg and several questline NPCs. Return after every major boss: each group below names the progress it needs. Combat is impossible in the Hold itself, except in the hall below the balcony."
+    groups:
+      - id: roundtable-first-visit
+        title: First visit
+        wiki: Roundtable Hold
+        items:
+          - id: 1
+            text: "Talk to [[Gideon Ofnir]]; after a reload he stands in the room next to Ensha, so talk to him again."
+            tags: [npc]
+          - id: 2
+            text: "Talk to [[Brother Corhyn]] and tell him you can still see the guidance of grace: you get the [[Prayer]] gesture."
+            tags: [npc, gesture]
+            get: ["Prayer"]
+          - id: 3
+            text: "Buy Corhyn's incantations: [[Urgent Heal]] (1,000), [[Heal]] (1,500), [[Cure Poison]] (1,000), [[Magic Fortification]] (3,500), [[Flame Fortification]] (3,000), [[Rejection]] (1,500), [[Catch Flame]] (600) and [[Flame Sling]] (600)."
+            tags: [npc, incantation]
+            get: ["Urgent Heal", "Heal", "Cure Poison", "Magic Fortification", "Flame Fortification", "Rejection", "Catch Flame", "Flame Sling"]
+          - id: 4
+            text: "Give Corhyn the [[Godskin Prayerbook]] from Stormveil Castle and buy [[Black Flame]] (7,500) and [[Black Flame Blade]] (6,000)."
+            tags: [npc, incantation]
+            get: ["Black Flame", "Black Flame Blade"]
+          - id: 5
+            text: "Talk to [[Diallos]], who is looking for his servant Lanya. His story continues in Liurnia."
+            tags: [npc]
+          - id: 6
+            text: "Talk to [[D, Hunter of the Dead]] and [[Smithing Master Hewg]] (weapon upgrades; he also turns Lost Ashes of War into copies of Ashes you own)."
+            tags: [npc]
+          - id: 7
+            text: "Try to talk to the silent [[Ensha]] by Gideon's door: you learn the [[What Do You Want?]] gesture."
+            tags: [npc, gesture]
+            get: ["What Do You Want?"]
+          - id: 8
+            text: "Let [[Fia]] hold you: you receive [[Baldachin's Blessing]]. Being held also lowers your maximum HP until you use the blessing."
+            tags: [npc, misc]
+          - id: 9
+            text: "[[Twin Maiden Husks]]: buy the [[Blue Cipher Ring]] and [[White Cipher Ring]] (1,000 each), [[Finger Seal]] (800), [[Host's Trick-Mirror]] and [[Furled Finger's Trick-Mirror]] (5,000 each), the [[Dagger]], [[Longsword]], [[Rapier]], [[Scimitar]], [[Battle Axe]], [[Mace]], [[Short Spear]], [[Longbow]] and [[Heater Shield]], and the [[Knight Set]] (13,500 for all four pieces). They also sell a [[Memory Stone]] (3,000), [[Stonesword Key|Stonesword Keys]] (4,000) and [[Rune Arc|Rune Arcs]] (4,000)."
+            tags: [npc, weapon, armor, misc, upgrade]
+            get: ["Blue Cipher Ring", "White Cipher Ring", "Finger Seal", "Host's Trick-Mirror", "Furled Finger's Trick-Mirror", "Dagger", "Longsword", "Rapier", "Scimitar", "Battle Axe", "Mace", "Short Spear", "Longbow", "Heater Shield", "Knight Set"]
+            note: "Hand every Bell Bearing you find (merchants, Bell Bearing Hunters, smithing and glovewort bearings) to the Husks to add their stock."
+          - id: 18
+            tp: true
+            text: "The Twin Maiden Husks also sell the [[Reverse-Bladed Sword]] (1,000)."
+            tags: [weapon]
+            get: ["Reverse-Bladed Sword"]
+          - id: 10
+            text: "If you gave Roderika the Chrysalids' Memento, talk to [[Roderika]] by the fireplace until she gives you a [[Golden Seed]]."
+            tags: [npc, upgrade]
+            note: "If she skipped ahead (Godrick dead first, or Liurnia reached before Margit), her Golden Seed lies at the Stormhill Shack instead."
+          - id: 11
+            text: "Talk to Roderika and Hewg back and forth until both have nothing new to say; after leaving and coming back, Roderika has become the Spirit Tuner (spirit ash upgrades)."
+            tags: [npc]
+          - id: 12
+            text: "Jump over the balcony rail into the hall below: the [[Cipher Pata]] lies in the rooms to the left."
+            tags: [weapon]
+            get: ["Cipher Pata"]
+          - id: 13
+            text: "Walk toward the large doors in that hall: [[Mad Tongue Alberich]] invades and bows before attacking. Let him finish the bow to learn [[Reverential Bow]], then kill him for [[Taunter's Tongue]] and a [[Furlcalling Finger Remedy]]."
+            tags: [boss, gesture, misc]
+            get: ["Reverential Bow", "Taunter's Tongue"]
+            missable: "The gesture is only learned if he completes his bow; he does not come back once killed."
+          - id: 14
+            text: "Down the stairs past Hewg, turn around and open the first imp-statue seal with 1 [[Stonesword Key]]: the chest holds [[Crepus's Black-Key Crossbow]] and 20 [[Black-Key Bolt|Black-Key Bolts]]."
+            tags: [weapon, key]
+            get: ["Crepus's Black-Key Crossbow"]
+          - id: 15
+            text: "Open the second seal behind it with 2 more Stonesword Keys: the chest holds the [[Assassin's Prayerbook]]. Give it to Corhyn and buy [[Assassin's Approach]] (2,000) and [[Darkness]] (3,500)."
+            tags: [incantation, key]
+            get: ["Assassin's Prayerbook", "Assassin's Approach", "Darkness"]
+          - id: 16
+            text: "Once Roderika is the Spirit Tuner, upgrade any spirit ash to +4 with her and talk to her: you get the [[Curtsy]] gesture."
+            tags: [npc, gesture]
+            get: ["Curtsy"]
+          - id: 17
+            text: "After this first visit, ride back to The First Step and talk to [[White Mask Varré]] again."
+            tags: [npc]
+      - id: roundtable-after-godrick
+        title: After Godrick
+        wiki: Roundtable Hold
+        note: "Needs Godrick the Grafted defeated (your first Great Rune)."
+        items:
+          - id: 1
+            text: "The door to the [[Two Fingers]] is now open: interact with them to learn the [[Rapture]] gesture."
+            tags: [npc, gesture]
+            get: ["Rapture"]
+          - id: 2
+            text: "Trade the [[Remembrance of the Grafted]] with [[Finger Reader Enia]] for the [[Axe of Godrick]] or the [[Grafted Dragon]]; a [[Walking Mausoleum|Wandering Mausoleum]] can duplicate the Remembrance (one use per mausoleum), so both are possible in one playthrough."
+            tags: [weapon]
+          - id: 3
+            text: "Talk to Gideon again: after the Two Fingers he stops sneering and tells you about the Shardbearers."
+            tags: [npc]
+          - id: 4
+            text: "Talk to [[Nepheli Loux]] near the Twin Maiden Husks: she gives you the [[Arsenal Charm]]."
+            tags: [npc, talisman]
+            get: ["Arsenal Charm"]
+          - id: 5
+            text: "Talk to [[Sorcerer Rogier]], now in the Hold: he gives you [[Rogier's Rapier]] (with [[Ash of War: Glintblade Phalanx]]). Tell him what you found beneath Stormveil (his bloodstain in the crypt), then talk to D about him."
+            tags: [npc, weapon, aow]
+            get: ["Rogier's Rapier", "Ash of War: Glintblade Phalanx"]
+          - id: 6
+            text: "Let Fia hold you again and choose to talk in secret: she gives you the [[Knifeprint Clue]], which leads to the Black Knife Catacombs in Liurnia."
+            tags: [npc, key]
+            get: ["Knifeprint Clue"]
+          - id: 7
+            text: "Ride to The First Step: Varré has left a glowing message where he stood. Read it to learn [[Bravo!]]."
+            tags: [npc, gesture]
+            get: ["Bravo!"]
+            missable: "Read the message before you meet Varré at the Rose Church in Liurnia."
+      - id: roundtable-later
+        title: "Roundtable Hold: later visits"
+        wiki: Roundtable Hold
+        note: "These steps belong to later regions; they are listed here so the Hold's checklist is complete. Each one names what you must do first."
+        items:
+          - id: 1
+            text: "Later (after meeting Gurranq at the Bestial Sanctum): tell D you will help, and buy his incantations [[Litany of Proper Death]] (2,500) and [[Order's Blade]]."
+            tags: [npc, incantation]
+            get: ["Litany of Proper Death", "Order's Blade"]
+          - id: 2
+            text: "Later (after defeating two Shardbearers): talk to Enia for a [[Talisman Pouch]]."
+            tags: [npc, upgrade]
+          - id: 3
+            text: "Later (after reaching the Altus Plateau and giving Fia's Weathered Dagger to D): reload, and in the newly opened room behind Hewg loot D's body for the [[Twinned Set]] and [[D's Bell Bearing]]."
+            tags: [npc, armor, bell]
+            get: ["Twinned Set", "D's Bell Bearing"]
+          - id: 4
+            text: "Later (end of Rogier's questline, after Ranni's Cursemark of Death is found): loot Rogier's body for the [[Spellblade Set]] and [[Rogier's Bell Bearing]]."
+            tags: [npc, armor, bell]
+            get: ["Spellblade Set", "Rogier's Bell Bearing"]
+          - id: 5
+            text: "Later (after picking up either half of the Haligtree Secret Medallion): [[Ensha]] attacks you in the Hold. Defeat him and loot the spot where he stood for the [[Clinging Bone]] and the [[Royal Remains Set]]."
+            tags: [boss, weapon, armor]
+            get: ["Clinging Bone", "Royal Remains Set"]

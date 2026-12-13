@@ -1,0 +1,1678 @@
+page: dlc
+title: Shadow of the Erdtree
+nav: DLC Walkthrough
+kind: steps
+tab_order: 20
+intro: >-
+  Route through the Realm of Shadow (the Land of Shadow) for 100% of [[Shadow of the Erdtree]].
+  **Prerequisites:** defeat [[Starscourge Radahn]] and [[Mohg, Lord of Blood]], then touch the withered
+  arm on Miquella's cocoon in Mohg's arena in [[Mohgwyn Palace]]. Most guides suggest arriving at around
+  rune level 150 (120 works if your weapon is fully upgraded); the expansion scales with its own blessing
+  rather than with your level alone.
+
+
+  **Scadutree Blessing:** [[Scadutree Fragment|Scadutree Fragments]] raise the damage you deal and reduce
+  the damage you take, but only inside the Realm of Shadow. Spend them at any Site of Grace (blessing
+  rank 20 needs all 50 fragments). [[Revered Spirit Ash]] (25 in total) does the same for Spirit Ashes and
+  Torrent. Both are recorded at every location below, and the rank shown in each section header is the
+  recommended blessing level for that region.
+
+
+  **Biggest missables:** (1) Burning the Sealing Tree after [[Romina, Saint of the Bud]] moves Needle
+  Knight [[Needle Knight Leda|Leda]] and her allies onward and locks the remaining steps of Leda, Hornsent,
+  Freyja, Moore, Ansbach, Thiollier, Dryleaf Dane and St. Trina, so finish everything up to that point
+  first. (2) Never attack a [[Forager Brood]] ("pest"): Moore invades, and if Moore dies every Forager
+  disappears and their cookbooks are lost. (3) When Miquella's Great Rune breaks (after crossing the
+  Bridge Leading to the Village in Scadu Altus), revisit every Miquella's Cross ally before entering the
+  Shadow Keep. (4) At the Shadow Keep you must take sides in the Hornsent vs Leda and Ansbach vs Leda
+  fights, and Fire Knight Queelign accepts only one Iris; each choice locks out the other reward.
+  Every section on this tab is DLC content; part 2 (Charo's Hidden Grave onwards) follows after Rauh.
+sections:
+
+  - id: dlc-start
+    title: Entering the Realm of Shadow
+    order: 10
+    dlc: true
+    level: "RL 120-150, +22-25 / +9-10"
+    note: "The DLC is entered from the base game. Starscourge Radahn and Mohg, Lord of Blood must both be dead; Mohg's arena in Mohgwyn Palace (Cocoon of the Empyrean grace) holds the entrance."
+    groups:
+      - id: dlc-start-prerequisites
+        title: Prerequisites
+        items:
+          - id: 1
+            text: "Defeat [[Starscourge Radahn]] in [[Redmane Castle]] (Radahn Festival). Covered in the base-game walkthrough; listed here only as a requirement."
+          - id: 2
+            text: "Defeat [[Mohg, Lord of Blood]] in [[Mohgwyn Palace]]. His arena becomes the Cocoon of the Empyrean grace."
+      - id: dlc-start-cocoon
+        title: Miquella's Cocoon (Mohgwyn Palace)
+        wiki: Mohgwyn Palace
+        items:
+          - id: 1
+            text: "Approach Miquella's cocoon in Mohg's arena: [[Needle Knight Leda]] appears. Exhaust her dialogue; she and the other followers of Miquella are met again at the Miquella's Cross graces in the Realm of Shadow."
+            tags: [npc]
+          - id: 2
+            text: "Touch the withered arm protruding from the cocoon to travel to the Realm of Shadow. You arrive next to the [[Gravesite Plain]] grace."
+            tags: [key]
+          - id: 3
+            text: "[[Gestures|Ring of Miquella]] gesture: owners of the Shadow of the Erdtree pre-order bonus already have it in their gesture list. Everyone else has to earn it online: beat a Shadow of the Erdtree boss in co-op together with a player who got the gesture from the pre-order (a player who only earned it this way cannot pass it on)."
+            tags: [gesture]
+            get: ["Ring of Miquella"]
+            missable: "Without the pre-order it is only obtainable through online co-op."
+            note: "wiki.gg says any boss defeated together counts; Fextralife specifies a DLC boss, so use one of those to be safe."
+
+  - id: gravesite
+    title: Gravesite Plain
+    wiki: Gravesite Plain
+    order: 20
+    dlc: true
+    level: "RL 120-150, +22-25 / +9-10, Scadutree 1-4, Revered Ash 1-4"
+    note: "Starting region. Belurat, Tower Settlement and Castle Ensis have their own sections below; Charo's Hidden Grave, Lamenter's Gaol, the Cerulean Coast and the Stone Coffin Fissure are in part 2. **Never hit a Forager Brood** (hunched 'pest' NPCs): Moore invades, and if he dies all Foragers vanish with their cookbooks."
+    groups:
+      - id: gravesite-start
+        title: Gravesite Plain grace and the southern woods
+        wiki: Gravesite Plain
+        items:
+          - id: 1
+            text: "Rest at the [[Gravesite Plain]] grace, then follow the dirt path north of it to the stele with the [[Map: Gravesite Plain]]."
+            tags: [map]
+            get: ["Map: Gravesite Plain"]
+          - id: 2
+            text: "Head south along the dirt path and turn into the woods (follow the bird calls): defeat [[Logur, the Beast Claw]], who drops the [[Beast Claw]] (with [[Ash of War: Savage Claws]])."
+            tags: [boss, weapon]
+            get: ["weapons:Beast Claw"]
+      - id: gravesite-church-of-consolation
+        title: Church of Consolation and the eastern cliffs
+        wiki: Church of Consolation
+        items:
+          - id: 1
+            text: "Continue south to the [[Church of Consolation]]. Kill the patrolling [[Black Knight]] for the [[Black Steel Greathammer]] (or sneak past), then take the 2 [[Scadutree Fragment|Scadutree Fragments]] in front of the altar."
+            tags: [upgrade, weapon]
+            get: ["Black Steel Greathammer"]
+            note: "Black Knights also drop pieces of the [[Black Knight Set]]; the easiest one to farm waits below the lift by the Castle-Lord's Chamber grace (Castle Ensis section)."
+          - id: 2
+            text: "At night only: on the cliff edge north of the church, overlooking the road (south of the Scorched Ruins), collect the [[Larval Tear]] in the ring of blue spirit graves."
+            tags: [upgrade]
+          - id: 3
+            text: "Climb to the eastern cliff by the waterfall (west of the church): [[Revered Spirit Ash]] on a small altar."
+            tags: [upgrade]
+          - id: 4
+            text: "Keep to the edge of the map from that altar towards the Scorched Ruins until you reach a small graveyard of Shadow Undead: kill the glowing pot-carrying Shadow (Shadowpot) for a [[Scadutree Fragment]]."
+            tags: [upgrade]
+      - id: gravesite-scorched-ruins
+        title: Scorched Ruins
+        wiki: Scorched Ruins
+        items:
+          - id: 1
+            text: "Head west and rest at the [[Scorched Ruins]] grace (north side of the building). Spend your fragments and Revered Spirit Ash."
+          - id: 2
+            text: "South side of the ruins, up the stairs on the left: a corpse with a [[Hefty Cracked Pot]]. Continue right and up the stairs of the ruined room: [[Greater Potentate's Cookbook [1]]] on a corpse sitting on the steps."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [1]"]
+          - id: 3
+            text: "Fight up to the top floor of the ruins and open the chest: [[Blade of Mercy]]."
+            tags: [weapon]
+            get: ["Blade of Mercy"]
+      - id: gravesite-western-nameless-mausoleum
+        title: Western Nameless Mausoleum
+        wiki: Western Nameless Mausoleum
+        items:
+          - id: 1
+            text: "Ride west of the Scorched Ruins past the white trees and Gravebirds to the [[Western Nameless Mausoleum]]. Defeat the [[Blackgaol Knight]]: drops the [[Greatsword of Solitude]] and the [[Solitude Set]]."
+            tags: [boss, weapon, armor]
+            get: ["Greatsword of Solitude", "Solitude Set"]
+      - id: gravesite-inquisitor-cliffs
+        title: Cliffs north-east of the Scorched Ruins
+        items:
+          - id: 1
+            text: "Follow the north-eastern cliffs from the Scorched Ruins to a lit cave: interact with the painting to get [[The Sacred Tower Painting]]. Its reward ([[Spiraltree Seal]]) appears south of the Northern Nameless Mausoleum in Rauh Base only after the Sealing Tree is burned (see Rauh section)."
+            tags: [misc]
+            get: ["The Sacred Tower Painting"]
+          - id: 2
+            text: "Outside, past the fire and magic Inquisitors, a small four-pillared gazebo holds the [[Backhand Blade]] (with [[Ash of War: Blind Spot]])."
+            tags: [weapon]
+            get: ["Backhand Blade"]
+      - id: gravesite-furnace-golem
+        title: Furnace Golem (road north of the Scorched Ruins)
+        wiki: Furnace Golem
+        items:
+          - id: 1
+            text: "Defeat the [[Furnace Golem]] walking the road between the Scorched Ruins and Three-Path Cross (attack its legs, ideally on Torrent): drops the [[Deflecting Hardtear]] and a [[Furnace Visage]]."
+            tags: [boss, crystal]
+            get: ["Deflecting Hardtear"]
+      - id: gravesite-three-path-cross
+        title: Three-Path Cross
+        wiki: Miquella's Cross
+        items:
+          - id: 1
+            text: "Rest at the Three-Path Cross grace. Next to Miquella's Cross: a [[Scadutree Fragment]] and an [[Empyrean-Blood Burgeon]]."
+            tags: [upgrade]
+          - id: 2
+            text: "Talk to [[Redmane Freyja]] and exhaust [[Hornsent]]'s dialogue: he gives you the [[Cross Map]]."
+            tags: [npc, key]
+            get: ["Cross Map"]
+      - id: gravesite-below-the-greatbridge
+        title: Below the Ellac Greatbridge
+        items:
+          - id: 1
+            text: "Drop down the cliff path left of the greatbridge and hug the wall to a small camp: [[Ash of War: Savage Lion's Claw]]."
+            tags: [aow]
+            get: ["Ash of War: Savage Lion's Claw"]
+          - id: 2
+            text: "Inside the [[Run-Down Traveler's Rest]] shack directly below the bridge: [[Greater Potentate's Cookbook [2]]] (recipe for Hefty Furnace Pots, needed at the Ruins of Unte)."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [2]"]
+          - id: 3
+            text: "At night only: below the southern cliffs of the Abandoned Ailing Village, a [[Larval Tear]] glows among blue spirit graves."
+            tags: [upgrade]
+      - id: gravesite-abandoned-ailing-village
+        title: Abandoned Ailing Village
+        wiki: Abandoned Ailing Village
+        items:
+          - id: 1
+            text: "Follow the cliff north to the [[Abandoned Ailing Village]]: [[Revered Spirit Ash]] on the broken statue/altar guarded by Man-Flies. Activate the Greatbridge, North grace by the village ramp."
+            tags: [upgrade]
+            verify: "Fextralife's route puts this altar at a dead end north of the bridge; its village page and wiki.gg put it in the village. Both describe one Revered Spirit Ash for the area."
+          - id: 2
+            text: "At the edge of the cliff by the scaffolding, a corpse hangs off the unfinished wooden walkway: [[Ailment Talisman]]."
+            tags: [talisman]
+            get: ["Ailment Talisman"]
+          - id: 3
+            text: "In the lone house in the north-west corner of the village (below the cliffs, drop in through the hole in the roof): [[Greater Potentate's Cookbook [10]]]."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [10]"]
+      - id: gravesite-ghostflame-lake
+        title: Ghostflame Dragon lake and Gravebird hill
+        items:
+          - id: 1
+            text: "In the lake west of the village, defeat the sleeping [[Ghostflame Dragon]]: drops a [[Dragon Heart]] and a [[Somber Ancient Dragon Smithing Stone]]."
+            tags: [boss, upgrade, smithing]
+          - id: 2
+            text: "On a corpse in the lake next to the dragon: [[Great Katana]] (with [[Ash of War: Overhead Stance]])."
+            tags: [weapon]
+            get: ["Great Katana"]
+          - id: 3
+            text: "On the small hill south-west of the lake, facing the natural stone bridge to Belurat: the painter of the Incursion painting. Once you own [[Incursion Painting]] (Artist's Shack, below) the reward here is the [[Serpent Crest Shield]]."
+            tags: [weapon]
+            get: ["Serpent Crest Shield"]
+          - id: 4
+            text: "Further west, on the hill with Gravebird statues (three come alive), take the [[Gravebird Armor]] by the arch-covered coffin, north-west of the Belurat Gaol entrance."
+            tags: [armor]
+            get: ["Gravebird Armor"]
+      - id: gravesite-belurat-gaol
+        title: Belurat Gaol
+        wiki: Belurat Gaol
+        note: "Follow the stream west from the Greatbridge, North grace to the barricades and cages."
+        items:
+          - id: 1
+            text: "Enter [[Belurat Gaol]] and rest at its grace. In the room of chained hanging jars, check the chest and bodies for a [[Hefty Cracked Pot]]."
+            tags: [misc]
+            verify: "RTH lists three Hefty Cracked Pots in the gaol (chest in the hanging-jar room, one in the jar maze, one on jars nearby); Fextralife names only one, on a body on top of a large jar in the maze."
+          - id: 2
+            text: "The floor by the altar collapses into a maze of jars: [[Lost Ashes of War]], [[Greater Potentate's Cookbook [11]]] and another [[Hefty Cracked Pot]] on the bodies among the jars."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [11]"]
+          - id: 3
+            text: "From the maze exit head west and jump onto the lower jar lift; ride it up and cross the platforms to the [[Greatjar]] on its pedestal."
+            tags: [talisman]
+            get: ["Greatjar"]
+          - id: 4
+            text: "Descend via the chained jars to the boss: defeat [[Demi-Human Swordmaster Onze]] for the [[Demi-Human Swordsman Yosh]] spirit ash."
+            tags: [boss, spirit]
+            get: ["Demi-Human Swordsman Yosh"]
+      - id: gravesite-cliffroad-terminus
+        title: Cliffroad Terminus and the south-west graveyard
+        items:
+          - id: 1
+            text: "From Three-Path Cross go through the archway Freyja faces, then keep left along the mountainside to the Cliffroad Terminus grace."
+          - id: 2
+            text: "In the graveyard south-west of the grace, kill the glowing Shadowpot: [[Scadutree Fragment]] (plus a Silver Horn Tender)."
+            tags: [upgrade]
+          - id: 3
+            text: "Shoot down the rope-strung pot hanging from the west face of the Prospect Town hill (south-west of the grace): [[String-Seller's Bell Bearing]]."
+            tags: [bell]
+            get: ["String-Seller's Bell Bearing"]
+          - id: 4
+            text: "At the pond with small turtles east of the grace (north-east of Prospect Town): [[Revered Spirit Ash]] on the altar at its edge."
+            tags: [upgrade]
+          - id: 5
+            text: "On the short hill south of the pond / east of Prospect Town, talk to the harmless [[Forager Brood]]: [[Forager Brood Cookbook [2]]]. Do not attack it."
+            tags: [npc, cookbook]
+            get: ["Forager Brood Cookbook [2]"]
+            missable: "Hitting any Forager Brood makes Moore invade; if Moore dies every Forager and their cookbooks are gone."
+          - id: 6
+            text: "At night only, beside that Forager: [[Larval Tear]] in the ring of blue spirit graves."
+            tags: [upgrade]
+      - id: gravesite-prospect-town
+        title: Prospect Town
+        wiki: Prospect Town
+        items:
+          - id: 1
+            text: "Clear the Bloodfiends in [[Prospect Town]]; one specific Bloodfiend in the group near the top drops [[Bloodfiend's Arm]]."
+            tags: [weapon]
+            get: ["Bloodfiend's Arm"]
+            farm: "Fork-wielding Bloodfiends drop the Bloodfiend's Fork (about 3%)."
+          - id: 2
+            text: "In the small church-like building at the top of the town, open the chest: [[Outer God Heirloom]]."
+            tags: [talisman]
+            get: ["Outer God Heirloom"]
+          - id: 3
+            text: "In the forest of lightning rams south-east of Prospect Town: [[Greater Potentate's Cookbook [5]]] on a corpse."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [5]"]
+      - id: gravesite-church-of-benediction
+        title: Artist's Shack and Church of Benediction
+        wiki: Church of Benediction
+        items:
+          - id: 1
+            text: "On the cliffs south-east of Prospect Town (above the starting grace), the [[Artist's Shack (Gravesite Plain)|Artist's Shack]]: [[Incursion Painting]]. Its reward is the Serpent Crest Shield by the Ghostflame Dragon lake (above)."
+            tags: [misc]
+            get: ["Incursion Painting"]
+          - id: 2
+            text: "In the [[Church of Benediction]], at the Marika statue: [[Blessed Blue Dew Talisman]]."
+            tags: [talisman]
+            get: ["Blessed Blue Dew Talisman"]
+          - id: 3
+            text: "Leave by the tall narrow archway at the front: a corpse on the cliff ledge holds the [[Pata]] and the [[Oathseeker Knight Set]]."
+            tags: [weapon, armor]
+            get: ["Pata", "Oathseeker Knight Set"]
+      - id: gravesite-main-gate-cross
+        title: Main Gate Cross (road to Belurat)
+        wiki: Miquella's Cross
+        items:
+          - id: 1
+            text: "Go through the archway Freyja faces at Three-Path Cross and up the stairs to the Main Gate Cross grace: [[Scadutree Fragment]] by Miquella's Cross."
+            tags: [upgrade]
+          - id: 2
+            text: "Exhaust the dialogue of [[Sir Ansbach]] and [[Moore]]."
+            tags: [npc]
+          - id: 3
+            text: "Merchant [[Moore]]: buy at least one item (e.g. [[Note: Sealed Spiritsprings]], 1,000 runes) to unlock the new 'Talk to Moore' option, then use it. He is the Forager Brood's guardian and hands out their last cookbook later."
+            tags: [npc, key]
+      - id: gravesite-castle-front
+        title: Ellac Greatbridge and Castle Front
+        wiki: Ellac Greatbridge
+        items:
+          - id: 1
+            text: "Cross the [[Ellac Greatbridge]] east of Three-Path Cross (a ballista fires along it): [[Lost Ashes of War]] on a corpse in the middle of the bridge."
+            tags: [misc]
+          - id: 2
+            text: "In the Messmer camp past the bridge: [[Scadutree Fragment]] at the Marika statue. Rest at the Castle Front grace behind the tents."
+            tags: [upgrade]
+          - id: 5
+            text: "The [[Messmer Soldier]]s in this camp (and all over the Realm of Shadow) drop pieces of the [[Messmer Soldier Set]], and rarely the armament they carry: the [[Messmer Soldier's Axe]], the [[Messmer Soldier's Spear]] or the [[Messmer Soldier Shield]]."
+            tags: [weapon, armor]
+            get: ["Messmer Soldier Set", "Messmer Soldier's Axe", "Messmer Soldier's Spear", "Messmer Soldier Shield"]
+            farm: "Armor 1.5% per piece; axe, spear and shield 2% each, only from soldiers holding that item. Use Discovery / Silver Scarab. Axe: two axe soldiers stand right by the Castle Front grace (a [[Beast-Repellent Torch]] keeps the dogs off), and in [[Fog Rift Fort]] two axe and two spear soldiers wait down the ladder from the Stake of Marika next to explosive barrels. Spear: three spear soldiers at the camp west of the Moorth Ruins grace (Scadu Altus)."
+          - id: 3
+            text: "In a tent of the Castle Front camp: [[Fire Knight's Cookbook [2]]]. Chest in the south-east corner of the camp: [[Firespark Perfume Bottle]]."
+            tags: [cookbook, weapon]
+            get: ["Fire Knight's Cookbook [2]", "Firespark Perfume Bottle"]
+          - id: 4
+            text: "South of the camp, drop to the low riverside ledge facing the Ellac River (three Messmer Soldiers): [[Spread Crossbow]]."
+            tags: [weapon]
+            get: ["Spread Crossbow"]
+      - id: gravesite-fog-rift-catacombs
+        title: Fog Rift Catacombs
+        wiki: Fog Rift Catacombs
+        note: "West of the Castle Front grace, past the soldiers under the scaffolding and along the gravestone trail."
+        items:
+          - id: 1
+            text: "Rest at the grace. After the first spike-ceiling hall and the stairs, the corridor on the right holds [[Ancient Dragon Knight's Cookbook [1]]] (two imps guard it)."
+            tags: [cookbook]
+            get: ["Ancient Dragon Knight's Cookbook [1]"]
+          - id: 7
+            text: "The lion-headed [[Imp]]s that swing greatswords in these catacombs can drop the [[Lizard Greatsword]]. (The hatchet imps' [[Forked-Tongue Hatchet]] is covered under the Darklight Catacombs in part 2.)"
+            tags: [weapon]
+            get: ["Lizard Greatsword"]
+            farm: "2% from greatsword-wielding Imps (also found in the Scorpion River Catacombs, Rauh Base). The first Imp you fight after the Fog Rift Catacombs grace carries one; rest at the grace to respawn it. Use Discovery / Silver Scarab."
+          - id: 2
+            text: "Ride the falling spike ceiling up to the upper tunnel, cross the bridge and beat the Messmer Soldiers and the [[Black Knight]] guarding a room with a [[Great Ghost Glovewort]]."
+            tags: [misc]
+          - id: 3
+            text: "Past that room, jump onto the spike trap and cross into the corridor beyond: [[Black Knight Commander Andreas]] spirit ash lies in a coffin."
+            tags: [spirit]
+            get: ["Black Knight Commander Andreas"]
+          - id: 4
+            text: "In the lower spike hallway, drop through the hole by the second safe alcove into the sewer, then go left twice: [[Electrocharge]] in the room with Fulgurblooms."
+            tags: [incantation]
+            get: ["Electrocharge"]
+          - id: 5
+            text: "Stand on the small square ledge beside the falling spike ceiling and ride it up to a hidden chest: [[Ash of War: Blinkbolt]]. Drop to the platform on the right afterwards: the first of the three [[Stone-Sheathed Sword]] altars."
+            tags: [aow, weapon]
+            get: ["Ash of War: Blinkbolt", "Stone-Sheathed Sword"]
+            note: "The sword can be taken at any of the three altars (Fog Rift Catacombs, Ruins of Unte, Ancient Ruins of Rauh); offering it at another altar turns it into the [[Sword of Light]] or the [[Sword of Darkness]]."
+            verify: "Which altar gives which version is inconsistent between Fextralife (Fog Rift altar gives Darkness) and wiki.gg (Fog Rift or Unte for Darkness, Fog Rift or Rauh for Light)."
+          - id: 6
+            text: "Take the last lift down and defeat the [[Death Knight]] boss: [[Death Knight's Twin Axes]] and [[Crimson Amber Medallion +3]]."
+            tags: [boss, weapon, talisman]
+            get: ["Death Knight's Twin Axes", "Crimson Amber Medallion +3"]
+      - id: gravesite-ruined-forge-lava-intake
+        title: Ruined Forge Lava Intake
+        wiki: Ruined Forge Lava Intake
+        note: "South-east of the Castle Front grace, past the graveyard where Bloodfiends fight Messmer soldiers."
+        items:
+          - id: 1
+            text: "Rest at the grace inside. In the room with the giant stove and hanging chains, on the lower floor right below the entrance: [[Greater Potentate's Cookbook [13]]]."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [13]"]
+          - id: 2
+            text: "Pull the lever that lowers the huge lava pipe, then drop to the floor below: [[Smithscript Dagger]] on a body behind a Golem Smith."
+            tags: [weapon]
+            get: ["Smithscript Dagger"]
+          - id: 3
+            text: "Walk up the lowered pipe (a fire blob drops halfway) and jump right into the small altar room at the top: [[Anvil Hammer]] and an [[Ancient Dragon Smithing Stone]]."
+            tags: [weapon, smithing]
+            get: ["Anvil Hammer"]
+      - id: gravesite-pillar-path
+        title: Pillar Path Cross and Pillar Path Waypoint
+        items:
+          - id: 1
+            text: "On the road south-east from Castle Front, three Messmer Soldiers guard a corpse: [[Swift Spear]]."
+            tags: [weapon]
+            get: ["Swift Spear"]
+          - id: 2
+            text: "Climb the cliff to the left to the Pillar Path Cross grace: [[Scadutree Fragment]] and two [[Empyrean-Blood Burgeon|Empyrean-Blood Burgeons]] by the cross."
+            tags: [upgrade]
+          - id: 3
+            text: "Exhaust [[Thiollier]]'s dialogue (sitting by the ledge). He sells the [[Deadly Poison Perfume Bottle]] (6,000 runes)."
+            tags: [npc, weapon]
+            get: ["Deadly Poison Perfume Bottle"]
+          - id: 4
+            text: "Teleport to Main Gate Cross and talk to Moore: after you have met Thiollier he gives you [[Black Syrup]]."
+            tags: [npc, key]
+            get: ["Black Syrup"]
+          - id: 5
+            text: "Give the Black Syrup to Thiollier, ask about it and answer that you tire of life: you receive [[Thiollier's Concoction]] (used later with the Dragon Communion Priestess at the Grand Altar for an extra reward)."
+            tags: [npc, key]
+            get: ["Thiollier's Concoction"]
+            missable: "Do this before telling Thiollier where St. Trina is (Stone Coffin Fissure, part 2), after which he leaves this spot."
+          - id: 6
+            text: "Continue to the Pillar Path Waypoint grace. On the road between it and the Suppressing Pillar, a corpse sitting on a stone platform: [[Gravebird Bracelets]]."
+            tags: [armor]
+            get: ["Gravebird Bracelets"]
+          - id: 7
+            text: "South-west of the Pillar Path Waypoint, talk to [[Igon]] (screaming drake warrior) until his dialogue is exhausted. Do not kill him; his quest continues at the Jagged Peak (part 2)."
+            tags: [npc]
+          - id: 8
+            text: "Ride up the ramp from the Pillar Path Waypoint to the [[Suppressing Pillar]] and take its lift up: chest with an [[Ancient Dragon Smithing Stone]]."
+            tags: [smithing]
+          - id: 9
+            text: "At night only, near the cliffs north-east of the Suppressing Pillar: [[Larval Tear]]."
+            tags: [upgrade]
+      - id: gravesite-elders-hovel
+        title: Elder's Hovel road
+        wiki: Elder's Hovel
+        note: "Eastern Gravesite Plain. A spiritspring near the hovel jumps up to the Fort of Reprimand (Scadu Altus)."
+        items:
+          - id: 1
+            text: "By the poison swamp on the road to the [[Elder's Hovel]] (Miranda Blossom and sprouts): [[Greater Potentate's Cookbook [7]]] on a sitting corpse."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [7]"]
+          - id: 2
+            text: "Inside the Elder's Hovel: [[Talisman of the Dread]] on a corpse."
+            tags: [talisman]
+            get: ["Talisman of the Dread"]
+            verify: "RTH and wiki.gg agree the talisman is inside the hovel, but neither gives a route to it; the hovel's exact position relative to the Pillar Path is unconfirmed."
+      - id: gravesite-dragons-pit
+        title: Dragon's Pit
+        wiki: Dragon's Pit
+        note: "Follow the channel south-west past Igon. Hard dungeon; many guides leave it until after Scadu Altus."
+        items:
+          - id: 1
+            text: "In the channel leading south to the Dragon's Pit, shoot the rope-strung pot on the west wall: [[Herbalist's Bell Bearing]]."
+            tags: [bell]
+            get: ["Herbalist's Bell Bearing"]
+          - id: 2
+            text: "An [[Ancient Dragon-Man]] invades near the cave entrance; beat him, then enter the [[Dragon's Pit]] and rest at its grace."
+            tags: [boss]
+            verify: "Fextralife says only that players have reported this invader; the drop (if any) is not documented in the sources used."
+          - id: 3
+            text: "Up the staircase in the skeleton hall, kill the [[Lesser Magma Wyrm|Magma Wyrm]]: drops a [[Dragon Heart]] and an [[Ancient Dragon Smithing Stone]]."
+            tags: [boss, upgrade, smithing]
+          - id: 4
+            text: "Drop down the long cliff to the fog gate and defeat the [[Ancient Dragon-Man]] boss: [[Dragon-Hunter's Great Katana]]."
+            tags: [boss, weapon]
+            get: ["Dragon-Hunter's Great Katana"]
+          - id: 5
+            text: "Open the double door behind the arena for the Dragon's Pit Terminus grace, the way to the Jagged Peak (part 2)."
+      - id: gravesite-ellac-river
+        title: Ellac River and Ellac River Cave
+        wiki: Ellac River Cave
+        note: "From Castle Front ride east to the cliff edge and climb down the rocks past the Giant Bats to the swamp of crabs and Miranda flowers; the cave entrance is near the Giant Miranda Sprout."
+        items:
+          - id: 1
+            text: "Inside the cave: [[Revered Spirit Ash]] on an altar, then the Ellac River Cave grace in the next room."
+            tags: [upgrade]
+          - id: 2
+            text: "Defeat the Lesser [[Ulcerated Tree Spirit]] near the Ellac River Cave grace: [[Horned Bairn]]."
+            tags: [boss, misc]
+            get: ["Horned Bairn"]
+          - id: 3
+            text: "South of the cave, climb down the rock pillars by the waterfall (falling is fatal): [[Greater Potentate's Cookbook [12]]] on top of one pillar."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [12]"]
+          - id: 4
+            text: "Continue south past three Gravebirds on pillars and down to the Ellac River Downstream grace."
+          - id: 5
+            text: "Jump down the rocks south of the grace and cross the stone slab: shoot the pot hanging from the rock pillar for the [[Mushroom-Seller's Bell Bearing [2]]]."
+            tags: [bell]
+            get: ["Mushroom-Seller's Bell Bearing [2]"]
+          - id: 6
+            text: "Further south defeat the river [[Furnace Golem]]: [[Viridian Hidden Tear]] and a Furnace Visage."
+            tags: [boss, crystal]
+            get: ["Viridian Hidden Tear"]
+          - id: 7
+            text: "East of the Golem, in the pond ringed by lightning rams: [[Lightning Perfume Bottle]]. Just north of it, by the cliff, talk to the Forager Brood: [[Forager Brood Cookbook [3]]]."
+            tags: [weapon, npc, cookbook]
+            get: ["Lightning Perfume Bottle", "Forager Brood Cookbook [3]"]
+          - id: 8
+            text: "The opening in the wall past the Golem leads to the Cerulean Coast grace; the Cerulean Coast is covered in part 2."
+      - id: gravesite-rivermouth-cave
+        title: Rivermouth Cave
+        wiki: Rivermouth Cave
+        note: "Follow the river north from the Ellac River Cave grace, or (easier, recommended by Fextralife) jump down the coffin steps south of the Temple Town Ruins in Rauh Base."
+        items:
+          - id: 1
+            text: "Shoot the rope-strung pot on the mountain wall facing the cliffs west of the cave entrance: [[Mushroom-Seller's Bell Bearing [1]]]."
+            tags: [bell]
+            get: ["Mushroom-Seller's Bell Bearing [1]"]
+          - id: 2
+            text: "In the small cave beneath the waterfall left of the Giant Crab, east of the dungeon entrance: [[Two-Headed Turtle Talisman]]."
+            tags: [talisman]
+            get: ["Two-Headed Turtle Talisman"]
+          - id: 3
+            text: "Clear the wolves and Bloodfiends in [[Rivermouth Cave]] and defeat the [[Chief Bloodfiend]]: [[Bloodfiend Hexer's Ashes]]."
+            tags: [boss, spirit]
+            get: ["Bloodfiend Hexer's Ashes"]
+
+  - id: belurat
+    title: Belurat, Tower Settlement
+    wiki: Belurat, Tower Settlement
+    order: 30
+    dlc: true
+    level: "RL 125-150, +22-25 / +9-10, Scadutree 3-5, Revered Ash 3-5"
+    note: "Legacy dungeon up the stairs behind the Main Gate Cross grace (Gravesite Plain). Belurat Gaol below it is listed under Gravesite Plain. A hidden room reached from Enir-Ilim (Scadutree Fragment, Euporia) is covered in part 2."
+    groups:
+      - id: belurat-entrance
+        title: Entrance and Belurat, Tower Settlement grace
+        items:
+          - id: 1
+            text: "Climb the stairs behind Main Gate Cross and kill the large Spider Scorpions. In the big room with the statue: 2 [[Revered Spirit Ash]] at the statue."
+            tags: [upgrade]
+          - id: 2
+            text: "Go up through the next rooms to the Belurat, Tower Settlement grace (summoning pool beside it). The big stone door next to it opens later from the other side."
+      - id: belurat-lower-town
+        title: Fountains and the Small Private Altar
+        items:
+          - id: 1
+            text: "Head east past the praying spirits at the fountains. The ladder by the second fountain leads down to the well; its door needs the Well Depths Key (found later)."
+          - id: 2
+            text: "Fight up the slope and stairs (kitchen on the north side) to the Small Private Altar grace."
+      - id: belurat-spiraltree-courtyard
+        title: Spiraltree courtyard
+        items:
+          - id: 1
+            text: "Take the right-hand doorway from the Small Private Altar, kill the dual-sword [[Horned Warrior]] at the top of the stairs and push east through the rubble to the courtyard with the tree and altar."
+          - id: 4
+            text: "[[Horned Warrior]]s drop pieces of the [[Horned Warrior Set]]; the dual-sword ones can also drop the [[Horned Warrior's Sword]] (see Midra's Manse in part 2)."
+            tags: [armor]
+            get: ["Horned Warrior Set"]
+            farm: "3% per piece (the sword 4%). The dual-sword Horned Warrior at the top of the stairs just north of the Small Private Altar grace is the easiest one to farm: kill it, rest, repeat. Use Discovery / Silver Scarab."
+          - id: 2
+            text: "[[Fire Knight Queelign]] invades as you approach the altar. Kill him for the [[Crusade Insignia]] (first invasion only). He invades again at the Church of the Crusade in Scadu Altus."
+            tags: [npc, talisman]
+            get: ["Crusade Insignia"]
+          - id: 3
+            text: "On the body at the altar/statue in the middle of the courtyard: [[Ash of War: Shriek of Sorrow]]."
+            tags: [aow]
+            get: ["Ash of War: Shriek of Sorrow"]
+      - id: belurat-storeroom-and-keys
+        title: Storeroom Key, Well Depths Key and the Spider Scorpion tower
+        items:
+          - id: 1
+            text: "North of the courtyard, follow the stream and go through the right doorway into a storeroom; climb its ladder: [[Storeroom Key]] on a sitting body."
+            tags: [key]
+            get: ["Storeroom Key"]
+          - id: 2
+            text: "Out of that doorway turn left, walk along the tiled roof and jump onto the covered bridge; the room to the east holds the [[Well Depths Key]]."
+            tags: [key]
+            get: ["Well Depths Key"]
+          - id: 3
+            text: "Back at the ladder go up the steps on the right and left again to the tower guarded by Spider Scorpions. Kill the two large ones inside: [[Bone Bow]]."
+            tags: [weapon]
+            get: ["Bone Bow"]
+          - id: 4
+            text: "Take the stairs down opposite the doorway to a lift: it opens the shortcut to the Belurat, Tower Settlement grace."
+          - id: 5
+            text: "From the Bone Bow tower doorway turn hard left and jump over the rubble into a hidden storeroom (Man-Fly ambush): [[Scadutree Fragment]] and [[Dried Bouquet]]."
+            tags: [upgrade, misc]
+            get: ["Dried Bouquet"]
+          - id: 6
+            text: "Continue through that room to Belurat's Miquella's Cross. Remember it for Sir Ansbach."
+            tags: [npc]
+      - id: belurat-well-depths
+        title: Well Depths (sewers)
+        note: "Needs the Well Depths Key (ladder by the second fountain). Poison swamp full of Man-Flies."
+        items:
+          - id: 1
+            text: "Climb the tall ladder in the tower to the south-east and open the door: shortcut to the Belurat, Tower Settlement grace."
+          - id: 2
+            text: "Defeat the poisonous Lesser [[Ulcerated Tree Spirit]] in the south of the swamp: [[Immunizing Horn Charm +2]]."
+            tags: [boss, talisman]
+            get: ["Immunizing Horn Charm +2"]
+          - id: 3
+            text: "On the east side next to a church, at the north edge of the swamp: [[Poisoned Hand]]."
+            tags: [weapon]
+            get: ["Poisoned Hand"]
+      - id: belurat-rooftops
+        title: Gravebird rooftops to Stagefront
+        items:
+          - id: 1
+            text: "Ride the shortcut lift back up and cross the rooftops with Gravebirds. Kill the pot-carrying spirit on the far side: [[Revered Spirit Ash]] and a Golden Horn Tender."
+            tags: [upgrade]
+          - id: 2
+            text: "Beat the greatsword [[Horned Warrior]] on the covered bridge, go west and up the steps to the large tree ringed by praying spirits: [[Revered Spirit Ash]] on the broken statue left of the tree."
+            tags: [upgrade]
+          - id: 3
+            text: "Enter the tower to the west, kill the [[Curseblade]] on the stairs and rest at the Stagefront grace."
+          - id: 4
+            text: "[[Curseblade]]s drop the [[Curseblade's Cirque]] and the pieces of the [[Ascetic's Set]] (the [[Curseblade Mask]] plus the Ascetic's loincloth, wrist guards and ankle guards)."
+            tags: [weapon, armor]
+            get: ["Curseblade's Cirque", "Ascetic's Set"]
+            farm: "About 3% each (some Curseblades in Scaduview and the Ancient Ruins of Rauh drop the Cirque at only 2%). Easiest: the Curseblade walking down the stairs by the Stagefront grace; crouch and backstab it, then rest and repeat. Another stands just north-east of the Gravesite Plain grace. Use Discovery / Silver Scarab."
+      - id: belurat-hornsent-grandam
+        title: Hornsent Grandam
+        wiki: Hornsent Grandam
+        items:
+          - id: 1
+            text: "Back at the Small Private Altar, open the storeroom door with the Storeroom Key and talk to the [[Hornsent Grandam]]."
+            tags: [npc]
+      - id: belurat-dancing-lion
+        title: Theatre of the Divine Beast
+        wiki: Divine Beast Dancing Lion
+        items:
+          - id: 1
+            text: "Summon [[Redmane Freyja]] at the fog gate if you like and defeat the [[Divine Beast Dancing Lion]]: [[Remembrance of the Dancing Lion]] and [[Divine Beast Head]]. Rest at the Theatre of the Divine Beast grace."
+            tags: [boss, upgrade, armor]
+            get: ["Remembrance of the Dancing Lion", "Divine Beast Head"]
+          - id: 4
+            text: "At the [[Roundtable Hold]], trade the [[Remembrance of the Dancing Lion]] with [[Finger Reader Enia]] for the [[Enraged Divine Beast]] talisman or [[Ash of War: Divine Beast Frost Stomp]]. One remembrance buys one reward: to get both, first duplicate it at a [[Walking Mausoleum]] in the Lands Between or at one of the three [[Remembrance Duplication Coffin]]s in the Realm of Shadow (Cathedral of Manus Metyr, Finger Ruins of Rhia, below Fingerstone Hill). Each mausoleum or coffin works once per playthrough."
+            tags: [talisman, aow]
+          - id: 2
+            text: "Go east through the archway, ride the lift up and open the large door: [[Revered Spirit Ash]] on the altar to the right."
+            tags: [upgrade]
+          - id: 3
+            text: "Climb the stairs on the left to the shadow-sealed passage: [[Tower of Shadow Message]] on the floor."
+            tags: [key]
+      - id: belurat-after-the-lion
+        title: After the Dancing Lion
+        items:
+          - id: 1
+            text: "Wear the [[Divine Beast Head]] and talk to the Hornsent Grandam until she gives you [[Watchful Spirit]]."
+            tags: [npc, incantation]
+            get: ["Watchful Spirit"]
+          - id: 2
+            text: "Rest at the Small Private Altar grace and talk to her again with the head on: [[Scorpion Stew]] (only one can be carried; store it in the chest to get another)."
+            tags: [npc, key]
+          - id: 3
+            text: "At Three-Path Cross give a Scorpion Stew to [[Hornsent]]: 3 [[Furnace Visage|Furnace Visages]]."
+            tags: [npc]
+          - id: 4
+            text: "At Main Gate Cross tell [[Sir Ansbach]] about the Miquella's Cross in Belurat."
+            tags: [npc]
+
+  - id: castle-ensis
+    title: Castle Ensis
+    wiki: Castle Ensis
+    order: 40
+    dlc: true
+    level: "RL 125-150, +22-25 / +9-10, Scadutree 4-6, Revered Ash 4-6"
+    note: "Across the bridge north-east of the Castle Front grace (Gravesite Plain). Clearing it with Rellana opens the way to Scadu Altus."
+    groups:
+      - id: castle-ensis-bridge
+        title: Castle Ensis bridge
+        items:
+          - id: 1
+            text: "Before crossing, go under the left side of the castle bridge and follow the glowing stone heads (or drop off the cliff north of the Castle Front grace and head east) to a room with big barrels: [[Spelldrake Talisman +3]]."
+            tags: [talisman]
+            get: ["Spelldrake Talisman +3"]
+          - id: 2
+            text: "Cross the bridge and defeat the [[Troll Knight]] guarding the gate area."
+      - id: castle-ensis-outer-ramparts
+        title: Outer ramparts to the Castle Ensis Checkpoint
+        items:
+          - id: 1
+            text: "Climb the stairs; at the top left (past the Exile Soldier and Rotten Stray) a ladder leads to a watchtower chest: [[Milady]]."
+            tags: [weapon]
+            get: ["Milady"]
+          - id: 2
+            text: "On the first ramp past the Lesser Black Knight camp, the room on the left has a chest: [[Loyal Knight's Cookbook]]."
+            tags: [cookbook]
+            get: ["Loyal Knight's Cookbook"]
+          - id: 4
+            text: "The [[Messmer Foot Soldier]]s (Messmer's rank-and-file troops, e.g. the two at the bonfire on the first ramp) drop pieces of the [[Common Soldier Set]]."
+            tags: [armor]
+            get: ["Common Soldier Set"]
+            farm: "3% per piece; use Discovery / Silver Scarab. Castle Ensis: the pair by the bonfire on the first ramp, below the Castle Ensis Checkpoint grace. Many more fill the rooms down the stairs from the Fort of Reprimand grace (Scadu Altus), including four together in the room at the foot of the ladder."
+          - id: 3
+            text: "At the closed gate at the top of the second ramp: [[Castle Cross Message]] to the left, [[Scadutree Fragment]] by Miquella's Cross, and the Castle Ensis Checkpoint grace."
+            tags: [upgrade, key]
+      - id: castle-ensis-inner-castle
+        title: Gate lever and Moonrithyll's chapel
+        items:
+          - id: 1
+            text: "Drop down right of the gate into the cavern, follow the cliffside path left to the waterfall, climb the ladder into the room and pull the lever across the hall to open the gate."
+          - id: 2
+            text: "Cross the bridge with four Messmer Soldiers, go south along the cliff and up the stairs past the Noble Sorcerers: defeat [[Moonrithyll, Carian Knight]] outside the chapel for [[Moonrithyll's Knight Sword]]."
+            tags: [boss, weapon]
+            get: ["Moonrithyll's Knight Sword"]
+          - id: 3
+            text: "In the chapel to the south, on the podium in front of the praying spirit: [[Rellana's Cameo]]."
+            tags: [talisman]
+            get: ["Rellana's Cameo"]
+          - id: 4
+            text: "Down the stairs west of the courtyard where Moonrithyll stands, a hidden room holds the [[Wolf Crest Shield]]."
+            tags: [weapon]
+            get: ["Wolf Crest Shield"]
+          - id: 5
+            text: "Past the chapel go through the iron gate and drop off the ledge on the left; circle the cliff, climb the ladders to the chapel roof, then jump north-west onto a platform: [[Glintblade Trio]] on a corpse."
+            tags: [sorcery]
+            get: ["Glintblade Trio"]
+      - id: castle-ensis-castle-lords-chamber
+        title: Castle-Lord's Chamber
+        items:
+          - id: 1
+            text: "Follow the path down and up to the tower stairs; in the room at the top on the left, a chest holds an [[Imbued Sword Key]]. It opens one sealed Sending Gate in the Realm of Shadow, which leads to an isolated corner of the [[Ancient Ruins of Rauh]]."
+            tags: [key]
+            get: ["Imbued Sword Key (Castle Ensis)"]
+            verify: "Sources disagree on which gate this key is meant for: north of Castle Ensis or near the Highroad Cross."
+          - id: 2
+            text: "Kill the Lesser Black Knight on the bridge, ride the lift up and rest at the Castle-Lord's Chamber grace."
+          - id: 4
+            text: "[[Black Knight]]s drop pieces of the [[Black Knight Set]]. One waits at the bottom of the lift next to the Castle-Lord's Chamber grace."
+            tags: [armor]
+            get: ["Black Knight Set"]
+            farm: "Low drop chance; use Discovery / Silver Scarab. From the Castle-Lord's Chamber grace ride the lift down, send it back up and backstab the Black Knight waiting by it, then rest and repeat. Others: the camp south of the Castle Front grace, next to the Castle Ensis Checkpoint grace, and the Church of Consolation (Gravesite Plain)."
+          - id: 3
+            text: "From the grace's east balcony jump over the north railing to the cliffside and keep dropping south to a small tower by a graveyard: chest with [[Ash of War: Wing Stance]]."
+            tags: [aow]
+            get: ["Ash of War: Wing Stance"]
+      - id: castle-ensis-rellana
+        title: Rellana, Twin Moon Knight
+        wiki: Rellana, Twin Moon Knight
+        items:
+          - id: 1
+            text: "Up the stairs west of the grace: use [[Needle Knight Leda]]'s summon sign by the fog gate if you want help, then defeat [[Rellana, Twin Moon Knight]]: [[Remembrance of the Twin Moon Knight]]. Rest at the Ensis Moongazing Grounds grace."
+            tags: [boss, upgrade]
+            get: ["Remembrance of the Twin Moon Knight"]
+          - id: 3
+            text: "At the [[Roundtable Hold]], trade the [[Remembrance of the Twin Moon Knight]] with [[Finger Reader Enia]] for [[Rellana's Twin Blades]] or the [[Rellana's Twin Moons]] sorcery. For both, duplicate the remembrance first at a [[Walking Mausoleum]] or a [[Remembrance Duplication Coffin]] (one use each)."
+            tags: [weapon, sorcery]
+          - id: 4
+            text: "Once Rellana is dead, [[Finger Reader Enia]] also sells [[Rellana's Set]] (helm, gloves and greaves 10,000 runes each, armor 15,000)."
+            tags: [armor]
+            get: ["Rellana's Set"]
+          - id: 2
+            text: "From Ensis Moongazing Grounds go through the north archway, keep to the left cliff, drop down and follow the stream back to a rampart of the castle: chest with the [[Carian Sorcery Sword]]."
+            tags: [weapon]
+            get: ["Carian Sorcery Sword"]
+
+  - id: scadu-altus
+    title: Scadu Altus
+    wiki: Scadu Altus
+    order: 50
+    dlc: true
+    level: "RL 130-150, +22-25 / +9-10, Scadutree 6-9, Revered Ash 5-6"
+    note: "Reached through the gate behind Rellana (Ensis Moongazing Grounds). **Miquella's Great Rune breaks** when you cross into eastern Scadu Altus (Bridge Leading to the Village) or get close to the Shadow Keep gate: afterwards talk to every Miquella's Cross ally (group below) before going into the Shadow Keep. Recluses' River, the Ruins of Unte, Village of Flies and Darklight Catacombs below the keep have their own section."
+    groups:
+      - id: scadu-altus-highroad-cross
+        title: Highroad Cross
+        wiki: Miquella's Cross
+        items:
+          - id: 1
+            text: "Rest at the Highroad Cross grace: [[Scadutree Fragment]] and an [[Empyrean-Blood Burgeon]] by the cross, plus the [[Monk's Missive]] and the [[May the Best Win]] gesture next to the grace."
+            tags: [upgrade, key, gesture]
+            get: ["May the Best Win"]
+          - id: 2
+            text: "Exhaust the dialogue of [[Needle Knight Leda]] and [[Hornsent]] (ask Leda about Hornsent). Hornsent gives you the [[New Cross Map]]."
+            tags: [npc, key]
+            get: ["New Cross Map"]
+          - id: 3
+            text: "The sealed sending gate near this grace needs an [[Imbued Sword Key]] (Castle Ensis); it leads to the Ancient Ruins of Rauh (see Rauh section)."
+      - id: scadu-altus-shadow-keep-camp
+        title: Messmer camp before the Shadow Keep
+        items:
+          - id: 1
+            text: "North of Highroad Cross, at the stele: [[Map: Scadu Altus]]."
+            tags: [map]
+            get: ["Map: Scadu Altus"]
+          - id: 2
+            text: "Defeat the [[Furnace Golem]] roaming the army camp in front of the Shadow Keep: [[Crimsonburst Dried Tear]] and a Furnace Visage. Then take the [[Scadutree Fragment]] at the Marika statue it guards."
+            tags: [boss, crystal, upgrade]
+            get: ["Crimsonburst Dried Tear"]
+          - id: 3
+            text: "In a tent at the north edge of the camp (south-west of the Shadow Keep Main Gate): [[Battlefield Priest's Cookbook [3]]]."
+            tags: [cookbook]
+            get: ["Battlefield Priest's Cookbook [3]"]
+          - id: 4
+            text: "On the hill east of the northern part of the camp (directly south of the keep's main gate), kill the flying Teardrop Scarab: [[Ash of War: Rolling Sparks]]."
+            tags: [aow]
+            get: ["Ash of War: Rolling Sparks"]
+          - id: 5
+            text: "At night only, at the foot of the hill east of the camp: [[Larval Tear]]."
+            tags: [upgrade]
+          - id: 6
+            text: "In a tent by the wall east of the Shadow Keep main gate: [[Furnace Keeper's Note]]."
+            tags: [key]
+      - id: scadu-altus-ralva
+        title: Ralva's woods
+        wiki: Ralva the Great Red Bear
+        items:
+          - id: 1
+            text: "In the forest east-south-east of the camp (north-east of Highroad Cross), next to a summoning pool: [[Leather Crown]], [[Highland Attire]], [[Leather Arm Wraps]] and [[Leather Leg Wraps]] on a corpse."
+            tags: [armor]
+            get: ["Leather Crown", "Highland Attire", "Leather Arm Wraps", "Leather Leg Wraps"]
+          - id: 2
+            text: "In the pond, defeat [[Ralva the Great Red Bear]]: [[Pelt of Ralva]]."
+            tags: [boss, armor]
+            get: ["Pelt of Ralva"]
+      - id: scadu-altus-church-of-the-crusade
+        title: Church of the Crusade
+        wiki: Church of the Crusade
+        items:
+          - id: 1
+            text: "On the hill camp west of the Messmer encampment (north-east of the church), kill the [[Black Knight]]: [[Black Steel Twinblade]]."
+            tags: [weapon]
+            get: ["Black Steel Twinblade"]
+          - id: 2
+            text: "Walk down the aisle of the [[Church of the Crusade]]: [[Fire Knight Queelign]] invades. On his second defeat he drops the [[Prayer Room Key]] and [[Ash of War: Flame Skewer]] (if this is your first meeting he drops the Crusade Insignia and the key/AoW come from the Belurat invasion instead)."
+            tags: [npc, key, aow]
+            get: ["Prayer Room Key", "Ash of War: Flame Skewer"]
+          - id: 3
+            text: "On the altar in front of the tall Marika statue: 2 [[Scadutree Fragment|Scadutree Fragments]]."
+            tags: [upgrade]
+          - id: 4
+            text: "At the cliff edge north-east of the church lies a freezing Forager Brood. Drop a [[Warming Stone]] (or Sunwarmth Stone) next to it, rest at a grace and come back: [[Forager Brood Cookbook [4]]] (and 3 Shadow Sunflowers)."
+            tags: [npc, cookbook]
+            get: ["Forager Brood Cookbook [4]"]
+          - id: 5
+            text: "Talk to [[Moore]] at Main Gate Cross after helping that Forager: [[Forager Brood Cookbook [7]]]."
+            tags: [npc, cookbook]
+            get: ["Forager Brood Cookbook [7]"]
+            verify: "Fextralife and wiki.gg: given after helping the Forager north of the church; RTH and Tolnin's doc place it after collecting the other six cookbooks. Doing it last is safe either way."
+          - id: 6
+            text: "At night only, near the cliffs south of the church: [[Larval Tear]]."
+            tags: [upgrade]
+      - id: scadu-altus-fog-rift-fort
+        title: Fog Rift Fort
+        wiki: Fog Rift Fort
+        note: "wiki.gg lists it under Gravesite Plain, but it is entered by climbing down the cliff south of the Church of the Crusade onto the fort's towers."
+        items:
+          - id: 1
+            text: "From the second wall tower cross the wooden bridge (six Messmer Soldiers) to a rock ledge: [[Greater Potentate's Cookbook [3]]]."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [3]"]
+          - id: 2
+            text: "Defeat [[Black Knight Garrew]] at the stone house across the other bridge: [[Black Steel Greatshield]]."
+            tags: [boss, weapon]
+            get: ["Black Steel Greatshield"]
+          - id: 3
+            text: "Drop through the gap left of that house, follow the stairs and climb two ladders to the southern tower chest: [[Arrow's Soaring Sting Talisman]]."
+            tags: [talisman]
+            get: ["Arrow's Soaring Sting Talisman"]
+          - id: 4
+            text: "Clear the courtyard (fire turrets); in the tents on the far side, a chest holds the [[Serpent Flail]]."
+            tags: [weapon]
+            get: ["Serpent Flail"]
+      - id: scadu-altus-moorth-ruins
+        title: Moorth Ruins
+        wiki: Moorth Ruins
+        items:
+          - id: 1
+            text: "South-east of Highroad Cross, rest at the Moorth Ruins grace: [[Scadutree Fragment]] by its Miquella's Cross."
+            tags: [upgrade]
+          - id: 2
+            text: "Perform [[May the Best Win]] in front of [[Dryleaf Dane]] next to the grace and win the duel: [[Dryleaf Arts]] (with [[Ash of War: Palm Blast]]) and [[Dane's Hat]]."
+            tags: [npc, boss, weapon, armor]
+            get: ["Dryleaf Arts", "Dane's Hat"]
+            missable: "Dane leaves Moorth Ruins once you enter the final fight against Leda and her allies; burning the Sealing Tree also moves him."
+          - id: 3
+            text: "In the Messmer camp across the road west of the grace: [[Scadutree Fragment]] at the Marika statue and [[Fire Knight's Cookbook [1]]] in a tent."
+            tags: [upgrade, cookbook]
+            get: ["Fire Knight's Cookbook [1]"]
+          - id: 4
+            text: "From the toppled arch south-east of the ruins' central tree, ride east to the withered tree: [[Revered Spirit Ash]] on the altar behind it."
+            tags: [upgrade]
+          - id: 5
+            text: "Go through the collapsed building's door onto its roof, turn left: [[Shattered Stone Talisman]] on a corpse."
+            tags: [talisman]
+            get: ["Shattered Stone Talisman"]
+          - id: 6
+            text: "Drop down into the pit and beat the three Inquisitor mages: [[Golden Arcs]] in the opened chest of the small shrine. The well in the ruins leads down to Bonny Village."
+            tags: [incantation]
+            get: ["Golden Arcs"]
+          - id: 7
+            text: "South-east of the ruins (near the fissure), kill the glowing pot-carrying Shadow: [[Scadutree Fragment]]."
+            tags: [upgrade]
+      - id: scadu-altus-moorth-north
+        title: Cave and poison swamp north of Moorth Ruins
+        items:
+          - id: 1
+            text: "At the north edge of the southern of the two ponds north of the ruins, enter the small cave (Miranda Blossom, three Perfumers): [[Scadutree Fragment]] at the Marika statue by the entrance and [[Heal from Afar]] inside."
+            tags: [incantation, upgrade]
+            get: ["Heal from Afar"]
+          - id: 2
+            text: "In the poison swamp past the cave, on a corpse leaning on a statue: [[Gravebird Anklets]]."
+            tags: [armor]
+            get: ["Gravebird Anklets"]
+          - id: 3
+            text: "At the cliff edge of the swamp overlooking the Castle Watering Hole, talk to the Forager Brood: [[Forager Brood Cookbook [5]]]."
+            tags: [npc, cookbook]
+            get: ["Forager Brood Cookbook [5]"]
+          - id: 4
+            text: "The path north from here climbs to Rauh Base (Rauh section)."
+      - id: scadu-altus-bonny-village
+        title: Bonny Village
+        wiki: Bonny Village
+        items:
+          - id: 1
+            text: "Climb out of the Moorth Ruins well and rest at the Bonny Village grace. Facing back from the broken bridge, on a corpse to the right: [[Bonny Butchering Knife]]."
+            tags: [weapon]
+            get: ["Bonny Butchering Knife"]
+          - id: 2
+            text: "Two [[Hefty Cracked Pot|Hefty Cracked Pots]]: one at the edge of the broken bridge, one below a shed past the bridge among the enemies."
+            tags: [misc]
+          - id: 3
+            text: "Drop off the broken bridge into the ravine and follow it north past the ghostly dog: [[Revered Spirit Ash]] on the small altar at the end."
+            tags: [upgrade]
+          - id: 4
+            text: "Jump across the bridge gap and ride north past the orange trees: a headless corpse under a tree performs [[O Mother]] (needed later at the Shadow Keep Back Gate)."
+            tags: [gesture]
+            get: ["O Mother"]
+      - id: scadu-altus-bonny-gaol
+        title: Bonny Gaol
+        wiki: Bonny Gaol
+        note: "Follow the caged road out of Bonny Village (two Giant Scorpions); the cave opening is on the right."
+        items:
+          - id: 1
+            text: "Jump down the two hanging jars near the entrance: [[Hefty Cracked Pot]]."
+            tags: [misc]
+          - id: 2
+            text: "On a corpse next to a broken pillar: [[Lost Ashes of War]]."
+            tags: [misc]
+          - id: 3
+            text: "Drop into the hole, pass the rats and climb the ladder to the east: [[Stalwart Horn Charm +2]] in the room with jar innards."
+            tags: [talisman]
+            get: ["Stalwart Horn Charm +2"]
+          - id: 4
+            text: "Flip the switch on the bridge and ride the jar lift up to a hidden floor: the [[Night Set]] on a body on a guillotine table, and the [[Shield of Night]] behind a Living Jar up the stairs."
+            tags: [armor, weapon]
+            get: ["Night Set", "Shield of Night"]
+          - id: 5
+            text: "Cross the bridge, drop left and defeat [[Curseblade Labirith]]: [[Curseblade Meera]] spirit ash."
+            tags: [boss, spirit]
+            get: ["Curseblade Meera"]
+      - id: scadu-altus-starfall-past
+        title: Ruined Forge of Starfall Past
+        wiki: Ruined Forge of Starfall Past
+        note: "South-west of Moorth Ruins."
+        items:
+          - id: 1
+            text: "West-north-west of the forge, by the cliffs below Castle Ensis, talk to the Forager Brood: [[Forager Brood Cookbook [1]]]."
+            tags: [npc, cookbook]
+            get: ["Forager Brood Cookbook [1]"]
+          - id: 2
+            text: "By the pillars just east of the forge (guarded by Misbegotten), kill the exploding Teardrop Scarab: [[Ash of War: Piercing Throw]]."
+            tags: [aow]
+            get: ["Ash of War: Piercing Throw"]
+          - id: 3
+            text: "Inside, on a body on the main floor: [[Smithscript Spear]]."
+            tags: [weapon]
+            get: ["Smithscript Spear"]
+          - id: 4
+            text: "Upper level, dead-end room full of Fire Blobs: [[Smithing Talisman]] on a corpse."
+            tags: [talisman]
+            get: ["Smithing Talisman"]
+          - id: 5
+            text: "Behind the lever-locked gate by the edge of the sewage waterfall (do not jump down it): [[Smithscript Cirque]]."
+            tags: [weapon]
+            get: ["Smithscript Cirque"]
+          - id: 6
+            text: "Pull the lever, ride up on top of the rising iron door and enter the small room on the right: altar with the [[Ancient Meteoric Ore Greatsword]] and an [[Ancient Dragon Smithing Stone]]."
+            tags: [weapon, smithing]
+            get: ["Ancient Meteoric Ore Greatsword"]
+      - id: scadu-altus-scaduview-cross
+        title: Scaduview Cross
+        items:
+          - id: 1
+            text: "On the cliff east of the forge (above the Fort of Reprimand), break the stack of stones that seals the spiritspring, ride it up and head south-east: Scaduview Cross grace and a [[Scadutree Fragment]] by the cross. The rest of Scaduview is part 2."
+            tags: [upgrade]
+      - id: scadu-altus-moorth-highway
+        title: Moorth Highway
+        items:
+          - id: 1
+            text: "Rest at the Moorth Highway, South grace near the Fort of Reprimand. North of the fort, defeat the [[Ghostflame Dragon]]: [[Dragon Heart]] and a [[Somber Ancient Dragon Smithing Stone]]."
+            tags: [boss, upgrade, smithing]
+          - id: 2
+            text: "Along the road just south of that dragon: [[Repeating Crossbow]]."
+            tags: [weapon]
+            get: ["Repeating Crossbow"]
+      - id: scadu-altus-fort-of-reprimand
+        title: Fort of Reprimand
+        wiki: Fort of Reprimand
+        items:
+          - id: 1
+            text: "Enter and turn left: drop through the hole in the floor and beat the ambushing [[Omenkiller]]s for an [[Iris of Occultation]]."
+            tags: [key]
+            verify: "wiki.gg: hole in the floor left of the entrance; Tolnin's doc: Omenkiller in the well. Same spot is likely."
+          - id: 2
+            text: "From the courtyard drop into the basement and exit behind the fort: [[Messmer Soldier Ashes]] by a gravestone. Climb the ladder back up and rest at the Fort of Reprimand grace."
+            tags: [spirit]
+            get: ["Messmer Soldier Ashes"]
+          - id: 3
+            text: "South of the grace, defeat [[Black Knight Edredd]]: [[Ash of War: Aspects of the Crucible: Wings]]."
+            tags: [boss, aow]
+            get: ["Ash of War: Aspects of the Crucible: Wings"]
+          - id: 4
+            text: "Up the stairs and ladder past Edredd's room to the south-west tower: chest with [[Battlefield Priest's Cookbook [2]]]."
+            tags: [cookbook]
+            get: ["Battlefield Priest's Cookbook [2]"]
+          - id: 5
+            text: "From the front gate go down the staircase in the back right corner and follow the hallway on the left to a chest: [[Flamedrake Talisman +3]]."
+            tags: [talisman]
+            get: ["Flamedrake Talisman +3"]
+      - id: scadu-altus-eastern-bridges
+        title: Whipping Hut and the Bridge Leading to the Village
+        items:
+          - id: 1
+            text: "From Bonny Village cross the first bridge east to the [[Whipping Hut]]: [[Tooth Whip]] on the corpse inside."
+            tags: [weapon]
+            get: ["Tooth Whip"]
+          - id: 2
+            text: "Cross the next bridge and rest at the Bridge Leading to the Village grace. Around here a message says Miquella's Great Rune has broken."
+            tags: [npc]
+          - id: 3
+            text: "On a small hill east of the road leading north from this grace (south-east of the Cathedral), kill the teleporting Teardrop Scarab: [[Ash of War: Raging Beast]]."
+            tags: [aow]
+            get: ["Ash of War: Raging Beast"]
+          - id: 4
+            text: "North of the grace, defeat the [[Furnace Golem]] among the wolves (armored legs: throw Hefty Fire/Furnace Pots into its head): [[Cerulean-Sapping Cracked Tear]]."
+            tags: [boss, crystal]
+            get: ["Cerulean-Sapping Cracked Tear"]
+          - id: 5
+            text: "Shoot the rope-strung pot on the rock wall west of the road to the Church District Highroad: [[Greasemonger's Bell Bearing]]."
+            tags: [bell]
+            get: ["Greasemonger's Bell Bearing"]
+      - id: scadu-altus-great-rune-broken
+        title: After the Great Rune breaks (talk to everyone)
+        note: "Do this before entering the Shadow Keep. The order does not matter."
+        items:
+          - id: 1
+            text: "Main Gate Cross: exhaust [[Sir Ansbach]]'s new dialogue."
+            tags: [npc]
+          - id: 2
+            text: "Main Gate Cross: [[Moore]] asks whether we must be sad forever. Answer 'I don't know' until you hold Forager Brood Cookbooks [1]-[7]; then decide: 'Put it behind you' (he joins Leda against you at the end, part 2) or 'Remain sad forever' (after a reload he is dead by the Forager north of the Church of the Crusade with [[Moore's Bell Bearing]], the [[Verdigris Greatshield]] and the [[Verdigris Set]], and all Foragers vanish)."
+            tags: [npc, bell, weapon, armor]
+            get: ["Moore's Bell Bearing", "Verdigris Greatshield", "Verdigris Set"]
+            missable: "'Remain sad forever' removes every Forager Brood; any cookbook not yet collected is lost."
+          - id: 3
+            text: "Three-Path Cross: exhaust [[Redmane Freyja]]'s dialogue; she heads into the Shadow Keep."
+            tags: [npc]
+          - id: 4
+            text: "Highroad Cross: talk to [[Hornsent]] and [[Needle Knight Leda]]. Leda asks who might be a threat; the answer has no lasting effect. Both then go to the Shadow Keep, where you must pick a side (Shadow Keep section)."
+            tags: [npc]
+          - id: 5
+            text: "Pillar Path Cross: exhaust [[Thiollier]]'s dialogue."
+            tags: [npc]
+      - id: scadu-altus-rabbaths-rise
+        title: Rabbath's Rise and the Church District Highroad
+        wiki: Rabbath's Rise
+        items:
+          - id: 1
+            text: "Rest at the Church District Highroad grace in front of [[Rabbath's Rise]]."
+          - id: 2
+            text: "In the tower's study (bookshelves) hit the wall with two arches: the hidden key unseals a spiritspring outside. Ride it to the top: chest with [[Rabbath's Cannon]]."
+            tags: [weapon]
+            get: ["Rabbath's Cannon"]
+            note: "The upper secret chamber with the Spellmachinist's Bell Bearing is reached from the cliffs above (part 2)."
+          - id: 3
+            text: "At night only, west of the grace on the plain before the cliffs over the Ruins of Unte: [[Larval Tear]]."
+            tags: [upgrade]
+          - id: 4
+            text: "South-west of the Larval Tear past the wolves, a small cave in the cliff: teardrop scarab on the ceiling with [[Ash of War: Carian Sovereignty]]."
+            tags: [aow]
+            get: ["Ash of War: Carian Sovereignty"]
+          - id: 5
+            text: "Outside the walls of the Shadow Keep Church District, north-west of the grace (climb the cliff above the tunnel road), talk to the Forager Brood: [[Forager Brood Cookbook [6]]]."
+            tags: [npc, cookbook]
+            get: ["Forager Brood Cookbook [6]"]
+      - id: scadu-altus-cathedral-of-manus-metyr
+        title: Cathedral of Manus Metyr
+        wiki: Cathedral of Manus Metyr
+        items:
+          - id: 1
+            text: "Follow the road south from the Church District Highroad into the [[Cathedral of Manus Metyr]] and rest at its grace. Talk to [[Count Ymir]] on the throne: [[Ruins Map]] and [[Hole-Laden Necklace]]."
+            tags: [npc, key]
+            get: ["Ruins Map", "Hole-Laden Necklace"]
+          - id: 2
+            text: "Count Ymir also teaches sorceries, including [[Miriam's Vanishing]]."
+            tags: [npc, sorcery]
+            get: ["Miriam's Vanishing"]
+          - id: 3
+            text: "Ymir's quest continues at the Finger Ruins of Rhia (part 2). [[Swordhand of Night Jolán]] is not here yet: she appears leaning on a pillar once you report the Rhia bell to Ymir. The rest of the quest, including the fight with Ymir in this cathedral, is in part 2 and on the NPC Quests tab."
+            tags: [npc]
+          - id: 4
+            text: "On the eastern shore of the lake around the cathedral: [[Greater Potentate's Cookbook [4]]]."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [4]"]
+          - id: 5
+            text: "South-west of the cathedral, at the edge of the shallow lake: a [[Remembrance Duplication Coffin]]. Like a [[Walking Mausoleum]] it copies one Remembrance of a boss you have beaten (even one already traded), once per playthrough, so you can take both of [[Finger Reader Enia]]'s rewards for it. The other two coffins are at the Finger Ruins of Rhia and below Fingerstone Hill (part 2)."
+            tags: [misc]
+
+  - id: shadow-keep
+    title: Shadow Keep
+    wiki: Shadow Keep
+    order: 60
+    dlc: true
+    level: "RL 140-160, +23-25 / +9-10, Scadutree 10-14, Revered Ash 7-8"
+    note: "Main gate north of Highroad Cross (needs the Golden Hippopotamus dead); the Church District is entered separately from the Church District Highroad and can be done first. Talk to all Miquella's Cross allies after the Great Rune breaks before coming here. **Do not open Messmer's door before the Hornsent/Leda fight**: entering his arena cancels it. The Back Gate and everything beyond it are in part 2."
+    groups:
+      - id: shadow-keep-main-gate
+        title: Main Gate and the Golden Hippopotamus
+        items:
+          - id: 1
+            text: "From the Messmer camp take the lift in the big archway and rest at the Shadow Keep Main Gate grace at the top."
+          - id: 2
+            text: "Defeat the [[Golden Hippopotamus]]: 2 [[Scadutree Fragment|Scadutree Fragments]] and [[Aspects of the Crucible: Thorns]]."
+            tags: [boss, upgrade, incantation]
+            get: ["Aspects of the Crucible: Thorns"]
+      - id: shadow-keep-main-gate-plaza
+        title: Main Gate Plaza
+        items:
+          - id: 1
+            text: "Go through the western archway and up the stairs; in the side room with Messmer Soldiers and a Black Knight, a body holds the [[Main-gauche]]."
+            tags: [weapon]
+            get: ["Main-gauche"]
+          - id: 2
+            text: "Past the room with three Black Knights, drop off the bridge and head south to the golden tree: [[Talisman of Lord's Bestowal]] beside it. Rest at the Main Gate Plaza grace and open the door shortcut."
+            tags: [talisman]
+            get: ["Talisman of Lord's Bestowal"]
+          - id: 5
+            text: "The [[Shadow Militiamen]] around the keep drop pieces of the [[Shadow Militiaman Set]]."
+            tags: [armor]
+            get: ["Shadow Militiaman Set"]
+            farm: "1.5% per piece; use Discovery / Silver Scarab. Four of them appear right outside the south-east door of the Main Gate Plaza grace: kill them, rest, repeat. More stand before the lift to the Storehouse, First Floor grace and inside the Specimen Storehouse."
+          - id: 3
+            text: "Head south-east past the burning boats and Shadow Militiamen. By the railing next to the body with a Silver-Pickled Fowl Foot, climb down the ladder, pass through the waterfall and take the second ladder down: [[Domain of Dragons Painting]] in the small storeroom. Its reward ([[Rock Heart]]) is at the Jagged Peak (part 2)."
+            tags: [misc]
+            get: ["Domain of Dragons Painting"]
+          - id: 4
+            text: "Hit the blank wall in that storeroom (illusory) and follow the water down to a coffin: resting in it carries you to the Castle Watering Hole (Shadow Keep Depths section below)."
+      - id: shadow-keep-hornsent-vs-leda
+        title: Hornsent or Leda (ramp above the plaza)
+        items:
+          - id: 1
+            text: "Back up the ramp, two summon signs sit on the right. **Pick one.** Gold sign: help [[Hornsent]] against [[Needle Knight Leda]] for [[Ash of War: Swift Slash]] and [[Leda's Rune]]. Red sign: help Leda kill Hornsent for the [[Hornsent Set]] and [[Falx]]."
+            tags: [npc, missable, aow, armor, weapon]
+            get: ["Ash of War: Swift Slash"]
+            missable: "The signs disappear if you meet Messmer first. The two sides are mutually exclusive: helping Hornsent also rules out Ansbach's Longbow and both Crossed-Tree talismans."
+            note: "The get list covers the Hornsent side; tick the Hornsent Set and Falx on the other tabs if you help Leda."
+          - id: 2
+            text: "If you helped Leda: talk to her at Highroad Cross (reload and talk again if needed) for the [[Lacerating Crossed-Tree]]."
+            tags: [npc, talisman]
+            get: ["Lacerating Crossed-Tree"]
+      - id: shadow-keep-storehouse-first-floor
+        title: Storehouse, First Floor and the West Rampart
+        wiki: Specimen Storehouse
+        items:
+          - id: 1
+            text: "From the plaza go south-east up the ramp past four Shadow Militiamen, kill the Fire Knight across the bridge and ride the lift to the Storehouse, First Floor grace."
+          - id: 6
+            text: "[[Fire Knight]]s drop pieces of the [[Fire Knight Set]] and, depending on their weapon, the [[Fire Knight's Greatsword]] or the [[Fire Knight's Shortsword]] (from the dual-dagger knights)."
+            tags: [weapon, armor]
+            get: ["Fire Knight Set", "Fire Knight's Greatsword", "Fire Knight's Shortsword"]
+            farm: "Armor 3% per piece, weapons 4% each from knights wielding them; use Discovery / Silver Scarab. Greatsword: the Fire Knight by the lift up to the Storehouse, First Floor grace (ride the lift down from the grace and it has its back to you). Shortsword: the Fire Knight across the small bridge outside the Storehouse, Seventh Floor grace, also a good spot for the armor."
+          - id: 2
+            text: "West of the grace take the lift down. In the room on the left past a Living Jar: [[Ash of War: Wall of Sparks]] on a body by the railing."
+            tags: [aow]
+            get: ["Ash of War: Wall of Sparks"]
+          - id: 3
+            text: "In the northern room, hit the illusory wall in the hallway beside the stairs: [[Battlefield Priest's Cookbook [4]]] (recipe for the Sunwarmth Stone)."
+            tags: [cookbook]
+            get: ["Battlefield Priest's Cookbook [4]"]
+          - id: 4
+            text: "Down the stairs in the rooms full of Living Jars: [[Iris of Grace]] where a Living Jar stands guard on the east side, and a [[Hefty Cracked Pot]] on a bed nearby."
+            tags: [key]
+          - id: 5
+            text: "Continue west and down either staircase to the West Rampart grace (the bridge to the Ancient Ruins of Rauh starts here)."
+      - id: shadow-keep-storehouse-floors
+        title: Specimen Storehouse, first to fourth floor
+        wiki: Specimen Storehouse
+        items:
+          - id: 1
+            text: "Back on the first floor, follow the path past the base of the central specimen and upstairs to the library. In the reading room to the north-west, exhaust [[Sir Ansbach]]'s dialogue."
+            tags: [npc]
+          - id: 2
+            text: "Up the stairs, take the right fork to its end, drop over the railing opposite: [[Boltdrake Talisman +3]]. The lever in that room opens a shortcut to the first floor grace."
+            tags: [talisman]
+            get: ["Boltdrake Talisman +3"]
+          - id: 3
+            text: "Third floor: cross the southern bridge and jump down from the railing near its end to the east: [[Dueling Shield]] (with [[Ash of War: Shield Strike]]) on a body by the south wall."
+            tags: [weapon]
+            get: ["Dueling Shield"]
+          - id: 4
+            text: "From the bridge jump onto the feet of the hanging specimen and drop onto the beast statue below: [[Revered Spirit Ash]]."
+            tags: [upgrade]
+          - id: 5
+            text: "Climb back up the specimen to its head and jump to the fourth floor: [[Scadutree Fragment]] and [[Storehouse Cross Message]] by the cross, plus the Storehouse, Fourth Floor grace."
+            tags: [upgrade, key]
+      - id: shadow-keep-storehouse-upper
+        title: Specimen Storehouse, fourth to seventh floor
+        wiki: Specimen Storehouse
+        items:
+          - id: 1
+            text: "Go outside west of the fourth-floor grace, up the stairs past the spell-casting Fire Knight and into the next room: [[Secret Rite Scroll]] behind the bookshelf in the north-east corner."
+            tags: [key]
+            get: ["Secret Rite Scroll"]
+          - id: 2
+            text: "Climb through the fifth and sixth floors to the Storehouse, Seventh Floor grace. Exhaust [[Redmane Freyja]]'s dialogue (she reads a stone tablet in that room)."
+            tags: [npc]
+          - id: 3
+            text: "Return to Ansbach on the first floor: give him the Secret Rite Scroll and tell him about Freyja, and keep talking until he hands over the [[Letter for Freyja]]."
+            tags: [npc, key]
+            get: ["Letter for Freyja"]
+            verify: "Sources disagree on the order: RTH says give the scroll first and then mention Freyja (reload if you mentioned her first); one community doc says mention Freyja first; Fextralife says keep talking after giving the scroll. All agree: do not leave until you have the letter."
+          - id: 4
+            text: "Give the letter to Freyja on the seventh floor and talk to her again: [[Golden Lion Shield]]."
+            tags: [npc, weapon]
+            get: ["Golden Lion Shield"]
+            note: "Freyja's own set and greatsword are only found where she dies at the end of her questline (part 2)."
+          - id: 5
+            text: "In the north-east part of the seventh floor, past a Fire Knight, jump from the railing onto the back of a hanging specimen: [[Revered Spirit Ash]]."
+            tags: [upgrade]
+          - id: 6
+            text: "Sixth floor, east room: pull the lever on the platform to raise the central specimens. Then on the third floor (where the Fire Knight overlooked the ledge) jump from the western railing onto the raised specimen: [[Pearldrake Talisman +3]]."
+            tags: [talisman]
+            get: ["Pearldrake Talisman +3"]
+          - id: 7
+            text: "Back on the sixth floor, climb the raised specimens to the one with the horn and jump to the western balcony; follow the path north to the bridge and defeat [[Kood, Captain of the Fire Knights]]: [[Winged Serpent Helm]] and [[Ash of War: Flame Spear]]."
+            tags: [boss, armor, aow]
+            get: ["Winged Serpent Helm", "Ash of War: Flame Spear"]
+          - id: 8
+            text: "Through the door across the bridge: [[Scadutree Fragment]] at the Marika statue, then the Dark Chamber Entrance grace up the stairs."
+            tags: [upgrade]
+          - id: 9
+            text: "Go back across Kood's bridge and down the first stairs, then drop to the balcony with a single Man-Bat: [[Impenetrable Thorns]] on a corpse."
+            tags: [sorcery]
+            get: ["Impenetrable Thorns"]
+      - id: shadow-keep-ansbach-vs-leda
+        title: Ansbach or Leda (first floor of the storehouse)
+        items:
+          - id: 1
+            text: "If you gave Ansbach the scroll and did not help Hornsent, a confrontation between [[Sir Ansbach]] and Leda appears on the storehouse's first floor. Helping Ansbach: [[Ansbach's Longbow]] and Leda's Rune, and Ansbach can be summoned later. Helping Leda: Ansbach's Longbow and his armor, then talk to Leda at Highroad Cross for the [[Retaliatory Crossed-Tree]]."
+            tags: [npc, missable, weapon, talisman]
+            get: ["Ansbach's Longbow"]
+            missable: "Must be done before burning the Sealing Tree. Killing Ansbach yourself (outside Leda's invasion) does not give the talisman."
+      - id: shadow-keep-messmer
+        title: Messmer the Impaler
+        wiki: Messmer the Impaler
+        items:
+          - id: 1
+            text: "Open the door by the Dark Chamber Entrance grace and defeat [[Messmer the Impaler]]. If you sided with Hornsent, summon him here so his quest continues: [[Remembrance of the Impaler]] and [[Messmer's Kindling]]."
+            tags: [boss, upgrade, key]
+            get: ["Remembrance of the Impaler", "Messmer's Kindling"]
+          - id: 4
+            text: "At the [[Roundtable Hold]], trade the [[Remembrance of the Impaler]] with [[Finger Reader Enia]] for the [[Spear of the Impaler]] or the [[Messmer's Orb]] incantation. For both, duplicate the remembrance first at a [[Walking Mausoleum]] with a bell or at a [[Remembrance Duplication Coffin]] (one use each)."
+            tags: [weapon, incantation]
+            verify: "Fextralife says the two bell-less mausoleums in Liurnia's Mausoleum Compound cannot copy this remembrance; wiki.gg's general rule (only Shardbearer remembrances need a bell) would allow it. A belled mausoleum or a coffin works either way."
+          - id: 5
+            text: "Once Messmer is dead, [[Finger Reader Enia]] also sells [[Messmer's Set]] (helm, gauntlets and greaves 10,000 runes each, armor 15,000)."
+            tags: [armor]
+            get: ["Messmer's Set"]
+          - id: 2
+            text: "Back in Belurat, talk to the Hornsent Grandam with the Divine Beast Head on: [[Gourmet Scorpion Stew]] (talk until she sleeps and reload for a second)."
+            tags: [npc]
+          - id: 3
+            text: "Pick up the [[Message from Leda]] that now lies by a Miquella's Cross (the Highroad Cross, if Leda is not there)."
+            tags: [npc, key]
+      - id: shadow-keep-church-district
+        title: Church District
+        note: "From the Church District Highroad grace, ride west-north-west to the keep's east side. Falling into the flood water kills you; cross by rooftops and floating trunks until the water is drained."
+        items:
+          - id: 1
+            text: "Rest at the Church District Entrance grace and cross the flooded district over the rooftops."
+          - id: 2
+            text: "Open the Prayer Room with the [[Prayer Room Key]] and talk to [[Fire Knight Queelign]]. Give him an [[Iris of Grace]] for the [[Fire Knight Queelign]] spirit ash, or an [[Iris of Occultation]] for [[Queelign's Greatsword]]."
+            tags: [npc, spirit, missable]
+            get: ["Fire Knight Queelign"]
+            missable: "He accepts only one Iris; the other reward is lost for this playthrough."
+          - id: 3
+            text: "Jump onto the hand of the Marika statue in the hallway: [[Scadutree Fragment]]."
+            tags: [upgrade]
+          - id: 4
+            text: "Pull the lever that drains the water, then take the lift by the entrance grace down into the Sunken Chapel."
+          - id: 5
+            text: "Defeat the Lesser [[Ulcerated Tree Spirit]] by the large dead tree in the middle: [[Mantle of Thorns]]."
+            tags: [boss, armor]
+            get: ["Mantle of Thorns"]
+          - id: 6
+            text: "Defeat the second Ulcerated Tree Spirit in the eastern/northern part of the chapel grounds: [[Iris of Occultation]]. Rest at the Sunken Chapel grace on the west side."
+            tags: [boss, key]
+            verify: "Fextralife: the second tree spirit is in the east; wiki.gg: the northern one."
+          - id: 7
+            text: "In the large central church defeat Wego, Fire Knight Elder (summons burning Putrid Corpses): [[Death Mask Helm]]. Behind the headless Marika statue: [[Fire Knight's Seal]]."
+            tags: [boss, armor, weapon]
+            get: ["Death Mask Helm", "Fire Knight's Seal"]
+          - id: 8
+            text: "Up the stairs of the large room at the north end of the church: [[Battlefield Priest's Cookbook [1]]] on a body on the balcony."
+            tags: [cookbook]
+            get: ["Battlefield Priest's Cookbook [1]"]
+      - id: shadow-keep-scadutree-base
+        title: Tree-Worship Passage and the Scadutree Avatar
+        items:
+          - id: 1
+            text: "Through the door under that balcony, ride the lift down to the Tree-Worship Passage grace. Cross the wooden bridge to the altar: [[Iris of Grace]] at the foot of the statue. Rest at the Tree-Worship Sanctum grace."
+            tags: [key]
+          - id: 2
+            text: "Outside, defeat the [[Scadutree Avatar]]: [[Remembrance of the Shadow Sunflower]] and [[Miquella's Great Rune]]. Rest at the Scadutree Base grace."
+            tags: [boss, upgrade]
+            get: ["Remembrance of the Shadow Sunflower", "Miquella's Great Rune"]
+          - id: 3
+            text: "At the [[Roundtable Hold]], trade the [[Remembrance of the Shadow Sunflower]] with [[Finger Reader Enia]] for the [[Shadow Sunflower Blossom]] or the [[Land of Shadow (Incantation)|Land of Shadow]] incantation. For both, duplicate the remembrance first at a [[Walking Mausoleum]] or a [[Remembrance Duplication Coffin]] (one use each)."
+            tags: [weapon, incantation]
+      - id: shadow-keep-storehouse-back
+        title: Storehouse, Back Section and Loft
+        note: "Reached by the lift behind the second left doorway of the Church District hallway."
+        items:
+          - id: 1
+            text: "Rest at the Storehouse, Back Section grace. West of it, at the end of an open room with a Fire Knight: [[Carian Thrusting Shield]]."
+            tags: [weapon]
+            get: ["Carian Thrusting Shield"]
+          - id: 2
+            text: "Climb the ladder west of the grace, go right and up the stairs to a small balcony: [[Fire Serpent]]."
+            tags: [incantation]
+            get: ["Fire Serpent"]
+          - id: 3
+            text: "Keep climbing the scaffolding to the Storehouse, Loft grace and take the lift north onto the beams. On a platform you can drop to on the south side: [[Wrath from Afar]]."
+            tags: [incantation]
+            get: ["Wrath from Afar"]
+          - id: 4
+            text: "On the beams, ride on top of the lift in the middle of the western beam to reach a corpse above it: [[Fire Knight Hilde]] spirit ash."
+            tags: [spirit]
+            get: ["Fire Knight Hilde"]
+          - id: 5
+            text: "Follow the ladders and lifts down to the Shadow Keep, Back Gate grace (its fragment, Commander Gaius and Scaduview are in part 2)."
+
+  - id: recluses-river
+    title: Shadow Keep Depths and Recluses' River
+    wiki: Recluses' River
+    order: 65
+    dlc: true
+    level: "RL 140-160, +23-25 / +9-10, Scadutree 12-14, Revered Ash 7-8"
+    note: "The gorge under eastern Scadu Altus. Only reachable through the coffin below the Shadow Keep's Main Gate Plaza (ladder by the burning boats, waterfall passage, illusory wall). Darklight Catacombs at the bottom lead into the Abyssal Woods (part 2)."
+    groups:
+      - id: recluses-river-castle-watering-hole
+        title: Castle Watering Hole
+        items:
+          - id: 1
+            text: "Rest at the Castle Watering Hole grace beside the door you arrive through."
+          - id: 2
+            text: "South-east of the grace defeat the [[Furnace Golem]] in the water: [[Oil-Soaked Tear]] and a Furnace Visage."
+            tags: [boss, crystal]
+            get: ["Oil-Soaked Tear"]
+      - id: recluses-river-ruins-of-unte
+        title: Ruins of Unte
+        wiki: Ruins of Unte
+        note: "Bring a Hefty Furnace Pot (Greater Potentate's Cookbook [2]: Redflesh Mushroom, Ember of Messmer, Furnace Visage)."
+        items:
+          - id: 1
+            text: "Jump over the rubble on the east side to the balcony above the dormant Furnace Golem blocking the entrance and throw a Hefty Furnace Pot into the bucket on its head. Kill it: [[Bloodsucking Cracked Tear]]."
+            tags: [boss, crystal]
+            get: ["Bloodsucking Cracked Tear"]
+          - id: 2
+            text: "In the building of the flowery courtyard it was blocking, open the chest: [[Giant Golden Arc]]."
+            tags: [incantation]
+            get: ["Giant Golden Arc"]
+          - id: 3
+            text: "At the altar in the flowery courtyard: the second [[Stone-Sheathed Sword]] altar (take the sword here if you skipped the Fog Rift Catacombs one, or convert it)."
+            tags: [weapon]
+          - id: 4
+            text: "On the walkable ruined walls: [[Lost Ashes of War]]."
+            tags: [misc]
+          - id: 5
+            text: "On the altar by the stone wall south-east of the ruins: [[Revered Spirit Ash]]."
+            tags: [upgrade]
+      - id: recluses-river-upstream
+        title: Recluses' River Upstream
+        items:
+          - id: 1
+            text: "From the Castle Watering Hole go south along the mountainside to the Recluses' River Upstream grace by the waterfall, then follow the rock path down to the Recluses' River Downstream grace."
+          - id: 2
+            text: "From Downstream go back north-east to the graveyard with Gravebirds and drop to the ledge below it: [[Dryleaf Seal]]."
+            tags: [weapon]
+            get: ["Dryleaf Seal"]
+          - id: 3
+            text: "Keep dropping to the top of the waterfall and follow the river north-west to a dead end: [[Scadutree Fragment]] in a stone coffin."
+            tags: [upgrade]
+          - id: 4
+            text: "Down at the river, walk under the waterfall: [[Dryleaf Robe]], [[Dryleaf Arm Wraps]] and [[Dryleaf Cuissardes]] (rest of Dane's set)."
+            tags: [armor]
+            get: ["Dryleaf Robe", "Dryleaf Arm Wraps", "Dryleaf Cuissardes"]
+      - id: recluses-river-eastern-nameless-mausoleum
+        title: Eastern Nameless Mausoleum
+        wiki: Eastern Nameless Mausoleum
+        items:
+          - id: 1
+            text: "Follow the river east to the [[Eastern Nameless Mausoleum]] and defeat [[Rakshasa]]: [[Rakshasa's Great Katana]] and the [[Rakshasa Set]]."
+            tags: [boss, weapon, armor]
+            get: ["Rakshasa's Great Katana", "Rakshasa Set"]
+      - id: recluses-river-downstream
+        title: Recluses' River Downstream
+        items:
+          - id: 1
+            text: "Shoot the rope-strung pot on the rock wall directly east of the Recluses' River Downstream grace: [[Moldmonger's Bell Bearing]]."
+            tags: [bell]
+            get: ["Moldmonger's Bell Bearing"]
+          - id: 2
+            text: "In the water south of and below the Eastern Nameless Mausoleum, kill the two lesser Golden Hippopotamuses: one [[Scadutree Fragment]] each."
+            tags: [boss, upgrade]
+      - id: recluses-river-village-of-flies
+        title: Village of Flies
+        wiki: Village of Flies
+        items:
+          - id: 1
+            text: "Jump down from the Downstream grace into the [[Village of Flies]] (Giant Flies and a Curseblade). On the small altar in the western part: [[Revered Spirit Ash]]."
+            tags: [upgrade]
+          - id: 2
+            text: "At the top of the village, guarded by two casters and Man-Flies: [[Man-Fly Ashes]]."
+            tags: [spirit]
+            get: ["Man-Fly Ashes"]
+      - id: recluses-river-darklight-catacombs
+        title: Darklight Catacombs
+        wiki: Darklight Catacombs
+        note: "Follow the ledge east from the village and drop beside the tombs; the door is to the north-east. Pull the light levers as you go."
+        items:
+          - id: 1
+            text: "Rest at the Darklight Catacombs grace. In the room overlooking the lit hall, drop from the railing onto a ledge and through its broken section: chest with [[Viridian Amber Medallion +3]]."
+            tags: [talisman]
+            get: ["Viridian Amber Medallion +3"]
+          - id: 2
+            text: "Drop from the broken railing to the hallway with an Inquisitor: [[Death Knight Set]] on a body by the northern ledge."
+            tags: [armor]
+            get: ["Death Knight Set"]
+          - id: 3
+            text: "Pull the lever before killing the giant Bigmouth Imp (or its Great Ghost Glovewort gets stuck), then open the chest in the room it blocked: [[Bigmouth Imp Ashes]]."
+            tags: [spirit]
+            get: ["Bigmouth Imp Ashes"]
+          - id: 4
+            text: "Defeat [[Jori, Elder Inquisitor]]: [[Barbed Staff-Spear]]. The Forsaken Graveyard grace beyond leads to the Abyssal Woods (part 2)."
+            tags: [boss, weapon]
+            get: ["Barbed Staff-Spear"]
+
+  - id: rauh
+    title: Rauh Base and the Ancient Ruins of Rauh
+    wiki: Rauh Base
+    order: 70
+    dlc: true
+    level: "RL 145-165, +24-25 / +10, Scadutree 9-17, Revered Ash 6-8"
+    note: "Rauh Base: through the cave and poison swamp north of Moorth Ruins (Scadu Altus). Ancient Ruins of Rauh: over the bridge from the Shadow Keep's West Rampart grace (or the Imbued Sword Key sending gate by Highroad Cross). **Before burning the Sealing Tree behind Romina, finish every questline step listed in this tab.**"
+    groups:
+      - id: rauh-base-entry
+        title: Rauh Base and the map
+        items:
+          - id: 1
+            text: "Leave the poison swamp west through the opening in the wall. South-west, past two Golem Warriors (archer and axe), the stele: [[Map: Rauh Ruins]]."
+            tags: [map]
+            get: ["Map: Rauh Ruins"]
+          - id: 2
+            text: "In a cave in the eastern cliffs north of the Temple Town Ruins grace, kill the pot-carrying Shadow: [[Antiquity Scholar's Cookbook [1]]]."
+            tags: [cookbook]
+            get: ["Antiquity Scholar's Cookbook [1]"]
+      - id: rauh-northern-nameless-mausoleum
+        title: Northern Nameless Mausoleum
+        wiki: Northern Nameless Mausoleum
+        note: "Sealed spiritspring at the base of the cliff south-east of the map stele; break the stack of stones up the ramp to its south, then ride two spiritsprings to the plateau."
+        items:
+          - id: 1
+            text: "Defeat the [[Red Bear]] inside the [[Northern Nameless Mausoleum]]: [[Red Bear's Claw]] and the [[Iron Rivet Set]] pieces [[Fang Helm]], [[Iron Rivet Armor]], [[Iron Rivet Gauntlets]] and [[Iron Rivet Greaves]] (the set's [[Pelt of Ralva]] comes from Ralva in Scadu Altus)."
+            tags: [boss, armor, weapon]
+            get: ["Fang Helm", "Iron Rivet Armor", "Iron Rivet Gauntlets", "Iron Rivet Greaves", "Red Bear's Claw"]
+          - id: 2
+            text: "Later, after the Sealing Tree has been burned, the painter of The Sacred Tower stands on the cliff edge south of this mausoleum: [[Spiraltree Seal]] (needs the painting from Gravesite Plain)."
+            tags: [weapon]
+            get: ["Spiraltree Seal"]
+      - id: rauh-temple-town-ruins
+        title: Temple Town Ruins
+        wiki: Temple Town Ruins
+        items:
+          - id: 1
+            text: "Rest at the Temple Town Ruins grace and follow the river east into the ruins: [[Revered Spirit Ash]] on the altar at the southern edge."
+            tags: [upgrade]
+          - id: 2
+            text: "Enter the walled structure through the gap in its south wall, climb the eastern stairs and drop under the collapsed roof from its north-west edge: [[Scadutree Fragment]] on a body past the archway."
+            tags: [upgrade]
+          - id: 3
+            text: "Cross the north-west bridge, defeat the [[Horned Warrior]] on the stairs and open the chest at the top: [[Two-Handed Sword Talisman]]."
+            tags: [talisman]
+            get: ["Two-Handed Sword Talisman"]
+          - id: 4
+            text: "North of the grace, past the scarlet buds, ride the spiritspring up the ruins, follow the ledge and jump the gap to a building uphill: chest with [[Divine Bird Warrior Ornis]]."
+            tags: [spirit]
+            get: ["Divine Bird Warrior Ornis"]
+          - id: 5
+            text: "On the hill of Gravebird statues by the river north of the grace: [[Gravebird's Blackquill Armor]] on a corpse."
+            tags: [armor]
+            get: ["Gravebird's Blackquill Armor"]
+          - id: 6
+            text: "The coffin steps off the cliff south of the ruins lead down to Rivermouth Cave (listed under Gravesite Plain)."
+      - id: rauh-scorpion-river
+        title: Scorpion River and Ravine North
+        items:
+          - id: 1
+            text: "Follow the river north from the Temple Town Ruins grace along the right-hand cliff and rest at the Ravine North grace."
+          - id: 2
+            text: "At night only, west of the Ravine North grace on the northern riverbank: [[Larval Tear]]."
+            tags: [upgrade]
+          - id: 3
+            text: "Next to it, on top of a large mound of excrement north of the catacombs entrance: [[Greater Potentate's Cookbook [8]]]."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [8]"]
+          - id: 4
+            text: "In the forest north-west of Ravine North, on a corpse near a small cliff: [[Leather Headband]] and [[Gloried Attire]] (plus another pair of arm and leg wraps)."
+            tags: [armor]
+            get: ["Leather Headband", "Gloried Attire"]
+          - id: 5
+            text: "Defeat [[Rugalea the Great Red Bear]] in those woods ([[Redmane Freyja]] can be summoned): [[Roar of Rugalea]]."
+            tags: [boss, incantation]
+            get: ["Roar of Rugalea"]
+          - id: 6
+            text: "From Ravine North head south across the river to a small pool of rot by some ruins (north of the big bridge): Teardrop Scarab with [[Ash of War: The Poison Flower Blooms Twice]]."
+            tags: [aow]
+            get: ["Ash of War: The Poison Flower Blooms Twice"]
+      - id: rauh-scorpion-river-catacombs
+        title: Scorpion River Catacombs
+        wiki: Scorpion River Catacombs
+        note: "Door with two ghostflame lanterns west of Ravine North, past a Horned Warrior standing in the river."
+        items:
+          - id: 1
+            text: "In the L-shaped corridor with falling spike ceilings, past the Messmer Soldiers and the Black Knight: [[Black Knight Captain Huw]] spirit ash."
+            tags: [spirit]
+            get: ["Black Knight Captain Huw"]
+          - id: 2
+            text: "Ride the spike trap on the left of the ledge past the bridge up to a hidden platform: [[Imp Head (Lion)]]."
+            tags: [armor]
+            get: ["Imp Head (Lion)"]
+          - id: 3
+            text: "In the small room at the end of the tunnel left of that ledge, two Imps guard the [[Knight's Lightning Spear]]."
+            tags: [incantation]
+            get: ["Knight's Lightning Spear"]
+          - id: 4
+            text: "Past the fireball-trap bridge, climb the ladder at the far end: chest with [[Ancient Dragon Knight's Cookbook [2]]]."
+            tags: [cookbook]
+            get: ["Ancient Dragon Knight's Cookbook [2]"]
+          - id: 5
+            text: "Take the final lift and defeat the [[Death Knight]]: [[Death Knight's Longhaft Axe]] and [[Cerulean Amber Medallion +3]]."
+            tags: [boss, weapon, talisman]
+            get: ["Death Knight's Longhaft Axe", "Cerulean Amber Medallion +3"]
+      - id: rauh-ancient-ruins-base
+        title: Ancient Ruins Base
+        items:
+          - id: 1
+            text: "At night only, south-west of the Ancient Ruins Base grace by the cliffs above the Fog Rift Catacombs: [[Larval Tear]]."
+            tags: [upgrade]
+          - id: 2
+            text: "Ride north from the grace past the Misbegotten: a Teardrop Scarab hangs on a small pillar at the foot of the large bridge south of Taylew's Ruined Forge: [[Ash of War: Scattershot Throw]]."
+            tags: [aow]
+            get: ["Ash of War: Scattershot Throw"]
+          - id: 3
+            text: "In the small pond west of Taylew's Ruined Forge, kill the Bloodfiend Hexer: [[Bloodfiend's Sacred Spear]]."
+            tags: [weapon]
+            get: ["Bloodfiend's Sacred Spear"]
+          - id: 4
+            text: "West of the pond and south at the last bridge pillar, a small Messmer camp: break the barrels in the tent for a chest with the [[Pearl Shield Talisman]]."
+            tags: [talisman]
+            get: ["Pearl Shield Talisman"]
+      - id: rauh-taylews-ruined-forge
+        title: Taylew's Ruined Forge
+        wiki: Taylew's Ruined Forge
+        items:
+          - id: 1
+            text: "Kill the Stone Golem in the first hallway: [[Smithscript Axe]] behind it."
+            tags: [weapon]
+            get: ["Smithscript Axe"]
+          - id: 6
+            text: "One [[Golem Smith]] in this forge fights with stone fists of a different colour from its body: it is the one that can drop the [[Golem Fist]]."
+            tags: [weapon]
+            get: ["Golem Fist"]
+            farm: "3%, only from that fist-wielding Golem Smith; use Discovery / Silver Scarab and rest at the Taylew's Ruined Forge grace by the entrance to respawn it. To fight it alone, let the first two golems spot you, drop to the lower floor and clear the lava blobs, lure the nearer golem down after you, then climb back up to the fist golem."
+          - id: 2
+            text: "Next to the long stone pillar, past the lava slime by the broken statue: [[Smithscript Greathammer]]."
+            tags: [weapon]
+            get: ["Smithscript Greathammer"]
+          - id: 3
+            text: "Jump from the pillar to the left platform, beat the two Stone Golems and loot the body on the balcony: [[Ancient Dragon Smithing Stone]]."
+            tags: [smithing]
+          - id: 4
+            text: "Pull the lever to swing the pillar, clear the room with the ember-headed Golem and climb the debris: [[Smithscript Shield]]."
+            tags: [weapon]
+            get: ["Smithscript Shield"]
+          - id: 5
+            text: "Climb the pillar, take the ladder on the left and use the altar: [[Taylew the Golem Smith]] spirit ash and an [[Ancient Dragon Smithing Stone]]."
+            tags: [spirit, smithing]
+            get: ["Taylew the Golem Smith"]
+      - id: rauh-west-rampart-bridge
+        title: Bridge from the West Rampart
+        items:
+          - id: 1
+            text: "From the Shadow Keep's West Rampart grace cross the bridge. At its far end the red-cloaked Fire Knight Salza: [[Salza's Hood]] and [[Rain of Fire]]."
+            tags: [boss, armor, incantation]
+            get: ["Salza's Hood", "Rain of Fire"]
+          - id: 2
+            text: "Climb the spiral stairs and lift in the building behind him to the Viaduct Minor Tower grace."
+      - id: rauh-ancient-ruins-east
+        title: Ancient Ruins of Rauh, east
+        wiki: Ancient Ruins of Rauh
+        items:
+          - id: 1
+            text: "South of the grace (past the boars, down the hidden lift and through the Bloodfiends), jump down the steps and defeat the lesser Golden Hippopotamus: [[Scadutree Fragment]]."
+            tags: [boss, upgrade]
+          - id: 2
+            text: "Back at the grace go west through the felled tree into the building with two standing lanterns: kill the glowing Shadowpot for a [[Revered Spirit Ash]]."
+            tags: [upgrade]
+          - id: 3
+            text: "Inside, hit the illusory wall between the two lit braziers: [[Bondstone]] and [[Antiquity Scholar's Cookbook [2]]]."
+            tags: [key, cookbook]
+            get: ["Bondstone", "Antiquity Scholar's Cookbook [2]"]
+          - id: 4
+            text: "Further on, kill the second glowing jar-carrying Shadow (east-north-east of Devonia's spot): [[Scadutree Fragment]]."
+            tags: [upgrade]
+          - id: 5
+            text: "In the room with a Spider Scorpion suspended in the air, clear the scorpions and loot the corpses: [[Spider Scorpion Ashes]]."
+            tags: [spirit]
+            get: ["Spider Scorpion Ashes"]
+          - id: 6
+            text: "Behind the third pillar near the nail-ringed spiritspring, climb the roots: [[Fine Crucible Feather Talisman]]."
+            tags: [talisman]
+            get: ["Fine Crucible Feather Talisman"]
+          - id: 7
+            text: "Keep right along the edge to Miquella's Cross: [[Ancient Ruins Cross Message]] and [[Scadutree Fragment]]. Rest at the Rauh Ancient Ruins, East grace."
+            tags: [upgrade, key]
+          - id: 8
+            text: "North-east of the grace, at the top of the waterfall: [[Ash of War: Dryleaf Whirlwind]]."
+            tags: [aow]
+            get: ["Ash of War: Dryleaf Whirlwind"]
+          - id: 9
+            text: "Defeat [[Crucible Knight Devonia]] just north of the grace: [[Devonia's Hammer]] and [[Crucible Hammer-Helm]]."
+            tags: [boss, weapon, armor]
+            get: ["Devonia's Hammer", "Crucible Hammer-Helm"]
+      - id: rauh-ancient-ruins-west
+        title: Ancient Ruins of Rauh, west and the Grand Stairway
+        wiki: Ancient Ruins of Rauh
+        items:
+          - id: 1
+            text: "Cross the bridge south-west from Devonia and go down the ramp from the Rauh Ancient Ruins, West grace: defeat the [[Furnace Golem]] for the [[Crimson-Sapping Cracked Tear]]."
+            tags: [boss, crystal]
+            get: ["Crimson-Sapping Cracked Tear"]
+          - id: 2
+            text: "Far west of the West grace, guarded by a [[Horned Warrior]]: [[Scadutree Fragment]] on an altar."
+            tags: [upgrade]
+          - id: 3
+            text: "Take the elevator down to the stone pillars, cross the gaps to the building on the far left and go through the square hole: chest with the [[Talisman of All Crucibles]]. The lift beyond rises to the Ancient Ruins, Grand Stairway grace."
+            tags: [talisman]
+            get: ["Talisman of All Crucibles"]
+          - id: 4
+            text: "Cross the broken bridge north-east of the Grand Stairway to the temple: field boss [[Divine Beast Dancing Lion]] (drops the [[Divine Beast Tornado]])."
+            tags: [boss, incantation]
+            get: ["Divine Beast Tornado"]
+          - id: 5
+            text: "Past the Divine Bird Warrior in the pool, in front of the goddess statue: [[Verdigris Discus]]. (This area is also where the Imbued Sword Key sending gate near Highroad Cross leads.)"
+            tags: [talisman]
+            get: ["Verdigris Discus"]
+            farm: "Divine Bird Warriors can drop pieces of the Divine Bird Set (Fextralife reports the Gauntlets from this one; the armor tab lists it as a random drop)."
+      - id: rauh-ancient-ruins-upper
+        title: Upper ruins and the Church of the Bud
+        items:
+          - id: 1
+            text: "From the West grace climb the stairs and head north-west outside: [[Revered Spirit Ash]] on the altar in the gazebo."
+            tags: [upgrade]
+          - id: 2
+            text: "Behind the gazebo drop down north-east into the area with giant flies: [[Aspects of the Crucible: Bloom]] by the Miranda Sprout."
+            tags: [incantation]
+            get: ["Aspects of the Crucible: Bloom"]
+          - id: 3
+            text: "Ride the elevator there up to the glowing Shadowpot: [[Revered Spirit Ash]]."
+            tags: [upgrade]
+          - id: 4
+            text: "Back at the arch with two lit braziers, fight through the scarlet pests to the balcony: [[Greater Potentate's Cookbook [9]]] on a corpse on the stones."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [9]"]
+          - id: 5
+            text: "Walk across the invisible Unseen Bridge to the tower: the third Stone-Sheathed Sword altar."
+            tags: [weapon]
+          - id: 6
+            text: "Take the lift up, go outside past the gazebo: [[Divine Bird Feathers]] on a corpse in the water (a Divine Bird Warrior attacks)."
+            tags: [incantation]
+            get: ["Divine Bird Feathers"]
+          - id: 7
+            text: "Break the stacked stones above the pond, ride the spiritspring across and open the chest at the top of the stairs: [[Mottled Necklace +2]]."
+            tags: [talisman]
+            get: ["Mottled Necklace +2"]
+          - id: 8
+            text: "Back inside, past the pests and against the right-hand wall: [[Pest-Thread Spears]]."
+            tags: [incantation]
+            get: ["Pest-Thread Spears"]
+          - id: 9
+            text: "If you summoned Hornsent against Messmer, he invades near the top of the stairs: kill him for the [[Falx]] and the [[Hornsent Set]]."
+            tags: [npc, boss, weapon, armor]
+            get: ["Falx", "Hornsent Set"]
+          - id: 10
+            text: "Rest at the Church of the Bud, Main Entrance grace and defeat [[Romina, Saint of the Bud]]: [[Remembrance of the Saint of the Bud]]."
+            tags: [boss, upgrade]
+            get: ["Remembrance of the Saint of the Bud"]
+          - id: 12
+            text: "At the [[Roundtable Hold]], trade the [[Remembrance of the Saint of the Bud]] with [[Finger Reader Enia]] for the [[Poleblade of the Bud]] or the [[Rotten Butterflies]] incantation. For both, duplicate the remembrance first at a [[Walking Mausoleum]] or a [[Remembrance Duplication Coffin]] (one use each)."
+            tags: [weapon, incantation]
+          - id: 11
+            text: "**Stop before burning the Sealing Tree** behind the arena (Messmer's Kindling, part 2). Check first: Hornsent/Leda and Ansbach/Leda choices made, Freyja's Golden Lion Shield, Thiollier's Concoction, Dane's duel, Moore's cookbooks [1]-[7], Queelign's reward, and Leda's Crossed-Tree talisman if you sided with her."
+            tags: [npc, missable]
+            missable: "Burning the tree moves Leda's group to Enir-Ilim and ends their remaining steps here."

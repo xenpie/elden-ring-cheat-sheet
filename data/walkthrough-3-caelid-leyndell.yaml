@@ -1,0 +1,2068 @@
+page: walkthrough
+kind: steps
+sections:
+  - id: caelid
+    title: Caelid
+    wiki: Caelid
+    order: 100
+    level: "RL 60-70, +10-14 / +4-5"
+    note: "Enter from north-east Limgrave by following the road east past Summonwater Village (or get teleported early by the trap chest under the Dragon-Burnt Ruins, which drops you in Sellia Crystal Tunnel). Scarlet Rot is everywhere: carry Preserving Boluses. The **Radahn Festival** starts as soon as you touch any Site of Grace on the Altus Plateau or Mt. Gelmir, or talk to Blaidd (Siofra River) / Iji about Jerren during Ranni's quest. While the festival runs, Redmane Castle's interior is locked (Red-Hot Whetblade, Flamberge, Armorer's Cookbook [4], Ruins Greatsword boss); everything comes back once Radahn is dead and you have spoken to Jerren, so nothing here is permanently lost. Summoning Great Horned Tragoth against Radahn gives the Casual Greeting gesture, so do Radahn before you invade Tragoth for the Volcano Manor."
+    groups:
+      - id: caelid-smoldering-church
+        title: Smoldering Church and Rotview Balcony
+        wiki: Smoldering Church
+        items:
+          - id: 1
+            text: "[[Smoldering Church]]: approaching the church, [[Anastasia, Tarnished-Eater]] invades. Kill her for the [[Sacred Scorpion Charm]] (and a [[Furlcalling Finger Remedy]]). She invades again later at the [[Corpse-Stench Shack]] on Mt. Gelmir."
+            tags: [boss, talisman]
+            get: ["Sacred Scorpion Charm"]
+          - id: 2
+            text: "Touch the [[Smoldering Church]] grace inside, then loot the corpses beside the church: [[Missionary's Cookbook [3]]] and [[Nomadic Warrior's Cookbook [14]]]."
+            tags: [cookbook]
+            get: ["Missionary's Cookbook [3]", "Nomadic Warrior's Cookbook [14]"]
+          - id: 3
+            text: "Follow the road east to the [[Rotview Balcony]] grace (telescope spot over the canyon). Grab the [[Shack of the Rotting]] grace to the south-west as well; the shack itself only holds [[Preserving Boluses]]."
+            tags: [misc]
+      - id: caelid-gael-tunnel
+        title: Gael Tunnel
+        wiki: Gael Tunnel
+        note: "Entrance in the cliffs on the Caelid side, south-west of the Rotview Balcony, below the road. The Limgrave-side door (Rear Gael Tunnel Entrance) only opens from inside."
+        items:
+          - id: 1
+            text: "[[Gael Tunnel]]: drop down the ledges of the deep pit to reach the Gael Tunnel grace (a side room on the second ledge has a [[Somber Smithing Stone [2]]])."
+            tags: [misc]
+          - id: 2
+            text: "In the big mining cavern, take the east tunnel to the room of [[Land Octopus|Land Octopi]]: the corpse below the [[Giant Land Octopus]] hanging from the ceiling holds the [[Cross-Naginata]]."
+            tags: [weapon]
+            get: ["Cross-Naginata"]
+          - id: 3
+            text: "Go down the west ladder and south: open the small wooden door first. It leads to the Rear Gael Tunnel Entrance grace, where [[Iron Fist Alexander]] is waiting behind the door if you freed him in Stormhill. Talk to him until his dialogue is exhausted. He reappears at the Radahn Festival."
+            tags: [npc]
+          - id: 4
+            text: "Boss: the big gate leads to the [[Magma Wyrm]] (weak to magic). Drops the [[Moonveil]] katana and a [[Dragon Heart]]."
+            tags: [boss, weapon, upgrade]
+            get: ["Moonveil"]
+      - id: caelid-minor-erdtree
+        title: Minor Erdtree (Caelid)
+        wiki: Minor Erdtree (Caelid)
+        note: "North of the main road, just east of the Limgrave border."
+        items:
+          - id: 1
+            text: "Boss: [[Putrid Avatar]] on the west side of the [[Minor Erdtree (Caelid)|Minor Erdtree]]. Drops the [[Greenburst Crystal Tear]] and [[Flame-Shrouding Cracked Tear]]."
+            tags: [boss, crystal]
+            get: ["Greenburst Crystal Tear", "Flame-Shrouding Cracked Tear"]
+          - id: 2
+            text: "North-west of the tree, walk out along the branch growing from the cliff: [[Cracked Pot]] at its tip."
+            tags: [misc]
+      - id: caelid-minor-erdtree-catacombs
+        title: Minor Erdtree Catacombs
+        wiki: Minor Erdtree Catacombs
+        note: "Entrance in the cliff face just south-east of the Caelid Minor Erdtree."
+        items:
+          - id: 1
+            text: "[[Minor Erdtree Catacombs]]: ride the lift down, clear the imp-filled west wing and pull the lever, then take the passage beneath the lift. Up the ladder past the crab room, at the end of the long hallway: [[Imp Head (Wolf)]] on a corpse bent over a sarcophagus."
+            tags: [armor]
+            get: ["Imp Head (Wolf)"]
+          - id: 2
+            text: "Boss: [[Erdtree Burial Watchdog]] duo (sword and staff), through the boss door off the second rot-flooded room. Drops the [[Mad Pumpkin Head Ashes]]."
+            tags: [boss, spirit]
+            get: ["Mad Pumpkin Head Ashes"]
+      - id: caelid-caelem-ruins
+        title: Caelem Ruins and the northern highway
+        wiki: Caelem Ruins
+        items:
+          - id: 1
+            text: "On the road between the [[Rotview Balcony]] and [[Caelem Ruins]] graces, a black carriage stands by the roadside: open the chest on its back for the [[Greatsword]]."
+            tags: [weapon]
+            get: ["Greatsword"]
+          - id: 2
+            text: "Right behind that carriage a [[Teardrop Scarab]] drops the incantation [[Whirl, O Flame!]]."
+            tags: [incantation]
+            get: ["Whirl, O Flame!"]
+          - id: 3
+            text: "[[Caelem Ruins]]: grab the grace, then take the stairs down on the east side near the two [[Flame Chariot|flame chariots]]. Boss: [[Mad Pumpkin Head]] duo. The chest in the room behind them holds the [[Visage Shield]]."
+            tags: [boss, weapon]
+            get: ["Visage Shield"]
+      - id: caelid-forsaken-ruins
+        title: Forsaken Ruins
+        wiki: Forsaken Ruins
+        note: "Below the cliffs south-east of the Rotview Balcony, a short ride east of the Shack of the Rotting. Stonesword Key x1."
+        items:
+          - id: 1
+            text: "[[Forsaken Ruins]]: kill the two [[Giant Crow|Giant Crows]], then use a [[Stonesword Key]] on the imp statue on the west side of the ruins. The chest in the cellar holds the [[Sword of St. Trina]]."
+            tags: [weapon, key]
+            get: ["Sword of St. Trina"]
+      - id: caelid-abandoned-cave
+        title: Smoldering Wall and Abandoned Cave
+        wiki: Abandoned Cave
+        note: "From the Smoldering Wall grace (south of the telescope icon) ride east to the canyon and cross it on the giant dead root; keep to the left side where it bends. The cave mouth is in the east wall of the canyon."
+        items:
+          - id: 1
+            text: "Touch the [[Smoldering Wall]] grace, then cross the root to the [[Abandoned Cave]]. In the second rot pool room the [[Serpent Bow]] lies in the rot below the entrance."
+            tags: [weapon]
+            get: ["Serpent Bow"]
+          - id: 2
+            text: "In the big room with the scarlet [[Giant Miranda Sprout]], climb the pile of broken iron maidens on the left to a ledge with the [[Venomous Fang]]."
+            tags: [weapon]
+            get: ["Venomous Fang"]
+          - id: 3
+            text: "Boss: [[Cleanrot Knight]] duo (sickle and spear). Drops the [[Gold Scarab]] talisman (more runes per kill)."
+            tags: [boss, talisman]
+            get: ["Gold Scarab"]
+      - id: caelid-fort-gael
+        title: Fort Gael
+        wiki: Fort Gael
+        note: "South of the Rotview Balcony; Fort Gael North grace just north of it."
+        items:
+          - id: 1
+            text: "Just north-east of the [[Fort Gael North]] grace an invisible [[Teardrop Scarab]] runs in circles (listen for the chime and watch for footprints). Kill it for the [[Ash of War: Flame of the Redmanes]]."
+            tags: [aow]
+            get: ["Ash of War: Flame of the Redmanes"]
+          - id: 2
+            text: "[[Fort Gael]]: along the left (east) side outside the walls, a corpse sits between two [[Flame Chariot|flame chariots]]: [[Flame, Grant Me Strength]]. Lure a chariot away or drop in from the cliff on Torrent."
+            tags: [incantation]
+            get: ["Flame, Grant Me Strength"]
+          - id: 3
+            text: "Climb the ladder on the south side to get inside. Up by the north-east watchtower, the chest beside the torn tent holds the [[Starscourge Heirloom]]."
+            tags: [talisman]
+            get: ["Starscourge Heirloom"]
+          - id: 4
+            text: "From the upper walkway, drop onto the high platform with a doorway on the north-east side of the courtyard: chest with the [[Katar]]."
+            tags: [weapon]
+            get: ["Katar"]
+          - id: 5
+            text: "Drop into the courtyard and kill the [[Lion Guardian]]: it drops the [[Ash of War: Lion's Claw]]."
+            tags: [boss, aow]
+            get: ["Ash of War: Lion's Claw"]
+          - id: 6
+            text: "Optional farm: [[Redmane Knight|Redmane Knights]] here (and at Redmane Castle) drop the [[Greatbow]] (purple-arrow archer), the [[Partisan]] and pieces of the [[Redmane Knight Set]]; [[Radahn Soldier|Radahn Soldiers]] drop the [[Radahn Soldier Set]]."
+            tags: [weapon, armor]
+            farm: "Redmane Knights and Radahn Soldiers at Fort Gael (grace: Fort Gael North) and around Redmane Castle; equipment drops are low (around 2-5%), use Silver Scarab / high Discovery."
+          - id: 7
+            text: "The waygate at the top of the watchtower teleports you to the cliffs outside [[Redmane Castle]], past the guarded Impassable Greatbridge. Use it now or later."
+            tags: [misc]
+      - id: caelid-gaol-cave
+        title: Gaol Cave
+        wiki: Gaol Cave
+        note: "In the rot lake east of Fort Gael. Stonesword Key x2 for the entrance imp statue. Its exit opens onto the cliff north-west of Fort Gael."
+        items:
+          - id: 1
+            text: "[[Gaol Cave]]: break the entrance seal with two [[Stonesword Key|Stonesword Keys]], touch the grace and work through the cells of [[Vulgar Militia]] until you reach the lever that opens every cell in the cave. Pull it."
+            tags: [key]
+          - id: 2
+            text: "From the lever, go right then left: the second opened cell on the left holds the [[Wakizashi]]. Drop forward from the lever platform and turn left: an opened cell holds the [[Pillory Shield]]. Search the other cells for a [[Stonesword Key]] (on a body in a cell)."
+            tags: [weapon, key]
+            get: ["Wakizashi", "Pillory Shield"]
+          - id: 3
+            text: "Break the wooden boards deeper in to reach the pit. Boss: [[Frenzied Duelist]]. Drops the [[Putrid Corpse Ashes]]."
+            tags: [boss, spirit]
+            get: ["Putrid Corpse Ashes"]
+          - id: 4
+            text: "Do not take the shortcut back yet: leave through the tunnel on the south-west side of the boss room onto the cliffside, where a corpse holds the [[Regalia of Eochaid]]."
+            tags: [weapon]
+            get: ["Regalia of Eochaid"]
+      - id: caelid-waypoint-ruins
+        title: Caelid Waypoint Ruins
+        wiki: Caelid Waypoint Ruins
+        note: "On the Caelid Highway heading south, just before the bend."
+        items:
+          - id: 1
+            text: "[[Caelid Waypoint Ruins]]: take the steps in the north-west part of the ruins down into the sarcophagus hall full of [[Kindred of Rot|Pests]] and prawn miners. The chest in the small room at the back holds the [[Meteoric Ore Blade]]."
+            tags: [weapon]
+            get: ["Meteoric Ore Blade"]
+            farm: "The Pests here drop the [[Pest's Glaive]] (rare); two more guard the Church of the Plague."
+      - id: caelid-highway-south
+        title: Caelid Highway South and the southern road
+        wiki: Caelid
+        items:
+          - id: 1
+            text: "Touch the [[Caelid Highway South]] grace. At night a [[Night's Cavalry]] patrols the road between this grace and the Southern Aeonia Swamp Bank: drops the [[Ash of War: Poison Moth Flight]]."
+            tags: [boss, aow]
+            get: ["Ash of War: Poison Moth Flight"]
+          - id: 2
+            text: "Boss: [[Decaying Ekzykes]], the rot dragon just south of the grace (north-west of the Cathedral of Dragon Communion). Drops a [[Dragon Heart]] and unlocks [[Ekzykes's Decay]] at the Dragon Communion altars."
+            tags: [boss, upgrade]
+          - id: 3
+            text: "On the cliff south of the grace, a group of [[Wandering Noble|Wandering Nobles]] kneels among stone coffins. The one kneeling at the western end is a disguised [[Troll]]: kill it for a [[Larval Tear]]."
+            tags: [upgrade]
+            farm: "The same nobles rarely drop the [[Noble's Slender Sword]] (~0.5%)."
+          - id: 4
+            text: "Follow the highway east to the [[Southern Aeonia Swamp Bank]] grace. South-west of it, beside the road fork, the [[Map: Caelid]] stands on its pillar."
+            tags: [map]
+            get: ["Map: Caelid"]
+          - id: 5
+            text: "Nomadic Merchant (Caelid South), by the map pillar: buy the [[Nomadic Warrior's Cookbook [15]]], the [[Champion Set]] and the [[Greathelm]], a [[Cracked Pot]] (1,500 runes) and a [[Stonesword Key]]."
+            tags: [cookbook, armor, key]
+            get: ["Nomadic Warrior's Cookbook [15]", "Champion Set", "Greathelm"]
+          - id: 6
+            text: "Optional: kill that merchant for the [[Nomadic Merchant's Bell Bearing [10]]] (his stock moves to the [[Twin Maiden Husks]])."
+            tags: [bell]
+            get: ["Nomadic Merchant's Bell Bearing [10]"]
+          - id: 7
+            text: "At night a [[Death Rite Bird]] appears just south-east of the Southern Aeonia Swamp Bank grace. Drops the [[Death's Poker]] greatsword."
+            tags: [boss, weapon]
+            get: ["Death's Poker"]
+          - id: 8
+            text: "At the bottom of the cliff south of the Southern Aeonia Swamp Bank grace, a stone basin guarded by [[Monstrous Crow|Monstrous Crows]] holds the [[Windy Crystal Tear]]."
+            tags: [crystal]
+            get: ["Windy Crystal Tear"]
+          - id: 9
+            text: "Take the road south from the fork by the merchant toward Redmane Castle: a [[Golden Seed]] glows under the golden sapling at the three-way crossroad."
+            tags: [upgrade]
+      - id: caelid-cathedral-of-dragon-communion
+        title: Cathedral of Dragon Communion
+        wiki: Cathedral of Dragon Communion
+        note: "South of the highway, west of the road to Redmane Castle."
+        items:
+          - id: 1
+            text: "[[Cathedral of Dragon Communion]]: touch the grace and loot the [[Ancient Dragon Apostle's Cookbook [3]]] inside the ruined cathedral."
+            tags: [cookbook]
+            get: ["Ancient Dragon Apostle's Cookbook [3]"]
+          - id: 2
+            text: "The Dragon Communion altar here offers every base-game dragon incantation for [[Dragon Heart|Dragon Hearts]]: [[Dragonfire]], [[Dragonclaw]], [[Dragonmaw]], [[Glintstone Breath]], [[Rotten Breath]], [[Dragonice]] (1 heart each), plus [[Agheel's Flame]], [[Smarag's Glintstone Breath]], [[Ekzykes's Decay]], [[Borealis's Mist]], [[Theodorix's Magma]] (2 hearts each), [[Magma Breath]] (1 heart) and [[Greyoll's Roar]] (3 hearts) once the matching dragon is dead. Come back as you collect hearts."
+            tags: [incantation]
+            get: ["Dragonfire", "Dragonclaw", "Dragonmaw", "Glintstone Breath", "Rotten Breath", "Dragonice", "Agheel's Flame", "Smarag's Glintstone Breath", "Ekzykes's Decay", "Borealis's Mist", "Theodorix's Magma", "Magma Breath", "Greyoll's Roar"]
+            note: "Heart costs follow the Fextralife altar table; Greyoll's Roar needs Elder Dragon Greyoll (Dragonbarrow), Magma Breath the Magma Wyrm by Fort Laiedd (Mt. Gelmir)."
+          - id: 3
+            text: "Optional farm: the [[Banished Knight]] at the cathedral entrance drops the [[Banished Knight's Greatsword]] (4%), the [[Banished Knight's Shield]] and pieces of the [[Banished Knight Set]]."
+            tags: [weapon, armor]
+            get: ["Banished Knight's Shield"]
+            farm: "Banished Knight at the Cathedral of Dragon Communion entrance; rest at the cathedral grace to respawn it. Greatsword and shield ~4% each, armor pieces rarer."
+      - id: caelid-catacombs
+        title: Caelid Catacombs
+        wiki: Caelid Catacombs
+        note: "Due east of the Cathedral of Dragon Communion, along the sea cliffs."
+        items:
+          - id: 1
+            text: "[[Caelid Catacombs]]: after the stairs into the rot swamp room, turn right and hit the last section of wall under the archer's platform. The [[Illusory Wall|illusory wall]] hides [[Miranda Sprout|Miranda Sprouts]], the [[Miranda Sprout Ashes]] and two [[Grave Glovewort [5]]]."
+            tags: [spirit]
+            get: ["Miranda Sprout Ashes"]
+          - id: 2
+            text: "At the locked door at the end, turn around and strike the central pillar of the previous room to reveal the lever. Boss: [[Cemetery Shade]]. Drops the [[Kindred of Rot Ashes]]."
+            tags: [boss, spirit]
+            get: ["Kindred of Rot Ashes"]
+      - id: caelid-impassable-greatbridge
+        title: Impassable Greatbridge
+        wiki: Impassable Greatbridge
+        note: "At the end of the road south-east, in front of the bridge to Redmane Castle."
+        items:
+          - id: 1
+            text: "Touch the [[Impassable Greatbridge]] grace. Climb the wooden siege tower right next to it: the chest at the top holds the [[Arrow's Sting Talisman]]."
+            tags: [talisman]
+            get: ["Arrow's Sting Talisman"]
+          - id: 2
+            text: "On the hill by the sword monument west of the grace, a [[Teardrop Scarab]] drops the [[Ash of War: Cragblade]]."
+            tags: [aow]
+            get: ["Ash of War: Cragblade"]
+          - id: 3
+            text: "Past the sword monument north-west of the grace, drop down the small ledge: a mounted [[Redmane Knight]] patrols there and can drop the [[Redmane Greatshield]]."
+            tags: [weapon]
+            get: ["Redmane Greatshield"]
+            farm: "4% per kill; rest at the Impassable Greatbridge grace to respawn him. Other Redmane Knights drop it too (not the greatbow archers): three on top of Fort Gael, one in the small camp south-west of the Smoldering Wall grace."
+      - id: caelid-swamp-of-aeonia
+        title: Swamp of Aeonia
+        wiki: Swamp of Aeonia
+        note: "The rot swamp in central Caelid. Graces: Aeonia Swamp Shore, Astray from Caelid Highway North, Inner Aeonia, Heart of Aeonia."
+        items:
+          - id: 1
+            text: "North-west of the [[Astray from Caelid Highway North]] grace, on the road, a [[Teardrop Scarab]] drops the [[Ash of War: Lifesteal Fist]]."
+            tags: [aow]
+            get: ["Ash of War: Lifesteal Fist"]
+          - id: 2
+            text: "Nomadic Merchant (Caelid Highway North), just east of that grace: nothing unique in stock (boluses, darts). Optional: kill him for the [[Nomadic Merchant's Bell Bearing [9]]]."
+            tags: [bell]
+            get: ["Nomadic Merchant's Bell Bearing [9]"]
+          - id: 3
+            text: "Riding into the middle of the swamp, [[Millicent]] invades as a red phantom. Killing this invader is safe and does not affect her questline."
+            tags: [boss]
+          - id: 4
+            text: "On a small island south-east of the [[Aeonia Swamp Shore]] grace, a teleporting [[Teardrop Scarab]] drops the [[Ash of War: Poisonous Mist]]."
+            tags: [aow]
+            get: ["Ash of War: Poisonous Mist"]
+          - id: 5
+            text: "In the north-east part of the swamp, west of the Sellia Under-Stair grace, an invisible [[Teardrop Scarab]] roams: kill it for the incantation [[Poison Armament]]."
+            tags: [incantation]
+            get: ["Poison Armament"]
+          - id: 6
+            text: "Optional summon: [[Polyanna, Adopted Daughter]] (sign near the Inner Aeonia grace). Boss: [[Commander O'Neil]] in the circle of trees at the Heart of Aeonia (south-west of Sellia). Drops the [[Commander's Standard]] and the [[Unalloyed Gold Needle]] for Gowry and Millicent."
+            tags: [boss, weapon, key, npc]
+            get: ["Commander's Standard", "Unalloyed Gold Needle"]
+          - id: 7
+            text: "On dry land east of the Heart of Aeonia, a [[Teardrop Scarab]] drops the [[Ash of War: Sacred Ring of Light]]."
+            tags: [aow]
+            get: ["Ash of War: Sacred Ring of Light"]
+          - id: 8
+            text: "Optional farm: the [[Cleanrot Knight|Cleanrot Knights]] around O'Neil's arena (some submerged) drop the [[Cleanrot Spear]], [[Halo Scythe]], [[Cleanrot Knight's Sword]] and the [[Cleanrot Set]]."
+            tags: [weapon, armor]
+            farm: "Cleanrot Knights south of the Inner Aeonia grace (about six). Weapon drops ~2-4%; wear the Gold Scarab for runes and a Silver Scarab / Discovery for drops."
+      - id: caelid-street-of-sages-ruins
+        title: Street of Sages Ruins
+        wiki: Street of Sages Ruins
+        note: "North-west corner of the Swamp of Aeonia."
+        items:
+          - id: 1
+            text: "[[Street of Sages Ruins]]: in the corner of a ruined building guarded by poison [[Miranda Sprout|Miranda flowers]] and a [[Servant of Rot]], a corpse holds the [[Perfumer Traveler's Set]] and a [[Perfume Bottle]]."
+            tags: [armor]
+            get: ["Perfumer Traveler's Set"]
+          - id: 2
+            text: "North-west, past a group of [[Servant of Rot|Servants of Rot]], stairs lead underground to the [[Rock Sling]] sorcery."
+            tags: [sorcery]
+            get: ["Rock Sling"]
+          - id: 3
+            text: "In the south-west ruin, also guarded by poison flowers, a corpse hangs out of a window with the [[Meteorite Staff]]."
+            tags: [weapon]
+            get: ["Meteorite Staff"]
+      - id: caelid-sellia-crystal-tunnel
+        title: Sellia Crystal Tunnel
+        wiki: Sellia Crystal Tunnel
+        note: "North edge of the swamp. If you arrived early through the Dragon-Burnt Ruins trap chest, turn right out of the shed and go down to the grace."
+        items:
+          - id: 1
+            text: "[[Sellia Crystal Tunnel]]: after the second ladder, the storage shed guarded by a [[Kindred of Rot|Pest]] on its roof holds a chest with [[Rock Blaster]]. Kick down the ladder by the shed for a shortcut."
+            tags: [sorcery]
+            get: ["Rock Blaster"]
+          - id: 2
+            text: "In the last section, kill the two Pests on the raised platform to the north-east: the corpse by the wall holds the [[Faithful's Canvas Talisman]]."
+            tags: [talisman]
+            get: ["Faithful's Canvas Talisman"]
+          - id: 3
+            text: "Boss: [[Fallingstar Beast]] behind the big wooden gate to the south-west. Drops the [[Somberstone Miner's Bell Bearing [1]]] (plus [[Smithing Stone [7]]] x5 and a [[Somber Smithing Stone [6]]])."
+            tags: [boss, bell, smithing]
+            get: ["Somberstone Miner's Bell Bearing [1]"]
+            farm: "The Glintstone Miners here drop the [[Digger's Staff]]."
+      - id: caelid-gowry-millicent
+        title: Gowry's Shack and Church of the Plague (Gowry and Millicent)
+        wiki: Gowry's Shack
+        note: "Gowry's Shack is below the hills just south of Sellia's main gate. Kill the Giant Dog on the approach first: if it chases you into the shack it can kill Gowry."
+        items:
+          - id: 1
+            text: "[[Gowry's Shack]]: talk to [[Gowry]] until his dialogue is exhausted. He asks you to fetch a needle from the swamp for a girl at the Church of the Plague."
+            tags: [npc]
+            missable: "Gowry can die to the Giant Dog outside or to your own attacks; that ends his and Millicent's questline."
+          - id: 2
+            text: "After killing [[Commander O'Neil]] (Swamp of Aeonia), give Gowry the [[Unalloyed Gold Needle]]. Reload the area (quit to menu) and talk again: he hands back the repaired needle and [[Sellia's Secret]], and his shop opens."
+            tags: [npc, key]
+          - id: 3
+            text: "Buy Gowry's sorceries: [[Night Shard]] (4,000), [[Night Maiden's Mist]] (5,000) and [[Glintstone Stars]] (also sold by Sellen)."
+            tags: [sorcery, npc]
+            get: ["Night Shard", "Night Maiden's Mist", "Glintstone Stars"]
+          - id: 4
+            text: "Reach the [[Church of the Plague]] (through the unsealed Sellia Backstreets, or down the spiritspring south-west of Fort Faroth). Pick up the [[Sacred Tear]] in front of the Marika statue."
+            tags: [upgrade]
+          - id: 5
+            text: "Talk to [[Millicent]] slumped against the wall and give her the [[Unalloyed Gold Needle]]. Rest at the grace, talk to her again once she stands: she gives you the [[Prosthesis-Wearer Heirloom]]. Exhaust her dialogue."
+            tags: [npc, talisman]
+            get: ["Prosthesis-Wearer Heirloom"]
+          - id: 6
+            text: "Rest again: Millicent leaves the church. Go back to [[Gowry's Shack]] and talk to Millicent there, then reload and talk to Gowry. She next waits north of the Erdtree-Gazing Hill grace on the Altus Plateau."
+            tags: [npc]
+          - id: 7
+            text: "Later, after you have given Millicent the [[Valkyrie's Prosthesis]] (Altus Plateau), return to Gowry: buy [[Pest Threads]] (7,500) and exhaust his dialogue for the [[Desperate Prayer]] gesture. The quest ends in Miquella's Haligtree."
+            tags: [npc, incantation, gesture]
+            get: ["Pest Threads", "Desperate Prayer"]
+      - id: caelid-sellia
+        title: Sellia, Town of Sorcery
+        wiki: Sellia, Town of Sorcery
+        note: "North-east of the swamp; Sellia Under-Stair grace at the foot of the town. Three tower braziers must be lit (from the rooftops) to break the seals on the side rooms, the boss crypt and the back gate."
+        items:
+          - id: 1
+            text: "[[Sellia Under-Stair]]: north of the grace, near the swamp edge west of town, a ruined building with [[Rotten Stray|Rotten Strays]] holds the [[Rotten Stray Ashes]] on a corpse."
+            tags: [spirit]
+            get: ["Rotten Stray Ashes"]
+          - id: 2
+            text: "Get onto the roofs from the root halfway up the big north-east staircase. On the western end of the gigantic root south of the rooftops, a [[Teardrop Scarab]] drops the [[Ash of War: Double Slash]]."
+            tags: [aow]
+            get: ["Ash of War: Double Slash"]
+          - id: 3
+            text: "Follow the root east and south onto the long roof: a corpse sitting on its western ledge holds a [[Stonesword Key]]. The ladder ahead leads to the south-west brazier: light it."
+            tags: [key]
+          - id: 4
+            text: "Climb the gigantic root north-east to the second tower brazier and light it. Then follow the long stretch of roofs north: the corpse at the end holds the [[Cerulean Tear Scarab]] helm."
+            tags: [armor]
+            get: ["Cerulean Tear Scarab"]
+          - id: 5
+            text: "Drop into the central alley: the big red painting under the rubble on the right is the [[Redmane Painting]] (its reward is in Dragonbarrow)."
+            tags: [misc]
+            get: ["Redmane Painting"]
+          - id: 6
+            text: "Further north in the alley, a now-unsealed room on the right has a chest with [[Night Comet]]. Before the big staircase take the south-east stairs, first left: another unsealed room with a chest holding an [[Imbued Sword Key]]."
+            tags: [sorcery, key]
+            get: ["Night Comet", "Imbued Sword Key (Sellia)"]
+          - id: 7
+            text: "At the top of the big staircase, a [[Golden Seed]] lies under the phantom tree."
+            tags: [upgrade]
+          - id: 8
+            text: "From the tree drop onto the root to the south-west and use the growth to reach the building on the right: its ladder leads to the third brazier. Then jump from the root's tip to the building south and drop onto the balcony: corpse with the [[Staff of Loss]]."
+            tags: [weapon]
+            get: ["Staff of Loss"]
+          - id: 9
+            text: "The room directly under that balcony has a chest with the [[Spelldrake Talisman +1]]."
+            tags: [talisman]
+            get: ["Spelldrake Talisman +1"]
+          - id: 10
+            text: "Boss: [[Nox Swordstress]] and [[Nox Priest]] in the Chair-Crypt of Sellia, through the tall arch north-west of the big staircases. Drops the [[Nox Flowing Sword]]. The building just north of their chamber has a chest with [[Lusat's Glintstone Staff]]."
+            tags: [boss, weapon]
+            get: ["Nox Flowing Sword", "Lusat's Glintstone Staff"]
+          - id: 11
+            text: "Go through the now-open archway at the top of the staircase to the [[Sellia Backstreets]] grace."
+            tags: [misc]
+      - id: caelid-sellia-gateway
+        title: Sellia Gateway and Swamp Lookout Tower
+        wiki: Swamp Lookout Tower
+        note: "From the Sellia Backstreets follow the hills south to the top of the Sellia Gateway, then cross west over the gate."
+        items:
+          - id: 1
+            text: "[[Sellia Gateway]]: a pot-throwing [[Troll]] lobs giant jars at the road from above the gateway; deal with it from the upper path."
+            tags: [misc]
+          - id: 2
+            text: "[[Swamp Lookout Tower]] on the western hill: a [[Bloodhound Knight]] ambushes you; the corpse in the jail cell inside holds [[Eternal Darkness]]."
+            tags: [boss, sorcery]
+            get: ["Eternal Darkness"]
+      - id: caelid-sellia-evergaol
+        title: Sellia Evergaol
+        wiki: Sellia Evergaol
+        note: "On the cliffs south of the Dragonbarrow road: from Dragonbarrow West head east and turn south at the Dragonbarrow map pillar, or drop over the ledge east of the Caelem Ruins and hug the ridge south."
+        items:
+          - id: 1
+            text: "Boss: [[Battlemage Hugues]] in the [[Sellia Evergaol]]. Drops the [[Battlemage Hugues Ashes]]."
+            tags: [boss, spirit]
+            get: ["Battlemage Hugues Ashes"]
+      - id: caelid-redmane-castle
+        title: Redmane Castle and the Radahn Festival
+        wiki: Redmane Castle
+        note: "The quickest way in is the waygate on the Fort Gael watchtower, which drops you on the cliffs outside the castle walls (the main gate is shut); a second waygate midway up the castle steps links to the Impassable Greatbridge grace. During the festival the soldiers vanish and several doors are locked; the post-festival steps below become available after Radahn is dead and you have talked to Jerren in the chapel and rested."
+        items:
+          - id: 1
+            text: "From the Fort Gael waygate arrival, follow the cliffs south-west and then south-east around [[Redmane Castle]] to the field of tombstones below its southern wall: a [[Teardrop Scarab]] hiding among the graves drops the [[Ash of War: Flaming Strike]]."
+            tags: [aow]
+            get: ["Ash of War: Flaming Strike"]
+          - id: 2
+            text: "Climb the ladder by the graveyard and follow the rooftops west, then down another ladder: in the stable-like room with resting [[Commoner|Commoners]], loot the [[Armorer's Cookbook [5]]]. Unlock the door there for a shortcut. Hop over the low wall into the castle grounds."
+            tags: [cookbook]
+            get: ["Armorer's Cookbook [5]"]
+          - id: 3
+            text: "Touch the [[Chamber Outside the Plaza]] grace. In the plaza (festival), talk to [[Finger Maiden Therolina]] for the [[Polite Bow]] gesture, and to [[Iron Fist Alexander]] and [[Blaidd]] until their dialogue is exhausted."
+            tags: [npc, gesture]
+            get: ["Polite Bow"]
+          - id: 4
+            text: "Talk to [[Witch-Hunter Jerren]] on the stairs to start the Radahn Festival; let him finish his speech, then talk again for the [[Heartening Cry]] gesture."
+            tags: [npc, gesture]
+            get: ["Heartening Cry"]
+          - id: 5
+            text: "Up the stairs, through the chapel and down the lift to the waygate to the [[Wailing Dunes]]. Boss: [[Starscourge Radahn]]. Summon the festival warriors; summoning [[Great Horned Tragoth]] gives the [[Casual Greeting]] gesture. Drops [[Radahn's Great Rune]] and the [[Remembrance of the Starscourge]] (trade at [[Finger Reader Enia]]). A meteor then crashes into Limgrave, opening the way to Nokron."
+            tags: [boss, upgrade, gesture]
+            get: ["Radahn's Great Rune", "Remembrance of the Starscourge", "Casual Greeting"]
+            missable: "Casual Greeting from Tragoth is lost if you have already invaded and killed him for the Volcano Manor (Patches' request). It can also be obtained by summoning him against Magma Wyrm Makar or the Draconic Tree Sentinel."
+          - id: 12
+            text: "Trade the [[Remembrance of the Starscourge]] with [[Finger Reader Enia]] for the [[Starscourge Greatsword]] or the [[Lion Greatbow]]; a [[Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum) so you can take both. Enia now also sells the [[General Radahn Set]]: helm, gauntlets and greaves 8,000 each, armor 12,000."
+            tags: [armor]
+            get: ["General Radahn Set"]
+          - id: 6
+            text: "Touch the [[Starscourge Radahn]] grace in the arena and talk to [[Blaidd]] and [[Iron Fist Alexander]] there. Alexander's quest continues south of the Carian Study Hall in Liurnia; Blaidd's at the red marker near the Mistwood crater."
+            tags: [npc]
+          - id: 7
+            text: "Return to the Chamber Outside the Plaza and talk to [[Witch-Hunter Jerren]] in the chapel up the stairs. Rest: the festival ends and the castle returns to its normal state. Jerren's quest continues at Sellen's Witchbane Ruins (Weeping Peninsula)."
+            tags: [npc]
+          - id: 8
+            text: "Post-festival, from the Chamber Outside the Plaza go right into the plaza. Boss: [[Misbegotten Warrior]] and [[Crucible Knight]]. Drops the [[Ruins Greatsword]]."
+            tags: [boss, weapon]
+            get: ["Ruins Greatsword"]
+          - id: 13
+            text: "Post-festival, the four [[Radahn Foot Soldier]]s south of the Chamber Outside the Plaza grace drop the helm and tabard of the [[Radahn Foot Soldier Set]]."
+            tags: [armor]
+            get: ["Radahn Foot Soldier Set"]
+            farm: "About 3% per piece; rest at Chamber Outside the Plaza to respawn them. Use Discovery."
+          - id: 9
+            text: "Post-festival, go left past the flamethrower soldiers to the open door of the north-west tower (an [[Iron Virgin]] lurks on the way). The corpse inside holds the [[Red-Hot Whetblade]]."
+            tags: [key]
+            get: ["Red-Hot Whetblade"]
+          - id: 10
+            text: "Climb that tower to the ramparts; drop into the lower courtyard and enter the open tower left of the entrance gate: the corpse in the back left holds the [[Armorer's Cookbook [4]]]."
+            tags: [cookbook]
+            get: ["Armorer's Cookbook [4]"]
+          - id: 11
+            text: "Back past the flamethrower soldiers toward the castle waygate, climb the stairs on the left and the ladder inside: on the south-east rampart a [[Mad Pumpkin Head|Pumpkin Head]] guards a corpse with the [[Flamberge]]."
+            tags: [weapon]
+            get: ["Flamberge"]
+      - id: caelid-war-dead-catacombs
+        title: War-Dead Catacombs
+        wiki: The War-Dead Catacombs
+        note: "After Radahn: from the Starscourge Radahn grace ride to the far northern corner of the Wailing Dunes; small door in the cliff."
+        items:
+          - id: 4
+            tp: true
+            text: "Riding north from the Starscourge Radahn grace toward the catacombs, [[Knight Leontiel]] invades (she is also one of the summons for the Radahn fight). Defeat her: [[Leontiel's Greatsword]] and [[Leontiel's Armor Set]]."
+            tags: [npc, weapon, armor]
+            get: ["Leontiel's Greatsword", "Leontiel's Armor Set"]
+          - id: 1
+            text: "[[The War-Dead Catacombs|War-Dead Catacombs]]: drop to the rot-flooded lower level of the first great hall: the chest there holds [[Collapsing Stars]]."
+            tags: [sorcery]
+            get: ["Collapsing Stars"]
+          - id: 2
+            text: "Back upstairs, follow the halls of ghostly soldiers, jump through the window onto the balcony and climb to the imp-guarded room with a [[Cleanrot Knight|Lesser Cleanrot Knight]] spirit: corpse with the [[Radahn Soldier Ashes]]. Pull the lever beyond the next window."
+            tags: [spirit]
+            get: ["Radahn Soldier Ashes"]
+          - id: 3
+            text: "Boss: [[Putrid Tree Spirit]]. Drops the [[Redmane Knight Ogha Ashes]] and a [[Golden Seed]]."
+            tags: [boss, spirit, upgrade]
+            get: ["Redmane Knight Ogha Ashes"]
+  - id: dragonbarrow
+    title: Dragonbarrow
+    wiki: Greyoll's Dragonbarrow
+    order: 110
+    level: "RL 90-110, +15-20 / +6-8"
+    note: "Greyoll's Dragonbarrow is the plateau north of Caelid. Ride up the hills east of the Caelem Ruins and jump the chasm with Torrent to reach the Dragonbarrow West grace, or use the waygate north of the Third Church of Marika in Limgrave (it drops you at the Bestial Sanctum). Enemies here are much stronger than in the rest of Caelid; the Fextralife route suggests level 80+ and doing it after Leyndell is fine. The Divine Tower is only worth climbing once you hold Radahn's Great Rune."
+    groups:
+      - id: dragonbarrow-west
+        title: Dragonbarrow West and the Isolated Merchant's Shack
+        wiki: Isolated Merchant's Shack (Dragonbarrow)
+        items:
+          - id: 1
+            text: "Touch the [[Dragonbarrow West]] grace. Ride east along the road: the [[Map: Dragonbarrow]] stands on its pillar beside it."
+            tags: [map]
+            get: ["Map: Dragonbarrow"]
+          - id: 2
+            text: "[[Isolated Merchant's Shack (Dragonbarrow)]] (north of the road on the western plateau): the Isolated Merchant sells the [[Spiked Caestus]] (4,000), [[Beast-Repellent Torch]] (1,200), the [[Land of Reeds Set]], a [[Ritual Pot]] (3,000), three [[Sacrificial Twig|Sacrificial Twigs]], a [[Lost Ashes of War]] and the notes [[Note: Hidden Cave]] and [[Note: Gateway]]."
+            tags: [weapon, armor]
+            get: ["Spiked Caestus", "Beast-Repellent Torch", "Land of Reeds Set"]
+          - id: 3
+            text: "Optional: kill the merchant for the [[Isolated Merchant's Bell Bearing [3]]]."
+            tags: [bell]
+            get: ["Isolated Merchant's Bell Bearing [3]"]
+          - id: 4
+            text: "Boss (night, after you have visited Stormveil Castle): rest at the shack's grace until night, then rest once more and step outside: the [[Bell Bearing Hunter]] appears. Drops the [[Gravity Stone Peddler's Bell Bearing]]. This one is far stronger than the Limgrave hunters."
+            tags: [boss, bell]
+            get: ["Gravity Stone Peddler's Bell Bearing"]
+          - id: 5
+            text: "On the cliffs just north-west of the shack, a [[Teardrop Scarab]] drops the [[Ash of War: Sky Shot]]."
+            tags: [aow]
+            get: ["Ash of War: Sky Shot"]
+          - id: 6
+            text: "Optional farm: the [[Vulgar Militia]] on the hills between the bridges and the Bestial Sanctum drop the [[Vulgar Militia Shotel]], [[Vulgar Militia Saw]] and the [[Vulgar Militia Set]]."
+            tags: [weapon, armor]
+            farm: "Vulgar Militia groups along the north-eastern road toward the Bestial Sanctum (grace: Bestial Sanctum or Lenne's Rise). Drops are a few percent each."
+      - id: dragonbarrow-sellia-hideaway
+        title: Sellia Hideaway
+        wiki: Sellia Hideaway
+        note: "From the Church of the Plague grace go north up the hill and under the wooden arch, then north-east to a small graveyard guarded by a sorcerer. The cave mouth is an illusory wall in the cliff behind the large headstone. Sold as Note: Hidden Cave by the Isolated Merchant."
+        items:
+          - id: 1
+            text: "[[Sellia Hideaway]]: in front of the entrance, [[Battlemage|Battlemages]] can drop the [[Stone Club]]. Inside, hit the illusory walls past the first two miners to reach the great crystal cavern."
+            tags: [weapon]
+            farm: "Battlemages in front of Sellia Hideaway (grace: Sellia Hideaway) drop the Stone Club (low chance)."
+          - id: 2
+            text: "In the crystal cavern, walk out along the third large crystal and step off to the right: past the [[Preserving Boluses]] an illusory wall hides a chest with the [[Crystal Spear]]."
+            tags: [weapon]
+            get: ["Crystal Spear"]
+          - id: 3
+            text: "Back on the crystal, drop left and follow the crystals down to the pit with the camp of [[Glintstone Sorcerer|Glintstone Sorcerers]]: clear them for the [[Crystalian Ashes]]."
+            tags: [spirit]
+            get: ["Crystalian Ashes"]
+          - id: 4
+            text: "Further down, past the [[Revenant]], pick up the [[Lost Ashes of War]] and a [[Somber Smithing Stone [4]]] on the path back up."
+            tags: [misc]
+          - id: 5
+            text: "Boss: [[Putrid Crystalian Trio|Putrid Crystalians]] (spear, ringblade and staff) behind the fog wall at the bottom. Drops the sorcery [[Crystal Torrent]]."
+            tags: [boss, sorcery]
+            get: ["Crystal Torrent"]
+          - id: 6
+            text: "Later, after Mt. Gelmir (Sellen's quest): once Sellen has given you the [[Sellian Sealbreaker]] (after you showed her the [[Comet Azur]] from Primeval Sorcerer Azur on Mt. Gelmir), open the magic barrier near the bottom of the cave, guarded by a sorcerer. Talk to [[Master Lusat]] for [[Stars of Ruin]], then report back to Sellen at the Waypoint Ruins."
+            tags: [npc, sorcery]
+            get: ["Stars of Ruin"]
+          - id: 7
+            text: "After Sellen's questline is finished (the Witch-Hunter Jerren / Sellen choice at Raya Lucaria), return here: Lusat's body has left [[Lusat's Set]] (crown, robe, manchettes and the Old Sorcerer's Legwraps)."
+            tags: [armor, npc]
+            get: ["Lusat's Set"]
+      - id: dragonbarrow-divine-tower
+        title: Divine Tower of Caelid
+        wiki: Divine Tower of Caelid
+        note: "North-east of Dragonbarrow West. Ride to the edge of the plateau, run up the giant root that reaches toward the tower and jump onto its outer ledges (Torrent can be summoned). Come after defeating Starscourge Radahn."
+        items:
+          - id: 1
+            text: "[[Divine Tower of Caelid]]: from the bottom of the first ladder, go right over the curved ledge and kill the soldier: corpse with a [[Stonesword Key]]."
+            tags: [key]
+          - id: 2
+            text: "Climb up and work left along the ledges to the [[Divine Tower of Caelid: Center]] grace. Go west through the door on the left of the corridor, ride the lift and climb to the top floor to restore [[Radahn's Great Rune]]."
+            tags: [upgrade]
+          - id: 3
+            text: "Optional descent: east of the Center grace, drop onto the breakable stone platforms and beams down the inside of the tower, ride the cage lift up to unlock the shortcut door, then continue past the [[Blackflame Monk]] and drop onto the second cracked platform to reach the [[Divine Tower of Caelid: Basement]] grace."
+            tags: [misc]
+          - id: 5
+            text: "Down the stairs from the Basement grace, a single Blackflame Monk guards the door to the boss room: it can drop the [[Blackflame Monk Set]]."
+            tags: [armor]
+            get: ["Blackflame Monk Set"]
+            farm: "Low drop chance per piece; rest at the Basement grace to respawn it. Use Discovery. Another monk stands on the temple stairs north-west of the Temple of Eiglay grace (Volcano Manor)."
+          - id: 4
+            text: "Boss: [[Godskin Apostle]] in the basement. Drops the [[Godskin Apostle Set]]. The chest in the room behind him holds the [[Godslayer's Greatsword]]."
+            tags: [boss, armor, weapon]
+            get: ["Godskin Apostle Set", "Godslayer's Greatsword"]
+      - id: dragonbarrow-fort-faroth
+        title: Fort Faroth and Elder Dragon Greyoll
+        wiki: Fort Faroth
+        note: "On the eastern side of Dragonbarrow. Elder Dragon Greyoll lies in the field just west of the fort."
+        items:
+          - id: 1
+            text: "Boss: [[Elder Dragon Greyoll]] lies motionless west of [[Fort Faroth]]. Attack her from the tail end (bleed works well) while her smaller dragons try to interfere. Drops five [[Dragon Heart|Dragon Hearts]] and unlocks [[Greyoll's Roar]] at the Cathedral of Dragon Communion."
+            tags: [boss, upgrade]
+          - id: 2
+            text: "West of the fort, climb the huge white rock with chairs and bodies on top: the corpse by the toppled chair holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 6
+            tp: true
+            text: "North of the Fort Faroth grace, near where Greyoll lies, a corpse on top of a large pale mound (a malformed skull) holds the [[Reed Great Katana]]; climb up with Torrent's double jump."
+            tags: [weapon]
+            get: ["Reed Great Katana"]
+          - id: 3
+            text: "Enter [[Fort Faroth]] through the dark hall of [[Giant Bat|Giant Bats]] and [[Chanting Winged Dame|Winged Dames]]; climb the ladder at the back to the top of the tower: the chest holds the [[Dectus Medallion (Right)]] (the other half is in Fort Haight)."
+            tags: [key]
+            get: ["Dectus Medallion (Right)"]
+          - id: 4
+            text: "From that tower, jump onto the main roof, drop through the second small square opening onto the wooden platforms, make the running jump to the perpendicular platform and climb down: corpse with [[Radagon's Soreseal]]."
+            tags: [talisman]
+            get: ["Radagon's Soreseal"]
+          - id: 5
+            text: "The spiritspring south-west of the fort carries you down to the hills above the Church of the Plague (the back way into Sellia)."
+            tags: [misc]
+      - id: dragonbarrow-minor-erdtree
+        title: Minor Erdtree (Dragonbarrow) and Dragonbarrow Cave
+        wiki: Minor Erdtree (Dragonbarrow)
+        note: "East of the Dragonbarrow Fork grace, on the cliffs north-west of Fort Faroth."
+        items:
+          - id: 1
+            text: "Boss: [[Putrid Avatar]] at the [[Minor Erdtree (Dragonbarrow)|Dragonbarrow Minor Erdtree]]. Drops the [[Opaline Hardtear]] and [[Stonebarb Cracked Tear]]."
+            tags: [boss, crystal]
+            get: ["Opaline Hardtear", "Stonebarb Cracked Tear"]
+          - id: 2
+            text: "With the [[Redmane Painting]] from Sellia in your inventory, climb down the roots and stone pillars below the cliffs south-east of the Minor Erdtree (a magic-casting [[Golem]] stands nearby) and walk to the edge where the painter's ghost appears: the reward is the [[Ash of War: Rain of Arrows]]."
+            tags: [aow]
+            get: ["Ash of War: Rain of Arrows"]
+          - id: 3
+            text: "On the cliffs north-east of the Minor Erdtree, toward the southern end of the bridges west of Lenne's Rise, a [[Teardrop Scarab]] drops the incantation [[Bestial Constitution]]."
+            tags: [incantation]
+            get: ["Bestial Constitution"]
+          - id: 4
+            text: "[[Dragonbarrow Cave]] (entrance at the foot of the Minor Erdtree's hill, from the northern road): sneak past or kill the [[Runebear|Lesser Runebear]], then take the southern tunnels to the cavern of deer and hares: corpse with the [[Bull-Goat's Talisman]]."
+            tags: [talisman]
+            get: ["Bull-Goat's Talisman"]
+          - id: 5
+            text: "Back at the bear's den, take the north tunnel, drop down the wolf pit and follow the tunnels east and south. Boss: [[Beastman of Farum Azula]] duo (greatsword and throwing knives). Drops the [[Flamedrake Talisman +2]]."
+            tags: [boss, talisman]
+            get: ["Flamedrake Talisman +2"]
+      - id: dragonbarrow-bridges
+        title: Farum Greatbridge and Lenne's Rise
+        wiki: Lenne's Rise
+        note: "The north-eastern road crosses two long bridges on the way to the Bestial Sanctum."
+        items:
+          - id: 1
+            text: "Boss: [[Flying Dragon Greyll]] on the [[Farum Greatbridge]] (grace at its northern end). Drops a [[Dragon Heart]]."
+            tags: [boss, upgrade]
+          - id: 2
+            text: "[[Lenne's Rise]]: the door is sealed. Use the spiritspring next to the tower to jump with Torrent onto the roof and drop onto the southern balcony, then ride the lift and climb to the top: chest with a [[Memory Stone]]. Watch out for the poison swamp around the tower."
+            tags: [upgrade]
+          - id: 3
+            text: "At night, a [[Night's Cavalry]] patrols the bridge north of the Lenne's Rise grace. Drops the [[Ash of War: Bloodhound's Step]]."
+            tags: [boss, aow]
+            get: ["Ash of War: Bloodhound's Step"]
+      - id: dragonbarrow-bestial-sanctum
+        title: Bestial Sanctum (Gurranq)
+        wiki: Bestial Sanctum
+        note: "At the northern tip of Dragonbarrow. Also reachable from the waygate north of the Third Church of Marika in Limgrave once D has told you about Gurranq."
+        items:
+          - id: 1
+            text: "On the road heading up to the [[Bestial Sanctum]], a [[Golden Seed]] glows under a golden sapling just south of it."
+            tags: [upgrade]
+          - id: 2
+            text: "Boss: [[Black Blade Kindred]] guarding the sanctum courtyard (you can sneak past along the wall). Drops the [[Gargoyle's Blackblade]] and [[Gargoyle's Black Halberd]]."
+            tags: [boss, weapon]
+            get: ["Gargoyle's Blackblade", "Gargoyle's Black Halberd"]
+          - id: 3
+            text: "South-west of the sanctum, drop from the cliff onto the big root and carefully work your way down the roots, domes and ring-shaped ledges on the cliffside (Torrent helps for the last jump). At the bottom: the [[Dragoncrest Shield Talisman]] and, on the same level, the [[Cinquedea]]."
+            tags: [talisman, weapon]
+            get: ["Dragoncrest Shield Talisman", "Cinquedea"]
+          - id: 4
+            text: "Inside the sanctum, touch the grace and talk to [[Gurranq, Beast Clergyman]]. Give him [[Deathroot]] one at a time: 1st [[Clawmark Seal]] and the [[Beast Eye]], 2nd [[Bestial Sling]], 3rd [[Bestial Vitality]]."
+            tags: [npc, weapon, incantation]
+            get: ["Clawmark Seal", "Beast Eye", "Bestial Sling", "Bestial Vitality"]
+          - id: 5
+            text: "4th Deathroot: [[Ash of War: Beast's Roar]]. Then leave or rest: Gurranq turns hostile. Damage him until he calms down (rot, poison or Night Maiden's Mist from the entrance work well), then talk to him again. Do not finish him off."
+            tags: [npc, aow]
+            get: ["Ash of War: Beast's Roar"]
+            missable: "Killing Gurranq forfeits every reward you have not collected yet (he only drops the Ancient Dragon Smithing Stone)."
+          - id: 6
+            text: "Keep feeding him as you find more Deathroot: 5th [[Beast Claw]], 6th [[Stone of Gurranq]], 7th [[Beastclaw Greathammer]], 8th [[Gurranq's Beast Claw]], 9th an [[Ancient Dragon Smithing Stone]], after which he leaves."
+            tags: [npc, incantation, weapon, smithing]
+            get: ["spells:Beast Claw", "Stone of Gurranq", "Beastclaw Greathammer", "Gurranq's Beast Claw"]
+      - id: dragonbarrow-deep-siofra-well
+        title: Deep Siofra Well and the Great-Jar
+        wiki: Caelid Colosseum
+        note: "Only reachable from the Siofra River: at the far north-east end, past the Hallowhorn Grounds stairs, ride the lift that needs two Stonesword Keys on its imp statue, then take the lift up to the Deep Siofra Well grace in northern Caelid."
+        items:
+          - id: 1
+            text: "South of the [[Deep Siofra Well]] grace, past the large bear, a corpse sitting on the cliff holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 2
+            text: "Ride north to the [[Caelid Colosseum]]. Talk to the [[Great Jar|Great-Jar]] at the front: three red summon signs appear down the hill. Invade and beat all three [[Knight of the Great Jar|Knights of the Great Jar]] in a row without dying, then talk to the Great-Jar again for the [[Great-Jar's Arsenal]]."
+            tags: [npc, boss, talisman]
+            get: ["Great-Jar's Arsenal"]
+          - id: 5
+            tp: true
+            text: "Just inside the colosseum, behind the Great-Jar, a corpse holds the [[Ritual Thrusting Shield]]."
+            tags: [weapon]
+            get: ["Ritual Thrusting Shield"]
+          - id: 3
+            text: "Optional farm: the two [[Golem|Golems]] on the way to the colosseum can drop the [[Golem Greatbow]]."
+            tags: [weapon]
+            farm: "Two bow Golems on the path to the Caelid Colosseum (grace: Deep Siofra Well); another stands near the Altus Plateau grace at the top of the Grand Lift of Dectus."
+          - id: 4
+            text: "On the same path, on a small rock near the first archer Golem: the [[Spiked Palisade Shield]]."
+            tags: [weapon]
+            get: ["Spiked Palisade Shield"]
+  - id: nokron
+    title: Nokron, Eternal City
+    wiki: Nokron, Eternal City
+    order: 120
+    level: "RL 70-80, +15-20 / +6-8"
+    note: "Opens only after Starscourge Radahn is dead: his fall leaves the Starfall Crater in Mistwood (Limgrave, west of Fort Haight). Descend it on the platforms along its eastern side. Nokron shares its map with the Siofra River. The small Nokron pocket reached with an Imbued Sword Key from the Four Belfries waygate in Liurnia is covered in the Liurnia section."
+    groups:
+      - id: nokron-city
+        title: Nokron outskirts and the Mimic Tear
+        wiki: Nokron, Eternal City
+        items:
+          - id: 1
+            text: "[[Nokron, Eternal City]]: at the city wall near the entrance, make a running jump to the right from the first pillar or parapet, then another to a platform: corpse with the [[Ghostflame Torch]]."
+            tags: [weapon]
+            get: ["Ghostflame Torch"]
+          - id: 2
+            text: "Climb the toppled building to the north-east and go through a window into the cavern of [[Fallen Hawks Soldier|Fallen Hawks Soldiers]]; touch the Nokron, Eternal City grace beyond. On the steps of the gazebo right ahead: [[Ghost-Glovewort Picker's Bell Bearing [1]]]."
+            tags: [bell, smithing]
+            get: ["Ghost-Glovewort Picker's Bell Bearing [1]"]
+          - id: 3
+            text: "East of the grace beside the stairs down, a small graveyard holds the [[Greatshield Soldier Ashes]]. In the stone building opposite, two Fallen Hawks Soldiers guard a corpse with a [[Larval Tear]]."
+            tags: [spirit, upgrade]
+            get: ["Greatshield Soldier Ashes"]
+          - id: 6
+            text: "The [[Fallen Hawks Soldier]]s around the Nokron, Eternal City grace can drop the [[Iron Spear]] and the [[Inverted Hawk Towershield]]."
+            tags: [weapon]
+            get: ["Iron Spear", "Inverted Hawk Towershield"]
+            farm: "Iron Spear 2%, Inverted Hawk Towershield 1%; rest at the Nokron, Eternal City grace to respawn them. Use Discovery for the shield."
+          - id: 4
+            text: "Take the stairs east and turn right: in the large gazebo before the boss fog, a corpse holds another [[Larval Tear]]; [[Silver Tear|Silver Tears]] drop from the ceiling when you approach."
+            tags: [upgrade]
+          - id: 5
+            text: "Boss: [[Mimic Tear]] (copies your equipment; consider swapping to gear that is easy to fight). Drops the [[Silver Tear Mask]] and two [[Larval Tear|Larval Tears]]. Touch the Mimic Tear grace."
+            tags: [boss, armor, upgrade]
+            get: ["Silver Tear Mask"]
+      - id: nokron-nights-sacred-ground
+        title: Ancestral Woods and Night's Sacred Ground
+        wiki: Night's Sacred Ground
+        note: "Cross the long bridge from the Mimic Tear arena and step off at the first gap on the left; the first Hallowhorn brazier is right there. Follow the brick path to the Ancestral Woods grace, then drop south-west onto the rooftops."
+        items:
+          - id: 1
+            text: "[[Night's Sacred Ground]]: from the Ancestral Woods grace drop onto the roofs; jump to the building west/north-west and follow its ledge north around the corner for a [[Celestial Dew]]."
+            tags: [misc]
+          - id: 2
+            text: "Drop through the windows into the main temple: the corpse slumped before the altar holds the [[Black Whetblade]]."
+            tags: [key]
+            get: ["Black Whetblade"]
+          - id: 3
+            text: "In the hallway east of the altar, use a [[Stonesword Key]] on the imp statue: a [[Nox Swordstress]] guards a chest with the [[Mimic Tear Ashes]]."
+            tags: [spirit, key]
+            get: ["Mimic Tear Ashes"]
+          - id: 4
+            text: "Back in the altar room, jump out the first window on the left (the others are lethal), cross the gap, follow the buttress and go back in through the open window on the right: corpse with the [[Nox Flowing Hammer]]."
+            tags: [weapon]
+            get: ["Nox Flowing Hammer"]
+          - id: 5
+            text: "Drop into the room below and kill the two [[Night Maiden|Night Maidens]] and the [[Silver Sphere]] they worship: the sphere drops a [[Larval Tear]]. Touch the [[Night's Sacred Ground]] grace outside the temple."
+            tags: [upgrade]
+            farm: "Night Maidens and Nox Swordstresses here drop pieces of the [[Night Maiden Set]] and [[Nox Swordstress Set]] (low chance; grace: Night's Sacred Ground)."
+          - id: 6
+            text: "Follow the road north-east (another [[Celestial Dew]] on the way; the Silver Tear at the foot of the stairs turns into a troll). Under the giant skeleton on its throne, the chest holds the [[Fingerslayer Blade]]. If you are doing Ranni's quest, bring it to her at Ranni's Rise. The waygate beside the statue returns you to the Ancestral Woods."
+            tags: [key, npc]
+            get: ["Fingerslayer Blade"]
+      - id: nokron-hallowhorn
+        title: Hallowhorn Grounds and the Regal Ancestor Spirit
+        wiki: Hallowhorn Grounds
+        note: "The open hills north of the Ancestral Woods. Light all six Hallowhorn braziers to wake the boss."
+        items:
+          - id: 1
+            text: "From the cliff edge, drop onto the lower level of the long bridge and follow it north-east to its end; drop through the broken floors to the bottom of the ruin: [[Clarifying Horn Charm +1]] (plus a [[Celestial Dew]])."
+            tags: [talisman]
+            get: ["Clarifying Horn Charm +1"]
+          - id: 2
+            text: "Light the six [[Hallowhorn Brazier|Hallowhorn braziers]]: by the broken bridge; on the ledge beside the brick road; at the end of the brick road; behind the tall narrow rock north-west of the Ancestral Woods grace (a [[Lesser Red Wolf of Radagon]] circles it); at the cliff edge by the submerged ruins; and in the ruin with a deer carcass right beside the Hallowhorn Grounds."
+            tags: [misc]
+          - id: 7
+            text: "The singing [[Ancestral Follower Shaman]]s around the Ancestral Woods drop the [[Shaman Set]]; one sings in the small ruin with the deer carcass north-east of the Ancestral Woods grace."
+            tags: [armor]
+            get: ["Shaman Set"]
+            farm: "Rest at Ancestral Woods to respawn them; about 1.5% per piece. Use Discovery."
+            verify: "wiki.gg gives the Shining Horned Headband as a 1.5% random drop from any shaman; Fextralife says the shaman in the deer-carcass ruin always drops it."
+          - id: 3
+            text: "Near the fifth brazier, by a rock on the northern shore cliff, a [[Teardrop Scarab]] drops the [[Ash of War: Enchanted Shot]]."
+            tags: [aow]
+            get: ["Ash of War: Enchanted Shot"]
+          - id: 4
+            text: "Wade into the submerged ruins below the fifth brazier: the chest at the far end holds the [[Ancestral Infant's Head]]."
+            tags: [armor]
+            get: ["Ancestral Infant's Head"]
+          - id: 5
+            text: "From the stairs up to the [[Hallowhorn Grounds]], go around the left side as far uphill as possible and climb onto the broken arches: corpse with the [[Mottled Necklace +1]]."
+            tags: [talisman]
+            get: ["Mottled Necklace +1"]
+          - id: 6
+            text: "Boss: [[Regal Ancestor Spirit]] at the Hallowhorn Grounds. Drops the [[Remembrance of the Regal Ancestor]] (trade at [[Finger Reader Enia]])."
+            tags: [boss, upgrade]
+            get: ["Remembrance of the Regal Ancestor"]
+          - id: 8
+            text: "Trade the [[Remembrance of the Regal Ancestor]] with [[Finger Reader Enia]] for the [[Winged Greathorn]] or the [[Ancestral Spirit's Horn]]; a [[Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum) so you can take both."
+            tags: [npc]
+      - id: nokron-siofra-aqueduct
+        title: Siofra Aqueduct
+        wiki: Siofra Aqueduct
+        note: "On the cliff behind the Hallowhorn Grounds (where spirit jellyfish float), drop onto the small ledge below."
+        items:
+          - id: 1
+            text: "On the ledge, turn right: corpse with a [[Stonesword Key]]. The cavern to the left holds the [[Aqueduct-Facing Cliffs]] grace."
+            tags: [key]
+          - id: 2
+            text: "[[Siofra Aqueduct]]: drop onto the aqueduct and defeat the [[Crucible Knight]] patrolling the walkway: drops the [[Crucible Hornshield]]. The far end of that walkway holds the [[Missionary's Cookbook [5]]]."
+            tags: [boss, weapon, cookbook]
+            get: ["Crucible Hornshield", "Missionary's Cookbook [5]"]
+          - id: 3
+            text: "In the circular room in the south-east part of the aqueduct, past the second (spear) Crucible Knight, a [[Teardrop Scarab]] drops the incantation [[Order Healing]]."
+            tags: [incantation]
+            get: ["Order Healing"]
+          - id: 4
+            text: "On the outer ledge of the aqueduct sits [[D, Beholder of Death]], D's twin brother. Talk to him for the [[Inner Order]] gesture. If you carry the [[Twinned Armor Set]] (from D's body at the Roundtable Hold after Fia's quest advances), give it to him: this continues Fia's questline and unlocks his summon sign for the next boss."
+            tags: [npc, gesture]
+            get: ["Inner Order"]
+          - id: 5
+            text: "Boss: [[Valiant Gargoyle]] duo at the waterfall (D's summon sign is in the passage before it). Drops the [[Gargoyle's Greatsword]] and [[Gargoyle's Twinblade]]. Touch the Great Waterfall Basin grace."
+            tags: [boss, weapon]
+            get: ["Gargoyle's Greatsword", "Gargoyle's Twinblade"]
+          - id: 6
+            text: "North-west of the grace, lie in the coffin to ride down to the [[Deeproot Depths]] (covered in its own section)."
+            tags: [misc]
+  - id: altus
+    title: Altus Plateau
+    wiki: Altus Plateau
+    order: 130
+    level: "RL 60-70, +10-14 / +4-5"
+    note: "Two ways up from Liurnia: the Grand Lift of Dectus (needs both Dectus Medallion halves, from Fort Haight and Fort Faroth) or the Ruin-Strewn Precipice behind Bellum Church (Magma Wyrm Makar, covered in the Liurnia section), which comes out at the Abandoned Coffin grace. **Touching any Altus Plateau or Mt. Gelmir Site of Grace starts the Radahn Festival** in Caelid (see the Caelid section). Before going deep into Leyndell, read the Volcano Manor section: several Manor requests and NPC steps are easiest while the capital is still in its first state."
+    groups:
+      - id: altus-abandoned-coffin
+        title: Abandoned Coffin, Perfumer's Ruins and Unsightly Catacombs
+        wiki: Perfumer's Ruins
+        note: "The south-west corner of the plateau, where the Ruin-Strewn Precipice comes out."
+        items:
+          - id: 1
+            text: "Touch the [[Abandoned Coffin]] grace. On the broken caravan near the grace, a corpse holds the [[Ruler's Mask]]."
+            tags: [armor]
+            get: ["Ruler's Mask"]
+          - id: 8
+            text: "Two axe-wielding [[Omen (Enemy)|Omens]] wait right by the Abandoned Coffin grace (one on the crashed carriage to the north-east, one walking the path the same way): they can drop the [[Warped Axe]]."
+            tags: [weapon]
+            get: ["Warped Axe"]
+            farm: "4% per kill; rest at Abandoned Coffin to respawn them. Two more stand on either side of the Underground Roadside grace room (Subterranean Shunning-Grounds)."
+          - id: 2
+            text: "On the western shore of the lake north of the grace, a [[Teardrop Scarab]] drops the [[Ash of War: Sacred Order]]."
+            tags: [aow]
+            get: ["Ash of War: Sacred Order"]
+          - id: 3
+            text: "North-west of the Abandoned Coffin, [[Ancient Dragon Lansseax]] attacks; she flies off at low health and waits for you later near the Rampartside Path grace (see below)."
+            tags: [boss]
+          - id: 4
+            text: "[[Perfumer's Ruins]] (north-west of the Abandoned Coffin): kill or sneak-attack the [[Omenkiller]] at the central table, then open the chest beside it for the [[Perfumer's Cookbook [1]]] (a [[Perfume Bottle]] lies nearby)."
+            tags: [cookbook]
+            get: ["Perfumer's Cookbook [1]"]
+          - id: 5
+            text: "In a back room, kill the yellow [[Giant Miranda Sprout|Giant Poison Flower]]: the passage behind it leads down to a door and a chest with the [[Perfumer's Talisman]]."
+            tags: [talisman]
+            get: ["Perfumer's Talisman"]
+          - id: 6
+            text: "[[Unsightly Catacombs]] (cliff below the Perfumer's Ruins, south-west side; two [[Stonesword Key|Stonesword Keys]]): work down through the [[Misbegotten]] halls. Around the statue with the boss-door lever: the [[Prattling Pate \"Apologies\"]]. In a pit of Misbegotten near the end: the [[Winged Misbegotten Ashes]]."
+            tags: [key, spirit, misc]
+            get: ["Prattling Pate \"Apologies\"", "Winged Misbegotten Ashes"]
+          - id: 7
+            text: "Boss: [[Perfumer Tricia]] and [[Misbegotten Warrior]] (bring a tanky spirit). Drops the [[Perfumer Tricia Ashes]]."
+            tags: [boss, spirit]
+            get: ["Perfumer Tricia Ashes"]
+      - id: altus-sages-cave
+        title: Sage's Cave
+        wiki: Sage's Cave
+        note: "Under the cliffs north-east of the Abandoned Coffin, past a field of poison flowers. Full of illusory walls; Sentry's Torch (Hermit Merchant) reveals the invisible enemies."
+        items:
+          - id: 1
+            text: "[[Sage's Cave]]: past the first illusory walls, by the skeleton near the waterfall, an illusory wall on the right hides two chests (one with a [[Lost Ashes of War]])."
+            tags: [misc]
+          - id: 2
+            text: "Jump down the waterfall; the illusory wall on the left hides four skeletons and four chests: the [[Black Hood]] and the [[Candletree Wooden Shield]] among them."
+            tags: [armor, weapon]
+            get: ["Black Hood", "Candletree Wooden Shield"]
+          - id: 3
+            text: "In the next room (skeleton with a big axe), the skeleton staring at a wall marks another illusory wall: chest with a [[Stonesword Key]]. The following room's chests hold the [[Raptor Talons]]."
+            tags: [key, weapon]
+            get: ["Raptor Talons"]
+          - id: 4
+            text: "In the open waterfall cave, jump to the left, hug the left wall and roll into the dead end: two chests with [[Raptor's Black Feathers]] and the [[Skeletal Mask]]."
+            tags: [armor]
+            get: ["Raptor's Black Feathers", "Skeletal Mask"]
+          - id: 5
+            text: "Boss: through the illusory wall on the opposite side, [[Necromancer Garris]]. Drops the [[Family Heads]]."
+            tags: [boss, weapon]
+            get: ["Family Heads"]
+          - id: 6
+            text: "Boss: back at the waterfall, keep left to the invisible [[Black Knife Assassin]] (watch her footprints in the water). Drops the [[Concealing Veil]]."
+            tags: [boss, talisman]
+            get: ["Concealing Veil"]
+      - id: altus-grand-lift
+        title: Grand Lift of Dectus and Golden Lineage Evergaol
+        wiki: Grand Lift of Dectus
+        note: "Raise the Grand Lift at the end of the Bellum Highway with both Dectus Medallion halves."
+        items:
+          - id: 1
+            text: "Ride the [[Grand Lift of Dectus]] and touch the Altus Plateau grace. [[Rya]] waits beside the lift (or outside the Lux Ruins): talk to her and accept her invitation to be taken to the [[Volcano Manor]] (see that section; if you only want the Mt. Gelmir map first, go outside before talking to anyone)."
+            tags: [npc]
+          - id: 2
+            text: "In the soldier camp north-east of the Grand Lift, a corpse holds a [[Stonesword Key]]."
+            tags: [key]
+            verify: "Only Fextralife lists this Stonesword Key (camp north-east of the Grand Lift); not cross-checked."
+          - id: 3
+            text: "Behind the lift, follow the cliff edge to its far east side and climb down to the [[Golden Lineage Evergaol]]; use a [[Stonesword Key]] on the imp statue. Boss: [[Godefroy the Grafted]]. Drops the [[Godfrey Icon]]."
+            tags: [boss, talisman, key]
+            get: ["Godfrey Icon"]
+      - id: altus-lux-ruins
+        title: Lux Ruins and Erdtree-Gazing Hill
+        wiki: Lux Ruins
+        note: "North / north-west of the Altus Plateau grace; Erdtree-Gazing Hill grace lies below the Lux Ruins cliff."
+        items:
+          - id: 1
+            text: "[[Lux Ruins]]: on the northern side of the ruined church on top of the hill, a disappearing [[Teardrop Scarab]] drops the [[Ash of War: Shield Crash]]."
+            tags: [aow]
+            get: ["Ash of War: Shield Crash"]
+          - id: 2
+            text: "Boss: [[Demi-Human Queen Gilika]] in the cellar below the ruins. Open the gate behind her: the chest holds the [[Ritual Sword Talisman]]."
+            tags: [boss, talisman]
+            get: ["Ritual Sword Talisman"]
+            farm: "Demi-Humans around the Lux Ruins drop the [[Falchion]] and the [[Rickety Shield]] (2%)."
+          - id: 3
+            text: "Touch the [[Erdtree-Gazing Hill]] grace and grab the [[Golden Seed]] under the nearby golden sapling."
+            tags: [upgrade]
+          - id: 4
+            text: "Talk to [[Millicent]] north of the Erdtree-Gazing Hill grace (after her Caelid steps). She wants something from the Shaded Castle; come back with the [[Valkyrie's Prosthesis]]."
+            tags: [npc]
+          - id: 5
+            text: "East of the Erdtree-Gazing Hill grace (straight north of the Grand Lift), a black carriage holds a chest with the [[Greatshield Talisman]]."
+            tags: [talisman]
+            get: ["Greatshield Talisman"]
+          - id: 6
+            text: "In the pond south of the Old Altus Tunnel entrance, east of Erdtree-Gazing Hill, a [[Teardrop Scarab]] hovers over the water: it drops the [[Ash of War: Blood Blade]]."
+            tags: [aow]
+            get: ["Ash of War: Blood Blade"]
+          - id: 7
+            text: "In the [[Leyndell Soldier]] camp between Erdtree-Gazing Hill and the Altus Highway Junction, the chest on the back of the carriage holds the [[Troll's Golden Sword]]."
+            tags: [weapon]
+            get: ["Troll's Golden Sword"]
+      - id: altus-old-altus-tunnel
+        title: Old Altus Tunnel
+        wiki: Old Altus Tunnel
+        note: "Central-west Altus, among the jagged hills south-west of the Bridge of Iniquity. Two Stonesword Keys for the entrance seal."
+        items:
+          - id: 1
+            text: "[[Old Altus Tunnel]]: in the first corridor, the storage shed on the left holds the [[Troll's Hammer]] (beware the explosive barrels)."
+            tags: [weapon]
+            get: ["Troll's Hammer"]
+          - id: 2
+            text: "In the big cave, take the walkway right and up the ladder: after the soldier and his dogs, the second shed holds the [[Boltdrake Talisman +1]]."
+            tags: [talisman]
+            get: ["Boltdrake Talisman +1"]
+          - id: 3
+            text: "Boss: [[Stonedigger Troll]] through the tunnel behind the long ladder. Drops the [[Great Club]]."
+            tags: [boss, weapon]
+            get: ["Great Club"]
+      - id: altus-highway-junction
+        title: Altus Highway Junction
+        wiki: Altus Plateau
+        note: "The crossroads in the middle of the plateau where the main road splits toward the capital and the north."
+        items:
+          - id: 1
+            text: "Touch the [[Altus Highway Junction]] grace. Reload and talk to [[Boc the Seamster]] here (story only; give him the [[Gold Sewing Needle]] here or later at the East Capital Rampart once you own a demigod armor piece from Enia). Rest and talk to [[Melina]]."
+            tags: [npc]
+          - id: 2
+            text: "Just south of the grace, an invisible [[Teardrop Scarab]] crawls slowly in a straight line, kicking up dirt (easier to see at night). It drops the [[Ash of War: Earthshaker]]."
+            tags: [aow]
+            get: ["Ash of War: Earthshaker"]
+          - id: 3
+            text: "At night, a [[Night's Cavalry]] patrols the road just south / south-west of the junction. Drops the [[Ash of War: Shared Order]]."
+            tags: [boss, aow]
+            get: ["Ash of War: Shared Order"]
+          - id: 4
+            text: "Follow the road north: the [[Map: Altus Plateau]] stands on its pillar north of the junction, and a [[Golden Seed]] lies under the golden sapling right beside the road."
+            tags: [map, upgrade]
+            get: ["Map: Altus Plateau"]
+          - id: 5
+            text: "In the small enemy camp north of the junction, a chest holds a [[Sacrificial Twig]] and a corpse near the sapling holds a [[Perfume Bottle]]."
+            tags: [talisman]
+            get: ["Sacrificial Twig"]
+          - id: 6
+            text: "[[Brother Corhyn]] (after he left the Roundtable Hold) stands by the road north of the junction: talk to him. He is looking for Goldmask."
+            tags: [npc]
+          - id: 7
+            text: "In the dark forest slightly north-east of the junction, pick up the [[Amber Starlight]] for Seluvis (Ranni's/Seluvis's quest, Liurnia)."
+            tags: [key, npc]
+            get: ["Amber Starlight"]
+          - id: 8
+            text: "The [[Leyndell Soldier]]s and [[Leyndell Foot Soldier]]s patrolling the Altus roads (and inside Leyndell) drop the [[Leyndell Soldier Set]] and the cap and tabard of the [[Leyndell Foot Soldier Set]]."
+            tags: [armor]
+            get: ["Leyndell Soldier Set", "Leyndell Foot Soldier Set"]
+            farm: "Low drop chances (about 1.5% per soldier piece, 3% per foot soldier piece); any patrol near a grace works, use Discovery. In Leyndell, the foot soldier with the Leyndell Knight just south of the West Capital Rampart grace."
+      - id: altus-second-church
+        title: Second Church of Marika and Writheblood Ruins
+        wiki: Second Church of Marika
+        note: "Follow the road north from the Altus Highway Junction and turn left at the first right-hand bend."
+        items:
+          - id: 1
+            text: "[[Second Church of Marika]]: talk to [[Bloody Finger Hunter Yura]] lying on the ground; [[Eleonora, Violet Bloody Finger]] invades. Kill her for the [[Eleonora's Poleblade]] and the [[Purifying Crystal Tear]]."
+            tags: [npc, boss, weapon, crystal]
+            get: ["Eleonora's Poleblade", "Purifying Crystal Tear"]
+            missable: "The Purifying Crystal Tear (crucial against Mohg, Lord of Blood) comes only from Eleonora."
+          - id: 2
+            text: "Take the [[Sacred Tear]] at the statue inside the church."
+            tags: [upgrade]
+          - id: 3
+            text: "Yura's quest ends here: when he later dies, loot his body for the [[Nagakiba]] (with [[Ash of War: Piercing Fang]]); his armor comes from Shabriri at the end of the game."
+            tags: [npc, weapon, aow]
+            get: ["Nagakiba", "Ash of War: Piercing Fang"]
+            verify: "Exact trigger for Yura's body appearing at the Second Church was not cross-checked; Roundtable Hold only says the Nagakiba is obtainable by completing his questline here."
+          - id: 4
+            text: "[[Writheblood Ruins]] (from the waygate beside the Forest-Spanning Greatbridge grace, head south-west down the cliff using the gravestones): go down into the underground chamber. Boss: [[Sanguine Noble]]. The chest behind it holds the [[Bloody Helice]]."
+            tags: [boss, weapon]
+            get: ["Bloody Helice"]
+          - id: 5
+            text: "White Mask Varré's quest (offline route): in the north-eastern part of the Writheblood Ruins, use the red invasion sign and defeat [[Magnus the Beast Claw]] instead of invading players three times. Then report to Varré at the Rose Church in Liurnia."
+            tags: [npc, boss]
+      - id: altus-forest-spanning-greatbridge
+        title: Forest-Spanning Greatbridge (Goldmask)
+        wiki: Altus Plateau
+        note: "Follow the road north-east from the Altus Highway Junction to the broken bridge."
+        items:
+          - id: 1
+            text: "Touch the [[Forest-Spanning Greatbridge]] grace. The Nomadic Merchant here sells the [[Ancient Dragon Apostle's Cookbook [2]]], the [[Red Crest Heater Shield]], [[Scorpion Kite Shield]], [[Crossed-Tree Towershield]], [[Tree Surcoat]], Stonesword Keys and two notes."
+            tags: [cookbook, weapon, armor]
+            get: ["Ancient Dragon Apostle's Cookbook [2]", "Red Crest Heater Shield", "Scorpion Kite Shield", "Crossed-Tree Towershield", "Tree Surcoat"]
+          - id: 2
+            text: "Optional: kill the merchant for the [[Nomadic Merchant's Bell Bearing [7]]]."
+            tags: [bell]
+            get: ["Nomadic Merchant's Bell Bearing [7]"]
+          - id: 3
+            text: "Take the waygate next to the grace to the north half of the broken bridge: a corpse at the bridge's edge holds the [[Radiant Gold Mask]]."
+            tags: [armor]
+            get: ["Radiant Gold Mask"]
+          - id: 4
+            text: "Talk to [[Goldmask]] standing at the north end of the broken bridge, then go back to [[Brother Corhyn]] and tell him; reload and alternate between them until Corhyn stands beside Goldmask and both are exhausted. Corhyn's shop now adds [[Great Heal]], [[Lightning Fortification]] and [[Discus of Light]]."
+            tags: [npc, incantation]
+            get: ["Great Heal", "Lightning Fortification", "Discus of Light"]
+          - id: 5
+            text: "[[Perfumer's Grotto]] (on the north side of the great bridge toward the capital): two chests past the first room (one with a [[Perfume Bottle]]), a [[Malformed Star]] at the log crossing. Boss: [[Omenkiller]] and [[Miranda, the Blighted Bloom]]. Drops the [[Great Omenkiller Cleaver]]."
+            tags: [boss, weapon]
+            get: ["Great Omenkiller Cleaver"]
+            farm: "Perfumers in the grotto drop the [[Perfumer Set]] and the [[Perfumer's Shield]] (low chance; two near the grace are easy to farm)."
+      - id: altus-minor-erdtree
+        title: Minor Erdtree, Woodfolk Ruins, Altus Tunnel and Mirage Rise
+        wiki: Minor Erdtree (Altus Plateau)
+        note: "North-central Altus Plateau, north of the Altus Highway Junction."
+        items:
+          - id: 1
+            text: "Boss: [[Wormface]] guarding the [[Minor Erdtree (Altus Plateau)|Altus Minor Erdtree]]. Drops the [[Speckled Hardtear]] and the [[Crimsonspill Crystal Tear]]."
+            tags: [boss, crystal]
+            get: ["Speckled Hardtear", "Crimsonspill Crystal Tear"]
+          - id: 2
+            text: "North-west of the tree, a [[Golden Seed]] lies under a golden sapling."
+            tags: [upgrade]
+          - id: 3
+            text: "[[Woodfolk Ruins]] (east of the tree): kill the [[Lesser Wormface|Wormfaces]] at the stairway down; the door below leads to a chest with [[Wrath of Gold]]."
+            tags: [incantation]
+            get: ["Wrath of Gold"]
+          - id: 4
+            text: "In a smaller ruined building of the Woodfolk Ruins, the [[Nomadic Warrior's Cookbook [19]]] lies by a wall. In the ruined building north-east of the tree (closer to it than the rest), a [[Teardrop Scarab]] drops the [[Ash of War: Golden Slam]]."
+            tags: [cookbook, aow]
+            get: ["Nomadic Warrior's Cookbook [19]", "Ash of War: Golden Slam"]
+          - id: 5
+            text: "Inside the northernmost building of the Woodfolk Ruins, on the right: the [[Icon Shield]]."
+            tags: [weapon]
+            get: ["Icon Shield"]
+          - id: 6
+            text: "[[Altus Tunnel]] (directly south of the Minor Erdtree; lift down): in the open room with the rock-throwing [[Malformed Star]], climb the big log to the upper wooden balcony: corpse with the [[Arsenal Charm +1]]."
+            tags: [talisman]
+            get: ["Arsenal Charm +1"]
+          - id: 7
+            text: "Boss: [[Crystalian]] duo (spear and ringblade) at the end of the Altus Tunnel. Drops the [[Somberstone Miner's Bell Bearing [2]]]."
+            tags: [boss, bell, smithing]
+            get: ["Somberstone Miner's Bell Bearing [2]"]
+          - id: 8
+            text: "[[Mirage Rise]] (at the end of the path heading west from the Minor Erdtree): read the imp statue for the [[Mirage Riddle]], then touch the three glowing seals (one right of the statue, one south-south-west in an alcove, one hidden under a faintly glowing rock to the east near the broken bridge; hit the rock). Climb the tower that appears: the chest at the top holds [[Unseen Blade]] and [[Unseen Form]]."
+            tags: [sorcery, key]
+            get: ["Mirage Riddle", "Unseen Blade", "Unseen Form"]
+      - id: altus-road-of-iniquity-side-path
+        title: Road of Iniquity Side Path
+        wiki: Altus Plateau
+        note: "Northern Altus, beyond the north half of the broken bridge, on the road toward Mt. Gelmir and the Shaded Castle."
+        items:
+          - id: 1
+            text: "Touch the [[Road of Iniquity Side Path]] grace. On a square stone platform on the hill south-east of the grace, a [[Teardrop Scarab]] drops the incantation [[Protection of the Erdtree]]."
+            tags: [incantation]
+            get: ["Protection of the Erdtree"]
+          - id: 2
+            text: "A wandering hearse pulled by trolls rolls near the grace: open it for the [[Great Stars]]."
+            tags: [weapon]
+            get: ["Great Stars"]
+          - id: 3
+            text: "On the hill north of the grace, behind the bridge where Goldmask stands, a [[Battlemage]] drops the [[Battlemage Set]] including the [[Haima Glintstone Crown]] the first time you kill him."
+            tags: [armor]
+            get: ["Battlemage Set"]
+            verify: "wiki.gg places this guaranteed Battlemage north of the Road of Iniquity Side Path grace; Fextralife puts a Battlemage with the same set on a rock south of the West Windmill Pasture windmill."
+      - id: altus-windmill-village
+        title: Dominula, Windmill Village and the pastures
+        wiki: Dominula, Windmill Village
+        note: "North-eastern Altus Plateau, on the hills west of the road to the capital."
+        items:
+          - id: 1
+            text: "[[West Windmill Pasture]]: in the rat-filled stable next to the windmill, a corpse holds the [[Giant Rat Ashes]]."
+            tags: [spirit]
+            get: ["Giant Rat Ashes"]
+          - id: 2
+            text: "[[East Windmill Pasture]]: kill the burning corpses and [[Celebrant|Celebrants]] by the shack and loot the bodies they surrounded: [[Navy Hood]], [[Noble's Traveling Garb]], [[Noble's Gloves]] and [[Noble's Trousers]] (the Crimson Hood of the [[Noble's Set]] is in Stormveil Castle). Just north-west, a corpse holds the [[Twinned Knight Swords]]."
+            tags: [armor, weapon]
+            get: ["Navy Hood", "Noble's Traveling Garb", "Noble's Gloves", "Noble's Trousers", "Twinned Knight Swords"]
+          - id: 3
+            text: "[[Dominula, Windmill Village]]: from the Windmill Village grace, take the narrow ledge north-east just below the village: corpse with the [[Celebrant's Skull]]."
+            tags: [weapon]
+            get: ["Celebrant's Skull"]
+            farm: "Celebrants in the village drop the [[Celebrant's Sickle]], [[Celebrant's Cleaver]], [[Celebrant's Rib-Rake]] and the [[Festive Set]] / [[Blue Festive Set]] (~0.5-2%)."
+          - id: 4
+            text: "Boss: [[Godskin Apostle]] at the top of the village. Drops the [[Godskin Peeler]] and [[Scouring Black Flame]]."
+            tags: [boss, weapon, incantation]
+            get: ["Godskin Peeler", "Scouring Black Flame"]
+          - id: 5
+            text: "Rest at the [[Windmill Heights]] grace: [[Millicent]] appears nearby once the Godskin Apostle is dead and you gave her the Valkyrie's Prosthesis. Exhaust her dialogue; she next waits in the Mountaintops of the Giants."
+            tags: [npc]
+          - id: 6
+            text: "In the clifftop ruins south of the village (north of the Rampartside Path grace), a [[Wandering Noble]] cowering in a corner is a disguised [[Lion Guardian]]: it drops a [[Larval Tear]]."
+            tags: [boss, upgrade]
+          - id: 7
+            text: "South-east of the village, on the road toward the capital near the Highway Lookout Tower, a [[Golden Seed]] lies under a golden sapling."
+            tags: [upgrade]
+          - id: 8
+            text: "[[Highway Lookout Tower (Altus Plateau)|Highway Lookout Tower]] (east of the road to the outskirts; watch the catapults): climb to the top level for a chest with the [[Greatbow]]."
+            tags: [weapon]
+            get: ["Greatbow"]
+          - id: 9
+            text: "After you have found the [[Flightless Bird Painting]] in Leyndell, follow the village houses south along the cliff from Windmill Heights to the seated spirit: the reward is [[Fire's Deadly Sin]]."
+            tags: [incantation]
+            get: ["Fire's Deadly Sin"]
+      - id: altus-stormcaller
+        title: Stormcaller Church, Sainted Hero's Grave and Rampartside
+        wiki: Sainted Hero's Grave
+        note: "The stormy hills west of the Rampartside Path grace, on the eastern edge of the plateau."
+        items:
+          - id: 1
+            text: "[[Stormcaller Church]] (follow the road west from the Rampartside Path grace toward the lightning): take the [[Sacred Tear]] below the statue; facing the entrance from the statue, the chest on the left wall holds [[Dragonbolt Blessing]]."
+            tags: [upgrade, incantation]
+            get: ["Dragonbolt Blessing"]
+          - id: 2
+            text: "By the sword monument south-east of the Sainted Hero's Grave entrance (north-east of the Stormcaller Church), a [[Teardrop Scarab]] drops the [[Ash of War: Lightning Ram]]."
+            tags: [aow]
+            get: ["Ash of War: Lightning Ram"]
+          - id: 3
+            text: "On the eastern side of the lightning-struck plateau, a body slumped on a stone platform holds a [[Stonesword Key]]."
+            tags: [key]
+            verify: "Only Roundtable Hold describes this Stonesword Key; not cross-checked."
+          - id: 4
+            text: "Boss: [[Ancient Dragon Lansseax]] returns here: from the Rampartside Path grace take the path up the hill west, then double back to the eastern edge of the ridge. Drops [[Lansseax's Glaive]]."
+            tags: [boss, incantation]
+            get: ["Lansseax's Glaive"]
+          - id: 5
+            text: "Boss: the [[Black Knife Assassin]] at the entrance of the [[Sainted Hero's Grave]]. Drops the [[Black Knife]]."
+            tags: [boss, weapon]
+            get: ["Black Knife"]
+          - id: 6
+            text: "Down the lift, use a [[Stonesword Key]] on the fog by the grace: a Wraith Caller guards the [[Crimson Seed Talisman]]."
+            tags: [talisman, key]
+            get: ["Crimson Seed Talisman"]
+          - id: 7
+            text: "Lure the shadow imps into the light circles to hurt them. Before stepping onto the sandy collapsing floor, walk around the edge of that room to the far corner: corpse with the [[Leyndell Soldier Ashes]]."
+            tags: [spirit]
+            get: ["Leyndell Soldier Ashes"]
+          - id: 8
+            text: "Drop through the floor, pull the lever and ride the guillotines up; under the stairs past the Wraith Callers, a second Stonesword Key seal hides the [[Dragoncrest Shield Talisman +1]]."
+            tags: [talisman, key]
+            get: ["Dragoncrest Shield Talisman +1"]
+          - id: 9
+            text: "Cross the bridge above the guillotine room to the long hall: corpse with the [[Prattling Pate \"Let's get to it\"]]. Lure the shadow [[Grave Warden Duelist]] at its end into a light circle and kill him to unlock the boss door."
+            tags: [misc]
+            get: ["Prattling Pate \"Let's get to it\""]
+          - id: 10
+            text: "Boss: [[Ancient Hero of Zamor]]. Drops the [[Ancient Dragon Knight Kristoff Ashes]]."
+            tags: [boss, spirit]
+            get: ["Ancient Dragon Knight Kristoff Ashes"]
+      - id: altus-shaded-castle
+        title: The Shaded Castle
+        wiki: The Shaded Castle
+        note: "Northern Altus, between the plateau and Mt. Gelmir; visible from the rope bridge by the Bridge of Iniquity. Jump over the low outer wall on the north-east or north-west side. The castle floor is poison swamp."
+        items:
+          - id: 1
+            text: "In the rocky fields just west of [[The Shaded Castle]], [[Maleigh Marais, Shaded Castle Castellan]] attacks. Drops the [[Antspur Rapier]], [[Marais Mask]] and [[Marais Robe]]."
+            tags: [boss, weapon, armor]
+            get: ["Antspur Rapier", "Marais Mask", "Marais Robe"]
+          - id: 2
+            text: "Touch the [[Shaded Castle Ramparts]] grace. In the walled pocket on the east side of the outer wall north of the grace, walk down the stone pillar: the [[Champion's Song Painting]] hangs in the wooden shack."
+            tags: [misc]
+            get: ["Champion's Song Painting"]
+          - id: 3
+            text: "From the grace go back down the steps, turn left along the rampart to the Perfumer near the ramp, climb through the broken wall and cross the rocks to a stone ledge: corpse with a [[Stonesword Key]]."
+            tags: [key]
+          - id: 4
+            text: "Climb the ladder onto the inner west wall and follow it west: a [[Cleanrot Knight]] guards a small room whose chest holds the [[Valkyrie's Prosthesis]] (for Millicent)."
+            tags: [key, npc]
+            get: ["Valkyrie's Prosthesis"]
+          - id: 5
+            text: "On the inner east wall (ladder from the courtyard's east side), loot the [[Perfume Bottle]]. Search the castle rooftops for the [[Perfumer's Cookbook [2]]]."
+            tags: [cookbook]
+            get: ["Perfumer's Cookbook [2]"]
+            farm: "Depraved Perfumers here drop the [[Depraved Perfumer Set]]; the Cleanrot Knights can drop the [[Cleanrot Knight's Sword]]."
+          - id: 6
+            text: "Touch the [[Shaded Castle Inner Gate]] grace and fight up through the castle (kick down the ladder for a shortcut). Boss: [[Elemer of the Briar]] at the top of the central tower lift. Drops the [[Marais Executioner's Sword]] and the [[Briar Greatshield]]."
+            tags: [boss, weapon]
+            get: ["Marais Executioner's Sword", "Briar Greatshield"]
+          - id: 9
+            text: "With Elemer dead, [[Finger Reader Enia]] sells the [[Briar Set]]."
+            tags: [armor]
+            get: ["Briar Set"]
+          - id: 7
+            text: "Bring the [[Valkyrie's Prosthesis]] to [[Millicent]] at Erdtree-Gazing Hill and exhaust her dialogue. (Gowry in Caelid now sells Pest Threads.)"
+            tags: [npc]
+          - id: 8
+            text: "With the Champion's Song Painting in your inventory, go to the cliff just south-east of the Rampartside Path grace where the painter's ghost sits: the reward is the [[Harp Bow]]."
+            tags: [weapon]
+            get: ["Harp Bow"]
+      - id: altus-wyndham-catacombs
+        title: Wyndham Catacombs
+        wiki: Wyndham Catacombs
+        note: "Western edge of the plateau, south-east of Volcano Manor; reach it by heading east from the Seethewater River grace."
+        items:
+          - id: 1
+            text: "[[Wyndham Catacombs]]: watch out for the lightning floor traps. After the watery sewer hall and its ladder, use a [[Stonesword Key]] on the sealed room: [[Lightning Scorpion Charm]]."
+            tags: [talisman, key]
+            get: ["Lightning Scorpion Charm"]
+          - id: 2
+            text: "Past the spike-ceiling lift room, a tunnel leads behind the barred gate seen earlier: the corpse there holds the [[Ancient Dragon Apostle's Cookbook [1]]]; two [[Giant Crab|Giant Crabs]] burst from the ground when you approach."
+            tags: [cookbook]
+            get: ["Ancient Dragon Apostle's Cookbook [1]"]
+          - id: 3
+            text: "Boss: lightning [[Erdtree Burial Watchdog]]. Drops the [[Glovewort Picker's Bell Bearing [1]]]."
+            tags: [boss, bell, smithing]
+            get: ["Glovewort Picker's Bell Bearing [1]"]
+          - id: 4
+            text: "The fanged [[Imp]]s in this catacomb can drop the [[Imp Head (Fanged)]]."
+            tags: [armor]
+            get: ["Imp Head (Fanged)"]
+            farm: "Very rare (0.5%). With the boss dead, take the lift down from the start, send it back up and clear the two pairs of imps in the next rooms, then warp back to the grace and repeat. Use Discovery."
+  - id: gelmir
+    title: Mt. Gelmir
+    wiki: Mt. Gelmir
+    order: 140
+    level: "RL 80-100, +15-20 / +6-8"
+    note: "The volcano west of the Altus Plateau. Climb the narrow cliffs north of the Erdtree-Gazing Hill grace to the Wyndham Ruins and the Seethewater River ravine, then work around the mountain clockwise (Fort Laiedd, Hermit Village, Gelmir Hero's Grave, the campsites) to the Road of Iniquity and Volcano Manor. Rya can also teleport you straight to the Manor from the Altus Plateau. Bring fire resistance; the lava and fire monks hurt."
+    groups:
+      - id: gelmir-wyndham-ruins
+        title: Wyndham Ruins
+        wiki: Wyndham Ruins
+        note: "On the slope north of Erdtree-Gazing Hill, between the Altus Plateau and Mt. Gelmir; the Wyndham Catacombs entrance is at its very top (see the Altus section)."
+        items:
+          - id: 1
+            text: "Boss: the [[Tibia Mariner]] rowing through the flooded southern part of the [[Wyndham Ruins]]. Drops a [[Deathroot]] and [[Tibia's Summons]]."
+            tags: [boss, sorcery, key]
+            get: ["Tibia's Summons"]
+          - id: 2
+            text: "Near the top of the ruins, a small root-covered stairway leads to a sealed cellar: use a [[Stonesword Key]] on the imp statue, kill the three skeletons (one mage) and open the chest behind the metal door: [[Pearldrake Talisman +1]]."
+            tags: [talisman, key]
+            get: ["Pearldrake Talisman +1"]
+      - id: gelmir-seethewater
+        title: Seethewater River and Seethewater Cave
+        wiki: Seethewater Cave
+        note: "The ravine running north from the Wyndham Ruins. Seethewater Cave needs two Stonesword Keys and is guarded by basilisks."
+        items:
+          - id: 1
+            text: "Touch the [[Seethewater River]] grace on the ravine floor. Just north of it, a [[Teardrop Scarab]] drops the [[Ash of War: Barrage]]."
+            tags: [aow]
+            get: ["Ash of War: Barrage"]
+          - id: 2
+            text: "In the ravine south of the Seethewater Cave entrance, a [[Golden Seed]] lies under a golden sapling."
+            tags: [upgrade]
+          - id: 3
+            text: "[[Seethewater Cave]]: unlock the seal with two [[Stonesword Key|Stonesword Keys]] and drop down the small poison waterfall. Off the path to the left (the way back up), a room with a [[Miranda Sprout|Giant Miranda Sprout]] and [[Servant of Rot|Servants of Rot]] holds a corpse with the [[Mushroom Set]] (head, body, arms, legs; the Mushroom Crown is in the Lake of Rot)."
+            tags: [armor, key]
+            get: ["Mushroom Head", "Mushroom Body", "Mushroom Arms", "Mushroom Legs"]
+          - id: 4
+            text: "Boss: [[Kindred of Rot]] duo at the end of the cave (their projectiles poison through blocks). Drops [[Kindred of Rot's Exultation]]."
+            tags: [boss, talisman]
+            get: ["Kindred of Rot's Exultation"]
+      - id: gelmir-fort-laiedd
+        title: Fort Laiedd and the Magma Wyrm
+        wiki: Fort Laiedd
+        note: "At the north end of the ravine, by the Seethewater Terminus grace on the western side of the mountain."
+        items:
+          - id: 1
+            text: "[[Fort Laiedd]]: ride past the [[Fire Monk|Fire Monks]] and flame chariots into the fort. Kill the [[Fire Prelate]] in the courtyard: he drops the [[Prelate's Inferno Crozier]] (once per playthrough)."
+            tags: [boss, weapon]
+            get: ["Prelate's Inferno Crozier"]
+            farm: "Fire Prelates and Fire Monks drop the [[Fire Prelate Set]] and [[Fire Monk Set]]; the Guilty enemies here drop the [[Staff of the Guilty]] (grace: Seethewater Terminus)."
+          - id: 2
+            text: "Through the south door, a corpse among the crates holds the [[Armorer's Cookbook [7]]]."
+            tags: [cookbook]
+            get: ["Armorer's Cookbook [7]"]
+          - id: 3
+            text: "Climb to the roof and follow the ramparts west to the ghost on the wooden platform: the [[Fire Scorpion Charm]] lies next to him."
+            tags: [talisman]
+            get: ["Fire Scorpion Charm"]
+          - id: 4
+            text: "North of the fort, in the corner with gravestones and spirit jellyfish, a body under a burnt tree holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 5
+            text: "Boss: [[Magma Wyrm]] rising from the lava lake south of the fort. Drops a [[Dragon Heart]] and unlocks [[Magma Breath]] at the Dragon Communion altar."
+            tags: [boss, upgrade]
+          - id: 6
+            text: "[[Iron Fist Alexander]] sits in the lava near the Seethewater Terminus grace (after his Liurnia step, where he needed oil). Exhaust his dialogue from a safe spot: he gives you the [[Jar]] helmet."
+            tags: [npc, armor]
+            get: ["Jar"]
+      - id: gelmir-hermit-village
+        title: Hermit Village, Primeval Sorcerer Azur and the shacks
+        wiki: Hermit Village
+        note: "South-eastern slope of the volcano, reached by the long path around the western and southern side."
+        items:
+          - id: 1
+            text: "[[Hermit Village]]: behind the southernmost house, a corpse holds the [[Hierodas Glintstone Crown]]; against the side of the house next to it lies the [[Prattling Pate \"You're beautiful\"]] (needed for Boc's best outcome)."
+            tags: [armor, misc, npc]
+            get: ["Hierodas Glintstone Crown", "Prattling Pate \"You're beautiful\""]
+          - id: 2
+            text: "In the house at the north-east end of the village, a corpse holds the rest of the [[Errant Sorcerer Set]]: robe, manchettes and boots."
+            tags: [armor]
+            get: ["Errant Sorcerer Robe", "Errant Sorcerer Manchettes", "Errant Sorcerer Boots"]
+          - id: 3
+            text: "Boss: [[Demi-Human Queen Maggie]] in the village. Drops a [[Memory Stone]]."
+            tags: [boss, upgrade]
+          - id: 4
+            text: "At the northern edge of the village lies [[Primeval Sorcerer Azur]] with a crystal head: interact with him for [[Comet Azur]]. Then talk to Sellen at the Waypoint Ruins (Limgrave) about him to receive the [[Sellian Sealbreaker]]; Lusat waits in the Sellia Hideaway (Dragonbarrow section)."
+            tags: [npc, sorcery, key]
+            get: ["Comet Azur", "Sellian Sealbreaker"]
+          - id: 5
+            text: "After Sellen's questline is finished, return to Azur: his body has left the [[Azur's Glintstone Set]]."
+            tags: [armor, npc]
+            get: ["Azur's Glintstone Set"]
+          - id: 6
+            text: "[[Hermit's Shack]] (on the southern side of the mountain): a corpse inside holds [[Roiling Magma]]. Lure the [[Runebear|Lesser Runebear]] that drops in from the west into the shining statue for three [[Smithing Stone [6]]]."
+            tags: [sorcery]
+            get: ["Roiling Magma"]
+          - id: 7
+            text: "[[Craftsman's Shack]]: on the wooden platforms just outside the grace, a corpse holds the [[Pulley Crossbow]]."
+            tags: [weapon]
+            get: ["Pulley Crossbow"]
+      - id: gelmir-heros-grave
+        title: Gelmir Hero's Grave
+        wiki: Gelmir Hero's Grave
+        note: "North-east of the Primeval Sorcerer Azur, across the pointed mountain path. Two chariots and long lava runs; Quickstep or Bloodhound's Step helps a lot."
+        items:
+          - id: 1
+            text: "[[Gelmir Hero's Grave]]: dodge the first chariot from alcove to alcove, then run through the knee-deep lava at the end of its path and turn left: the chest holds the [[Ringed Finger]]."
+            tags: [weapon]
+            get: ["Ringed Finger"]
+          - id: 2
+            text: "Drop beside the narrow path onto the beams above the second chariot and down into the clearing: a [[Cemetery Shade|Lesser Cemetery Shade]] drops the [[Mantis Blade]] (first kill only)."
+            tags: [weapon]
+            get: ["Mantis Blade"]
+          - id: 3
+            text: "On the hidden lower path where the chariot crosses, a [[Bloodhound Knight]] guards a body with the [[Gelmir Knight Set]]; the knight drops the [[Bloodhound Knight Set]]."
+            tags: [armor, boss]
+            get: ["Gelmir Knight Set", "Bloodhound Knight Set"]
+            verify: "wiki.gg says the Bloodhound Knight here drops its armor; whether all four pieces drop at once or by chance was not cross-checked."
+          - id: 4
+            text: "Head up the ramp: a [[Stonesword Key]] lies at the top, beside the fire pillar you lower to continue."
+            tags: [key]
+          - id: 5
+            text: "Boss: [[Red Wolf of the Champion]]. Drops the [[Bloodhound Knight Floh]] ashes; the chest in the boss room holds a [[Deathroot]]."
+            tags: [boss, spirit, key]
+            get: ["Bloodhound Knight Floh"]
+      - id: gelmir-campsites
+        title: Patches' cliff and the Mt. Gelmir campsites
+        wiki: Mt. Gelmir
+        note: "The northern slopes: First Mt. Gelmir Campsite, Ninth Mt. Gelmir Campsite and the Volcano Cave."
+        items:
+          - id: 1
+            text: "Between the Gelmir Hero's Grave and the [[First Mt. Gelmir Campsite]], [[Patches]] crouches in a bush near a message at the cliff edge. Follow his rainbow stones to the edge and let him kick you down; fast travel back and talk to him (he gives the [[Calm Down!]] gesture if you missed it in Murkwater Cave). He then joins the Volcano Manor."
+            tags: [npc, gesture]
+            get: ["Calm Down!"]
+            missable: "Patches only waits here until you meet him in the Volcano Manor; skipping this costs nothing but the gesture if you already have it."
+          - id: 2
+            text: "At the fortification by the First Mt. Gelmir Campsite (Mad Pumpkin Head and soldiers), climb the siege tower just west of the grace: corpse with the [[Pulley Bow]]."
+            tags: [weapon]
+            get: ["Pulley Bow"]
+          - id: 3
+            text: "Cross the stone pillar bridge a bit west of the campsite: in the wagon next to the ladder, where a [[Grafted Scion]] lands, a corpse holds the [[Scavenger's Curved Sword]]."
+            tags: [weapon, boss]
+            get: ["Scavenger's Curved Sword"]
+          - id: 4
+            text: "Boss: [[Full-Grown Fallingstar Beast]] in the large crater south of the [[Ninth Mt. Gelmir Campsite]] grace. Drops the [[Fallingstar Beast Jaw]]."
+            tags: [boss, weapon]
+            get: ["Fallingstar Beast Jaw"]
+          - id: 5
+            text: "From the Ninth Mt. Gelmir Campsite cross the rope bridge east and climb the slopes to a ladder down to the Nomadic Merchant (Mt. Gelmir): [[Nomadic Warrior's Cookbook [20]]], [[Confessor Set]], [[Guilty Hood]], Stonesword Keys."
+            tags: [cookbook, armor]
+            get: ["Nomadic Warrior's Cookbook [20]", "Confessor Set", "Guilty Hood"]
+          - id: 6
+            text: "Optional: kill that merchant for the [[Nomadic Merchant's Bell Bearing [8]]]."
+            tags: [bell]
+            get: ["Nomadic Merchant's Bell Bearing [8]"]
+          - id: 7
+            text: "West of the Ninth Mt. Gelmir Campsite (north-west of the Road of Iniquity), a [[Golden Seed]] lies under a golden sapling."
+            tags: [upgrade]
+          - id: 8
+            text: "[[Volcano Cave]] (northern Mt. Gelmir): at the split take the right path, drop one ledge and turn around instead of dropping further: the side passage holds the [[Coil Shield]]."
+            tags: [weapon]
+            get: ["Coil Shield"]
+          - id: 9
+            text: "Boss: [[Demi-Human Queen Margot]] at the end of the Volcano Cave (past the Demi-Human Chieftain pit). Drops the [[Jar Cannon]]."
+            tags: [boss, weapon]
+            get: ["Jar Cannon"]
+      - id: gelmir-road-of-iniquity
+        title: Road of Iniquity, Minor Erdtree and Corpse-Stench Shack
+        wiki: Mt. Gelmir
+        note: "The road east of the Volcano Manor, toward the Bridge of Iniquity and the Altus Plateau."
+        items:
+          - id: 1
+            text: "Touch the [[Road of Iniquity]] grace: the [[Map: Mt. Gelmir]] stands on its pillar in front of it."
+            tags: [map]
+            get: ["Map: Mt. Gelmir"]
+          - id: 2
+            text: "Facing east from the grace, ride to the first fire of the ruined camp: the burning enemy in front of it is a disguised [[Wormface]]. Kill it for a [[Larval Tear]]."
+            tags: [upgrade]
+          - id: 3
+            text: "North-west of the Volcano Manor's main entrance, an invisible [[Teardrop Scarab]] rolls around: it drops the [[Ash of War: Through and Through]]."
+            tags: [aow]
+            get: ["Ash of War: Through and Through"]
+          - id: 4
+            text: "Boss: [[Ulcerated Tree Spirit]] roaming the burnt [[Minor Erdtree (Mt. Gelmir)|Mt. Gelmir Minor Erdtree]] east of the Road of Iniquity grace. Drops the [[Leaden Hardtear]] and the [[Cerulean Hidden Tear]]."
+            tags: [boss, crystal]
+            get: ["Leaden Hardtear", "Cerulean Hidden Tear"]
+          - id: 5
+            text: "On the broken stone bridge just west of the [[Corpse-Stench Shack]], a corpse holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 6
+            text: "Approaching the [[Corpse-Stench Shack]], [[Anastasia, Tarnished-Eater]] invades a second time: she drops the [[Butchering Knife]]. The corpse inside the shack holds [[Golden Vow]]."
+            tags: [boss, weapon, incantation]
+            get: ["Butchering Knife", "Golden Vow"]
+  - id: volcano-manor
+    title: Volcano Manor
+    wiki: Volcano Manor
+    order: 150
+    level: "RL 80+, +15-20 / +6-8"
+    note: "**Quest-breaking warning:** killing Rykard ends the Volcano Manor. Before you fight him, finish the requests you can (Istvan, Rileigh, Patches' Tragoth target), Bernahl's request in Leyndell (Gelmir's Fury is lost if Rykard dies first) and Rya's steps. The third request (Juno Hoslow) needs the Mountaintops of the Giants. Joining the Manor has no penalty. Reaching the Manor: Rya's invitation (Altus Plateau), the road from the Road of Iniquity, or being grabbed by the Abductor Virgin at the Raya Lucaria waterwheel."
+    groups:
+      - id: volcano-manor-joining
+        title: Joining the Manor and the first requests
+        wiki: Volcano Manor
+        items:
+          - id: 1
+            text: "Touch the [[Volcano Manor]] grace and talk to [[Tanith]]: agree to join and receive the [[Drawing-Room Key]]. Reload and talk to [[Patches]] in the hallway, then to [[Rya]], [[Bernahl]] and [[Diallos]] in the drawing room."
+            tags: [npc, key]
+            get: ["Drawing-Room Key"]
+          - id: 2
+            text: "Upstairs in the grand dining hall, [[Inquisitor Ghiza]] invades. Drops [[Ghiza's Wheel]]."
+            tags: [boss, weapon]
+            get: ["Ghiza's Wheel"]
+          - id: 3
+            text: "With the Drawing-Room Key, open the rooms off the western hallway: a corpse with a [[Perfume Bottle]] in the first room on the right. On the drawing-room table: the [[Recusant Finger]] and the first Letter from Volcano Manor."
+            tags: [misc]
+            get: ["Recusant Finger"]
+          - id: 4
+            text: "First request: invade [[Old Knight Istvan]] through the red sign north of the Warmaster's Shack in Limgrave (toward the Limgrave Colosseum). Kill him for the [[Scaled Set]]. Report to Tanith: [[Magma Shot]]."
+            tags: [npc, boss, armor, sorcery]
+            get: ["Scaled Set", "Magma Shot"]
+          - id: 5
+            text: "After the first request, [[Bernahl]] sells [[Ash of War: Eruption]] and [[Ash of War: Assassin's Gambit]] (plus his old Warmaster's Shack stock)."
+            tags: [npc, aow]
+            get: ["Ash of War: Eruption", "Ash of War: Assassin's Gambit"]
+          - id: 6
+            text: "Talk to everyone again: Patches gives you his own request (Great Horned Tragoth), [[Rya]] now waits in snake form in the room across the hall (talk, reload, talk again), and the next letter lies on the table. Keep exhausting [[Diallos]] between requests; after two requests he leaves for Jarburg in Liurnia."
+            tags: [npc]
+          - id: 7
+            text: "Second request: invade [[Rileigh the Idle]] at the narrow path near the Bridge of Iniquity on the way to the Shaded Castle (up the lift by the Old Altus Tunnel grace, then north-east). Drops [[Crepus's Vial]]. Report to Tanith: [[Serpentbone Blade]]."
+            tags: [npc, boss, talisman, weapon]
+            get: ["Crepus's Vial", "Serpentbone Blade"]
+          - id: 8
+            text: "Patches' request: invade [[Great Horned Tragoth]] through the red sign in Magma Wyrm Makar's arena (Ruin-Strewn Precipice). Tell Patches, talk to Tanith, reload and talk to Patches again: [[Magma Whip Candlestick]]."
+            tags: [npc, boss, weapon]
+            get: ["Magma Whip Candlestick"]
+            missable: "Once Tragoth is dead he can no longer be summoned: get his Casual Greeting gesture (summon him against Radahn, Makar or the Draconic Tree Sentinel) first."
+          - id: 9
+            text: "Bernahl now hands you his own letter (two targets in Leyndell's Fortified Manor, see the Leyndell section), and the Red Letter on the table names [[Juno Hoslow, Knight of Blood]] in the Mountaintops of the Giants (covered there)."
+            tags: [npc]
+      - id: volcano-manor-prison-town
+        title: Illusory wall, Prison Town and Guest Hall
+        wiki: Volcano Manor
+        note: "In the hallway, enter the first room on the right and hit the end wall on the right: it is illusory."
+        items:
+          - id: 1
+            text: "Behind the illusory wall, past the serpent snails, take the open doorway on the left to its dead end: corpse with the [[Nomadic Warrior's Cookbook [21]]]. The wall to its left is illusory too: corpse with the [[Depraved Perfumer Carmaan]] ashes."
+            tags: [cookbook, spirit]
+            get: ["Nomadic Warrior's Cookbook [21]", "Depraved Perfumer Carmaan"]
+          - id: 2
+            text: "Back at the stairs, go down and kill the [[Bloodhound Knight|Lesser Bloodhound Knight]]: drops the [[Bloodhound Claws]]. Touch the [[Prison Town Church]] grace and open its doors, then report to Rya and Tanith."
+            tags: [boss, weapon, npc]
+            get: ["Bloodhound Claws"]
+          - id: 3
+            text: "In the open cell just north-west of the Prison Town Church grace (an [[Omenkiller]] stands nearby), pick up the [[Erdtree Seal]]."
+            tags: [weapon]
+            get: ["Erdtree Seal"]
+          - id: 4
+            text: "Head through the lava town past the [[Iron Virgin]] to the brick courtyard: use a [[Stonesword Key]] on the fog-locked building; the corpse inside holds the [[Crimson Amber Medallion +1]]."
+            tags: [talisman, key]
+            get: ["Crimson Amber Medallion +1"]
+          - id: 5
+            text: "In the lower town, the small courtyard guarded by two dogs leads to a broken staircase on the outer wall: make a running jump across for a [[Stonesword Key]]. Follow the wall down to the gravestones in the cooled lava: a corpse in the small cave there holds the [[Smoldering Shield]]."
+            tags: [key, weapon]
+            get: ["Smoldering Shield"]
+          - id: 6
+            text: "Cross the bridge past the [[Man-Serpent]], circle the building on the left and enter by the side door to reach the [[Guest Hall]] grace. From the building's roof, jump onto the balcony with an open door: in the [[Omenkiller]]'s room, a corpse holds the [[Albinauric Staff]] and the [[Albinauric Mask]]."
+            tags: [weapon, armor]
+            get: ["Albinauric Staff", "Albinauric Mask"]
+            verify: "Roundtable Hold says the Albinauric Staff is dropped by that Omenkiller; wiki.gg and Fextralife list it as loot with the mask."
+          - id: 9
+            text: "The crawling first-generation [[Albinauric]]s that wear the [[Black Dumpling]] can drop it; five crawl around just outside the Guest Hall grace."
+            tags: [armor]
+            get: ["Black Dumpling"]
+            farm: "Rest at Guest Hall to respawn them; low drop chance, use Discovery. Three more are in the tower south-east of the Church of the Eclipse grace at Castle Sol."
+          - id: 7
+            text: "Take the cage lift down to the lava level: Boss: [[Magma Wyrm]] rising from the lava. Drops a [[Dragon Heart]]."
+            tags: [boss, upgrade]
+          - id: 8
+            text: "Ride the northern cage lift up to the temple; before entering, turn the lever on the left to raise the broken bridge (shortcut to the Prison Town Church)."
+            tags: [misc]
+      - id: volcano-manor-temple
+        title: Temple of Eiglay and the upper manor
+        wiki: Volcano Manor
+        items:
+          - id: 1
+            text: "Boss: [[Godskin Noble]] inside the Temple of Eiglay. Drops the [[Godskin Stitcher]] and [[Noble Presence]]. Pick up the [[Serpent's Amnion]] on the altar and touch the Temple of Eiglay grace."
+            tags: [boss, weapon, incantation, key]
+            get: ["Godskin Stitcher", "Noble Presence", "Serpent's Amnion"]
+          - id: 2
+            text: "Give the Serpent's Amnion to Rya in the manor, reload, then talk to Tanith (she gives the [[Tonic of Forgetfulness]]). Rya now hides in a small red-candle room down by the lava past the Temple of Eiglay (through a small window or down a ladder from a big window). Talk to her; the recommended choice is to do nothing and leave."
+            tags: [npc, key]
+            get: ["Tonic of Forgetfulness"]
+            missable: "Giving Rya the Tonic or killing her ends her quest early; all routes still give Daedicar's Woe, but only leaving her alone also yields her letter after Rykard."
+          - id: 3
+            text: "Leave Rya's room through the window to the south-east, hop the thin lava stream and climb through the open window: a body on a cot holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 4
+            text: "From the Temple of Eiglay grace take the lift up; jump off the bridge where you meet the first [[Man-Serpent]] onto a ledge: corpse with the [[Crimson Tear Scarab]]."
+            tags: [armor]
+            get: ["Crimson Tear Scarab"]
+          - id: 5
+            text: "From the Temple of Eiglay grace go up the elevator and drop into the lava; enter the window guarded by an Iron Virgin, go down the ladder and the stairs: the [[Missionary's Cookbook [6]]] lies in a small cell at the bottom."
+            tags: [cookbook]
+            get: ["Missionary's Cookbook [6]"]
+            verify: "Only Roundtable Hold describes this cookbook spot; not cross-checked."
+          - id: 6
+            text: "Near the Man-Serpent with a fiery whip, the [[Commoner's Headband]] lies on a protruding stone on the right. Through the doors behind him, the altar in the multi-level hall holds the [[Man-Serpent Ashes]]."
+            tags: [armor, spirit]
+            get: ["Commoner's Headband", "Man-Serpent Ashes"]
+            farm: "The egg-headed Man-Serpent near the throne drops the [[Gelmir Glintstone Staff]] (~11%); Man-Serpents drop the [[Man-Serpent's Shield]] and [[Magma Blade]]."
+          - id: 7
+            text: "Go up both flights of stairs in that hall to the imp statue and use two [[Stonesword Key|Stonesword Keys]]: drop to the platform on the right and follow it to the [[Dagger Talisman]]."
+            tags: [talisman, key]
+            get: ["Dagger Talisman"]
+          - id: 8
+            text: "Drop down the hanging cages: the room of weak enemies to the south-west holds a [[Seedbed Curse]] (for the Dung Eater). Continue to the isolated room by the shortcut door back to the manor entrance: corpse with the [[Ash of War: Royal Knight's Resolve]]."
+            tags: [key, aow]
+            get: ["Ash of War: Royal Knight's Resolve"]
+      - id: volcano-manor-rykard
+        title: Rykard and the end of the Manor
+        wiki: Rykard, Lord of Blasphemy
+        note: "The waygate at the top of the serpent hall (or Tanith's offer after the third request) leads to the Audience Pathway grace."
+        items:
+          - id: 1
+            text: "Entering the boss arena, pick up the [[Serpent-Hunter]] on the left and use it. Boss: [[God-Devouring Serpent]] / [[Rykard, Lord of Blasphemy]]. Drops [[Rykard's Great Rune]] and the [[Remembrance of the Blasphemous]] (trade at [[Finger Reader Enia]]). Restore the rune at the Divine Tower of West Altus (Capital Outskirts section)."
+            tags: [boss, weapon, upgrade]
+            get: ["Serpent-Hunter", "Rykard's Great Rune", "Remembrance of the Blasphemous"]
+          - id: 8
+            text: "Trade the [[Remembrance of the Blasphemous]] with [[Finger Reader Enia]] for the [[Blasphemous Blade]] or [[Rykard's Rancor]]; a [[Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum) so you can take both."
+            tags: [npc]
+          - id: 2
+            text: "Pick up the [[Eye Surcoat]] on the ground on the right side of the arena."
+            tags: [armor]
+            get: ["Eye Surcoat"]
+          - id: 3
+            text: "Back in the manor's main hall, at the end of the hallway where the friendly ghost stood, pick up the [[My Thanks]] gesture."
+            tags: [gesture]
+            get: ["My Thanks"]
+          - id: 4
+            text: "Talk to Tanith, Patches and Bernahl about the Manor's end; after a reload they leave. Bernahl leaves his sword behind: his Ashes of War stay purchasable from it."
+            tags: [npc]
+          - id: 5
+            text: "Return to Rya: talk, reload, and pick up [[Daedicar's Woe]] (and her letter if you left her alone)."
+            tags: [npc, talisman]
+            get: ["Daedicar's Woe"]
+          - id: 6
+            text: "Patches waits in the hallway before Elemer's arena in the Shaded Castle: talk to him for the [[Dancer's Castanets]]. He then returns to Murkwater Cave in Limgrave for his final scene."
+            tags: [npc, key]
+            get: ["Dancer's Castanets"]
+          - id: 7
+            text: "In Rykard's arena, Tanith is feeding on his remains: give her the Dancer's Castanets, then attack her. [[Tanith's Knight]] invades: kill him for [[Aspects of the Crucible: Breath]]; Tanith leaves the [[Consort's Set]]."
+            tags: [npc, boss, incantation, armor]
+            get: ["Aspects of the Crucible: Breath", "Consort's Set"]
+            missable: "Kill Tanith only after Rya's quest and the Manor requests you want are finished."
+  - id: outskirts
+    title: Capital Outskirts
+    wiki: Capital Outskirts
+    order: 160
+    level: "RL 80-90, +15-20 / +6-8"
+    note: "The walled ring around Leyndell on the eastern Altus Plateau. Follow the Altus highway east past the catapults and up the great stairs. The Fell Twins and the Divine Tower of East Altus are reached from inside Leyndell after Morgott and are covered in the Forbidden Lands section."
+    groups:
+      - id: outskirts-approach
+        title: Approach and the Outer Wall Phantom Tree
+        wiki: Outer Wall Phantom Tree
+        items:
+          - id: 1
+            text: "Boss: [[Fallingstar Beast]] in the crater south of the steps up to the Capital Outskirts (south-east of the Altus Highway Junction grace), guarded by Starcallers and soldiers. Drops a [[Somber Smithing Stone [5]]] and smithing stones."
+            tags: [boss, smithing]
+          - id: 2
+            text: "Boss: the [[Tree Sentinel]] duo at the gate at the top of the stairs from the Altus Plateau. Drops the [[Erdtree Greatshield]]."
+            tags: [boss, weapon]
+            get: ["Erdtree Greatshield"]
+          - id: 3
+            text: "Touch the [[Outer Wall Phantom Tree]] grace: the [[Map: Leyndell, Royal Capital]] stands on the monolith nearby. A [[Golden Seed]] lies under the golden tree by the grace."
+            tags: [map, upgrade]
+            get: ["Map: Leyndell, Royal Capital"]
+          - id: 4
+            text: "North of the grace, a second golden tree shelters another [[Golden Seed]]; on the stairs there, a lesser [[Valiant Gargoyle]] drops the [[Gargoyle's Great Axe]]."
+            tags: [upgrade, boss, weapon]
+            get: ["Gargoyle's Great Axe"]
+          - id: 5
+            text: "Straight south of the grace, in the south-western corner of the Outskirts, open the carriage chest: [[Giant-Crusher]]. Nearby to the south a roaming [[Ulcerated Tree Spirit]] drops a [[Golden Seed]]."
+            tags: [weapon, boss, upgrade]
+            get: ["Giant-Crusher"]
+          - id: 6
+            text: "Follow the ramp north-east from the grace toward the capital's western gate: on one of the northern balconies of the grand staircase a teleporting [[Teardrop Scarab]] drops the [[Ash of War: Golden Parry]]."
+            tags: [aow]
+            get: ["Ash of War: Golden Parry"]
+          - id: 7
+            text: "In the western moat east of the grace (two pools with an arch full of slugs between them), an invisible scarab drops the [[Ash of War: Prayerful Strike]]."
+            tags: [aow]
+            get: ["Ash of War: Prayerful Strike"]
+      - id: outskirts-minor-erdtree-church
+        title: Minor Erdtree Church, Sealed Tunnel and the Divine Tower of West Altus
+        wiki: Sealed Tunnel
+        note: "South-west of the capital, outside its closed western gate."
+        items:
+          - id: 1
+            text: "[[Minor Erdtree Church]]: the [[Missionary's Cookbook [4]]] lies just inside in front of the jar; the corpse under the tree holds the [[Golden Order Seal]]. Rest at the grace and talk to [[Melina]] for the [[Outer Order]] gesture."
+            tags: [cookbook, weapon, gesture, npc]
+            get: ["Missionary's Cookbook [4]", "Golden Order Seal", "Outer Order"]
+          - id: 2
+            text: "[[Sealed Tunnel]]: drop from the land bridge between the two lakes by the western gate and go south to the tunnel; hit the sealed wall to open it. Behind the next illusory wall a chest holds the [[Smithing-Stone Miner's Bell Bearing [2]]]."
+            tags: [bell]
+            get: ["Smithing-Stone Miner's Bell Bearing [2]"]
+          - id: 3
+            text: "In the large root cavern (Vulgar Militia and an Abductor Virgin below), stay on the wooden platforms and take the short path on the right (south) to a corpse with a [[Stonesword Key]]."
+            tags: [key]
+          - id: 4
+            text: "Boss: [[Onyx Lord]] at the bottom of the tunnel. Drops the [[Onyx Lord's Greatsword]]."
+            tags: [boss, weapon]
+            get: ["Onyx Lord's Greatsword"]
+          - id: 5
+            text: "After Rykard (Volcano Manor section): continue past the Onyx Lord to the [[Divine Tower of West Altus]], ride to the top and restore [[Rykard's Great Rune]]. The door stays shut until Rykard is dead."
+            tags: [upgrade]
+      - id: outskirts-battleground
+        title: Outer Wall Battleground, Hermit Merchant and the Minor Erdtree
+        wiki: Hermit Merchant's Shack
+        note: "The northern part of the Outskirts. Touch the Outer Wall Battleground grace first."
+        items:
+          - id: 1
+            text: "South of the [[Outer Wall Battleground]] grace, a cowering commoner is [[Margit, the Fell Omen]] in disguise. Defeat him for the [[Viridian Amber Medallion +1]] (Margit's Shackle still works)."
+            tags: [boss, talisman]
+            get: ["Viridian Amber Medallion +1"]
+          - id: 2
+            text: "Through the gate north of the Outer Wall Battleground grace, a [[Teardrop Scarab]] in the soldiers' camp (south-east of the Highway Lookout Tower) drops the [[Ash of War: Lightning Slash]]."
+            tags: [aow]
+            get: ["Ash of War: Lightning Slash"]
+          - id: 3
+            text: "On the cliff north-east of the Outer Wall Battleground grace, touch the [[Hermit Merchant's Shack]] grace. The [[Hermit Merchant (Capital Outskirts)|Hermit Merchant]] sells the [[Sentry's Torch]], [[Distinguished Greatshield]], [[Prophet Set]], [[Upper-Class Robe]], [[Consort's Trousers]], [[Note: Below the Capital]], a Perfume Bottle and Stonesword Keys."
+            tags: [weapon, armor, misc]
+            get: ["Sentry's Torch", "Distinguished Greatshield", "Prophet Set", "Upper-Class Robe", "Consort's Trousers"]
+          - id: 8
+            tp: true
+            text: "South-east of the Hermit Merchant's Shack grace (north of Outer Wall Battleground), behind two birch trees by the Second Defense of Leyndell sword monument, a small sword stuck in the ground is the [[Spectral Steed Regalia: Funereal Night]]."
+            tags: [misc]
+            get: ["Spectral Steed Regalia: Funereal Night"]
+          - id: 4
+            text: "Buy something, then rest at the shack's grace at night: a [[Bell Bearing Hunter]] appears. Drops the [[Medicine Peddler's Bell Bearing]]."
+            tags: [boss, bell]
+            get: ["Medicine Peddler's Bell Bearing"]
+          - id: 5
+            text: "Optional: kill the Hermit Merchant for the [[Hermit Merchant's Bell Bearing [1]]]."
+            tags: [bell]
+            get: ["Hermit Merchant's Bell Bearing [1]"]
+          - id: 6
+            text: "On the clifftop east of the shack (west of the Minor Erdtree), the sap basin among the [[Skeletal Snail|Skeletal Snails]] holds the [[Winged Crystal Tear]]. At night a [[Deathbird]] appears there: it drops the [[Twinbird Kite Shield]]."
+            tags: [crystal, boss, weapon]
+            get: ["Winged Crystal Tear", "Twinbird Kite Shield"]
+          - id: 7
+            text: "At the foot of the [[Minor Erdtree (Capital Outskirts)|Capital Outskirts Minor Erdtree]], an [[Omen]] and death-serving commoners guard the basin with the [[Twiggy Cracked Tear]] and a second [[Crimson Crystal Tear]]."
+            tags: [crystal]
+            get: ["Twiggy Cracked Tear"]
+      - id: outskirts-auriza
+        title: Auriza Side Tomb and Auriza Hero's Grave
+        wiki: Auriza Hero's Grave
+        note: "Both lie in the eastern Outskirts, north-east of the capital: follow the main path inside the outer walls east."
+        items:
+          - id: 1
+            text: "[[Auriza Side Tomb]]: a maze of teleporting chests and mirrored rooms. The chest in the room with the benches leads to the [[Perfumer's Cookbook [3]]] (plus Cracked Pots); further trap chests lead to two [[Ritual Pot|Ritual Pots]] and the lever that opens the boss gate."
+            tags: [cookbook, misc]
+            get: ["Perfumer's Cookbook [3]"]
+          - id: 2
+            text: "Boss: [[Grave Warden Duelist]] at the end of the Side Tomb. Drops the [[Soldjars of Fortune Ashes]]."
+            tags: [boss, spirit]
+            get: ["Soldjars of Fortune Ashes"]
+          - id: 3
+            text: "[[Auriza Hero's Grave]]: left of the altar at the entrance, use a [[Stonesword Key]] on the imp statue; the basilisk room holds the [[Golden Epitaph]]."
+            tags: [weapon, key]
+            get: ["Golden Epitaph"]
+          - id: 4
+            text: "On the wide ramp with two chariots side by side, drop into the gap in the middle: a corpse holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 5
+            text: "At the bottom of that ramp, drop down the wooden beams over the pit; head north to the room with a statue and take the corridor behind it to the right: [[Vulgar Militia Ashes]]."
+            tags: [spirit]
+            get: ["Vulgar Militia Ashes"]
+          - id: 6
+            text: "Continue down from the beams onto the narrow stone arches, climb the ladder and strike the fire-breathing pillar at the end of the side path: its statue teleports a chariot into the double ramp and all three chariots crash. They leave the [[Ash of War: Holy Ground]] and the [[Tree Sentinel Set]]."
+            tags: [aow, armor]
+            get: ["Ash of War: Holy Ground", "Tree Sentinel Set"]
+          - id: 7
+            text: "Past the skeletons at the bottom of the side path, an [[Omen]] guards the [[Crucible Feather Talisman]]."
+            tags: [talisman]
+            get: ["Crucible Feather Talisman"]
+          - id: 8
+            text: "Boss: [[Crucible Knight Ordovis]] and a [[Crucible Knight]] at the bottom of the grave. Drops [[Ordovis's Greatsword]] and the [[Crucible Axe Set]]."
+            tags: [boss, weapon, armor]
+            get: ["Ordovis's Greatsword", "Crucible Axe Set"]
+      - id: outskirts-gate
+        title: Boggart's moat and the Draconic Tree Sentinel
+        wiki: Draconic Tree Sentinel
+        items:
+          - id: 1
+            text: "If you bought prawns from [[Blackguard Big Boggart]] in Liurnia, he now sits in the northern outer moat below the capital's walls: talk to him and buy his boiled crab. His story ends here later, during the Dung Eater's questline (Subterranean Shunning-Grounds section)."
+            tags: [npc]
+          - id: 2
+            text: "Boss: [[Draconic Tree Sentinel]] guarding the great stairway to the capital's main gate. Drops the [[Dragon Greatclaw]] and the [[Dragonclaw Shield]]. Summon [[Great Horned Tragoth]] here for the [[Casual Greeting]] gesture if you still lack it."
+            tags: [boss, weapon]
+            get: ["Dragon Greatclaw", "Dragonclaw Shield"]
+          - id: 3
+            text: "Touch the [[Capital Rampart]] grace behind him. Entering Leyndell needs two Great Runes (Godrick, Rennala, Radahn, Rykard...)."
+            tags: [misc]
+  - id: leyndell
+    title: Leyndell, Royal Capital
+    wiki: Leyndell, Royal Capital
+    order: 170
+    level: "RL 90-110, +15-20 / +6-8"
+    note: "**Missable warning:** after you defeat Maliketh at the end of Crumbling Farum Azula, Leyndell turns into the Ashen Capital for the rest of the playthrough. Everything in this section is then gone (Bolt of Gransax, Sanctified Whetblade, Coded Sword, Blessing of the Erdtree, Barrier of Gold, Ash of War: Thunderbolt, the Fortified Manor loot, Bernahl's request, Boc's and Corhyn/Goldmask's Leyndell steps), except the Subterranean Shunning-Grounds below. Clear the city completely before you burn the Erdtree. You need two Great Runes to pass the main gate."
+    groups:
+      - id: leyndell-east-rampart
+        title: East Capital Rampart
+        wiki: East Capital Rampart
+        items:
+          - id: 1
+            text: "Touch the [[East Capital Rampart]] grace and rest: [[Boc the Seamster]] appears. If you bought an alterable demigod armor from Enia, give him the [[Gold Sewing Needle]] for the [[My Lord]] gesture. When he asks about his looks, play the [[Prattling Pate \"You're beautiful\"]] and answer \"That's right\" (a Larval Tear kills him)."
+            tags: [npc, gesture]
+            get: ["My Lord"]
+            missable: "Boc's final steps are lost once Leyndell becomes the Ashen Capital."
+          - id: 2
+            text: "Follow the rampart south to just before the door into a plant-filled building, drop onto the rooftops and hop from roof to roof back north (Imps): a corpse next to two Imps holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 3
+            text: "Past the [[Oracle Envoy|Oracle Envoys]] take the lift down and enter the next building: climb the ladder past the [[Perfumer]] for a chest with a [[Perfume Bottle]], then go up the stairs to the top floor: a corpse in a chair holds a [[Seedbed Curse]] (for the Dung Eater)."
+            tags: [misc, key]
+            farm: "The large Oracle Envoy by the grace drops the [[Envoy's Long Horn]] (4%), small ones the [[Envoy's Horn]]; they stop spawning after Maliketh."
+      - id: leyndell-avenue
+        title: Avenue Balcony and the main avenue
+        wiki: Avenue Balcony
+        items:
+          - id: 1
+            text: "Boss: [[Erdtree Avatar]] on the main avenue. Drops a [[Lord's Rune]]. Touch the [[Avenue Balcony]] grace through the golden doorway behind it."
+            tags: [boss]
+          - id: 2
+            text: "Head north-east along the avenue: in the side streets across from the fountain (Leyndell Knights and soldiers), a corpse holds the [[Imp Head (Corpse)]]."
+            tags: [armor]
+            get: ["Imp Head (Corpse)"]
+            missable: "Lost after Maliketh."
+          - id: 3
+            text: "In the right-hand doorway of the fountain square, a lesser [[Crucible Knight Ordovis]] guards the room; ride the lift beyond up to open the shortcut to the East Capital Rampart."
+            tags: [misc]
+          - id: 4
+            text: "Take the other lift by the fountain down to the lower capital: in the graveyard of Putrid Corpses and skeletons pick up a [[Stonesword Key]]; from the stairs jump across the sunken roofs to a corpse with the [[Black Bow]]."
+            tags: [key, weapon]
+            get: ["Black Bow"]
+            verify: "Only Fextralife lists the graveyard Stonesword Key separately from the wine cellar one."
+          - id: 5
+            text: "At the south-west end of the graveyard, the wine cellar's soldiers throw lightning pots: open the small cell for a chest with a [[Stonesword Key]]; the ladder unlocks a door back to the Avenue Balcony."
+            tags: [key]
+          - id: 6
+            text: "From the Avenue Balcony grace go down the stairs and past the greatbow knight: in the courtyard of ruined buildings between the bridge and the dragon corpse, a [[Teardrop Scarab]] drops the [[Ash of War: Thunderbolt]]."
+            tags: [aow]
+            get: ["Ash of War: Thunderbolt"]
+            missable: "Lost after Maliketh."
+      - id: leyndell-lower-capital
+        title: Lower Capital Church and the sewers
+        wiki: Lower Capital Church
+        items:
+          - id: 1
+            text: "In the gazebo guarded by a Perfumer, climb down the ladder into the small sewer and kick down the ladder on the far side. The [[Omenkiller]] outside the church drops the [[Omensmirk Mask]]; next to the [[Lower Capital Church]] grace a corpse holds [[Lionel's Set]] and the [[Deathbed Dress]]."
+            tags: [armor]
+            get: ["Omensmirk Mask", "Lionel's Set", "Deathbed Dress"]
+            missable: "Lost after Maliketh."
+          - id: 2
+            text: "Across from the church, in the small building a Leyndell Knight guards a corpse with a [[Cracked Pot]]. Beyond it a lesser [[Ulcerated Tree Spirit]] drops a [[Golden Seed]]."
+            tags: [boss, upgrade, misc]
+          - id: 3
+            text: "Down in the open sewer canals: on the right-hand side a corpse holds the [[Guilty Hood]]; a dead end guarded by a [[Fingercreeper]] holds [[Lost Ashes of War]]; in the pit behind the [[Broken Statue]] a corpse holds an [[Erdsteel Dagger]]."
+            tags: [armor, weapon, misc]
+            get: ["Guilty Hood", "Erdsteel Dagger"]
+      - id: leyndell-west-rampart
+        title: West Capital Rampart
+        wiki: West Capital Rampart
+        note: "Climb the wing of the dragon corpse below the Avenue Balcony, jump into the broken wall and take the ladder and stairs up."
+        items:
+          - id: 1
+            text: "Touch the [[West Capital Rampart]] grace. South of it, a [[Valiant Gargoyle]] drops the [[Gargoyle's Halberd]]; the golden sapling nearby holds a [[Golden Seed]]."
+            tags: [boss, weapon, upgrade]
+            get: ["Gargoyle's Halberd"]
+          - id: 2
+            text: "Head south and take the first stairs down: turn around at the bottom for a corpse with the [[Cane Sword]]. Pull the lever past the Oracle Envoys to open the great gate."
+            tags: [weapon]
+            get: ["Cane Sword"]
+          - id: 3
+            text: "Go uphill past the [[Grave Warden Duelist|Duelists]] to the colosseum: the [[Ritual Shield Talisman]] lies in front of its doors and the [[Star Fist]] on a body in the left-most opening. Talk to [[Brother Corhyn]] and [[Goldmask]] on the cliff to the left."
+            tags: [talisman, weapon, npc]
+            get: ["Ritual Shield Talisman", "Star Fist"]
+            farm: "The Duelists here drop the [[Duelist Greataxe]] (4%) until Maliketh is defeated."
+          - id: 4
+            text: "The two [[Grave Warden Duelist|Duelists]] on the slope to the colosseum also drop the [[Duelist Set]]; the hammer-wielding one drops the [[Battle Hammer]]."
+            tags: [armor, weapon]
+            get: ["Duelist Set", "Battle Hammer"]
+            farm: "Battle Hammer 4%, armor pieces low; rest at West Capital Rampart. Take the left turn partway up the slope to reach the hammer Duelist from the side."
+            missable: "These Duelists stop appearing once Maliketh is defeated."
+      - id: leyndell-fortified-manor
+        title: Fortified Manor and the Divine Bridge
+        wiki: Fortified Manor
+        note: "Leyndell's copy of the Roundtable Hold, west of the West Capital Rampart below the great root."
+        items:
+          - id: 1
+            text: "Outside the manor's front gate, the spear-wielding [[Leyndell Knight]] on the left drops the [[Gravel Stone Seal]]. Climb the petrified dragon claw, jump to the stable roof and into the small guardhouse: a corpse on the windowsill holds a [[Stonesword Key]]."
+            tags: [weapon, key]
+            get: ["Gravel Stone Seal"]
+          - id: 2
+            text: "In the entrance hall, the corpse in the centre holds [[Alberich's Set]]. Touch the [[Fortified Manor, First Floor]] grace in the side room and take the [[Flightless Bird Painting]] there (reward at Windmill Heights, Altus section)."
+            tags: [armor, misc]
+            get: ["Alberich's Set", "Flightless Bird Painting"]
+          - id: 3
+            text: "Bernahl's request: use the red sign in the entrance hall and help [[Bernahl]] kill [[Vargram the Raging Wolf]] and [[Errant Sorcerer Wilhelm]]: [[Raging Wolf Set]]. Return to Bernahl in the Volcano Manor for [[Gelmir's Fury]]."
+            tags: [npc, boss, armor, sorcery]
+            get: ["Raging Wolf Set", "Gelmir's Fury"]
+            missable: "Only before Rykard dies and before Maliketh; Bernahl must be alive."
+          - id: 4
+            text: "In the bedroom off the hall pick up the [[By My Sword]] gesture; the [[Two Fingers' Prayerbook]] lies by the fireplace."
+            tags: [gesture, key]
+            get: ["By My Sword", "Two Fingers' Prayerbook"]
+            verify: "Fextralife puts the prayerbook in the upstairs dining room, wiki.gg and Roundtable Hold by a fireplace downstairs."
+          - id: 8
+            text: "Hand the [[Two Fingers' Prayerbook]] to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]] and buy [[Lord's Heal]] (8,000) and [[Lord's Aid]] (2,500)."
+            tags: [incantation]
+            get: ["Lord's Heal", "Lord's Aid"]
+          - id: 5
+            text: "Through the left door of the hall, kite the two [[Abductor Virgin|Abductor Virgins]] back to the door: the courtyard holds the [[Stormhawk Axe]]; the lift at its far end leads to the [[Divine Bridge]] grace, where a chest west of the grace (guarded by a Golem) holds the [[Blessed Dew Talisman]]."
+            tags: [weapon, talisman]
+            get: ["Stormhawk Axe", "Blessed Dew Talisman"]
+          - id: 6
+            text: "Upstairs (from the dog yard on the other side of the gate, jump onto the stables and the balcony): at Hewg's spot pick up the [[Sanctified Whetblade]] and the [[Hammer]]; in the Two Fingers' room the [[Coded Sword]]; in the Dung Eater's library another [[Seedbed Curse]]."
+            tags: [upgrade, weapon, key]
+            get: ["Sanctified Whetblade", "Hammer", "Coded Sword"]
+            missable: "The Sanctified Whetblade and Coded Sword are lost after Maliketh."
+          - id: 7
+            text: "Later, after Malenia (Haligtree section): from the Divine Bridge take the waygate to the [[Isolated Divine Tower]] and restore [[Malenia's Great Rune]]."
+            tags: [upgrade]
+      - id: leyndell-erdtree-sanctuary
+        title: Godfrey's shade and the Erdtree Sanctuary
+        wiki: Erdtree Sanctuary
+        note: "Climb the great root from the dog yard (or from the Valiant Gargoyle's spot), past the Erdtree Guardians."
+        items:
+          - id: 1
+            text: "Boss: [[Godfrey, First Elden Lord (Golden Shade)]] at the top of the root. Drops a [[Talisman Pouch]]. Touch the [[Erdtree Sanctuary]] grace that appears."
+            tags: [boss, upgrade]
+          - id: 2
+            text: "Leave by the eastern exit and climb the root to the upper floor; head out north, jump onto the roof on the left and enter the window: chest with the [[Erdtree Bow]], a [[Celestial Dew]] in the side room, and the [[Golden Order Principia]] on the corpse in the hanging chair (climb the branch)."
+            tags: [weapon, key]
+            get: ["Erdtree Bow", "Golden Order Principia"]
+          - id: 3
+            text: "Give the Principia to Corhyn or Miriel and learn [[Law of Regression]] (37 Int, 10 Faith); it also unlocks [[Radagon's Rings of Light]] (7,500). From the sanctuary take the west lift down and cast it on the message \"Regression alone reveals secrets\" in front of the statue. Tell Goldmask what you saw: [[Golden Order Totality]]; Corhyn now sells [[Immutable Shield]]."
+            tags: [npc, incantation, gesture]
+            get: ["Law of Regression", "Radagon's Rings of Light", "Golden Order Totality", "Immutable Shield"]
+            missable: "Must be done before Maliketh."
+          - id: 6
+            tp: true
+            text: "Casting Law of Regression at the Radagon statue makes [[The Noble Broken Mask]] invade. Defeat him: [[Golden Order Flail]] and the [[Golden Order Set]]."
+            tags: [npc, weapon, armor]
+            get: ["Golden Order Flail", "Golden Order Set"]
+            missable: "Fight him before you tell Goldmask what the statue revealed, and before Maliketh: he does not appear once Goldmask's quest has moved on or Leyndell has become the Ashen Capital."
+          - id: 4
+            text: "On the path north of the sanctuary past the lift, patrolled by a [[Crucible Knight|Crucible Tree Knight]], an invisible scarab drops [[Barrier of Gold]]."
+            tags: [incantation]
+            get: ["Barrier of Gold"]
+            missable: "Lost after Maliketh."
+          - id: 5
+            text: "Past the two Perfumers on the stairs, jump from the railing onto the giant golden spear statue and climb it to the [[Bolt of Gransax]]; drop onto the gazebo roof below for a [[Stonesword Key]]."
+            tags: [weapon, key]
+            get: ["Bolt of Gransax"]
+            missable: "Lost after Maliketh (needed for the Legendary Armaments achievement)."
+      - id: leyndell-elden-throne
+        title: Queen's Bedchamber and Morgott
+        wiki: Morgott, the Omen King
+        items:
+          - id: 1
+            text: "From the sanctuary cross the bridge of dead Finger Readers: a [[Black Knife Assassin]] waits at the door. Touch the [[Queen's Bedchamber]] grace and pick up [[Blessing of the Erdtree]]."
+            tags: [boss, incantation]
+            get: ["Blessing of the Erdtree"]
+            missable: "Lost after Maliketh."
+          - id: 2
+            text: "Boss: [[Morgott, the Omen King]] (Melina and the Dung Eater can be summoned). Drops [[Morgott's Great Rune]] and the [[Remembrance of the Omen King]] (trade at [[Finger Reader Enia]])."
+            tags: [boss, upgrade]
+            get: ["Morgott's Great Rune", "Remembrance of the Omen King"]
+          - id: 5
+            text: "Trade the [[Remembrance of the Omen King]] with [[Finger Reader Enia]] for [[Morgott's Cursed Sword]] or the [[Regal Omen Bairn]]; a [[Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum) so you can take both. Enia now also sells the [[Fell Omen Cloak]] (12,000)."
+            tags: [armor]
+            get: ["Fell Omen Cloak"]
+          - id: 3
+            text: "Touch the thorns at the Erdtree, then rest at the [[Elden Throne]] grace: [[Melina]] gives you the [[Rold Medallion]]. Talk to everyone at the Roundtable Hold afterwards."
+            tags: [npc, key]
+            get: ["Rold Medallion"]
+          - id: 4
+            text: "Through the great doors at the eastern end of the avenue (open even before Morgott): at the back of the sandy lower area, without going up the stairs, a large [[Misbegotten]] guards a corpse with a [[Perfume Bottle]]. Up the stairs, the lever in the debate room lifts you to Morgott's seal, which is gone after his death: the way to the Forbidden Lands lift (Forbidden Lands section)."
+            tags: [misc]
+  - id: shunning-grounds
+    title: Subterranean Shunning-Grounds
+    wiki: Subterranean Shunning-Grounds
+    order: 180
+    level: "RL 90-110, +15-20 / +6-8"
+    note: "The sewers under Leyndell; unlike the city above they stay the same after Maliketh (then you enter through a manhole in the Ashen Capital). Entrance: from the Avenue Balcony grace go down the stairs, turn left past the greatbow knight, jump over the balcony toward the Thunderbolt scarab's courtyard and drop into the well in its northern corner."
+    groups:
+      - id: shunning-grounds-roadside
+        title: Underground Roadside and the pipe room
+        wiki: Subterranean Shunning-Grounds
+        items:
+          - id: 1
+            text: "Touch the [[Underground Roadside]] grace. Turn left out of its room: in the alcove across the main path, past an [[Omen]], a corpse holds the [[Bloodsoaked Mask]] and the [[Bloodsoaked Manchettes]]."
+            tags: [armor]
+            get: ["Bloodsoaked Mask", "Bloodsoaked Manchettes"]
+          - id: 2
+            text: "Down the ladder in that alcove is the pipe room full of [[Fanged Imp|Fanged Imps]]: follow the pipes and go up the stairs at the far side; a corpse guarded by an Omen holds [[Shadow Bait]], and the lever opens the gate back to the grace."
+            tags: [incantation]
+            get: ["Shadow Bait"]
+          - id: 3
+            text: "Drop down the large pipe to the bottom of the pipe room: two [[Giant Crayfish]] guard [[Mohg's Shackle]] (stuns Mohg twice per attempt). Run south-east to the [[Leyndell Catacombs]] grace."
+            tags: [key]
+            get: ["Mohg's Shackle"]
+          - id: 4
+            text: "From the Catacombs grace go up the stairs and right to the lift; up top, break the illusory walls under the stairs (and the one to the left) and kill the [[Spiritcaller Snail]]: the corpse holds the [[Haligdrake Talisman +1]]."
+            tags: [talisman]
+            get: ["Haligdrake Talisman +1"]
+          - id: 5
+            text: "Through the shortcut door south of the Underground Roadside grace, the long-tongued [[Imp]]s can drop the [[Imp Head (Long-Tongued)]]."
+            tags: [armor]
+            get: ["Imp Head (Long-Tongued)"]
+            farm: "Very rare (0.5%). The safest loop is to shoot the one visible across the room from the door, then rest at Underground Roadside and repeat. Use Discovery."
+      - id: shunning-grounds-catacombs
+        title: Leyndell Catacombs
+        wiki: Leyndell Catacombs
+        note: "Three near-identical looping floors; the boss room on the first floor is opened by a lever on the second floor."
+        items:
+          - id: 1
+            text: "On the first floor, ride the fire-breathing statue up to the balcony: in the dead-end room an Omen guards the [[Crucible Scale Talisman]]."
+            tags: [talisman]
+            get: ["Crucible Scale Talisman"]
+          - id: 2
+            text: "Loop up to the second floor and cross to the fake chapel; the corridor beyond ends above the first-floor coffin pool, where a lever unlocks the real boss room."
+            tags: [misc]
+          - id: 3
+            text: "Boss: [[Esgar, Priest of Blood]] (with two bloodhounds) next to the Leyndell Catacombs grace. Drops [[Lord of Blood's Exultation]]."
+            tags: [boss, talisman]
+            get: ["Lord of Blood's Exultation"]
+      - id: shunning-grounds-dung-eater
+        title: The Dung Eater's cell and the lower sewers
+        wiki: Dung Eater
+        note: "The Dung Eater sits in the Roundtable Hold. Do not kill him early: you lose the Mending Rune of the Fell Curse and his ending."
+        items:
+          - id: 1
+            text: "Talk to the [[Dung Eater]] in the Roundtable Hold with a [[Seedbed Curse]] in your inventory: he gives you the [[Sewer-Gaol Key]]."
+            tags: [npc, key]
+            get: ["Sewer-Gaol Key"]
+          - id: 2
+            text: "From the Underground Roadside go left to the end of the main road and drop through the hole in the grate. Follow the tunnel past three [[Miranda Sprout|Giant Miranda Sprouts]], climb the ladder, and pass the [[Fingercreeper]] (a corpse holds [[Lost Ashes of War]]): open the cell with the Sewer-Gaol Key and talk to the Dung Eater."
+            tags: [npc, misc]
+          - id: 3
+            text: "Back below the grate, follow the pipe on the right wall and drop through the first hole: in the room of [[Wraith Caller|Wraith Callers]] a corpse at the far end holds a [[Stonesword Key]]."
+            tags: [key]
+          - id: 4
+            text: "By the ladder up to the wooden double-door shortcut to the Underground Roadside, a cleaver-wielding Omen drops the [[Omen Bairn]]."
+            tags: [weapon]
+            get: ["Omen Bairn"]
+          - id: 5
+            text: "Through the shortcut, down the broken spiral stairs and the ladder to the basilisks and the Giant Miranda Sprout: the corpse hanging off the ledge holds the [[Nomad Ashes]]."
+            tags: [spirit]
+            get: ["Nomad Ashes"]
+          - id: 6
+            text: "Dung Eater's questline: talk to him in the Roundtable after freeing him, then go to Boggart's spot in the northern outer moat of the Capital Outskirts. Talk to Boggart, reload, and touch the wounded Boggart: the Dung Eater invades. Defeat him for the [[Sword of Milos]]; reload and take the [[Seedbed Curse]] from Boggart's body, along with his [[Iron Ball]], which carries [[Ash of War: Braggart's Roar]]."
+            tags: [npc, boss, weapon, aow]
+            get: ["Sword of Milos", "Ash of War: Braggart's Roar"]
+          - id: 7
+            text: "His real body is now tied to the chair in the sewer cell: give it Seedbed Curses. After the fifth (two of them are in Elphael, Haligtree section) he dies and leaves the [[Mending Rune of the Fell Curse]] and the [[Omen Set]]."
+            tags: [npc, key, armor]
+            get: ["Mending Rune of the Fell Curse", "Omen Set"]
+      - id: shunning-grounds-mohg
+        title: Mohg, the Omen and the Frenzied Flame Proscription
+        wiki: Cathedral of the Forsaken
+        note: "From the Underground Roadside, cross the pipes and the last pipe maze (follow the rat), then descend to the Forsaken Depths grace and the cathedral."
+        items:
+          - id: 1
+            text: "Boss: [[Mohg, the Omen]] in the [[Cathedral of the Forsaken]] (Mohg's Shackle; the Dung Eater can be summoned). Drops [[Bloodflame Talons]]. Open the chest at the altar for [[Erdtree's Favor +1]] and touch the grace."
+            tags: [boss, incantation, talisman]
+            get: ["Bloodflame Talons", "Erdtree's Favor +1"]
+          - id: 2
+            text: "After Morgott: hit the wall behind the altar chest to open the hidden way down (sealed by Morgott before). The tents along the beams can only be broken by a frenzied [[Nomad]]'s attack (or by reloading next to them): one holds the [[Nomadic Merchant's Set]]."
+            tags: [armor]
+            get: ["Nomadic Merchant's Set"]
+          - id: 3
+            text: "Drop to the lower beam: the alcove there holds [[Frenzied's Cookbook [2]]]. Drop down the coffins on the walls: the lowest one with a corpse holds [[Inescapable Frenzy]]."
+            tags: [cookbook, incantation]
+            get: ["Frenzied's Cookbook [2]", "Inescapable Frenzy"]
+          - id: 4
+            text: "In the hallway on the lowest level (mind the seated Nomad), pick up the [[Fingerprint Stone Shield]]; the breakable tent there holds [[Note: Miquella's Needle]]. Jump down: the floor breaks and you land at the [[Frenzied Flame Proscription]] grace."
+            tags: [weapon, misc]
+            get: ["Fingerprint Stone Shield"]
+          - id: 5
+            text: "Left of Hyetta's spot, roll into the illusory wall: chest with a [[Rune Arc]]. The wall behind the chest is illusory too and leads down to the Root-Facing Cliffs in Deeproot Depths (covered there)."
+            tags: [misc]
+          - id: 6
+            text: "If you finished her Liurnia steps, [[Lightseeker Hyetta]] waits at the grace: exhaust her dialogue. **Warning, Three Fingers:** taking off all your armor and opening the door to the [[Three Fingers]] makes you Lord of the Frenzied Flame: Melina leaves you for good and you are locked into that ending unless you later cure it with Miquella's Needle. Only do this deliberately (e.g. on a backup save). Afterwards Hyetta's questline ends: talk to her, reload, and the [[Frenzied Flame Seal]] lies where she stood."
+            tags: [npc, missable, weapon]
+            get: ["Frenzied Flame Seal"]
+            missable: "Accepting the Frenzied Flame ends Melina's questline (no Forge of the Giants scene with her)."

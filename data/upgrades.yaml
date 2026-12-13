@@ -1,0 +1,1186 @@
+page: upgrades
+title: "Upgrades & Progression Items"
+nav: Upgrades
+kind: list
+tab_order: 120
+intro: >-
+  Every permanent upgrade and progression item in the base game and [[Shadow of the Erdtree]]:
+  flask charges and potency, memory and talisman slots, Crystal Tears for the
+  [[Flask of Wondrous Physick]], the Scadutree and Revered Spirit Ash blessings, Great Runes,
+  Remembrances, Larval Tears, Deathroots, Ancient Dragon Smithing Stones, Whetblades,
+  Lost Ashes of War and Dragon Hearts.
+  Counted items get one checkbox per pickup spot, named after the spot; when one spot gives
+  several copies (two seeds under one tree, five fragments from one chalice) the text says so.
+  Unique items (Crystal Tears, Great Runes, Remembrances, Whetblades) use their plain names.
+sections:
+
+  - id: golden-seeds
+    title: Golden Seeds
+    wiki: Golden Seed
+    order: 10
+    note: "Each seed is spent at a Site of Grace to add Sacred Flask charges. 30 seeds take the flask from 4 to the maximum of 14 charges. The world holds 43 seeds (two trees give two each) plus the optional keepsake, so 42 checkboxes below."
+    groups:
+      - id: golden-seeds-start
+        title: Keepsake
+        items:
+          - name: "Golden Seed (Keepsake)"
+            wiki: Golden Seed
+            text: "[[Chapel of Anticipation]]: choose the Golden Seed as your keepsake during character creation."
+            missable: "Only offered as a starting keepsake."
+
+      - id: golden-seeds-limgrave
+        title: Limgrave, Weeping Peninsula and Stormveil Castle
+        items:
+          - name: "Golden Seed (Stormhill)"
+            wiki: Golden Seed
+            text: "[[Stormhill]]: under a golden sapling beside the road from the [[Stormgate]] towards [[Stormhill Shack]]."
+          - name: "Golden Seed (Stormhill Shack)"
+            wiki: Golden Seed
+            text: "[[Stormhill Shack]]: once [[Roderika]] has moved to the [[Roundtable Hold]] (rest at a grace in [[Liurnia of the Lakes]] or defeat [[Godrick the Grafted]]), the seed lies in the empty shack. If you gave her the [[Chrysalids' Memento]], she hands it over at the Hold instead."
+          - name: "Golden Seed (Fort Haight)"
+            wiki: Golden Seed
+            text: "[[Fort Haight]]: under the golden tree in front of the fort's entrance."
+          - name: "Golden Seed (Kenneth Haight)"
+            wiki: Golden Seed
+            text: "[[Limgrave]]: dropped by [[Kenneth Haight]] if you kill him (first met on the ruin west of the [[Third Church of Marika]], later at Fort Haight and in [[Stormveil Castle]])."
+            note: "Killing Kenneth ends his questline, so collect his quest rewards first."
+          - name: "Golden Seed (Fringefolk Hero's Grave)"
+            wiki: Golden Seed
+            text: "[[Fringefolk Hero's Grave]]: reward for defeating the [[Ulcerated Tree Spirit]] boss at the end of the dungeon."
+          - name: "Golden Seed (Weeping Peninsula)"
+            wiki: Golden Seed
+            text: "[[Weeping Peninsula]]: under a golden tree beside the road to [[Castle Morne]], south of the Castle Morne Rampart grace and close to the map fragment."
+          - name: "Golden Seed (Stormveil Castle)"
+            wiki: Golden Seed
+            text: "[[Stormveil Castle]]: under a golden tree near the Secluded Cell grace, next to the room where [[Nepheli Loux]] waits."
+          - name: "Golden Seed (Stormveil Tree Spirit)"
+            wiki: Golden Seed
+            text: "[[Stormveil Castle]]: dropped by the Lesser [[Ulcerated Tree Spirit]] in the hidden underground area below the castle."
+
+      - id: golden-seeds-liurnia
+        title: Liurnia of the Lakes
+        items:
+          - name: "Golden Seed (Academy Gate Town)"
+            wiki: Golden Seed
+            text: "[[Academy Gate Town]]: under a golden tree in the flooded town."
+          - name: "Golden Seed (Raya Lucaria Academy)"
+            wiki: Golden Seed
+            text: "[[Academy of Raya Lucaria]]: under a golden tree west of the courtyard past the [[Red Wolf of Radagon]], watched by wandering nobles. Needs the [[Academy Glintstone Key]]."
+          - name: "Golden Seed (Caria Manor)"
+            wiki: Golden Seed
+            text: "[[Caria Manor]]: under a golden tree on the upper level, past the room with the Manor Upper Level grace."
+          - name: "Golden Seed (Main Academy Gate)"
+            wiki: Golden Seed
+            text: "[[Liurnia of the Lakes]]: at the end of the broken bridge north of the Main Academy Gate grace."
+          - name: "Golden Seed (Ruin-Strewn Precipice)"
+            wiki: Golden Seed
+            text: "[[Liurnia of the Lakes]]: under a golden tree at the north end of the lake, south-west of the Ravine-Veiled Village grace near the [[Ruin-Strewn Precipice]]."
+
+      - id: golden-seeds-caelid
+        title: Caelid and Dragonbarrow
+        items:
+          - name: "Golden Seed (Bestial Sanctum)"
+            wiki: Golden Seed
+            text: "[[Greyoll's Dragonbarrow]]: under a golden tree on the road south of the [[Bestial Sanctum]]."
+          - name: "Golden Seed (Sellia)"
+            wiki: Golden Seed
+            text: "[[Sellia, Town of Sorcery]]: under a golden tree in the upper, northern part of the town."
+          - name: "Golden Seed (Redmane Castle Road)"
+            wiki: Golden Seed
+            text: "[[Caelid]]: under a golden tree on the road to [[Redmane Castle]], just south of the fork where a Nomadic Merchant camps."
+          - name: "Golden Seed (War-Dead Catacombs)"
+            wiki: Golden Seed
+            text: "[[War-Dead Catacombs]]: reward for defeating the [[Putrid Tree Spirit]]. The catacombs can only be entered after [[Starscourge Radahn]] is dead."
+
+      - id: golden-seeds-altus
+        title: Altus Plateau and Mt. Gelmir
+        items:
+          - name: "Golden Seed (Erdtree-Gazing Hill)"
+            wiki: Golden Seed
+            text: "[[Altus Plateau]]: under a golden tree near the Erdtree-Gazing Hill grace."
+          - name: "Golden Seed (Altus Highway Junction)"
+            wiki: Golden Seed
+            text: "[[Altus Plateau]]: under a golden tree north of the Altus Highway Junction grace."
+          - name: "Golden Seed (Altus Minor Erdtree)"
+            wiki: Golden Seed
+            text: "[[Altus Plateau]]: under a golden tree north-west of the Minor Erdtree."
+          - name: "Golden Seed (Windmill Village)"
+            wiki: Golden Seed
+            text: "[[Altus Plateau]]: under a golden tree south-east of [[Dominula, Windmill Village]], near the Highway Lookout Tower."
+          - name: "Golden Seed (Seethewater Ravine)"
+            wiki: Golden Seed
+            text: "[[Altus Plateau]]: under a golden tree in the ravine north of the Seethewater River on the way to [[Mt. Gelmir]], south of [[Seethewater Cave]]."
+          - name: "Golden Seed (Mt. Gelmir)"
+            wiki: Golden Seed
+            text: "[[Mt. Gelmir]]: under a golden tree north-west of the Road of Iniquity, west of the Ninth Mt. Gelmir Campsite and past the [[Full-Grown Fallingstar Beast]]."
+
+      - id: golden-seeds-capital
+        title: Capital Outskirts and Leyndell
+        items:
+          - name: "Golden Seed (Outer Wall Phantom Tree)"
+            wiki: Golden Seed
+            text: "[[Capital Outskirts]]: two seeds under the large golden tree next to the Outer Wall Phantom Tree grace."
+          - name: "Golden Seed (Capital Outskirts North Tree)"
+            wiki: Golden Seed
+            text: "[[Capital Outskirts]]: two more seeds under the large golden tree north of the Outer Wall Phantom Tree grace."
+          - name: "Golden Seed (Capital Outskirts Tree Spirit)"
+            wiki: Golden Seed
+            text: "[[Capital Outskirts]]: dropped by a Lesser [[Ulcerated Tree Spirit]] in the camp south of the Outer Wall Phantom Tree grace."
+          - name: "Golden Seed (West Capital Rampart)"
+            wiki: Golden Seed
+            text: "[[Leyndell, Royal Capital]]: under a golden tree guarded by a [[Valiant Gargoyle]] south of the West Capital Rampart grace. Still there in [[Leyndell, Ashen Capital]] if you missed it."
+          - name: "Golden Seed (Avenue Balcony)"
+            wiki: Golden Seed
+            text: "[[Leyndell, Royal Capital]]: dropped by a Lesser [[Ulcerated Tree Spirit]] west of the Avenue Balcony grace."
+
+      - id: golden-seeds-mountaintops
+        title: Mountaintops of the Giants
+        items:
+          - name: "Golden Seed (Forbidden Lands)"
+            wiki: Golden Seed
+            text: "[[Forbidden Lands]]: under a golden tree on the road to the [[Grand Lift of Rold]], near the [[Black Blade Kindred]]."
+          - name: "Golden Seed (Giants' Mountaintop Catacombs)"
+            wiki: Golden Seed
+            text: "[[Giants' Mountaintop Catacombs]]: reward for defeating the [[Ulcerated Tree Spirit]] boss."
+          - name: "Golden Seed (Flame Peak)"
+            wiki: Golden Seed
+            text: "[[Flame Peak]]: under a golden tree north-east of the Foot of the Forge grace, south of the Giants' Gravepost grace."
+          - name: "Golden Seed (Frozen River)"
+            wiki: Golden Seed
+            text: "[[Mountaintops of the Giants]]: under a golden tree beside the frozen river that runs north-east from the Minor Erdtree towards the Freezing Lake grace."
+
+      - id: golden-seeds-snowfield
+        title: Consecrated Snowfield and Crumbling Farum Azula
+        items:
+          - name: "Golden Seed (Consecrated Snowfield)"
+            wiki: Golden Seed
+            text: "[[Consecrated Snowfield]]: under a golden tree between the Consecrated Snowfield and Inner Consecrated Snowfield graces."
+          - name: "Golden Seed (Ordina)"
+            wiki: Golden Seed
+            text: "[[Consecrated Snowfield]]: under a golden tree south-west of [[Ordina, Liturgical Town]]."
+          - name: "Golden Seed (Dragon Temple)"
+            wiki: Golden Seed
+            text: "[[Crumbling Farum Azula]]: under a golden tree in the Dragon Temple area near the Dragon Temple grace."
+          - name: "Golden Seed (Dragon Temple Rooftop)"
+            wiki: Golden Seed
+            text: "[[Crumbling Farum Azula]]: under a golden tree south-east of the Dragon Temple Rooftop grace."
+
+      - id: golden-seeds-underground
+        title: Underground and Haligtree
+        items:
+          - name: "Golden Seed (Siofra River)"
+            wiki: Golden Seed
+            text: "[[Siofra River]]: under a golden tree across a stone bridge near the Below the Well grace."
+          - name: "Golden Seed (Mohgwyn Palace)"
+            wiki: Golden Seed
+            text: "[[Mohgwyn Palace]]: under a golden tree on an island in the southern part of the blood lake, among the giant crows."
+          - name: "Golden Seed (Nokstella)"
+            wiki: Golden Seed
+            text: "[[Nokstella, Eternal City]]: climb to the top of the city, leave the building holding the [[Moon of Nokstella]] and ride the lift beyond it down; the tree is on the western side."
+          - name: "Golden Seed (Grand Cloister)"
+            wiki: Golden Seed
+            text: "[[Grand Cloister]]: reward for defeating the [[Putrid Tree Spirit]] past the [[Lake of Rot]]."
+          - name: "Golden Seed (Elphael)"
+            wiki: Golden Seed
+            text: "[[Elphael, Brace of the Haligtree]]: dropped by the [[Putrid Tree Spirit]] in the rot lake near the Drainage Channel grace."
+
+  - id: sacred-tears
+    title: Sacred Tears
+    wiki: Sacred Tear
+    order: 20
+    note: "12 in total, each in a church, usually in front of the Marika statue. Each tear raises the healing and FP restoration of the Sacred Flasks by one step at a Site of Grace."
+    items:
+      - name: "Sacred Tear (Third Church of Marika)"
+        wiki: Sacred Tear
+        text: "[[Third Church of Marika]] (east [[Limgrave]], north of [[Mistwood]]): in front of the statue."
+      - name: "Sacred Tear (Callu Baptismal Church)"
+        wiki: Sacred Tear
+        text: "[[Callu Baptismal Church]] ([[Weeping Peninsula]], south side of the [[Ailing Village]]): in front of the statue."
+      - name: "Sacred Tear (Church of Pilgrimage)"
+        wiki: Sacred Tear
+        text: "[[Church of Pilgrimage]] (northern tip of the [[Weeping Peninsula]]): in front of the statue."
+      - name: "Sacred Tear (Fourth Church of Marika)"
+        wiki: Sacred Tear
+        text: "[[Fourth Church of Marika]] (west side of the [[Weeping Peninsula]]): in front of the statue."
+      - name: "Sacred Tear (Church of Irith)"
+        wiki: Sacred Tear
+        text: "[[Church of Irith]] (southern [[Liurnia of the Lakes]], where [[Thops]] sits): in front of the statue."
+      - name: "Sacred Tear (Bellum Church)"
+        wiki: Sacred Tear
+        text: "[[Bellum Church]] (northern [[Liurnia of the Lakes]], on the way to the [[Grand Lift of Dectus]]): in front of the statue."
+      - name: "Sacred Tear (Church of Inhibition)"
+        wiki: Sacred Tear
+        text: "[[Church of Inhibition]] ([[Liurnia of the Lakes]], on a hill north-west of [[Frenzied Flame Village]]): in front of the statue. [[Festering Fingerprint Vyke]] can invade here."
+      - name: "Sacred Tear (Church of the Plague)"
+        wiki: Sacred Tear
+        text: "[[Church of the Plague]] ([[Caelid]], on the cliffs east of [[Sellia, Town of Sorcery]], where [[Millicent]] is found): in front of the statue."
+      - name: "Sacred Tear (Second Church of Marika)"
+        wiki: Sacred Tear
+        text: "[[Second Church of Marika]] ([[Altus Plateau]], north of the Altus Highway Junction grace): in front of the statue."
+      - name: "Sacred Tear (Stormcaller Church)"
+        wiki: Sacred Tear
+        text: "[[Stormcaller Church]] (central [[Altus Plateau]], west of the Rampartside Path grace): in front of the statue."
+      - name: "Sacred Tear (Church of Repose)"
+        wiki: Sacred Tear
+        text: "[[Church of Repose]] ([[Mountaintops of the Giants]]): in front of the statue."
+      - name: "Sacred Tear (First Church of Marika)"
+        wiki: Sacred Tear
+        text: "[[First Church of Marika]] (south-eastern [[Mountaintops of the Giants]], south of the frozen lake): in front of the statue."
+
+  - id: memory-stones
+    title: Memory Stones
+    wiki: Memory Stone
+    order: 30
+    note: "8 in total. Each permanently adds one memory slot for sorceries and incantations."
+    items:
+      - name: "Memory Stone (Twin Maiden Husks)"
+        wiki: Memory Stone
+        text: "[[Roundtable Hold]]: buy it from the [[Twin Maiden Husks]] for 3,000 runes."
+      - name: "Memory Stone (Oridys's Rise)"
+        wiki: Memory Stone
+        text: "[[Oridys's Rise]] ([[Weeping Peninsula]]): strike the three invisible spectral turtles to break the seal (one north of the tower, one in the bushes to the north-east, one in the pond to the south-west; watch for splashes), then take the stone from the chest at the top."
+      - name: "Memory Stone (Testu's Rise)"
+        wiki: Memory Stone
+        text: "[[Testu's Rise]] ([[Liurnia of the Lakes]], by the Sorcerer's Isle grace): strike three spectral turtles (north of the tower, up a tree to the east, at the foot of a rocky outcrop to the south-east) to break the seal; the stone is in the chest at the top."
+      - name: "Memory Stone (Converted Tower)"
+        wiki: Memory Stone
+        text: "[[Converted Tower]] ([[Liurnia of the Lakes]]): perform the Erudition gesture at the Marika statue to open the tower, or climb the outside on [[Torrent]]; the stone is at the top."
+      - name: "Memory Stone (Red Wolf of Radagon)"
+        wiki: Memory Stone
+        text: "[[Academy of Raya Lucaria]]: reward for defeating the [[Red Wolf of Radagon]] in the Debate Parlor. Needs the [[Academy Glintstone Key]]."
+      - name: "Memory Stone (Seluvis's Rise)"
+        wiki: Memory Stone
+        text: "[[Seluvis's Rise]] ([[Three Sisters]]): in the chest at the top of the tower."
+      - name: "Memory Stone (Lenne's Rise)"
+        wiki: Memory Stone
+        text: "[[Lenne's Rise]] ([[Greyoll's Dragonbarrow]]): ride the spiritspring south of the tower and drop onto its balcony to get inside; the stone is in the chest at the top."
+      - name: "Memory Stone (Demi-Human Queen Maggie)"
+        wiki: Memory Stone
+        text: "[[Mt. Gelmir]]: reward for defeating [[Demi-Human Queen Maggie]] north-east of [[Hermit Village]]."
+
+  - id: talisman-pouches
+    title: Talisman Pouches
+    wiki: Talisman Pouch
+    order: 40
+    note: "3 in total. Each adds one talisman slot (four slots with all three)."
+    items:
+      - name: "Talisman Pouch (Margit)"
+        wiki: Talisman Pouch
+        text: "[[Stormveil Castle]] approach: reward for defeating [[Margit, the Fell Omen]] at the Castleward Tunnel. If you never fight Margit, [[Morgott, the Omen King]] drops it instead."
+      - name: "Talisman Pouch (Finger Reader Enia)"
+        wiki: Talisman Pouch
+        text: "[[Roundtable Hold]]: [[Finger Reader Enia]] gives it once you hold two Great Runes (two Shardbearers defeated). If you miss it, the [[Twin Maiden Husks]] sell it after [[Morgott, the Omen King]] is dead."
+      - name: "Talisman Pouch (Godfrey)"
+        wiki: Talisman Pouch
+        text: "[[Leyndell, Royal Capital]]: reward for defeating [[Godfrey, First Elden Lord]], the golden shade."
+
+  - id: crystal-tears
+    title: Crystal Tears
+    wiki: Crystal Tears
+    order: 50
+    note: "40 in total: 32 in the base game and 8 in the Realm of Shadow. Mix any two in the Flask of Wondrous Physick at a Site of Grace. Bosses guarding Minor Erdtrees often drop two tears at once. The Crimson, Cerulean and Ruptured tears exist twice each (left and right versions); both copies are listed."
+    groups:
+      - id: crystal-tears-base
+        title: Base game
+        items:
+          - name: "Crimson Crystal Tear (Third Church of Marika)"
+            wiki: Crimson Crystal Tear
+            text: "[[Third Church of Marika]]: in the stone basin together with the [[Flask of Wondrous Physick]]."
+          - name: "Greenspill Crystal Tear"
+            text: "[[Limgrave]]: on the altar at the Minor Erdtree in [[Mistwood]], together with the [[Spiked Cracked Tear]]."
+          - name: "Spiked Cracked Tear"
+            text: "[[Limgrave]]: on the altar at the Minor Erdtree in [[Mistwood]], together with the [[Greenspill Crystal Tear]]."
+          - name: "Strength-knot Crystal Tear"
+            text: "[[Limgrave]]: in a basin on a clifftop north-east of [[Stormhill Shack]] and west of [[Warmaster's Shack]], guarded by a [[Troll]]."
+          - name: "Crimsonburst Crystal Tear"
+            text: "[[Weeping Peninsula]]: dropped by the [[Erdtree Avatar]] at the Minor Erdtree, together with the [[Opaline Bubbletear]]."
+          - name: "Opaline Bubbletear"
+            text: "[[Weeping Peninsula]]: dropped by the [[Erdtree Avatar]] at the Minor Erdtree, together with the [[Crimsonburst Crystal Tear]]."
+          - name: "Faith-knot Crystal Tear"
+            text: "[[Weeping Peninsula]]: in a basin near the cliff edge north of the [[Demi-Human Forest Ruins]] (just east of the [[Church of Pilgrimage]]), guarded by [[Miranda Sprout|Miranda Sprouts]]."
+          - name: "Cerulean Crystal Tear (Liurnia)"
+            wiki: Cerulean Crystal Tear
+            text: "[[Liurnia of the Lakes]]: dropped by the [[Erdtree Avatar]] at the south-western Minor Erdtree (north of the Converted Tower grace), together with a [[Ruptured Crystal Tear]]."
+          - name: "Ruptured Crystal Tear (Liurnia)"
+            wiki: Ruptured Crystal Tear
+            text: "[[Liurnia of the Lakes]]: dropped by the [[Erdtree Avatar]] at the south-western Minor Erdtree (north of the Converted Tower grace), together with a [[Cerulean Crystal Tear]]."
+          - name: "Magic-Shrouding Cracked Tear"
+            text: "[[Liurnia of the Lakes]]: dropped by the [[Erdtree Avatar]] at the north-eastern Minor Erdtree, along with the Lightning- and Holy-Shrouding tears."
+          - name: "Lightning-Shrouding Cracked Tear"
+            text: "[[Liurnia of the Lakes]]: dropped by the [[Erdtree Avatar]] at the north-eastern Minor Erdtree, along with the Magic- and Holy-Shrouding tears."
+          - name: "Holy-Shrouding Cracked Tear"
+            text: "[[Liurnia of the Lakes]]: dropped by the [[Erdtree Avatar]] at the north-eastern Minor Erdtree, along with the Magic- and Lightning-Shrouding tears."
+          - name: "Dexterity-knot Crystal Tear"
+            text: "[[Liurnia of the Lakes]]: in a basin on a small island just north-west of the [[Scenic Isle]] grace, guarded by [[Second-Generation Albinauric|Albinaurics]]."
+          - name: "Intelligence-knot Crystal Tear"
+            text: "[[Liurnia of the Lakes]]: in a basin at the foot of the cliff south of [[Caria Manor]] (go north along the shore from the Sorcerer's Isle grace). [[Fingercreeper|Fingercreepers]] guard it, including a large one hidden in the ground beside the basin."
+          - name: "Flame-Shrouding Cracked Tear"
+            text: "[[Caelid]]: dropped by the [[Putrid Avatar]] at the Minor Erdtree down the cliffs north-east of the [[Smoldering Church]], together with the [[Greenburst Crystal Tear]]."
+          - name: "Greenburst Crystal Tear"
+            text: "[[Caelid]]: dropped by the [[Putrid Avatar]] at the Minor Erdtree north-east of the [[Smoldering Church]], together with the [[Flame-Shrouding Cracked Tear]]."
+          - name: "Windy Crystal Tear"
+            text: "[[Caelid]]: in a basin at the bottom of the cliff south of the Southern Aeonia Swamp Bank grace."
+          - name: "Opaline Hardtear"
+            text: "[[Greyoll's Dragonbarrow]]: dropped by the [[Putrid Avatar]] at the Minor Erdtree north of [[Fort Faroth]], together with the [[Stonebarb Cracked Tear]]."
+          - name: "Stonebarb Cracked Tear"
+            text: "[[Greyoll's Dragonbarrow]]: dropped by the [[Putrid Avatar]] at the Minor Erdtree north of [[Fort Faroth]], together with the [[Opaline Hardtear]]."
+          - name: "Speckled Hardtear"
+            text: "[[Altus Plateau]]: dropped by the [[Wormface]] at the Minor Erdtree west of the [[Woodfolk Ruins]], together with the [[Crimsonspill Crystal Tear]]."
+          - name: "Crimsonspill Crystal Tear"
+            text: "[[Altus Plateau]]: dropped by the [[Wormface]] at the Minor Erdtree west of the [[Woodfolk Ruins]], together with the [[Speckled Hardtear]]."
+          - name: "Purifying Crystal Tear"
+            text: "[[Second Church of Marika]] ([[Altus Plateau]]): dropped by [[Eleonora, Violet Bloody Finger]] when she invades at the church. She only appears after [[Bloody Finger Hunter Yura]] has moved there, either by advancing his quest (help him against the assassin at the [[Academy of Raya Lucaria]] and exhaust his dialogue) or because he died."
+          - name: "Leaden Hardtear"
+            text: "[[Mt. Gelmir]]: dropped by the [[Ulcerated Tree Spirit]] at the Minor Erdtree east of the Road of Iniquity grace, together with the [[Cerulean Hidden Tear]]."
+          - name: "Cerulean Hidden Tear"
+            text: "[[Mt. Gelmir]]: dropped by the [[Ulcerated Tree Spirit]] at the Minor Erdtree east of the Road of Iniquity grace, together with the [[Leaden Hardtear]]."
+          - name: "Crimson Crystal Tear (Capital Outskirts)"
+            wiki: Crimson Crystal Tear
+            text: "[[Capital Outskirts]]: in the basin at the foot of the Minor Erdtree, together with the [[Twiggy Cracked Tear]], guarded by an [[Omen]] and commoners."
+          - name: "Twiggy Cracked Tear"
+            text: "[[Capital Outskirts]]: in the basin at the foot of the Minor Erdtree, together with a [[Crimson Crystal Tear]], guarded by an [[Omen]] and commoners."
+          - name: "Winged Crystal Tear"
+            text: "[[Capital Outskirts]]: in a basin on the cliffs west of the Minor Erdtree and east of the [[Hermit Merchant's Shack]], guarded by [[Skeletal Snail|Skeletal Snails]] (plus a [[Deathbird]] at night)."
+          - name: "Cerulean Crystal Tear (Mountaintops)"
+            wiki: Cerulean Crystal Tear
+            text: "[[Mountaintops of the Giants]]: dropped by the [[Erdtree Avatar]] at the Minor Erdtree south-west of the Snow Valley Ruins Overlook grace, together with the [[Crimson Bubbletear]]."
+          - name: "Crimson Bubbletear"
+            text: "[[Mountaintops of the Giants]]: dropped by the [[Erdtree Avatar]] at the Minor Erdtree south-west of the Snow Valley Ruins Overlook grace, together with a [[Cerulean Crystal Tear]]."
+          - name: "Crimsonwhorl Bubbletear"
+            text: "[[Mountaintops of the Giants]]: at the end of a cliffside path that starts north-east of the [[Foot of the Forge]] grace and ends east of the Giants' Gravepost grace (not reachable from that grace). A few [[Fingercreeper|Fingercreepers]] line the path."
+          - name: "Ruptured Crystal Tear (Consecrated Snowfield)"
+            wiki: Ruptured Crystal Tear
+            text: "[[Consecrated Snowfield]]: dropped by the [[Putrid Avatar]] at the Minor Erdtree east of [[Ordina, Liturgical Town]], together with the [[Thorny Cracked Tear]]."
+          - name: "Thorny Cracked Tear"
+            text: "[[Consecrated Snowfield]]: dropped by the [[Putrid Avatar]] at the Minor Erdtree east of [[Ordina, Liturgical Town]], together with a [[Ruptured Crystal Tear]]."
+
+      - id: crystal-tears-dlc
+        title: Realm of Shadow
+        dlc: true
+        note: "Every DLC tear is dropped by a Furnace Golem. Golems with armored legs can only be hurt by throwing Hefty Fire Pots or Hefty Furnace Pots into the basket on their head."
+        items:
+          - name: "Viridian Hidden Tear"
+            text: "[[Gravesite Plain]]: dropped by the [[Furnace Golem]] south of the Ellac River Downstream grace, on the way to the [[Cerulean Coast]]."
+          - name: "Deflecting Hardtear"
+            text: "[[Gravesite Plain]]: dropped by the [[Furnace Golem]] near the [[Scorched Ruins]]."
+          - name: "Crimsonburst Dried Tear"
+            text: "[[Scadu Altus]]: dropped by the [[Furnace Golem]] in the middle of the [[Messmer Soldier]] encampment just outside [[Shadow Keep]]."
+          - name: "Oil-Soaked Tear"
+            text: "[[Scadu Altus]]: dropped by the [[Furnace Golem]] standing in the water south-east of the Castle Watering Hole grace, on the way to the [[Ruins of Unte]]."
+          - name: "Bloodsucking Cracked Tear"
+            text: "[[Ruins of Unte]] ([[Scadu Altus]]): dropped by the unlit [[Furnace Golem]] blocking the entrance to the ruins."
+          - name: "Cerulean-Sapping Cracked Tear"
+            text: "[[Scadu Altus]]: dropped by the [[Furnace Golem]] in the east, north-west of the Bridge Leading to the Village grace. Its legs are armored, so bring Hefty Fire Pots or [[Hefty Furnace Pot|Hefty Furnace Pots]]."
+          - name: "Crimson-Sapping Cracked Tear"
+            text: "[[Ancient Ruins of Rauh]]: dropped by the [[Furnace Golem]] in the western part of the ruins."
+          - name: "Glovewort Crystal Tear"
+            text: "[[Charo's Hidden Grave]]: dropped by the [[Furnace Golem]] on the western cliffs. Its legs are armored, so bring Hefty Fire Pots or [[Hefty Furnace Pot|Hefty Furnace Pots]]."
+
+  - id: scadutree-fragments
+    title: Scadutree Fragments
+    wiki: Scadutree Fragment
+    order: 60
+    dlc: true
+    note: "50 in total. Consume them at a Site of Grace to raise the Scadutree Blessing, which only works in the Realm of Shadow; all 50 are needed for blessing level 20. Many sit next to a Miquella's Cross or a Marika statue, and the rest come from shadowpot carriers, Golden Hippopotamuses or bowls. One checkbox per spot (41); spots with more than one fragment say so."
+    groups:
+      - id: scadutree-fragments-gravesite
+        title: Gravesite Plain (10)
+        items:
+          - name: "Scadutree Fragment (Three-Path Cross)"
+            wiki: Scadutree Fragment
+            text: "[[Gravesite Plain]]: next to the Miquella's Cross at the Three-Path Cross grace."
+          - name: "Scadutree Fragment (Castle Front)"
+            wiki: Scadutree Fragment
+            text: "[[Gravesite Plain]]: by the Marika statue in the soldiers' encampment at the Castle Front, past the [[Ellac Greatbridge]]."
+          - name: "Scadutree Fragment (Church of Consolation)"
+            wiki: Scadutree Fragment
+            text: "[[Church of Consolation]] ([[Gravesite Plain]]): two fragments at the church."
+          - name: "Scadutree Fragment (Main Gate Cross)"
+            wiki: Scadutree Fragment
+            text: "[[Gravesite Plain]]: next to the Miquella's Cross at the Main Gate Cross grace, outside [[Belurat, Tower Settlement]]."
+          - name: "Scadutree Fragment (Belurat)"
+            wiki: Scadutree Fragment
+            text: "[[Belurat, Tower Settlement]]: hidden behind rubble where the [[Man-Fly|Man-Flies]] ambush you."
+          - name: "Scadutree Fragment (Scorched Ruins Shadowpot)"
+            wiki: Scadutree Fragment
+            text: "[[Gravesite Plain]]: dropped by a pot-carrying shadow that runs away in the gravesite east of the [[Scorched Ruins]] grace; kill it quickly."
+          - name: "Scadutree Fragment (Cliffroad Terminus Shadowpot)"
+            wiki: Scadutree Fragment
+            text: "[[Gravesite Plain]]: dropped by a pot-carrying shadow in the gravesite south-west of the Cliffroad Terminus grace (west of [[Prospect Town]]), among other shadows and a dog. It also drops a [[Silver Horn Tender]]."
+          - name: "Scadutree Fragment (Castle Ensis Checkpoint)"
+            wiki: Scadutree Fragment
+            text: "[[Castle Ensis]]: next to the Miquella's Cross at the Castle Ensis Checkpoint grace, inside the castle behind the first Black Knight."
+          - name: "Scadutree Fragment (Pillar Path Cross)"
+            wiki: Scadutree Fragment
+            text: "[[Gravesite Plain]]: next to the Miquella's Cross at the Pillar Path Cross grace, reached by the fork in the road from the Castle Front grace."
+
+      - id: scadutree-fragments-scadu-altus
+        title: Scadu Altus (12)
+        items:
+          - name: "Scadutree Fragment (Highroad Cross)"
+            wiki: Scadutree Fragment
+            text: "[[Scadu Altus]]: next to the Miquella's Cross at the Highroad Cross grace."
+          - name: "Scadutree Fragment (Church of the Crusade)"
+            wiki: Scadutree Fragment
+            text: "[[Church of the Crusade]] ([[Scadu Altus]]): two fragments at the church."
+          - name: "Scadutree Fragment (Shadow Keep Encampment)"
+            wiki: Scadutree Fragment
+            text: "[[Scadu Altus]]: in the soldiers' encampment south of [[Shadow Keep]], guarded by a [[Furnace Golem]]."
+          - name: "Scadutree Fragment (Moorth Shadowpot)"
+            wiki: Scadutree Fragment
+            text: "[[Scadu Altus]]: dropped by a pot-carrying shadow south of the [[Moorth Ruins]]."
+          - name: "Scadutree Fragment (Moorth Cave Statue)"
+            wiki: Scadutree Fragment
+            text: "[[Scadu Altus]]: by the Marika statue at the cave north of the [[Moorth Ruins]], next to the pond."
+          - name: "Scadutree Fragment (Moorth Ruins)"
+            wiki: Scadutree Fragment
+            text: "[[Moorth Ruins]] ([[Scadu Altus]]): next to the Miquella's Cross at the Moorth Ruins grace."
+          - name: "Scadutree Fragment (Moorth Encampment)"
+            wiki: Scadutree Fragment
+            text: "[[Scadu Altus]]: by the Marika statue in the [[Messmer Soldier]] encampment north-west of the Moorth Ruins grace."
+          - name: "Scadutree Fragment (Scaduview Cross)"
+            wiki: Scadutree Fragment
+            text: "[[Scadu Altus]]: next to the Miquella's Cross at the Scaduview Cross grace."
+          - name: "Scadutree Fragment (Recluses' River Downstream)"
+            wiki: Scadutree Fragment
+            text: "[[Recluses' River]] ([[Scadu Altus]]): two fragments, one from each of the two hippopotamuses in the water near the Recluses' River Downstream grace."
+          - name: "Scadutree Fragment (Recluses' River Upstream)"
+            wiki: Scadutree Fragment
+            text: "[[Recluses' River]] ([[Scadu Altus]]): on a coffin below the waterfall near the Recluses' River Upstream grace."
+
+      - id: scadutree-fragments-rauh-base
+        title: Rauh Base and Abyssal Woods (4)
+        items:
+          - name: "Scadutree Fragment (Temple Town Ruins)"
+            wiki: Scadutree Fragment
+            text: "[[Rauh Base]]: on the bridge at the Temple Town Ruins."
+          - name: "Scadutree Fragment (Abyssal Woods)"
+            wiki: Scadutree Fragment
+            text: "[[Abyssal Woods]]: on a corpse north-west of the Abyssal Woods grace."
+          - name: "Scadutree Fragment (Abandoned Church)"
+            wiki: Scadutree Fragment
+            text: "[[Abyssal Woods]]: two fragments in front of the altar inside the Abandoned Church."
+
+      - id: scadutree-fragments-shadow-keep
+        title: Shadow Keep (11)
+        items:
+          - name: "Scadutree Fragment (Golden Hippopotamus)"
+            wiki: Scadutree Fragment
+            text: "[[Shadow Keep]]: two fragments for defeating the [[Golden Hippopotamus]] boss at the main gate."
+          - name: "Scadutree Fragment (Church District)"
+            wiki: Scadutree Fragment
+            text: "[[Shadow Keep, Church District]]: in the hand of a statue."
+          - name: "Scadutree Fragment (Dark Chamber Entrance)"
+            wiki: Scadutree Fragment
+            text: "[[Shadow Keep]]: by the statue at the Dark Chamber Entrance grace."
+          - name: "Scadutree Fragment (Storehouse, Fourth Floor)"
+            wiki: Scadutree Fragment
+            text: "[[Specimen Storehouse]] ([[Shadow Keep]]): next to the Miquella's Cross at the Storehouse, Fourth Floor grace."
+          - name: "Scadutree Fragment (Back Gate)"
+            wiki: Scadutree Fragment
+            text: "[[Shadow Keep]]: at the Marika statue east of the Shadow Keep, Back Gate grace."
+          - name: "Scadutree Fragment (Scadutree Chalice)"
+            wiki: Scadutree Fragment
+            text: "[[Shadow Keep]]: five fragments by the [[Scadutree Chalice]] behind the keep."
+
+      - id: scadutree-fragments-rauh
+        title: Ancient Ruins of Rauh (4)
+        items:
+          - name: "Scadutree Fragment (Viaduct Minor Tower)"
+            wiki: Scadutree Fragment
+            text: "[[Ancient Ruins of Rauh]]: dropped by the hippopotamus in the pond south, then south-west of the Viaduct Minor Tower grace."
+          - name: "Scadutree Fragment (Rauh Shadowpot)"
+            wiki: Scadutree Fragment
+            text: "[[Ancient Ruins of Rauh]]: dropped by a pot-carrying shadow just east-north-east of [[Crucible Knight Devonia]], past the spider-scorpions."
+          - name: "Scadutree Fragment (Rauh Ancient Ruins, East)"
+            wiki: Scadutree Fragment
+            text: "[[Ancient Ruins of Rauh]]: next to the Miquella's Cross at the Rauh Ancient Ruins, East grace."
+          - name: "Scadutree Fragment (Rauh West Altar)"
+            wiki: Scadutree Fragment
+            text: "[[Ancient Ruins of Rauh]]: on an altar west of the Rauh Ancient Ruins, West grace, guarded by a Horned Warrior."
+
+      - id: scadutree-fragments-enir-ilim
+        title: Enir-Ilim (4)
+        items:
+          - name: "Scadutree Fragment (Spiral Rise)"
+            wiki: Scadutree Fragment
+            text: "[[Enir-Ilim]]: next to the Miquella's Cross at the Spiral Rise grace."
+          - name: "Scadutree Fragment (Outer Tower)"
+            wiki: Scadutree Fragment
+            text: "[[Enir-Ilim]]: on the altar in the small outer tower north-west of the Spiral Rise grace, up the stairs past a Revered Spirit Ash."
+          - name: "Scadutree Fragment (Cleansing Chamber Anteroom)"
+            wiki: Scadutree Fragment
+            text: "[[Enir-Ilim]]: on the altar near the Cleansing Chamber Anteroom grace."
+          - name: "Scadutree Fragment (Belurat Secret Room)"
+            wiki: Scadutree Fragment
+            text: "[[Enir-Ilim]]: from the Spiral Rise grace, drop off the south side of the bridge to the east and work down the towers and arches, then jump through a window into a hidden room of [[Belurat, Tower Settlement]]; the fragment is on its altar."
+
+      - id: scadutree-fragments-other
+        title: Cerulean Coast, Charo's Hidden Grave, Stone Coffin Fissure and Jagged Peak (5)
+        items:
+          - name: "Scadutree Fragment (Charo's Hidden Grave)"
+            wiki: Scadutree Fragment
+            text: "[[Charo's Hidden Grave]]: dropped by the hippopotamus in the central lake."
+          - name: "Scadutree Fragment (Cerulean Coast Cave)"
+            wiki: Scadutree Fragment
+            text: "[[Cerulean Coast]]: in the cave guarded by a Demi-Human Chief, in the ravine north-east of the Cerulean Coast West grace."
+          - name: "Scadutree Fragment (Cerulean Coast Cross)"
+            wiki: Scadutree Fragment
+            text: "[[Cerulean Coast]]: next to the Miquella's Cross at the Cerulean Coast Cross grace."
+          - name: "Scadutree Fragment (Fissure Cross)"
+            wiki: Scadutree Fragment
+            text: "[[Stone Coffin Fissure]]: next to the Miquella's Cross at the Fissure Cross grace."
+          - name: "Scadutree Fragment (Jagged Peak)"
+            wiki: Scadutree Fragment
+            text: "[[Jagged Peak]]: on a corpse past the falling boulders, after riding two spiritsprings up the mountain."
+
+  - id: revered-spirit-ash
+    title: Revered Spirit Ash
+    wiki: Revered Spirit Ash
+    order: 70
+    dlc: true
+    note: "25 in total. Consume them at a Site of Grace to raise the Revered Spirit Ash Blessing, which strengthens Spirit Ashes and Torrent in the Realm of Shadow. One checkbox per spot (23); spots with two ashes say so."
+    groups:
+      - id: revered-spirit-ash-gravesite
+        title: Gravesite Plain and Belurat (9)
+        items:
+          - name: "Revered Spirit Ash (Gravesite Plain Waterfall)"
+            wiki: Revered Spirit Ash
+            text: "[[Gravesite Plain]]: on an altar on the eastern cliffs by a waterfall, between the [[Scorched Ruins]] and the [[Church of Consolation]] (north-east of the Gravesite Plain grace, past the white tree hung with bodies)."
+          - name: "Revered Spirit Ash (Abandoned Ailing Village)"
+            wiki: Revered Spirit Ash
+            text: "[[Gravesite Plain]]: in the [[Abandoned Ailing Village]], among the [[Man-Fly|Man-Flies]]."
+          - name: "Revered Spirit Ash (Prospect Town Pond)"
+            wiki: Revered Spirit Ash
+            text: "[[Gravesite Plain]]: on an altar in the pond east of the Cliffroad Terminus grace near [[Prospect Town]], guarded by turtles."
+          - name: "Revered Spirit Ash (Ellac River Cave)"
+            wiki: Revered Spirit Ash
+            text: "[[Gravesite Plain]]: on the altar at the Ellac River Cave grace."
+          - name: "Revered Spirit Ash (Belurat Spider Room)"
+            wiki: Revered Spirit Ash
+            text: "[[Belurat, Tower Settlement]]: two ashes on an altar along the entrance path from the Main Gate Cross grace, just past the first large spider-scorpion."
+          - name: "Revered Spirit Ash (Belurat Shadowpot)"
+            wiki: Revered Spirit Ash
+            text: "[[Belurat, Tower Settlement]]: dropped by a pot-carrying shadow just before the bridge with a Horned Warrior; it also drops a [[Golden Horn Tender]]."
+          - name: "Revered Spirit Ash (Belurat Stagefront)"
+            wiki: Revered Spirit Ash
+            text: "[[Belurat, Tower Settlement]]: on an altar reached by walking across a tree, before the stairs to the Stagefront grace."
+          - name: "Revered Spirit Ash (Belurat Lift)"
+            wiki: Revered Spirit Ash
+            text: "[[Belurat, Tower Settlement]]: after the [[Divine Beast Dancing Lion]], take the lift to the east."
+
+      - id: revered-spirit-ash-scadu
+        title: Rauh Base, Scadu Altus and Midra's Manse (7)
+        items:
+          - name: "Revered Spirit Ash (Temple Town Ruins)"
+            wiki: Revered Spirit Ash
+            text: "[[Rauh Base]]: on an altar south of the Temple Town Ruins."
+          - name: "Revered Spirit Ash (Moorth Shack)"
+            wiki: Revered Spirit Ash
+            text: "[[Scadu Altus]]: in a shack east of the [[Moorth Ruins]]."
+          - name: "Revered Spirit Ash (Bonny Village Ravine)"
+            wiki: Revered Spirit Ash
+            text: "[[Scadu Altus]]: at the north end of the ravine below [[Bonny Village]]."
+          - name: "Revered Spirit Ash (Ruins of Unte)"
+            wiki: Revered Spirit Ash
+            text: "[[Scadu Altus]]: south-east of the [[Ruins of Unte]]."
+          - name: "Revered Spirit Ash (Village of Flies)"
+            wiki: Revered Spirit Ash
+            text: "[[Village of Flies]] ([[Scadu Altus]])."
+          - name: "Revered Spirit Ash (Midra's Manse Library)"
+            wiki: Revered Spirit Ash
+            text: "[[Midra's Manse]]: dropped by a Large Inquisitor in a hidden room in the section after the Midra's Library grace."
+          - name: "Revered Spirit Ash (Midra's Manse Chandelier)"
+            wiki: Revered Spirit Ash
+            text: "[[Midra's Manse]]: on the chandelier you can jump onto from the Second Floor Chamber grace."
+
+      - id: revered-spirit-ash-keep
+        title: Shadow Keep and Ancient Ruins of Rauh (5)
+        items:
+          - name: "Revered Spirit Ash (Storehouse Divine Beast Statue)"
+            wiki: Revered Spirit Ash
+            text: "[[Specimen Storehouse]] ([[Shadow Keep]]): on top of the large Divine Beast statue."
+          - name: "Revered Spirit Ash (Storehouse, Seventh Floor)"
+            wiki: Revered Spirit Ash
+            text: "[[Specimen Storehouse]] ([[Shadow Keep]]): at the small Divine Beast statue north-east of the Storehouse, Seventh Floor grace."
+          - name: "Revered Spirit Ash (Viaduct Minor Tower Shadowpot)"
+            wiki: Revered Spirit Ash
+            text: "[[Ancient Ruins of Rauh]]: dropped by a pot-carrying shadow in a small ruin west-north-west of the Viaduct Minor Tower grace."
+          - name: "Revered Spirit Ash (Rauh West Gazebo)"
+            wiki: Revered Spirit Ash
+            text: "[[Ancient Ruins of Rauh]]: on the altar in a gazebo by a pond; head west from the Rauh Ancient Ruins, West grace, then north."
+          - name: "Revered Spirit Ash (Rauh Shadowpot)"
+            wiki: Revered Spirit Ash
+            text: "[[Ancient Ruins of Rauh]]: dropped by a pot-carrying shadow north-west of the gazebo above, down off the right side of the main path; it also drops a [[Silver Horn Tender]]."
+
+      - id: revered-spirit-ash-enir-ilim
+        title: Enir-Ilim (4)
+        items:
+          - name: "Revered Spirit Ash (First Rise Inquisitor)"
+            wiki: Revered Spirit Ash
+            text: "[[Enir-Ilim]]: dropped by the Large Inquisitor south of the First Rise grace."
+          - name: "Revered Spirit Ash (Man-Fly Altar)"
+            wiki: Revered Spirit Ash
+            text: "[[Enir-Ilim]]: two ashes on an altar guarded by [[Man-Fly|Man-Flies]]; drop down the hole just after the first bridge from the First Rise grace and go right."
+          - name: "Revered Spirit Ash (Spiral Rise Rooftops)"
+            wiki: Revered Spirit Ash
+            text: "[[Enir-Ilim]]: leave through the windows near the Spiral Rise grace and cross the rooftops past the Gravebirds to a small room."
+
+  - id: great-runes
+    title: Great Runes
+    wiki: Great Runes
+    order: 80
+    note: "A Shardbearer's Great Rune does nothing until it is restored at its Divine Tower: carry it up to the tower's top. After that, equip it at a Site of Grace and use a [[Rune Arc]] to activate it until you die. Holding two Great Runes also lets you enter Leyndell. Mending Runes (quest items for the endings) are not listed here."
+    items:
+      - name: "Godrick's Great Rune"
+        text: "[[Stormveil Castle]]: reward for defeating [[Godrick the Grafted]]. Restore it at the [[Divine Tower of Limgrave]], reached over the broken bridge from Stormveil; a [[Sending Gate]] crosses the gap and [[Guardian Golem|Guardian Golems]] guard the bridge."
+      - name: "Great Rune of the Unborn"
+        text: "[[Academy of Raya Lucaria]]: reward for defeating [[Rennala, Queen of the Full Moon]]. It needs no restoring and grants no bonus; with it, Rennala lets you respec your attributes using [[Larval Tear|Larval Tears]]."
+      - name: "Radahn's Great Rune"
+        text: "[[Redmane Castle]]: reward for defeating [[Starscourge Radahn]] during the Radahn Festival. Restore it at the [[Divine Tower of Caelid]] in northern [[Greyoll's Dragonbarrow]]; the only way up is along the outside ledges and ladders."
+      - name: "Morgott's Great Rune"
+        text: "[[Leyndell, Royal Capital]]: reward for defeating [[Morgott, the Omen King]]. Restore it at the [[Divine Tower of East Altus]]: take the bridge from the [[Forbidden Lands]] and defeat the [[Fell Twins]] who ambush you on it."
+      - name: "Rykard's Great Rune"
+        text: "[[Volcano Manor]]: reward for defeating [[Rykard, Lord of Blasphemy]]. Restore it at the [[Divine Tower of West Altus]], which can only be reached through the [[Sealed Tunnel]]."
+      - name: "Mohg's Great Rune"
+        text: "[[Mohgwyn Palace]]: reward for defeating [[Mohg, Lord of Blood]]. Restore it at the [[Divine Tower of East Altus]] (bridge from the [[Forbidden Lands]], [[Fell Twins]] fight)."
+      - name: "Malenia's Great Rune"
+        text: "[[Elphael, Brace of the Haligtree]]: reward for defeating [[Malenia, Blade of Miquella]]. Restore it at the [[Isolated Divine Tower]] through the [[Sending Gate]] on the [[Divine Bridge]]; reach the bridge with the teleport chest in the [[Tower of Return]] or the lift behind a closed door in the main hall of the [[Fortified Manor]]."
+        note: "Once [[Maliketh, the Black Blade]] is defeated, the Divine Bridge can only be reached through the Tower of Return."
+      - name: "Miquella's Great Rune"
+        dlc: true
+        text: "[[Scadutree Base]]: reward for defeating the [[Scadutree Avatar]]. It needs no restoring; equip it for the fight with [[Promised Consort Radahn]] to resist [[Miquella]]'s charm."
+
+  - id: remembrances
+    title: Remembrances
+    wiki: Remembrances
+    order: 90
+    note: "25 remembrances (15 base game, 10 DLC) plus the Heart of Bayle. Each can be consumed for runes or traded with [[Finger Reader Enia]] at the [[Roundtable Hold]] for one of two (three for A God and a Lord) items; Enia's shop stays usable at her body after Maliketh. To get the other reward, duplicate the remembrance: each of the 7 [[Wandering Mausoleum|Wandering Mausoleums]] duplicates one per playthrough (the two bell-less ones in Liurnia's Mausoleum Compound refuse Shardbearer remembrances), and the Realm of Shadow has Remembrance Duplication Coffins (for example at the [[Finger Ruins of Rhia]] and the [[Cathedral of Manus Metyr]])."
+    groups:
+      - id: remembrances-base
+        title: Base game
+        items:
+          - name: "Remembrance of the Grafted"
+            text: "[[Stormveil Castle]]: dropped by [[Godrick the Grafted]]."
+            note: "Enia trade: [[Axe of Godrick]] or [[Grafted Dragon]]."
+          - name: "Remembrance of the Full Moon Queen"
+            text: "[[Academy of Raya Lucaria]]: dropped by [[Rennala, Queen of the Full Moon]]."
+            note: "Enia trade: [[Carian Regal Scepter]] or [[Rennala's Full Moon]]."
+          - name: "Remembrance of the Starscourge"
+            text: "[[Redmane Castle]]: dropped by [[Starscourge Radahn]] during the Radahn Festival."
+            note: "Enia trade: [[Starscourge Greatsword]] or [[Lion Greatbow]]."
+          - name: "Remembrance of the Regal Ancestor"
+            text: "[[Nokron, Eternal City]]: dropped by the [[Regal Ancestor Spirit]]."
+            note: "Enia trade: [[Winged Greathorn]] or [[Ancestral Spirit's Horn]]."
+          - name: "Remembrance of the Naturalborn"
+            text: "[[Grand Cloister]]: dropped by [[Astel, Naturalborn of the Void]] past the [[Lake of Rot]]."
+            note: "Enia trade: [[Bastard's Stars]] or [[Ash of War: Waves of Darkness]]."
+          - name: "Remembrance of the Blasphemous"
+            text: "[[Volcano Manor]]: dropped by [[Rykard, Lord of Blasphemy]]."
+            note: "Enia trade: [[Blasphemous Blade]] or [[Rykard's Rancor]]."
+          - name: "Remembrance of the Omen King"
+            text: "[[Leyndell, Royal Capital]]: dropped by [[Morgott, the Omen King]]."
+            note: "Enia trade: [[Morgott's Cursed Sword]] or [[Regal Omen Bairn]]."
+          - name: "Remembrance of the Fire Giant"
+            text: "[[Mountaintops of the Giants]]: dropped by the [[Fire Giant]]."
+            note: "Enia trade: [[Giant's Red Braid]] or [[Burn, O Flame!]]."
+          - name: "Remembrance of the Blood Lord"
+            text: "[[Mohgwyn Palace]]: dropped by [[Mohg, Lord of Blood]]."
+            note: "Enia trade: [[Mohgwyn's Sacred Spear]] or [[Bloodboon]]."
+          - name: "Remembrance of the Lichdragon"
+            text: "[[Deeproot Depths]]: dropped by [[Lichdragon Fortissax]], fought in [[Fia]]'s dream at the Prince of Death's Throne."
+            note: "Enia trade: [[Fortissax's Lightning Spear]] or [[Death Lightning]]."
+            missable: "Fortissax only appears during Fia's questline; if her quest breaks before that step, this remembrance is lost for the playthrough."
+          - name: "Remembrance of the Black Blade"
+            text: "[[Crumbling Farum Azula]]: dropped by [[Maliketh, the Black Blade]]."
+            note: "Enia trade: [[Maliketh's Black Blade]] or [[Black Blade]]."
+          - name: "Remembrance of the Dragonlord"
+            text: "[[Crumbling Farum Azula]]: dropped by the optional [[Dragonlord Placidusax]]."
+            note: "Enia trade: [[Dragon King's Cragblade]] or [[Placidusax's Ruin]]."
+          - name: "Remembrance of Hoarah Loux"
+            text: "[[Leyndell, Ashen Capital]]: dropped by [[Godfrey, First Elden Lord]] ([[Hoarah Loux, Warrior]]) at the Elden Throne."
+            note: "Enia trade: [[Axe of Godfrey]] or [[Ash of War: Hoarah Loux's Earthshaker]]."
+          - name: "Remembrance of the Rot Goddess"
+            text: "[[Elphael, Brace of the Haligtree]]: dropped by [[Malenia, Blade of Miquella]]."
+            note: "Enia trade: [[Hand of Malenia]] or [[Scarlet Aeonia]]."
+          - name: "Elden Remembrance"
+            text: "[[Leyndell, Ashen Capital]]: dropped by the [[Elden Beast]], the final boss."
+            note: "Enia trade: [[Marika's Hammer]] or [[Sacred Relic Sword]]."
+
+      - id: remembrances-dlc
+        title: Shadow of the Erdtree
+        dlc: true
+        items:
+          - name: "Remembrance of the Dancing Lion"
+            text: "[[Belurat, Tower Settlement]]: dropped by the [[Divine Beast Dancing Lion]]."
+            note: "Enia trade: [[Enraged Divine Beast]] or [[Ash of War: Divine Beast Frost Stomp]]."
+          - name: "Remembrance of the Twin Moon Knight"
+            text: "[[Castle Ensis]]: dropped by [[Rellana, Twin Moon Knight]]."
+            note: "Enia trade: [[Rellana's Twin Blades]] or [[Rellana's Twin Moons]]."
+          - name: "Remembrance of the Wild Boar Rider"
+            text: "[[Scadu Altus]]: dropped by [[Commander Gaius]], behind the back gate of [[Shadow Keep]]."
+            note: "Enia trade: [[Sword Lance]] or [[Blades of Stone]]."
+          - name: "Remembrance of the Impaler"
+            text: "[[Shadow Keep]]: dropped by [[Messmer the Impaler]]."
+            note: "Enia trade: [[Spear of the Impaler]] or [[Messmer's Orb]]."
+          - name: "Remembrance of the Shadow Sunflower"
+            text: "[[Scadutree Base]]: dropped by the [[Scadutree Avatar]]."
+            note: "Enia trade: [[Shadow Sunflower Blossom]] or [[Land of Shadow]]."
+          - name: "Remembrance of the Saint of the Bud"
+            text: "[[Church of the Bud]] ([[Ancient Ruins of Rauh]]): dropped by [[Romina, Saint of the Bud]]."
+            note: "Enia trade: [[Poleblade of the Bud]] or [[Rotten Butterflies]]."
+          - name: "Remembrance of the Lord of Frenzied Flame"
+            text: "[[Midra's Manse]]: dropped by [[Midra, Lord of Frenzied Flame]]."
+            note: "Enia trade: [[Greatsword of Damnation]] or [[Midra's Flame of Frenzy]]."
+          - name: "Remembrance of the Mother of Fingers"
+            text: "[[Cathedral of Manus Metyr]]: dropped by [[Metyr, Mother of Fingers]]."
+            note: "Enia trade: [[Staff of the Great Beyond]] or [[Gazing Finger]]."
+          - name: "Remembrance of Putrescence"
+            text: "[[Stone Coffin Fissure]]: dropped by the [[Putrescent Knight]]."
+            note: "Enia trade: [[Putrescence Cleaver]] or [[Vortex of Putrescence]]."
+          - name: "Remembrance of a God and a Lord"
+            text: "[[Enir-Ilim]]: dropped by [[Promised Consort Radahn]], the final boss of the expansion."
+            note: "Enia trade: [[Greatsword of Radahn (Lord)]], [[Greatsword of Radahn (Light)]] or [[Light of Miquella]]."
+          - name: "Heart of Bayle"
+            text: "[[Jagged Peak]]: dropped by [[Bayle the Dread]]."
+            note: "Not a remembrance: it cannot be consumed for runes or duplicated. Offer it at the [[Grand Altar of Dragon Communion]] for [[Bayle's Flame Lightning]] or [[Bayle's Tyranny]]."
+
+  - id: larval-tears
+    title: Larval Tears
+    wiki: Larval Tear
+    order: 100
+    note: "27 in total (18 base game, 9 DLC). Each pays for one rebirth (attribute respec) with [[Rennala, Queen of the Full Moon]] at the [[Academy of Raya Lucaria]] after her defeat. Several base-game tears come from enemies disguised as something harmless that change shape when killed."
+    groups:
+      - id: larval-tears-base
+        title: Base game
+        items:
+          - name: "Larval Tear (Agheel Lake South)"
+            wiki: Larval Tear
+            text: "[[Limgrave]]: east of the Agheel Lake South grace, on a slope above the road, a lone [[Wandering Noble]] turns into a [[Runebear]] when killed; the bear drops the tear."
+          - name: "Larval Tear (Village of the Albinaurics)"
+            wiki: Larval Tear
+            text: "[[Village of the Albinaurics]] ([[Liurnia of the Lakes]]): next to one of the coffins in the graveyard north-east of the grace."
+          - name: "Larval Tear (Fallen Ruins of the Lake)"
+            wiki: Larval Tear
+            text: "[[Liurnia of the Lakes]]: the lone [[Giant Crayfish]] by the folly just south of the Fallen Ruins of the Lake grace turns into a [[Grafted Scion]] when killed; the scion drops the tear."
+          - name: "Larval Tear (Resurrection Painting)"
+            wiki: Larval Tear
+            text: "[[Liurnia of the Lakes]]: once you have picked up the [[\"Resurrection\" Painting]] from the Artist's Shack in south-east Liurnia, touch the ghost sitting on a chair in the graveyard south-south-east of the Behind Caria Manor grace (past [[Royal Knight Loretta]])."
+          - name: "Larval Tear (Pidia)"
+            wiki: Larval Tear
+            text: "[[Caria Manor]]: buy it from [[Pidia, Carian Servant]] for 3,000 runes. Reach him after defeating [[Royal Knight Loretta]] by dropping down the cliffs at the south-east of the [[Three Sisters]] onto his balcony."
+          - name: "Larval Tear (Caelid Highway South)"
+            wiki: Larval Tear
+            text: "[[Caelid]]: among the coffins south-south-west of the Caelid Highway South grace, a kneeling [[Wandering Noble]] turns into a [[Troll]] with a flaming sword when killed; the troll drops the tear."
+          - name: "Larval Tear (Windmill Village)"
+            wiki: Larval Tear
+            text: "[[Altus Plateau]]: in a ruin south of [[Dominula, Windmill Village]] (cliff east of the [[Woodfolk Ruins]], near the Rampartside Path grace), a cowering [[Wandering Noble]] turns into a [[Lion Guardian]] when killed; the lion drops the tear."
+          - name: "Larval Tear (Road of Iniquity)"
+            wiki: Larval Tear
+            text: "[[Mt. Gelmir]]: next to the burning pyre just east of the Road of Iniquity grace, a burning [[Putrid Corpse]] turns into a [[Wormface]] when killed; the Wormface drops the tear."
+          - name: "Larval Tear (Inner Consecrated Snowfield)"
+            wiki: Larval Tear
+            text: "[[Consecrated Snowfield]]: south-east of the Inner Consecrated Snowfield grace, one of three nobles is half-buried in the snow; it turns into a [[Runebear]] when killed and drops the tear."
+          - name: "Larval Tear (Abandoned Merchant)"
+            wiki: Larval Tear
+            text: "[[Siofra River]]: buy it from the Abandoned Merchant for 3,000 runes; climb the scaffolding south-west of the Worshippers' Woods grace into his cave."
+          - name: "Larval Tear (Nokron Building)"
+            wiki: Larval Tear
+            text: "[[Nokron, Eternal City]]: in the large stone building south-east of the Nokron, Eternal City grace, guarded by two Fallen Hawk Soldiers."
+          - name: "Larval Tear (Nokron Gazebo)"
+            wiki: Larval Tear
+            text: "[[Nokron, Eternal City]]: in a small gazebo on the path to the Mimic Tear fight; [[Silver Tear|Silver Tears]] drop down when you approach."
+          - name: "Larval Tear (Mimic Tear)"
+            wiki: Larval Tear
+            text: "[[Nokron, Eternal City]]: two tears for defeating the [[Mimic Tear]] boss, together with the [[Silver Tear Mask]]."
+          - name: "Larval Tear (Night's Sacred Ground)"
+            wiki: Larval Tear
+            text: "[[Nokron, Eternal City]]: dropped by the Giant Silver Tear in the building just before the Night's Sacred Ground grace."
+          - name: "Larval Tear (Nokstella Bridge)"
+            wiki: Larval Tear
+            text: "[[Nokstella, Eternal City]]: dropped by the Giant Silver Tear that rolls at you as you cross the first bridge in the city."
+          - name: "Larval Tear (Nokstella Building)"
+            wiki: Larval Tear
+            text: "[[Nokstella, Eternal City]]: dropped by the Giant Silver Tear hanging from the ceiling of the building on the right after the first bridge; it drops and shuts the door when you reach the middle."
+            missable: "Killing this Silver Tear while it still hangs from the ceiling can leave the tear out of reach."
+          - name: "Larval Tear (Nokstella Stairs)"
+            wiki: Larval Tear
+            text: "[[Nokstella, Eternal City]]: dropped by the Giant Silver Tear hanging from the ceiling of the building up the stairs after the first bridge; electrified Silver Tears drop first."
+
+      - id: larval-tears-dlc
+        title: Realm of Shadow
+        dlc: true
+        note: "Each DLC tear only appears at night, floating in the middle of a ring of glowing blue spiritgraves."
+        items:
+          - name: "Larval Tear (Scorched Ruins)"
+            wiki: Larval Tear
+            text: "[[Gravesite Plain]]: south of the [[Scorched Ruins]], at the western edge of the cliffs above the road to the [[Church of Consolation]]."
+          - name: "Larval Tear (Abandoned Ailing Village)"
+            wiki: Larval Tear
+            text: "[[Gravesite Plain]]: below the southern cliffs of the [[Abandoned Ailing Village]]."
+          - name: "Larval Tear (Prospect Town)"
+            wiki: Larval Tear
+            text: "[[Gravesite Plain]]: on a low hill east of [[Prospect Town]]."
+          - name: "Larval Tear (Suppressing Pillar)"
+            wiki: Larval Tear
+            text: "[[Gravesite Plain]]: by the cliffs north-east of the [[Suppressing Pillar]]."
+          - name: "Larval Tear (Church of the Crusade)"
+            wiki: Larval Tear
+            text: "[[Scadu Altus]]: by the cliffs south of the [[Church of the Crusade]]."
+          - name: "Larval Tear (Shadow Keep Encampment)"
+            wiki: Larval Tear
+            text: "[[Scadu Altus]]: at the foot of a hill east of the soldiers' camp south of [[Shadow Keep]]."
+          - name: "Larval Tear (Rabbath's Rise)"
+            wiki: Larval Tear
+            text: "[[Scadu Altus]]: on the plain west of [[Rabbath's Rise]], just before the cliffs above the [[Ruins of Unte]]."
+          - name: "Larval Tear (Ancient Ruins Base)"
+            wiki: Larval Tear
+            text: "[[Rauh Base]]: south-west of the Ancient Ruins Base grace, by the cliffs above the [[Fog Rift Catacombs]]."
+          - name: "Larval Tear (Ravine North)"
+            wiki: Larval Tear
+            text: "[[Rauh Base]]: west of the Ravine North grace, on the northern river bank towards the [[Scorpion River Catacombs]]."
+
+  - id: deathroots
+    title: Deathroots
+    wiki: Deathroot
+    order: 110
+    note: "9 in total. Bring them to [[Gurranq, Beast Clergyman]] at the [[Bestial Sanctum]] for rewards; the 9th earns an [[Ancient Dragon Smithing Stone]]. Four drop from [[Tibia Mariner|Tibia Mariners]], five are in boss chests in catacombs."
+    items:
+      - name: "Deathroot (Summonwater Village)"
+        wiki: Deathroot
+        text: "[[Summonwater Village]] ([[Limgrave]]): dropped by the [[Tibia Mariner]]."
+      - name: "Deathroot (Deathtouched Catacombs)"
+        wiki: Deathroot
+        text: "[[Deathtouched Catacombs]] ([[Stormhill]]): in the chest after the [[Black Knife Assassin]] boss."
+      - name: "Deathroot (Liurnia Tibia Mariner)"
+        wiki: Deathroot
+        text: "[[Liurnia of the Lakes]]: dropped by the [[Tibia Mariner]] in eastern Liurnia."
+      - name: "Deathroot (Black Knife Catacombs)"
+        wiki: Deathroot
+        text: "[[Black Knife Catacombs]] (eastern [[Liurnia of the Lakes]]): in the chest after the [[Cemetery Shade]] boss."
+      - name: "Deathroot (Wyndham Ruins)"
+        wiki: Deathroot
+        text: "[[Altus Plateau]]: dropped by the [[Tibia Mariner]] at the Wyndham Ruins in the west, near the [[Wyndham Catacombs]]."
+      - name: "Deathroot (Gelmir Hero's Grave)"
+        wiki: Deathroot
+        text: "[[Gelmir Hero's Grave]] ([[Mt. Gelmir]]): in the chest after the [[Red Wolf of the Champion]] boss."
+      - name: "Deathroot (Giants' Mountaintop Catacombs)"
+        wiki: Deathroot
+        text: "[[Giants' Mountaintop Catacombs]]: in the chest after the [[Ulcerated Tree Spirit]] boss."
+      - name: "Deathroot (Castle Sol Graveyard)"
+        wiki: Deathroot
+        text: "[[Mountaintops of the Giants]]: dropped by the [[Tibia Mariner]] in the graveyard on the way to [[Castle Sol]]."
+      - name: "Deathroot (Hidden Path to the Haligtree)"
+        wiki: Deathroot
+        text: "[[Hidden Path to the Haligtree]] ([[Forbidden Lands]]): in the chest after the [[Stray Mimic Tear]] boss."
+
+  - id: ancient-dragon-smithing-stones
+    title: Ancient Dragon Smithing Stones
+    wiki: Ancient Dragon Smithing Stone
+    order: 120
+    note: "Ancient Dragon Smithing Stones take regular weapons from +24 to +25; Somber Ancient Dragon Smithing Stones take special weapons from +9 to +10. Neither can be bought or farmed, so each stone below is a fixed source."
+    groups:
+      - id: adss-base
+        title: Ancient Dragon Smithing Stones (base game, 13)
+        items:
+          - name: "Ancient Dragon Smithing Stone (Nepheli Loux)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Stormveil Castle]]: [[Nepheli Loux]] gives it in the throne room at the end of her questline, once she rules the castle."
+            missable: "Lost if you give [[Seluvis's Potion]] to Nepheli."
+          - name: "Ancient Dragon Smithing Stone (Gatekeeper Gostoc)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Stormveil Castle]]: [[Gatekeeper Gostoc]] sells one for 20,000 runes after Nepheli's questline is complete."
+          - name: "Ancient Dragon Smithing Stone (Witch-Hunter Jerren)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Academy of Raya Lucaria]]: at the end of [[Sellen]]'s questline, side with [[Witch-Hunter Jerren]] against her and he rewards you with the stone."
+            missable: "Siding with Sellen instead forfeits this stone."
+          - name: "Ancient Dragon Smithing Stone (Gurranq)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Bestial Sanctum]]: [[Gurranq, Beast Clergyman]] gives it for the ninth [[Deathroot]]. Killing him also drops one, but he never gives two."
+          - name: "Ancient Dragon Smithing Stone (Church of Repose)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Mountaintops of the Giants]]: on a corpse inside the mouth of a giant skull just south of the [[Church of Repose]]; use the nearby spiritspring to reach it."
+          - name: "Ancient Dragon Smithing Stone (Night's Cavalry Duo)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Consecrated Snowfield]]: dropped by the two [[Night's Cavalry]] riders escorting a caravan at night; they also drop the [[Night's Cavalry Set]]."
+          - name: "Ancient Dragon Smithing Stone (Yelough Anix Tunnel)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Yelough Anix Tunnel]] ([[Consecrated Snowfield]]): on a corpse near the end of the tunnel, past the [[Alabaster Lord]]."
+          - name: "Ancient Dragon Smithing Stone (Great Wyrm Theodorix)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Consecrated Snowfield]]: on a corpse by the frozen waterfall behind [[Great Wyrm Theodorix]]."
+          - name: "Ancient Dragon Smithing Stone (Farum Azula Flying Dragon)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Crumbling Farum Azula]]: dropped by the [[Ancient Dragon]] that swoops in and lands to attack you."
+          - name: "Ancient Dragon Smithing Stone (Farum Azula Floating Platform)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Crumbling Farum Azula]]: on a corpse on one of the floating platforms."
+          - name: "Ancient Dragon Smithing Stone (Farum Azula Resting Dragon)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Crumbling Farum Azula]]: dropped by the [[Ancient Dragon]] resting south-east of the Dragon Temple Rooftop grace."
+          - name: "Ancient Dragon Smithing Stone (Haligtree Town Plaza)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Miquella's Haligtree]]: on a corpse below the statue near the Haligtree Town Plaza grace, where a [[Misbegotten Warrior]] kneels in prayer."
+          - name: "Ancient Dragon Smithing Stone (Loretta)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Miquella's Haligtree]]: in the chest behind the arena of [[Loretta, Knight of the Haligtree]]."
+
+      - id: adss-dlc
+        title: Ancient Dragon Smithing Stones (Shadow of the Erdtree, 9)
+        dlc: true
+        items:
+          - name: "Ancient Dragon Smithing Stone (Ruined Forge Lava Intake)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Ruined Forge Lava Intake]] ([[Gravesite Plain]]): taken from the furnace at the end of the forge, together with the [[Anvil Hammer]]."
+          - name: "Ancient Dragon Smithing Stone (Dragon's Pit)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Dragon's Pit]]: dropped by the [[Magma Wyrm]] in the dungeon."
+          - name: "Ancient Dragon Smithing Stone (Suppressing Pillar)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Suppressing Pillar]] ([[Gravesite Plain]]): in the chest at the top."
+          - name: "Ancient Dragon Smithing Stone (Ruined Forge of Starfall Past)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Ruined Forge of Starfall Past]] ([[Scadu Altus]]): on the altar at the end of the forge, together with the [[Ancient Meteoric Ore Greatsword]]."
+          - name: "Ancient Dragon Smithing Stone (Ancient Dragon Senessax)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Jagged Peak]]: dropped by [[Ancient Dragon Senessax]]."
+          - name: "Ancient Dragon Smithing Stone (Jagged Peak)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Jagged Peak]]: next to three Skeletal Slimes, just before the last spiritspring on the way up."
+          - name: "Ancient Dragon Smithing Stone (Taylew's Ruined Forge Balcony)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Taylew's Ruined Forge]]: on the balcony guarded by two [[Golem Smith|Golem Smiths]]."
+          - name: "Ancient Dragon Smithing Stone (Taylew's Ruined Forge Altar)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Taylew's Ruined Forge]]: on the altar at the end of the forge, together with the [[Taylew the Golem Smith]] spirit ash."
+          - name: "Ancient Dragon Smithing Stone (Fort of Reprimand)"
+            wiki: Ancient Dragon Smithing Stone
+            text: "[[Fort of Reprimand]] ([[Scadu Altus]]): in a chest at the top of a ladder on a tower, reached from the Behind the Fort of Reprimand grace; the ladder is to the right of the [[Lesser Omenkiller|Omenkiller]]."
+            verify: "Only Fextralife puts a stone in this chest. wiki.gg also counts 9 DLC stones but places the ninth as a third stone in Taylew's Ruined Forge; Roundtable Hold lists neither (8 DLC stones). Check this chest in game."
+
+      - id: sadss-base
+        title: Somber Ancient Dragon Smithing Stones (base game, 8)
+        wiki: Somber Ancient Dragon Smithing Stone
+        items:
+          - name: "Somber Ancient Dragon Smithing Stone (Mohgwyn Palace)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Mohgwyn Palace]]: in the chest by the statue near the Dynasty Mausoleum Midpoint grace."
+          - name: "Somber Ancient Dragon Smithing Stone (Anastasia)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Consecrated Snowfield]]: dropped by [[Anastasia, Tarnished-Eater]] when she invades by the frozen river south-west of [[Ordina, Liturgical Town]]."
+          - name: "Somber Ancient Dragon Smithing Stone (Latenna)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Apostate Derelict]] ([[Consecrated Snowfield]]): reward at the end of [[Latenna the Albinauric]]'s questline."
+          - name: "Somber Ancient Dragon Smithing Stone (Elphael Gazebo)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Elphael, Brace of the Haligtree]]: in a chest in a small room reached from a gazebo by walking along a diagonal beam."
+          - name: "Somber Ancient Dragon Smithing Stone (Elphael Walkway)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Elphael, Brace of the Haligtree]]: on a corpse at the south end of the ring-shaped walkway near the [[Putrid Avatar]]."
+          - name: "Somber Ancient Dragon Smithing Stone (Malenia's Flower)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Elphael, Brace of the Haligtree]]: after defeating Malenia, offer the [[Unalloyed Gold Needle]] at the scarlet flower in her arena; you receive [[Miquella's Needle]] and this stone."
+            missable: "Needs the Unalloyed Gold Needle from [[Millicent]]'s questline; if her quest fails, this stone is lost."
+          - name: "Somber Ancient Dragon Smithing Stone (Farum Azula Gazebo)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Crumbling Farum Azula]]: in a gazebo behind the resting [[Ancient Dragon]] south-east of the Dragon Temple Rooftop grace."
+          - name: "Somber Ancient Dragon Smithing Stone (Leyndell, Ashen Capital)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Leyndell, Ashen Capital]]: from the Leyndell, Capital of Ash grace head west along and up the dead dragon, enter the building beyond it and climb the ladder; the stone is on a corpse near a gargoyle. Only available after [[Maliketh, the Black Blade]] is defeated."
+
+      - id: sadss-dlc
+        title: Somber Ancient Dragon Smithing Stones (Shadow of the Erdtree, 7)
+        wiki: Somber Ancient Dragon Smithing Stone
+        dlc: true
+        items:
+          - name: "Somber Ancient Dragon Smithing Stone (Gravesite Plain Ghostflame Dragon)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Gravesite Plain]]: dropped by the [[Ghostflame Dragon]] at the lake west of the Greatbridge, North grace."
+          - name: "Somber Ancient Dragon Smithing Stone (Scadu Altus Ghostflame Dragon)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Scadu Altus]]: dropped by the [[Ghostflame Dragon]] north of the [[Fort of Reprimand]]."
+          - name: "Somber Ancient Dragon Smithing Stone (Cerulean Coast Ghostflame Dragon)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Cerulean Coast]]: dropped by the [[Ghostflame Dragon]] south of the Cerulean Coast grace."
+          - name: "Somber Ancient Dragon Smithing Stone (Ellac River)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Gravesite Plain]]: on a corpse by a waterfall on the Ellac River, between the Ellac River Cave and Ellac River Downstream graces, guarded by a [[Giant Crayfish]]."
+          - name: "Somber Ancient Dragon Smithing Stone (Ancient Dragon Senessax)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Jagged Peak]]: dropped by [[Ancient Dragon Senessax]], together with a regular Ancient Dragon Smithing Stone."
+          - name: "Somber Ancient Dragon Smithing Stone (Jagged Peak Mountainside)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Jagged Peak]]: on a corpse on a side path of the climb. From the Jagged Peak Mountainside grace follow the path south-west and ride the two spiritsprings up; after the second, turn round, drop to the ledge just below and follow it north-east."
+          - name: "Somber Ancient Dragon Smithing Stone (Enir-Ilim)"
+            wiki: Somber Ancient Dragon Smithing Stone
+            text: "[[Enir-Ilim]]: on a corpse at the end of the broken staircase past the Curseblade."
+
+  - id: whetblades
+    title: Whetstone Knife and Whetblades
+    wiki: Whetblades
+    order: 130
+    note: "The Whetstone Knife lets you put Ashes of War on weapons and change their affinity at a Site of Grace. Each whetblade adds more affinities."
+    items:
+      - name: "Whetstone Knife"
+        text: "[[Gatefront Ruins]] ([[Limgrave]]): in the chest in the cellar, together with [[Ash of War: Storm Stomp]]. If you miss it, the [[Twin Maiden Husks]] sell it for 500 runes once two Shardbearers are dead."
+      - name: "Iron Whetblade"
+        text: "[[Stormveil Castle]]: on a corpse in the armory behind the north-western door of the hall with the [[Grafted Scion]], guarded by two large [[Exile Soldier|Exile Soldiers]]. Use a [[Stonesword Key]] on the imp statue to lift the fog at the door. Unlocks the Heavy, Keen and Quality affinities."
+      - name: "Glintstone Whetblade"
+        text: "[[Academy of Raya Lucaria]]: from the Debate Parlor go north into the courtyard and climb the collapsed stairs to the west; it is on a corpse hanging over a balcony. Unlocks the Magic and Cold affinities."
+      - name: "Red-Hot Whetblade"
+        text: "[[Redmane Castle]]: in the building past the [[Abductor Virgin]] beyond the Chamber Outside the Plaza grace. Unlocks the Fire and Flame Art affinities."
+        note: "Not reachable while the Radahn Festival is running; return after defeating [[Starscourge Radahn]]."
+      - name: "Black Whetblade"
+        text: "[[Nokron, Eternal City]]: on a corpse at the altar in Night's Sacred Ground. Unlocks the Poison, Blood and Occult affinities."
+      - name: "Sanctified Whetblade"
+        text: "[[Fortified Manor]] ([[Leyndell, Royal Capital]]): next to the anvil. Unlocks the Lightning and Sacred affinities."
+        missable: "Gone once [[Maliketh, the Black Blade]] is defeated and Leyndell becomes the Ashen Capital."
+
+  - id: lost-ashes-of-war
+    title: Lost Ashes of War
+    wiki: Lost Ashes of War
+    order: 140
+    note: "20 in total (15 base game, 5 DLC). Give them to [[Smithing Master Hewg]] at the [[Roundtable Hold]] to duplicate an Ash of War you own, so you can mount it on several weapons at once."
+    groups:
+      - id: lost-ashes-base
+        title: Base game
+        items:
+          - name: "Lost Ashes of War (Weeping Peninsula Merchant)"
+            wiki: Lost Ashes of War
+            text: "[[Weeping Peninsula]]: buy it from the Isolated Merchant in his shack on the west coast for 3,000 runes."
+          - name: "Lost Ashes of War (Liurnia Merchant)"
+            wiki: Lost Ashes of War
+            text: "[[Liurnia of the Lakes]]: buy it for 4,000 runes from the Isolated Merchant hidden in the trees south-east of the Main Academy Gate grace (pass through the blue seal, go east down the hill, then south)."
+          - name: "Lost Ashes of War (Raya Lucaria Academy)"
+            wiki: Lost Ashes of War
+            text: "[[Academy of Raya Lucaria]]: in front of a small building at the bottom of the water-wheel lift near the Schoolhouse Classroom grace."
+          - name: "Lost Ashes of War (Ruin-Strewn Precipice)"
+            wiki: Lost Ashes of War
+            text: "[[Ruin-Strewn Precipice]]: ride the lift down from the Ruin-Strewn Precipice Overlook grace; it is on a cliff ledge next to two Chanting Winged Dames."
+          - name: "Lost Ashes of War (Ainsel River Merchant)"
+            wiki: Lost Ashes of War
+            text: "[[Ainsel River]]: buy it from the Hermit Merchant in the riverside ruins for 3,000 runes."
+          - name: "Lost Ashes of War (Dragonbarrow Merchant)"
+            wiki: Lost Ashes of War
+            text: "[[Greyoll's Dragonbarrow]]: the Isolated Merchant on the mountain top in the north-west sells two, 5,000 runes each."
+          - name: "Lost Ashes of War (Sellia Hideaway)"
+            wiki: Lost Ashes of War
+            text: "[[Sellia Hideaway]] ([[Caelid]]): in the pool at the bottom of the crystal cavern, near a [[Revenant]]."
+          - name: "Lost Ashes of War (Sage's Cave)"
+            wiki: Lost Ashes of War
+            text: "[[Sage's Cave]] ([[Altus Plateau]]): the cave entrance is hidden behind a waterfall; the item is in a chest behind a hidden wall past the skeletal militiamen."
+          - name: "Lost Ashes of War (Leyndell Outer Gate)"
+            wiki: Lost Ashes of War
+            text: "[[Leyndell, Royal Capital]]: on a corpse at the locked north-west outer gate of the city."
+          - name: "Lost Ashes of War (Leyndell Sewers)"
+            wiki: Lost Ashes of War
+            text: "[[Leyndell, Royal Capital]]: on a corpse in a sewer tunnel, guarded by a [[Fingercreeper]]."
+          - name: "Lost Ashes of War (Subterranean Shunning-Grounds)"
+            wiki: Lost Ashes of War
+            text: "[[Subterranean Shunning-Grounds]]: on a corpse outside the cell of [[Dung Eater]]."
+          - name: "Lost Ashes of War (Mountaintops Stone Bridge)"
+            wiki: Lost Ashes of War
+            text: "[[Mountaintops of the Giants]]: on a corpse sitting in a chair on a narrow stone bridge, past an enemy with a whip."
+          - name: "Lost Ashes of War (Mohgwyn Dynasty Mausoleum)"
+            wiki: Lost Ashes of War
+            text: "[[Mohgwyn Palace]]: buy it from the Imprisoned Merchant in the Mohgwyn Dynasty Mausoleum for 5,000 runes."
+          - name: "Lost Ashes of War (Haligtree Canopy)"
+            wiki: Lost Ashes of War
+            text: "[[Miquella's Haligtree]]: on a platform at a statue past the giant Oracle Envoy on the canopy."
+
+      - id: lost-ashes-dlc
+        title: Shadow of the Erdtree
+        dlc: true
+        items:
+          - name: "Lost Ashes of War (Ellac Greatbridge)"
+            wiki: Lost Ashes of War
+            text: "[[Gravesite Plain]]: in the middle of the [[Ellac Greatbridge]]."
+          - name: "Lost Ashes of War (Belurat Gaol)"
+            wiki: Lost Ashes of War
+            text: "[[Belurat Gaol]] ([[Gravesite Plain]]): in the maze of jars."
+          - name: "Lost Ashes of War (Ruins of Unte)"
+            wiki: Lost Ashes of War
+            text: "[[Ruins of Unte]] ([[Scadu Altus]]): on top of the walkable ruined walls."
+          - name: "Lost Ashes of War (Bonny Gaol)"
+            wiki: Lost Ashes of War
+            text: "[[Bonny Gaol]] ([[Scadu Altus]]): on a corpse next to a broken pillar along the stream."
+          - name: "Lost Ashes of War (Cerulean Coast)"
+            wiki: Lost Ashes of War
+            text: "[[Cerulean Coast]]: south-east of the Cerulean Coast West grace, among floating blue lightning orbs."
+
+  - id: dragon-hearts
+    title: Dragon Hearts
+    wiki: Dragon Heart
+    order: 150
+    note: "Every heart drops from a dragon; none are lying around. 23 in the base game, enough for every Dragon Communion incantation (20 are needed); spend them at the [[Church of Dragon Communion]], the [[Cathedral of Dragon Communion]] and, in the DLC, the [[Grand Altar of Dragon Communion]], where [[Ghostflame Breath]] costs 3. One checkbox per dragon or dragon group; multi-heart drops are stated in the text."
+    groups:
+      - id: dragon-hearts-base
+        title: Base game (23 hearts)
+        items:
+          - name: "Dragon Heart (Flying Dragon Agheel)"
+            wiki: Dragon Heart
+            text: "[[Limgrave]]: dropped by [[Flying Dragon Agheel]] at Agheel Lake."
+          - name: "Dragon Heart (Glintstone Dragon Smarag)"
+            wiki: Dragon Heart
+            text: "[[Liurnia of the Lakes]]: dropped by [[Glintstone Dragon Smarag]], who sleeps on the island west of the [[Academy of Raya Lucaria]] (north of the Temple Quarter) next to the corpse holding the [[Academy Glintstone Key]]."
+          - name: "Dragon Heart (Glintstone Dragon Adula)"
+            wiki: Dragon Heart
+            text: "[[Moonlight Altar]]: three hearts from [[Glintstone Dragon Adula]], first seen at [[Ranni's Rise]] and fought to the end at the [[Cathedral of Manus Celes]]."
+          - name: "Dragon Heart (Moonlight Altar Glintstone Dragons)"
+            wiki: Dragon Heart
+            text: "[[Moonlight Altar]]: three unnamed Glintstone Dragons in the west of the plateau each drop one heart."
+            parts:
+              - name: "First Glintstone Dragon"
+              - name: "Second Glintstone Dragon"
+              - name: "Third Glintstone Dragon"
+          - name: "Dragon Heart (Magma Wyrm Makar)"
+            wiki: Dragon Heart
+            text: "[[Ruin-Strewn Precipice]]: dropped by [[Magma Wyrm Makar]], the boss at the end."
+          - name: "Dragon Heart (Decaying Ekzykes)"
+            wiki: Dragon Heart
+            text: "[[Caelid]]: dropped by [[Decaying Ekzykes]] north-west of the [[Cathedral of Dragon Communion]]."
+          - name: "Dragon Heart (Flying Dragon Greyll)"
+            wiki: Dragon Heart
+            text: "[[Greyoll's Dragonbarrow]]: dropped by [[Flying Dragon Greyll]] on the Farum Greatbridge."
+          - name: "Dragon Heart (Elder Dragon Greyoll)"
+            wiki: Dragon Heart
+            text: "[[Greyoll's Dragonbarrow]]: five hearts from [[Elder Dragon Greyoll]], who lies south of [[Fort Faroth]]."
+          - name: "Dragon Heart (Magma Wyrm, Gael Tunnel)"
+            wiki: Dragon Heart
+            text: "[[Gael Tunnel]] ([[Caelid]]): dropped by the [[Magma Wyrm]] boss, together with the [[Moonveil]]."
+          - name: "Dragon Heart (Magma Wyrm, Volcano Manor)"
+            wiki: Dragon Heart
+            text: "[[Volcano Manor]]: dropped by the [[Magma Wyrm]] in the lower area reached by the lift near the Temple of Eiglay grace."
+          - name: "Dragon Heart (Magma Wyrm, Fort Laiedd)"
+            wiki: Dragon Heart
+            text: "[[Mt. Gelmir]]: dropped by the [[Magma Wyrm]] in the lava pool near [[Fort Laiedd]], south-west of the Seethewater Terminus grace."
+          - name: "Dragon Heart (Borealis the Freezing Fog)"
+            wiki: Dragon Heart
+            text: "[[Mountaintops of the Giants]]: dropped by [[Borealis the Freezing Fog]] at the Freezing Lake."
+          - name: "Dragon Heart (Great Wyrm Theodorix)"
+            wiki: Dragon Heart
+            text: "[[Consecrated Snowfield]]: three hearts from [[Great Wyrm Theodorix]] at the east end of the frozen river near the [[Cave of the Forlorn]]."
+
+      - id: dragon-hearts-dlc
+        title: Shadow of the Erdtree
+        dlc: true
+        items:
+          - name: "Dragon Heart (Gravesite Plain Ghostflame Dragon)"
+            wiki: Dragon Heart
+            text: "[[Gravesite Plain]]: dropped by the [[Ghostflame Dragon]] at the lake west of the Greatbridge, North grace."
+          - name: "Dragon Heart (Scadu Altus Ghostflame Dragon)"
+            wiki: Dragon Heart
+            text: "[[Scadu Altus]]: dropped by the [[Ghostflame Dragon]] north of the [[Fort of Reprimand]]."
+          - name: "Dragon Heart (Cerulean Coast Ghostflame Dragon)"
+            wiki: Dragon Heart
+            text: "[[Cerulean Coast]]: dropped by the [[Ghostflame Dragon]] south of the Cerulean Coast grace."
+          - name: "Dragon Heart (Dragon's Pit Magma Wyrm)"
+            wiki: Dragon Heart
+            text: "[[Dragon's Pit]]: dropped by the [[Magma Wyrm]] in the dungeon."
+          - name: "Dragon Heart (Jagged Peak Drake, Dragon's Pit Terminus)"
+            wiki: Dragon Heart
+            text: "[[Jagged Peak]]: dropped by the [[Jagged Peak Drake]] sleeping at the bottom, just past the Dragon's Pit Terminus grace."
+          - name: "Dragon Heart (Jagged Peak Drake Pair)"
+            wiki: Dragon Heart
+            text: "[[Jagged Peak]]: the two [[Jagged Peak Drake|Jagged Peak Drakes]] fighting each other near the top, past the Foot of the Jagged Peak grace."
+            verify: "Fextralife and RTH count 6 DLC hearts in total, which only adds up if this pair gives one heart between them; wiki.gg's Dragon Heart page lists only 4 DLC sources, while its Dragon page says the drakes drop hearts. Check whether each drake drops one."

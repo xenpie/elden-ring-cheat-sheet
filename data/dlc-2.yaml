@@ -1,0 +1,707 @@
+page: dlc
+kind: steps
+sections:
+  # ---------------------------------------------------------------------------
+  - id: cerulean
+    title: "Charo's Hidden Grave, Cerulean Coast & Finger Ruins"
+    wiki: Cerulean Coast
+    order: 80
+    dlc: true
+    level: "RL 150+, +22-24 / +9-10, Scadutree Blessing 10-12"
+    note: "From the Castle Front grace outside Castle Ensis, follow the Ellac River south (Ellac River Cave and Ellac River Downstream are in the Gravesite Plain section); the Cerulean Coast grace is through the large gap in the cliff past the river's Furnace Golem. Before coming here, meet [[Count Ymir]] at the [[Cathedral of Manus Metyr]] (Scadu Altus) for the Ruins Map and [[Hole-Laden Necklace]] so you can ring the Rhia bell on this trip. Charo's Hidden Grave and Lamenter's Gaol can only be entered from the Grand Altar of Dragon Communion, i.e. after clearing the Dragon's Pit (Gravesite Plain section) and reaching the Grand Altar (Jagged Peak section)."
+    groups:
+      - id: cerulean-coast
+        title: Cerulean Coast
+        wiki: Cerulean Coast
+        items:
+          - id: 1
+            text: "[[Cerulean Coast]]: from the Cerulean Coast grace ride south over the small islands and up the hill; the stele with [[Map: Southern Shore]] stands on the right at the top, on the road north of the Cerulean Coast Cross grace."
+            tags: [map]
+            get: ["Map: Southern Shore"]
+          - id: 2
+            text: "Defeat the [[Ghostflame Dragon]] that lands on the open ground south of the Cerulean Coast grace: drops a [[Dragon Heart]] and a [[Somber Ancient Dragon Smithing Stone]]."
+            tags: [boss, upgrade, smithing]
+            note: "Once you have rung the Rhia bell and reported to Count Ymir, [[Jolán]]'s summon sign is available for this fight; it disappears for good when you defeat Metyr."
+          - id: 3
+            text: "Continue southeast to the Cerulean Coast Cross grace: pick up the [[Scadutree Fragment]] at [[Miquella's Cross]] and examine the cross."
+            tags: [upgrade]
+          - id: 4
+            text: "From Cerulean Coast Cross ride north across the wrecked coffin ship and double-jump with Torrent onto the hill with a large withered tree guarded by a [[Cemetery Shade]]: the corpse sitting under the tree holds [[St. Trina Disciple's Cookbook [1]]]."
+            tags: [cookbook]
+            get: ["St. Trina Disciple's Cookbook [1]"]
+          - id: 5
+            text: "From Cerulean Coast Cross ride west along the cliff on your left: the pot-throwing [[Troll]] at the end drops a [[Hefty Cracked Pot]]."
+            tags: [misc]
+          - id: 6
+            text: "Keep going south to the giant hole in the ground. Before going down, climb east to the highest cliff top: a corpse there holds [[St. Trina Disciple's Cookbook [2]]]."
+            tags: [cookbook]
+            get: ["St. Trina Disciple's Cookbook [2]"]
+          - id: 7
+            text: "Jump down the rock ledges into the hole (stay mounted to reduce fall damage) and activate [[The Fissure]] grace. The tunnel east of it leads to the [[Stone Coffin Fissure]] (next section) but stays sealed until Miquella's charm is broken."
+          - id: 8
+            text: "From the Cerulean Coast grace ride west-southwest to the cliff edge with a withered tree: the corpse leaning against it holds [[Grave Keeper's Cookbook [1]]]."
+            tags: [cookbook]
+            get: ["Grave Keeper's Cookbook [1]"]
+      - id: cerulean-coast-west
+        title: Cerulean Coast West
+        wiki: Cerulean Coast
+        items:
+          - id: 1
+            text: "Northwest of the withered tree, in a lower area past some trees, activate the Cerulean Coast West grace. Southeast of the grace, a corpse surrounded by floating blue lightning orbs holds a [[Lost Ashes of War]]."
+            tags: [misc]
+            verify: "Only Fextralife lists this Lost Ashes of War (Cerulean Coast page and Lost Ashes of War page); no second source found."
+          - id: 2
+            text: "From the grace go northeast around the fallen structure and through the opening in the cliff to a large gravestone guarded by a [[Demi-Human Swordmaster]] with a glowing sword. Head east past the blue worms into the triangular ravine: the [[Spirit Sword]] lies at the foot of the tall gravestone in the right-hand corner, among demi-humans."
+            tags: [weapon]
+            get: ["Spirit Sword"]
+          - id: 3
+            text: "Back at the large gravestone, follow the left cliff northwest: a small cave on the right holds a [[Scadutree Fragment]], guarded by a [[Demi-Human Chief]]."
+            tags: [upgrade]
+          - id: 4
+            text: "Continue northwest past the summoning pool and Stake of Marika and defeat the field boss [[Demi-Human Queen Marigga]] and her pack: drops the [[Star-Lined Sword]]. A [[Great Grave Glovewort]] lies on top of the structure behind her."
+            tags: [boss, weapon]
+            get: ["Star-Lined Sword"]
+      - id: cerulean-southern-nameless-mausoleum
+        title: Southern Nameless Mausoleum
+        wiki: Southern Nameless Mausoleum
+        note: "On a small island off the coast, reached through a cave that starts under the withered tree southeast of the Cerulean Coast West grace."
+        items:
+          - id: 1
+            text: "From the Cerulean Coast West grace ride southeast to the withered tree; a narrow path on the right leads under it to a hole. Drop in: the east branch of the cave ends at an altar with a [[Great Grave Glovewort]], the west branch leads past a [[Giant Crayfish]] (ride past it) out onto the island."
+          - id: 2
+            text: "On the island go left around the rock behind you and climb the path up the rocks: a corpse at the top holds the [[Perfumed Oil of Ranah]]."
+            tags: [misc]
+            get: ["Perfumed Oil of Ranah"]
+          - id: 3
+            text: "Enter the [[Southern Nameless Mausoleum]] (Stake of Marika and summoning pool at the door) and defeat the [[Dancer of Ranah]]: drops the complete [[Dancer's Set]] and the [[Dancing Blade of Ranah]]."
+            tags: [boss, armor, weapon]
+            get: ["Dancer's Set", "Dancing Blade of Ranah"]
+      - id: cerulean-finger-ruins-of-rhia
+        title: Finger Ruins of Rhia
+        wiki: Finger Ruins of Rhia
+        note: "The bell only rings with the [[Hole-Laden Necklace]] and Ruins Map from [[Count Ymir]] (Cathedral of Manus Metyr, Scadu Altus)."
+        items:
+          - id: 1
+            text: "From the Cerulean Coast Cross grace go north past the large tombstones, follow the path down the cliff to the beach and ride northeast along the shore past the Fingercreepers. Go up the second stone ramp and follow the path right to the [[Finger Ruins of Rhia]] grace."
+          - id: 2
+            text: "On the way down from the grace, a side path on the right climbs to a Remembrance Duplication Coffin: it duplicates one Remembrance like a Walking Mausoleum, so you can take both rewards from [[Enia]]."
+            tags: [misc]
+          - id: 3
+            text: "Follow the trail to the bottom of the hill and ride past the [[Man-Serpent]]s to the bell hanging from one of the downward-pointing fingers: ring it for the [[Crimson Seed Talisman +1]]."
+            tags: [talisman, npc]
+            get: ["Crimson Seed Talisman +1"]
+          - id: 4
+            text: "From the southwestern part of the ruins take the path lined with cerulean blossoms west (it runs below the Grand Altar of Dragon Communion) to the [[Finger-Weaver's Hovel]]: [[Finger-Weaver's Cookbook [1]]]."
+            tags: [cookbook]
+            get: ["Finger-Weaver's Cookbook [1]"]
+          - id: 5
+            text: "Return to [[Count Ymir]] at the [[Cathedral of Manus Metyr]] and report the bell: he gives the [[Ruins Map (2nd)]] and the [[Beloved Stardust]] talisman, and adds [[Glintstone Nail]] and [[Glintstone Nails]] (12,000 runes each) to his shop. Reload the area: [[Jolán]] now leans against a pillar in the cathedral; talk to her. The next bell is in the [[Finger Ruins of Dheo]] (Scaduview section)."
+            tags: [npc, key, talisman, sorcery]
+            get: ["Ruins Map (2nd)", "Beloved Stardust", "Glintstone Nail", "Glintstone Nails"]
+      - id: cerulean-charos-hidden-grave
+        title: "Charo's Hidden Grave"
+        wiki: "Charo's Hidden Grave"
+        note: "Only reachable after the Dragon's Pit (Gravesite Plain section): from the [[Grand Altar of Dragon Communion]] grace (Jagged Peak section) climb southwest up the giant dead dragon and drop into the red flower field."
+        items:
+          - id: 1
+            text: "[[Charo's Hidden Grave]]: follow the path southwest between two rocks. Where you first reach the water, a corpse by the turtles and rocks holds [[Grave Keeper's Cookbook [2]]]."
+            tags: [cookbook]
+            get: ["Grave Keeper's Cookbook [2]"]
+          - id: 2
+            text: "Northwest on the water, defeat the [[Tibia Mariner]]: drops [[Tibia's Cookbook]]."
+            tags: [boss, cookbook]
+            get: ["Tibia's Cookbook"]
+          - id: 3
+            text: "Ride northwest and activate the Charo's Hidden Grave grace before a small archway at the cliff edge. East of the grace a rock path climbs to a large Gravebird statue: clear the [[Gravebird]]s and loot [[Rings of Spectral Light]] by the statue."
+            tags: [sorcery]
+            get: ["Rings of Spectral Light"]
+          - id: 4
+            text: "Through the stone archway, defeat the [[Death Rite Bird]] in the lake: drops [[Ash of War: Ghostflame Call]]."
+            tags: [boss, aow]
+            get: ["Ash of War: Ghostflame Call"]
+          - id: 5
+            text: "Southwest of the Death Rite Bird's lake (hug the water on your left from the northwest arch), a [[Giant Miranda Sprout]] guards a corpse with [[Greater Potentate's Cookbook [14]]]."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [14]"]
+          - id: 6
+            text: "In the pond directly above the cookbook, kill the lone [[Hippopotamus]]: it drops a [[Scadutree Fragment]]."
+            tags: [upgrade]
+          - id: 7
+            text: "From the grace go through the northwest arch, turn right and follow the ramp north along the ridge lined with Gravebird statues to the edge of the Gravesite Plain: the [[Spirit Glaive]] lies on a grave."
+            tags: [weapon]
+            get: ["Spirit Glaive"]
+          - id: 8
+            text: "On the western cliffs past the Death Rite Bird's lake stands a [[Furnace Golem]] with armored legs that ordinary attacks barely hurt: take the spiritspring to the high ground above it and throw [[Hefty Fire Pot]]s or [[Hefty Furnace Pot]]s into its basket. Drops the [[Glovewort Crystal Tear]] and a [[Furnace Visage]]."
+            tags: [boss, crystal]
+            get: ["Glovewort Crystal Tear"]
+          - id: 9
+            text: "On the high ground above the golem (same spiritspring), the [[Gravebird Ashes]] lie among the gravestones."
+            tags: [spirit]
+            get: ["Gravebird Ashes"]
+      - id: cerulean-lamenters-gaol
+        title: "Lamenter's Gaol"
+        wiki: "Lamenter's Gaol"
+        note: "Entrance in the northwest of Charo's Hidden Grave: follow the water west past metal barricades and broken cages, keeping to the right wall, to the red-flowered path up to the gaol."
+        items:
+          - id: 1
+            text: "[[Lamenter's Gaol]]: activate the grace and follow the path southeast to a locked gate. Take the opening on the left before it; in the second side room along that path a chest holds the [[Gaol Upper Level Key]]."
+            tags: [key]
+            get: ["Gaol Upper Level Key"]
+          - id: 2
+            text: "Follow the same path across the bridge into the room full of cages; in the small room to the north, the corpse by the middle cage holds [[Prattling Pate \"Lamentation\"]]."
+            tags: [key]
+            get: ["Prattling Pate \"Lamentation\""]
+          - id: 3
+            text: "Open the locked gate with the Upper Level Key and climb down the ladder to the frozen floor. In the first room on the east side (Jar Innards burst out of a side door) a corpse holds the [[Chilling Perfume Bottle]]."
+            tags: [weapon]
+            get: ["Chilling Perfume Bottle"]
+          - id: 4
+            text: "Go through the cell block east of the raised third room; in its second room the floor collapses. Follow the path up the stairs: the room off the first landing holds [[Call of Tibia]] on a corpse."
+            tags: [misc]
+          - id: 5
+            text: "Continue up to the room overlooking the Living Jar pit and go down into it. Clear the jars: [[Living Jar Shard]]s lie on the pile of remains, a [[Hefty Cracked Pot]] on a body in the southwest corner, and a chest in the southwest section holds the [[Gaol Lower Level Key]]."
+            tags: [key]
+            get: ["Gaol Lower Level Key"]
+          - id: 6
+            text: "Back where the floor collapsed, go up the stairs into the first doorway and roll into the wall at the end of the passage (illusory wall); open the gate behind it with the Lower Level Key: the [[Lamenting Visage]] is inside."
+            tags: [weapon]
+            get: ["Lamenting Visage"]
+          - id: 7
+            text: "Drop through the hole near the entrance of the frozen area and follow the dark rat tunnel west (bring a torch); in the room next to the blocked-off path a corpse holds the [[Clarifying Horn Charm +2]]. A ladder on the right-hand path leads back up."
+            tags: [talisman]
+            get: ["Clarifying Horn Charm +2"]
+          - id: 8
+            text: "In the northernmost jar room of the frozen area, open the locked gate with the Lower Level Key and climb down the ladder: defeat the [[Lamenter]] for the [[Lamenter's Mask]]. The exit to the southeast leads back up to the Gravesite Plain."
+            tags: [boss, armor]
+            get: ["Lamenter's Mask"]
+
+  # ---------------------------------------------------------------------------
+  - id: stone-coffin
+    title: Stone Coffin Fissure
+    wiki: Stone Coffin Fissure
+    order: 90
+    dlc: true
+    level: "RL 150+, +22-24 / +9-10, Scadutree Blessing 11-13"
+    note: "Enter from [[The Fissure]] grace at the bottom of the great hole in the Cerulean Coast. The tunnel is sealed (\"Sealed and obscured by Miquella\") until Miquella's charm is broken: the message \"Somewhere a great rune has been broken\" appears when you approach the Shadow Keep's main gate or ride north from the bridge east of Bonny Village. St. Trina's and Thiollier's questlines are finished here; Thiollier's invasion must be beaten before you fight Leda's group in Enir-Ilim."
+    groups:
+      - id: stone-coffin-upper
+        title: Stone Coffin Fissure to Fissure Waypoint
+        wiki: Stone Coffin Fissure
+        items:
+          - id: 1
+            text: "From The Fissure grace go east through the tunnel to the Stone Coffin Fissure grace, then head south across the platforms into the [[Stone Coffin Fissure]] and drop down the thick pillar to the north."
+          - id: 6
+            text: "The fork-carrying [[Bloodfiend]]s on the lower levels can drop the [[Bloodfiend's Fork]]."
+            tags: [weapon]
+            get: ["Bloodfiend's Fork"]
+            farm: "[[Bloodfiend's Fork]]: 3% drop from fork-carrying Bloodfiends here (also in Prospect Town, Rivermouth Cave and Rauh Base). Rest at the Stone Coffin Fissure or Fissure Cross grace to respawn them."
+          - id: 2
+            text: "Drop through the collapsing floor to the lower level, deal with the two Cursed Bloodfiends in the centre and head east to the Fissure Cross grace: [[Miquella's Cross]] (\"I abandon here my love\") with a [[Scadutree Fragment]]."
+            tags: [upgrade]
+          - id: 3
+            text: "From Fissure Cross look over the cliff to the northwest beside the large collapsed stone (a tilted coffin) and drop to the ledge below; head east to the bottom: the short cave straight ahead (slimes drop from the ceiling) ends at the [[Velvet Sword of St. Trina]]."
+            tags: [weapon]
+            get: ["Velvet Sword of St. Trina"]
+          - id: 4
+            text: "Head north past the Gravebirds and the laser-firing Abnormal Stone Clusters to the Fissure Waypoint grace. From it jump to the platform to the northeast, drop to the level below and cross the bridge: the [[Mass of Putrescence]] lies on a corpse on the other side."
+            tags: [sorcery]
+            get: ["Mass of Putrescence"]
+          - id: 5
+            text: "Go up the ramp to the northeast (fire-throwing enemies) to the archway at the top and drop down past the giant slime; on the path to the left, defeat the spectral [[Misbegotten Crusader]] for [[Multilayered Ring of Light]]. Then cross the bridge to the southeast and follow the glow to the Fissure Depths grace."
+            tags: [incantation]
+            get: ["Multilayered Ring of Light"]
+      - id: stone-coffin-putrescent-knight
+        title: Fissure Depths (Putrescent Knight)
+        wiki: Putrescent Knight
+        items:
+          - id: 1
+            text: "From the Fissure Depths grace walk up the ramp and jump off the head of the horned statue (a ghost hints at it) into the arena. Defeat the [[Putrescent Knight]]: [[Remembrance of Putrescence]] (trade at [[Enia]] for the [[Putrescence Cleaver]] or [[Vortex of Putrescence]]). The Garden of Deep Purple grace appears."
+            tags: [boss, upgrade]
+            get: ["Remembrance of Putrescence"]
+            note: "If [[Thiollier]] has already set off south, his summon sign is available for this fight (optional for his quest)."
+      - id: stone-coffin-garden
+        title: Garden of Deep Purple (St. Trina & Thiollier)
+        wiki: St. Trina
+        items:
+          - id: 1
+            text: "Enter the cave behind the Garden of Deep Purple grace: [[St. Trina Disciple's Cookbook [3]]] lies among the Nectarblood Burgeons."
+            tags: [cookbook]
+            get: ["St. Trina Disciple's Cookbook [3]"]
+          - id: 2
+            text: "Talk to [[St. Trina]] (the bright purple flower at the back) and choose to imbibe the nectar. Each drink kills you; keep drinking until you hear her voice on the death screen (about 4 drinks)."
+            tags: [npc]
+          - id: 3
+            text: "If [[Thiollier]] is not here yet, return to him at the Pillar Path Cross grace (Gravesite Plain) and tell him St. Trina's whereabouts, or let him leave on his own (he heads south after the Golden Hippopotamus dies, you enter the Church District or you discover Fissure Depths; burning the Sealing Tree moves him automatically). Rest, then talk to him lying beside St. Trina and exhaust his dialogue."
+            tags: [npc]
+            missable: "Get [[Thiollier's Concoction]] (give him Moore's [[Black Syrup]]) before he leaves the Pillar Path Cross: afterwards neither item can be obtained and the Dragon Communion Priestess's alternative rewards are lost."
+          - id: 4
+            text: "Talk to Thiollier: choose to pass on St. Trina's words, then to try again; he becomes angry."
+            tags: [npc]
+          - id: 5
+            text: "Rest at the grace or imbibe the nectar again: Thiollier invades. Defeat him for [[St. Trina's Smile]]."
+            tags: [npc, talisman]
+            get: ["St. Trina's Smile"]
+            missable: "Thiollier's invasion must be beaten before you fight Leda's group in Enir-Ilim; otherwise he vanishes and his questline ends."
+          - id: 6
+            text: "Talk to Thiollier again, imbibe the nectar once more and pass on St. Trina's words; reload and talk to him until his dialogue is exhausted. He can now be summoned in Enir-Ilim. St. Trina's last reward comes after the final boss (Enir-Ilim section)."
+            tags: [npc]
+
+  # ---------------------------------------------------------------------------
+  - id: jagged-peak
+    title: Jagged Peak
+    wiki: Jagged Peak
+    order: 100
+    dlc: true
+    level: "RL 160+, +23-25 / +9-10, Scadutree Blessing 13-16"
+    note: "Starts at the Dragon's Pit Terminus grace: the Pillar Path, Igon's first meeting and the Dragon's Pit itself are in the Gravesite Plain section. Beating the Ancient Dragon-Man opens the Foot of the Jagged Peak, the Grand Altar of Dragon Communion and the way into Charo's Hidden Grave (Cerulean Coast section). Talk to the Dragon Communion Priestess and decide about [[Thiollier's Concoction]] before you kill Bayle the Dread."
+    groups:
+      - id: jagged-peak-grand-altar
+        title: Grand Altar of Dragon Communion
+        wiki: Grand Altar of Dragon Communion
+        items:
+          - id: 1
+            text: "East of the Dragon's Pit Terminus grace a [[Jagged Peak Drake]] rests in the open: defeat it for a [[Dragon Heart]] and [[Dragonscale Flesh]]."
+            tags: [boss, upgrade]
+          - id: 2
+            text: "Ride south along the narrowing path: inside the broken watchtower on the right, north of the altar, a corpse holds [[Igon's Cookbook [1]]]."
+            tags: [cookbook]
+            get: ["Igon's Cookbook [1]"]
+          - id: 3
+            text: "Activate the [[Grand Altar of Dragon Communion]] grace. Talk to the [[Dragon Communion Priestess]], agree to devour the draconic essence (she gives the [[Ancient Dragon's Blessing]]) and exhaust her dialogue."
+            tags: [npc]
+          - id: 4
+            text: "Dragon Communion at the altar: [[Ghostflame Breath]] costs 3 [[Dragon Heart]]s. After Bayle, the [[Heart of Bayle]] is traded here as well (see below)."
+            tags: [incantation]
+            get: ["Ghostflame Breath"]
+          - id: 5
+            text: "Optional choice before killing Bayle: with [[Thiollier's Concoction]], pass time at another grace until night, return and give it to the Priestess while she speaks to Placidusax, then wait a full day until she wakes up. This unlocks [[Dragonbolt of Florissax]] and [[Ancient Dragon Florissax]] after Bayle; without it she leaves the [[Priestess Heart]] and [[Flowerstone Gavel]] instead."
+            tags: [npc]
+            missable: "The two reward sets are mutually exclusive. Giving the Concoction also ends her Ancient Dragon's Blessing offers. The Concoction is only obtainable before Thiollier leaves the Pillar Path Cross."
+      - id: jagged-peak-foot
+        title: Foot of the Jagged Peak
+        wiki: Foot of the Jagged Peak
+        items:
+          - id: 1
+            text: "From the Dragon's Pit Terminus ride southeast past the lone drake's spot, then north through the pillars to the cliff. A corpse on the cliff edge north of the spiritspring holds [[Greater Potentate's Cookbook [6]]]. Use the spiritspring, cross the bridge and activate the Foot of the Jagged Peak grace."
+            tags: [cookbook]
+            get: ["Greater Potentate's Cookbook [6]"]
+          - id: 2
+            text: "Ahead, two [[Jagged Peak Drake]]s fight you together; only the one with the health bar has to die: [[Dragon Heart]] and [[Dragonscale Flesh]]."
+            tags: [boss, upgrade]
+          - id: 3
+            text: "Follow Igon's voice east into the thick red smoke and exhaust his dialogue: he gives [[Igon's Furled Finger]] (reload the area if he does not)."
+            tags: [npc, key]
+            get: ["Igon's Furled Finger"]
+      - id: jagged-peak-mountainside
+        title: Jagged Peak Mountainside
+        wiki: Jagged Peak
+        items:
+          - id: 1
+            text: "Take the spiritsprings behind Igon up two levels to the cave with rolling boulders. Keep to the right side: at its far end a corpse holds a [[Scadutree Fragment]]; cross between boulders to the left."
+            tags: [upgrade]
+          - id: 2
+            text: "Defeat [[Ancient Dragon Senessax]] in the arena past the cave: drops an [[Ancient Dragon Smithing Stone]] and a [[Somber Ancient Dragon Smithing Stone]]. Leave by the north exit and activate the Jagged Peak Mountainside grace."
+            tags: [boss, smithing]
+          - id: 3
+            text: "[[Igon's Cookbook [2]]] lies on a corpse at the cliff edge east of the Jagged Peak Mountainside grace."
+            tags: [cookbook]
+            get: ["Igon's Cookbook [2]"]
+          - id: 4
+            text: "Follow the dragon remains southwest from the Mountainside grace and use the two spiritsprings. After the second one, turn around, drop to the area just below and follow it northeast: a corpse holds a [[Somber Ancient Dragon Smithing Stone]]."
+            tags: [smithing]
+          - id: 5
+            text: "With the [[Domain of Dragons Painting]] (Shadow Keep) in your inventory: from the Mountainside grace climb toward the spiritspring, drop down to the right at the end of the long ledge, then right again and down two small ledges to the spot where the storm clears: the painter's spirit leaves the [[Rock Heart]]."
+            tags: [misc]
+            get: ["Rock Heart"]
+          - id: 6
+            text: "Back on the main route, keep to the left wall and take the next spiritspring to a level with dragon remains: the small cave ahead (three skeletal slimes) holds an [[Ancient Dragon Smithing Stone]] on the right. The last spiritspring on the left leads to the Jagged Peak Summit grace (do not enter the arena yet if you still need the Priestess choice)."
+            tags: [smithing]
+      - id: jagged-peak-summit
+        title: "Jagged Peak Summit (Bayle the Dread)"
+        wiki: Bayle the Dread
+        items:
+          - id: 1
+            text: "Enter the summit arena; once [[Bayle the Dread]] lands, summon Igon from his sign just inside on the left (it cannot be used from outside). Defeat Bayle for the [[Heart of Bayle]]; the Rest of the Dread Dragon grace appears."
+            tags: [boss, npc, key]
+            get: ["Heart of Bayle"]
+          - id: 2
+            text: "Return to Igon's spot by the twin-drake arena near the Foot of the Jagged Peak: his body holds [[Igon's Greatbow]], [[Igon's Set]], [[Igon's Bell Bearing]] and, if he was summoned for the successful Bayle attempt, [[Ash of War: Igon's Drake Hunt]]."
+            tags: [npc, weapon, armor, bell, aow]
+            get: ["Igon's Greatbow", "Igon's Set", "Igon's Bell Bearing", "Ash of War: Igon's Drake Hunt"]
+            missable: "The Ash of War is not left if Bayle dies without Igon summoned, or if you kill Igon."
+          - id: 3
+            text: "At the Grand Altar, trade the Heart of Bayle at the altar for [[Bayle's Flame Lightning]] or [[Bayle's Tyranny]]."
+            tags: [incantation]
+            missable: "Only one of the two per playthrough (the Heart cannot be duplicated)."
+          - id: 4
+            text: "If you gave the Priestess Thiollier's Concoction: talk to her after Bayle's death for [[Dragonbolt of Florissax]], then confess that you put her to sleep for [[Ancient Dragon Florissax]]."
+            tags: [npc, incantation, spirit]
+            get: ["Dragonbolt of Florissax", "Ancient Dragon Florissax"]
+            missable: "Mutually exclusive with the Priestess Heart and Flowerstone Gavel."
+          - id: 5
+            text: "If you did not give her the Concoction: after Bayle's death the Priestess is gone and the [[Priestess Heart]] and [[Flowerstone Gavel]] lie where she stood."
+            tags: [npc, weapon]
+            get: ["Priestess Heart", "Flowerstone Gavel"]
+            missable: "Mutually exclusive with Dragonbolt of Florissax and Ancient Dragon Florissax."
+
+  # ---------------------------------------------------------------------------
+  - id: abyssal
+    title: "Abyssal Woods & Midra's Manse"
+    wiki: Abyssal Woods
+    order: 110
+    dlc: true
+    level: "RL 150+, +22-24 / +9-10, Scadutree Blessing 12-14"
+    note: "The Abyss can only be reached through the Darklight Catacombs at the end of Recluses' River, below the Shadow Keep (see the Shadow Keep section for the illusory wall and coffin ride). Torrent cannot be summoned in the Abyssal Woods. The one-eyed Aging Untouchables kill quickly once they spot you: crouch in the undergrowth to sneak past; they only take damage after you parry their grab."
+    groups:
+      - id: abyssal-darklight-catacombs
+        title: "Darklight Catacombs (farming)"
+        wiki: Darklight Catacombs
+        note: "The catacombs, their items and Jori, Elder Inquisitor are covered in the Recluses' River section; beating Jori opens the Forsaken Graveyard grace and the way into the Abyssal Woods."
+        items:
+          - id: 1
+            text: "Hatchet-wielding [[Fanged Imp]]s in the [[Darklight Catacombs]] can drop the [[Forked-Tongue Hatchet]]."
+            tags: [weapon]
+            get: ["Forked-Tongue Hatchet"]
+            farm: "[[Forked-Tongue Hatchet]]: 2% drop from hatchet-wielding Fanged Imps (also in the Fog Rift and Scorpion River Catacombs); the imps near a Stake of Marika in the Darklight Catacombs are the earliest farming spot."
+      - id: abyssal-woods
+        title: Abyssal Woods
+        wiki: Abyssal Woods
+        items:
+          - id: 1
+            text: "From the Forsaken Graveyard grace go south into the [[Abyssal Woods]] and activate the Woodland Trail grace in front of the thick tree. South of it, the hostile [[Madding Hand]] NPC drops the [[Madding Hand]] fist weapon."
+            tags: [weapon]
+            get: ["Madding Hand"]
+          - id: 2
+            text: "Follow the dirt path south, then east toward the church-like building: the stele with [[Map: Abyss]] stands by the road outside the front of the Abandoned Church."
+            tags: [map]
+            get: ["Map: Abyss"]
+          - id: 3
+            text: "Inside the [[Abandoned Church]] (Church Ruins grace nearby): 2 [[Scadutree Fragment]]s in front of the altar, and a corpse sitting against the north wall holds the [[Frenzyflame Perfume Bottle]]."
+            tags: [upgrade, weapon]
+            get: ["Frenzyflame Perfume Bottle"]
+          - id: 4
+            text: "The [[Aging Untouchable]] nearest to the Abandoned Church drops [[Aged One's Exultation]]: parry its grab attack, then punish it while it is vulnerable."
+            tags: [talisman]
+            get: ["Aged One's Exultation"]
+          - id: 5
+            text: "From the Woodland Trail grace go west, drop down and follow the river to the Abyssal Woods grace. Head north, then west: a corpse sitting against a tree holds a [[Scadutree Fragment]]."
+            tags: [upgrade]
+          - id: 6
+            text: "Go north through the tall archway, then west to the waterfall and the Divided Falls grace. West of the grace, climb the rocks toward the waterfall for [[Mad Craftsman's Cookbook [1]]]."
+            tags: [cookbook]
+            get: ["Mad Craftsman's Cookbook [1]"]
+          - id: 7
+            text: "[[Mad Craftsman's Cookbook [2]]]: on a corpse among the large roots of a giant tree in the upper middle part of the woods. From Midra's Manse head northeast and follow the rock shelf north until you can climb on top of it."
+            tags: [cookbook]
+            get: ["Mad Craftsman's Cookbook [2]"]
+      - id: abyssal-midras-manse
+        title: "Midra's Manse"
+        wiki: "Midra's Manse"
+        note: "From the Divided Falls grace go back a little, under the bridge to the southeast, drop down and climb the stones to the right; keep to the right wall until the manse's door."
+        items:
+          - id: 1
+            text: "[[Midra's Manse]]: climb the stairs to the Manse Hall grace and hit the painting on the left wall (illusory wall). In the room on the left of the hidden hallway, a corpse holds a [[Torn Diary Page]]."
+            tags: [misc]
+          - id: 2
+            text: "Go east past the Horned Warrior to the dining room, then southwest and pull the lever. Hug the east wall to a ladder; in the room above, cross to the far side of the balcony (via the chandelier) for 3 [[Surging Frenzied Flame]]."
+            tags: [misc]
+          - id: 3
+            text: "Climb the ladder on the north wall and walk the beams; in the dark room with Frenzied Giant Rats on the right, loot [[Mad Craftsman's Cookbook [3]]]. Continue west to the Midra's Library grace."
+            tags: [cookbook]
+            get: ["Mad Craftsman's Cookbook [3]"]
+          - id: 4
+            text: "In the library, open the door to the east (shortcut to the Manse Hall), hit the painting on the south wall next to it and climb the ladder behind it: pull the lever to move a bookshelf. Back on top of the shelves, jump to the ledge north and on to a balcony: [[Nanaya's Torch]]."
+            tags: [weapon]
+            get: ["Nanaya's Torch"]
+          - id: 5
+            text: "Take the newly opened stairs up into the hidden upper library: defeat the large Inquisitor for a [[Revered Spirit Ash]]."
+            tags: [upgrade]
+          - id: 6
+            text: "Continue east to the Second Floor Chamber grace. Just north of it, jump onto the chandelier for another [[Revered Spirit Ash]], then drop down safely."
+            tags: [upgrade]
+          - id: 7
+            text: "From the grace go east through the archway to the wailing man and attack him: defeat [[Midra, Lord of Frenzied Flame]] for the [[Remembrance of the Lord of Frenzied Flame]] (trade at [[Enia]] for the [[Greatsword of Damnation]] or [[Midra's Flame of Frenzy]]); the Discussion Chamber grace appears."
+            tags: [boss, upgrade]
+            get: ["Remembrance of the Lord of Frenzied Flame"]
+          - id: 8
+            text: "The dual-wielding [[Horned Warrior]]s in the manse can drop the [[Horned Warrior's Sword]]."
+            tags: [weapon]
+            get: ["Horned Warrior's Sword"]
+            farm: "[[Horned Warrior's Sword]]: 4% drop from dual-wielding Horned Warriors (Midra's Manse, Belurat, Rauh Base, Ancient Ruins of Rauh); rest at the Manse Hall grace to respawn them."
+
+  # ---------------------------------------------------------------------------
+  - id: scaduview
+    title: Scaduview & Hinterland
+    wiki: Scaduview
+    order: 120
+    dlc: true
+    level: "RL 150+, +22-25 / +9-10, Scadutree Blessing 12-15"
+    note: "Scaduview starts at the Shadow Keep, Back Gate grace, reached by the ladders and lifts down from the Storehouse, Loft (Shadow Keep section, which also covers the Scadutree Base and the Scadutree Avatar). The Hinterland needs the [[O Mother]] gesture from north of Bonny Village. Count Ymir's questline (Dheo and Miyr bells) finishes here; defeating Metyr removes Jolán's summon signs for the Ghostflame Dragon, the Tree Sentinels and Messmer."
+    groups:
+      - id: scaduview-back-gate
+        title: "Shadow Keep, Back Gate (Commander Gaius)"
+        wiki: Commander Gaius
+        items:
+          - id: 1
+            text: "Activate the Shadow Keep, Back Gate grace. In the small room beside it (next to the summoning pool, message \"Have mercy, For the spirited-away shamans\") take the [[Scadutree Fragment]] at the altar with Marika's statue."
+            tags: [upgrade]
+          - id: 2
+            text: "Go north through the archway and defeat [[Commander Gaius]]: [[Remembrance of the Wild Boar Rider]] (trade at [[Enia]] for the [[Sword Lance]], which comes with [[Ash of War: Spinning Gravity Thrust]], or the [[Blades of Stone]] sorcery; duplicate the remembrance at a [[Walking Mausoleum]] or [[Remembrance Duplication Coffin]] for both); the Scaduview grace appears. Afterwards [[Enia]] sells [[Gaius's Helm]] (8,000), [[Gaius's Armor]] (12,000) and [[Gaius's Gauntlets]] (8,000)."
+            tags: [boss, upgrade, armor]
+            get: ["Remembrance of the Wild Boar Rider", "Gaius's Helm", "Gaius's Armor", "Gaius's Gauntlets"]
+      - id: scaduview-chalice
+        title: "Albinauric's Shack & Scadutree Chalice"
+        wiki: Scadutree Chalice
+        items:
+          - id: 1
+            text: "North of the Scaduview grace, a wolf-riding [[Albinauric Archer]] guards the [[Albinauric's Shack]] beside the road: it drops [[Gaius's Greaves]]. The [[Sharpshot Talisman]] lies inside the shack."
+            tags: [armor, talisman]
+            get: ["Gaius's Greaves", "Sharpshot Talisman"]
+          - id: 2
+            text: "Through the archway in the large wall to the north lies the [[Scadutree Chalice]]: pick up 5 [[Scadutree Fragment]]s and a [[Blessed Bone Shard]] around the giant chalice."
+            tags: [upgrade]
+      - id: scaduview-hinterland
+        title: Hinterland & Shaman Village
+        wiki: Shaman Village
+        note: "Needs the [[O Mother]] gesture (in front of a headless statue north of Bonny Village, Scadu Altus)."
+        items:
+          - id: 1
+            text: "In the Back Gate side room, perform the [[O Mother]] gesture in front of the altar: it slides aside and opens a tunnel to the Hinterland grace."
+            tags: [misc]
+          - id: 2
+            text: "Follow the main path to the right: near the ramp a [[Tree Sentinel]] patrols (Jolán's summon sign lies just before it while her questline is active). Each of the two Tree Sentinels here drops a [[Blessing of Marika]]."
+            tags: [boss]
+          - id: 3
+            text: "Ride up the ramp east into the [[Shaman Village]]: the [[Minor Erdtree]] incantation lies in the middle of the sunlit flower field."
+            tags: [incantation]
+            get: ["Minor Erdtree"]
+          - id: 4
+            text: "Up the hill to the left, the only dead tree has a hollow trunk: inside, in front of a statue, a corpse holds the [[Golden Braid]]."
+            tags: [talisman]
+            get: ["Golden Braid"]
+          - id: 5
+            text: "Back down the ramp, head northeast: defeat the second Tree Sentinel (another [[Blessing of Marika]]), cross the bridge and activate the Hinterland Bridge grace."
+            tags: [boss]
+      - id: scaduview-finger-ruins-of-dheo
+        title: Fingerstone Hill & Finger Ruins of Dheo
+        wiki: Finger Ruins of Dheo
+        items:
+          - id: 1
+            text: "Ride east toward the withered tree to the Fingerstone Hill grace. Below the cliff north of the grace (head northeast after descending) is a Remembrance Duplication Coffin."
+            tags: [misc]
+          - id: 2
+            text: "In the glowing crater northeast of Fingerstone Hill, defeat the [[Fallingstar Beast]] for [[Gravitational Missile]]."
+            tags: [boss, sorcery]
+            get: ["Gravitational Missile"]
+          - id: 3
+            text: "From Fingerstone Hill ride southeast; where two large finger statues overhang the road on the left, turn east between them and drop into the hole in front of the rock wall. Grab the [[Fingercreeper Ashes]] from the corpse in the middle while avoiding the [[Colossal Fingercreeper]], then leave by the exit tunnel."
+            tags: [spirit]
+            get: ["Fingercreeper Ashes"]
+          - id: 4
+            text: "[[Finger Ruins of Dheo]]: [[The Two Fingers]] gesture lies on the ground on the north side of the ruins."
+            tags: [gesture]
+            get: ["The Two Fingers"]
+          - id: 5
+            text: "Go southeast through the fog (pass time to daylight if it is too dark) to the end of the ruins and ring the hanging bell: [[Cerulean Seed Talisman +1]]."
+            tags: [talisman, npc]
+            get: ["Cerulean Seed Talisman +1"]
+      - id: scaduview-finger-ruins-of-miyr
+        title: "Finger Ruins of Miyr (Count Ymir & Jolán)"
+        wiki: Finger Ruins of Miyr
+        note: "Below the Cathedral of Manus Metyr in Scadu Altus: the end of Count Ymir's and Jolán's questlines."
+        items:
+          - id: 1
+            text: "Return to [[Count Ymir]] at the [[Cathedral of Manus Metyr]] and report the second bell: [[Ruins Map (3rd)]]; his shop adds [[Fleeting Microcosm]] (20,000). Talk to [[Jolán]] and exhaust her dialogue."
+            tags: [npc, key, sorcery]
+            get: ["Ruins Map (3rd)", "Fleeting Microcosm"]
+          - id: 2
+            text: "Rest at a grace, then come back: Ymir has left the throne (he may stand by Yuri's grave outside; if he is still seated, exhaust his dialogue and rest again). Examine the throne to reveal a rope ladder and climb down into the [[Finger Ruins of Miyr]]: defeat the invader [[Swordhand of Night Anna]] for the [[Claws of Night]]. Telling Jolán about Anna afterwards is optional."
+            tags: [npc, weapon]
+            get: ["Claws of Night"]
+          - id: 3
+            text: "On the lower left walkway before the bell, a corpse holds [[Finger-Weaver's Cookbook [2]]]."
+            tags: [cookbook]
+            get: ["Finger-Weaver's Cookbook [2]"]
+          - id: 4
+            text: "Activate the summoning pool, then ring the bell to be taken to [[Metyr, Mother of Fingers]]: [[Remembrance of the Mother of Fingers]] (trade at [[Enia]] for the [[Staff of the Great Beyond]] or [[Gazing Finger]]); the Finger Birthing Grounds grace appears."
+            tags: [boss, upgrade]
+            get: ["Remembrance of the Mother of Fingers"]
+            missable: "Defeating Metyr removes Jolán's summon signs for the Ghostflame Dragon (Cerulean Coast), the Tree Sentinels (Hinterland) and Messmer."
+          - id: 5
+            text: "Back in the cathedral, touch the empty throne: Jolán invades first, then [[Count Ymir, Mother of Fingers]] attacks. He drops the [[High Priest Set]], [[Ymir's Bell Bearing]] and the [[Maternal Staff]]."
+            tags: [boss, npc, armor, bell, weapon]
+            get: ["High Priest Set", "Ymir's Bell Bearing", "Maternal Staff"]
+          - id: 6
+            text: "In the small graveyard west of the cathedral, pick up [[Cherishing Fingers]]."
+            tags: [sorcery]
+            get: ["Cherishing Fingers"]
+          - id: 7
+            text: "Rest and talk to Jolán, now slumped against her pillar. Choice A: give her the [[Iris of Grace]] for the [[Swordhand of Night Jolán]] spirit ash (continues to Rabbath's Rise, below)."
+            tags: [npc, spirit]
+            get: ["Swordhand of Night Jolán"]
+            missable: "Mutually exclusive with the Sword of Night."
+            note: "There are two Irises of Grace (Specimen Storehouse; Tree-Worship Passage) and two Irises of Occultation; Fire Knight Queelign in the Church District also takes one, so you can satisfy both him and Jolán."
+          - id: 8
+            text: "Choice B: give her the [[Iris of Occultation]] (dropped by a Lesser Ulcerated Tree Spirit in the drained Church District, or a Lesser Omenkiller in the Fort of Reprimand well) for the [[Sword of Night]]; this ends her questline."
+            tags: [npc, weapon]
+            get: ["Sword of Night"]
+            missable: "Mutually exclusive with Swordhand of Night Jolán and Jolán and Anna."
+      - id: scaduview-rabbaths-rise
+        title: "Rabbath's Rise (from the Shaman Village)"
+        wiki: "Rabbath's Rise"
+        items:
+          - id: 1
+            text: "From the back of the Shaman Village go southeast and carefully drop down the cliff ledges onto the balcony at the top of [[Rabbath's Rise]]. With [[Swordhand of Night Jolán]] in your inventory, examine Anna's puppet and combine them into [[Jolán and Anna]]."
+            tags: [npc, spirit]
+            get: ["Jolán and Anna"]
+          - id: 2
+            text: "Enter the room off the balcony and drop to the lower level: a corpse holds the [[Spellmachinist's Bell Bearing]]."
+            tags: [bell]
+            get: ["Spellmachinist's Bell Bearing"]
+
+  # ---------------------------------------------------------------------------
+  - id: enir-ilim
+    title: "Enir-Ilim & the Finale"
+    wiki: Enir-Ilim
+    order: 130
+    dlc: true
+    level: "RL 175+, +24-25 / +10, Scadutree Blessing 17-20"
+    note: "Needs Romina, Saint of the Bud defeated (Church of the Bud, Ancient Ruins of Rauh) and [[Messmer's Kindling]] from Messmer the Impaler. **Burning the Sealing Tree is a point of no return for several questlines**: before you burn it, finish what you can of Leda, Hornsent, Freyja, Moore, Ansbach, Thiollier, Dryleaf Dane and St. Trina (Moore's Forager Brood Cookbooks and Black Syrup, Thiollier's Concoction, Thiollier's invasion in the Garden of Deep Purple). Who fights for and against you at the Leda fight depends on your earlier choices in the Shadow Keep."
+    groups:
+      - id: enir-ilim-sealing-tree
+        title: The Sealing Tree
+        wiki: Enir-Ilim
+        items:
+          - id: 1
+            text: "From the Church of the Bud grace go south up the stairs and use [[Messmer's Kindling]] on the Sealing Tree. After the cutscene you arrive in [[Enir-Ilim]]: activate the Enir-Ilim: Outer Wall grace."
+            tags: [key]
+            missable: "Point of no return: Dryleaf Dane leaves Moorth Ruins, Thiollier moves to St. Trina, and Moore's, Leda's, Hornsent's, Freyja's and Ansbach's quests advance to their Enir-Ilim stage."
+      - id: enir-ilim-first-rise
+        title: First Rise
+        wiki: Enir-Ilim
+        items:
+          - id: 1
+            text: "Follow the stairs east past a [[Divine Bird Warrior]] and up the left staircase to the First Rise grace. Go up the stairs to the southwest into the courtyards: a [[Revered Spirit Ash]] is in the middle of the eastern courtyard, guarded by a [[Greater Tree Shaman]]."
+            tags: [upgrade]
+            verify: "Fextralife: lying in the middle of the courtyard; Roundtable Hold: dropped by the large enemy there."
+          - id: 2
+            text: "Take the stairs down beside the courtyard to the base of the giant tree and follow the path west of the roots to a room with three praying [[Man-Fly|Man-Flies]]: 2 [[Revered Spirit Ash]] lie on the tree-like remains."
+            tags: [upgrade]
+          - id: 3
+            text: "Back up, take the southeast stairs past a Tree Shaman to a [[Divine Beast Warrior]], then drop onto the tree branches below (3 [[Furlcalling Finger Remedy]] behind you) and cross north to the platform: [[Spira]] lies on the altar."
+            tags: [incantation]
+            get: ["Spira"]
+          - id: 4
+            text: "Just before the Spiral Rise grace, a set of steps on the left leads down: the room on the right holds the [[Inquisitor Ashes]]."
+            tags: [spirit]
+            get: ["Inquisitor Ashes"]
+          - id: 5
+            text: "Open the door at the top of the stairs: Spiral Rise grace, [[Miquella's Cross]] and a [[Scadutree Fragment]]."
+            tags: [upgrade]
+      - id: enir-ilim-belurat-detour
+        title: Hidden Belurat section (Euporia)
+        wiki: Euporia
+        note: "A sealed-off part of Belurat, Tower Settlement that can only be reached from Enir-Ilim."
+        items:
+          - id: 1
+            text: "From the archway next to the Inquisitor Ashes room, drop onto the broken staircase, then down the ledges on its east side and follow the narrow wall ledges south (several drops) to their end; sprint-jump through the window to the south. In the courtyard of this part of [[Belurat, Tower Settlement]], a [[Scadutree Fragment]] lies at the foot of the covered statue (a Spider Scorpion guards it)."
+            tags: [upgrade]
+          - id: 2
+            text: "Ride the lift in the courtyard's south room down, pass the Inquisitors and sneak past or kill the [[Divine Beast Warrior]], then take the next lift down and cross the bridge: the corpse at the altar holds [[Euporia]]. The lift in the courtyard's east room returns you to Enir-Ilim."
+            tags: [weapon]
+            get: ["Euporia"]
+      - id: enir-ilim-spiral-rise
+        title: Spiral Rise to the Cleansing Chamber
+        wiki: Enir-Ilim
+        items:
+          - id: 1
+            text: "From Spiral Rise climb out onto the rooftops (Gravebirds) and head west: the room guarded by a large Gravebird holds a [[Revered Spirit Ash]]."
+            tags: [upgrade]
+          - id: 2
+            text: "Detour: partway up the next staircase, drop onto the staircase below and climb it to a room with the [[Horned Warrior Ashes]]; a ladder in the room leads back up."
+            tags: [spirit]
+            get: ["Horned Warrior Ashes"]
+          - id: 3
+            text: "Continue up the stairs to the room with a [[Scadutree Fragment]] on an altar."
+            tags: [upgrade]
+          - id: 4
+            text: "Cross the rooftops past the frost-wielding warrior back into the First Rise tower above its broken staircase. Drop from the broken section onto the central altar platform below: [[Gravebird Helm]] (you can also reach it by jumping off the lift halfway down)."
+            tags: [armor]
+            get: ["Gravebird Helm"]
+          - id: 5
+            text: "From that platform take the staircase east down to the lever room; through the room with a hidden [[Curseblade]], the broken staircase outside ends at a corpse with a [[Somber Ancient Dragon Smithing Stone]]."
+            tags: [smithing]
+          - id: 6
+            text: "Pull the lever, ride the lift up and climb the stairs south: defeat the wind-wielding greatsword warrior for the [[Horned Warrior's Greatsword]]."
+            tags: [weapon]
+            get: ["Horned Warrior's Greatsword"]
+            verify: "Roundtable Hold calls this enemy a wind-aspected Horned Warrior, wiki.gg a wind-aspected Divine Beast Warrior; Fextralife uses both names."
+          - id: 7
+            text: "Activate the Cleansing Chamber Anteroom grace: a [[Scadutree Fragment]] lies just southeast of it."
+            tags: [upgrade]
+          - id: 8
+            text: "The [[Divine Beast Warrior]]s and [[Divine Bird Warrior]]s of Enir-Ilim drop their armor: the [[Divine Beast Set]] (Divine Beast Helm and Divine Beast Warrior Armor only) and the [[Divine Bird Set]]."
+            tags: [armor]
+            get: ["Divine Beast Set", "Divine Bird Set"]
+            farm: "About 5% per piece according to wiki.gg (Fextralife gives no rate); use Discovery / Silver Scarab. Divine Beast Warriors appear only in Enir-Ilim, e.g. the one on the way from the First Rise grace towards Spiral Rise. Divine Bird Warriors also appear in the Ancient Ruins of Rauh; the one on the stairs between the Enir-Ilim: Outer Wall and First Rise graces respawns whenever you rest."
+      - id: enir-ilim-leda
+        title: "Needle Knight Leda and her allies"
+        wiki: Needle Knight Leda
+        items:
+          - id: 1
+            text: "Up the stairs east of the grace, [[Needle Knight Leda]] challenges you. Summon [[Sir Ansbach]] (alive and given the Secret Rite Scroll) and [[Thiollier]] (invasion beaten) from the signs beside hers. Her allies invade one after another: [[Redmane Freyja]] (if you delivered the Letter for Freyja), [[Hornsent]] (if alive and not summoned against Messmer), [[Moore]] (if you told him \"Put it behind you\") and always [[Dryleaf Dane]]; then Leda herself. Defeating her gives [[Leda's Sword]]."
+            tags: [boss, npc, weapon]
+            get: ["Leda's Sword"]
+            note: "Summon Ansbach and Thiollier here if you want them for the final boss and their extra dialogue; they drop their gear after Radahn either way."
+          - id: 2
+            text: "Loot Dryleaf Dane's body in the hall: [[Dane's Footwork]]."
+            tags: [npc, weapon]
+            get: ["Dane's Footwork"]
+          - id: 3
+            text: "If Freyja fought here: her body holds [[Freyja's Greatsword]] and [[Freyja's Set]]."
+            tags: [npc, weapon, armor]
+            get: ["Freyja's Greatsword", "Freyja's Set"]
+            note: "If you never gave her the letter, she stays in the Shadow Keep and her [[Golden Lion Shield]] can be picked up at her spot (Storehouse, Seventh Floor) after the final boss."
+          - id: 4
+            text: "If Hornsent fought here: his body holds [[Falx]], the [[Hornsent Set]] and the [[Soiled Loincloth]]."
+            tags: [npc, weapon, armor]
+            get: ["Falx", "Hornsent Set", "Soiled Loincloth"]
+          - id: 5
+            text: "If Moore fought here: his body holds [[Moore's Bell Bearing]], the [[Verdigris Greatshield]] and the [[Verdigris Set]]."
+            tags: [npc, bell, weapon, armor]
+            get: ["Moore's Bell Bearing", "Verdigris Greatshield", "Verdigris Set"]
+          - id: 6
+            text: "Through the archway to the east, Leda's body holds [[Leda's Armor]]."
+            tags: [armor]
+            get: ["Leda's Armor"]
+          - id: 7
+            text: "Go north up the stairs and ride the lift; talk to Sir Ansbach beside it at the top if he is there, then climb the stairs to the Divine Gate Front Staircase grace."
+            tags: [npc]
+      - id: enir-ilim-gate-of-divinity
+        title: "Gate of Divinity (Promised Consort Radahn)"
+        wiki: Promised Consort Radahn
+        items:
+          - id: 1
+            text: "Summon Ansbach and Thiollier if available and defeat [[Promised Consort Radahn]]: [[Remembrance of a God and a Lord]] (trade at [[Enia]] for [[Greatsword of Radahn (Lord)]], [[Greatsword of Radahn (Light)]] or [[Light of Miquella]]). The Gate of Divinity grace appears."
+            tags: [boss, upgrade]
+            get: ["Remembrance of a God and a Lord"]
+          - id: 2
+            text: "In the middle of the arena pick up the [[Let Us Go Together]] gesture (you also learn it by dying to Radahn's grab) and touch Miquella's memory for the [[Circlet of Light]]."
+            tags: [gesture, armor]
+            get: ["Let Us Go Together", "Circlet of Light"]
+          - id: 3
+            text: "Southeast of the grace, near the arena entrance, Thiollier's body holds [[Thiollier's Hidden Needle]] and [[Thiollier's Set]]."
+            tags: [npc, weapon, armor]
+            get: ["Thiollier's Hidden Needle", "Thiollier's Set"]
+          - id: 4
+            text: "Ansbach's body nearby (if he was alive and given the Secret Rite Scroll) holds [[Ansbach's Set]], [[Obsidian Lamina]] and [[Furious Blade of Ansbach]]."
+            tags: [npc, weapon, armor, incantation]
+            get: ["Ansbach's Set", "Obsidian Lamina", "Furious Blade of Ansbach"]
+          - id: 5
+            text: "At the Roundtable Hold, [[Enia]] now sells the [[Young Lion's Set]] (helm, gauntlets and greaves 12,000 each, armor 20,000)."
+            tags: [armor]
+            get: ["Young Lion's Set"]
+          - id: 6
+            text: "Return to St. Trina's cave in the Garden of Deep Purple (Stone Coffin Fissure): her fallen body holds [[St. Trina's Blossom]]."
+            tags: [npc, armor]
+            get: ["St. Trina's Blossom"]

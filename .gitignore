@@ -1,0 +1,8 @@
+# local tooling
+.claude/
+__pycache__/
+*.pyc
+
+# internal working briefs for the research agents (contain local machine paths)
+research/METHODOLOGY.md
+research/*_BRIEF.md

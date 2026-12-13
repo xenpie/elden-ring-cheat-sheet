@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Elden Ring Cheat Sheet</title>
+  <meta name="claude:search" content="An interactive 100% completion checklist for Elden Ring and Shadow of the Erdtree. Players tick off a region-by-region walkthrough, bosses, NPC questlines, achievements and every weapon, armor piece, talisman, spell and collectible, with missable and farming notes. Dark gold-on-black tabs in the style of the Dark Souls cheat sheets; also called a completion tracker or progress checklist.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Elden Ring and Shadow of the Erdtree 100% checklist: walkthrough, bosses, NPC questlines, achievements, weapons, armor, talismans, spells, ashes and collectibles.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    try {
+      var s = JSON.parse(localStorage.getItem('er-cheatsheet-v1') || '{}');
+      document.documentElement.dataset.theme = (s.settings && s.settings.theme) || 'dark';
+    } catch (e) { document.documentElement.dataset.theme = 'dark'; }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Elden&nbsp;Ring Cheat&nbsp;Sheet</h1>
+      <p class="tagline">Base game &amp; Shadow of the Erdtree &middot; walkthrough, bosses, questlines and every collectible</p>
+    </div>
+    <div class="header-meta">
+      <span class="profile-badge" id="profileBadge" title="Active profile"></span>
+      <span class="overall" id="overallProgress"></span>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Checklist tabs"></nav>
+
+  <main id="main" tabindex="-1">
+    <div id="panes"></div>
+    <noscript><p class="notice">This checklist needs JavaScript to render.</p></noscript>
+  </main>
+
+  <div class="floating">
+    <button type="button" class="float-btn" id="toggleHideCompleted" aria-pressed="false" title="Hide or show completed items (H)">
+      <span class="when-off">Hide completed</span><span class="when-on">Show completed</span>
+    </button>
+    <button type="button" class="float-btn" id="backToTop" title="Back to top">Top &uarr;</button>
+  </div>
+
+  <dialog id="dialog">
+    <form method="dialog" class="dialog-body">
+      <h3 id="dialogTitle"></h3>
+      <div id="dialogContent"></div>
+      <div class="dialog-actions" id="dialogActions"></div>
+    </form>
+  </dialog>
+
+  <input type="file" id="fileInput" accept=".json,application/json" hidden>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

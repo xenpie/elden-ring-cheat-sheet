@@ -1,0 +1,314 @@
+# Achievements & Trophies: all 42 Elden Ring achievements, plus the six endings.
+# Research notes: research/achievements-crosscheck.md
+page: achievements
+title: "Achievements & Trophies"
+nav: Achievements
+kind: list
+tab_order: 50
+intro: >-
+  Elden Ring has **42** achievements (PlayStation: 1 Platinum, 3 Gold, 14 Silver, 24 Bronze; Xbox: 1,000
+  Gamerscore). Shadow of the Erdtree added **none**: the list is the same before and after the DLC. Most of
+  them are boss kills and four are collection goals whose required items are listed below as sub-checkboxes.
+  The three ending achievements (Elden Lord, Age of the Stars, Lord of Frenzied Flame) need either three
+  playthroughs or a save backup: after the final boss, rest at the Fractured Marika Site of Grace, back up or
+  cloud-upload your save before touching Marika, finish one ending, then restore the backup and pick the next.
+  The two Legendary items that can be lost (Bolt of Gransax, Devourer's Scepter) are marked missable. The last
+  section lists all six endings and which achievement each one grants.
+sections:
+  - id: story-endings
+    title: "Story & Endings"
+    order: 10
+    items:
+      - name: "Elden Lord"
+        text: "Finish the game with any of the four Elden Lord endings: Age of Fracture, Age of the Duskborn, Age of Order or Blessing of Despair (see Endings below). After [[Elden Beast]], touch Fractured Marika without having the Frenzied Flame and choose to mend the Elden Ring, with or without a Mending Rune."
+        tags: [gold]
+        wiki: "Endings"
+      - name: "Age of the Stars"
+        text: "Finish [[Ranni the Witch]]'s questline, then after [[Elden Beast]] use Ranni's summon sign in front of Fractured Marika instead of touching her. The sign only appears if you do not carry the Frenzied Flame (or have cured it with [[Miquella's Needle]])."
+        tags: [gold]
+        wiki: "Endings"
+      - name: "Lord of Frenzied Flame"
+        text: "Accept the Frenzied Flame from the Three Fingers in the [[Frenzied Flame Proscription]] (below the [[Subterranean Shunning-Grounds]]; take off all armor to open their door), then after [[Elden Beast]] touch Fractured Marika and choose 'Become the Lord of Frenzied Flame'. Taking the flame locks out the other endings unless you cure it with [[Miquella's Needle]], so do this ending last or from a save backup."
+        tags: [gold]
+        wiki: "Endings"
+
+  - id: bosses
+    title: "Bosses"
+    order: 20
+    note: "Exact locations, nearest Sites of Grace and drops are on the Bosses tab."
+    items:
+      - name: "Shardbearer Godrick"
+        text: "[[Stormveil Castle]]: defeat [[Godrick the Grafted]], the castle's final boss (Secluded Cell Site of Grace)."
+        tags: [silver]
+        wiki: "Godrick the Grafted"
+      - name: "Shardbearer Radahn"
+        text: "[[Redmane Castle]] (Caelid): defeat [[Starscourge Radahn]] during the Radahn Festival, through the waygate at the end of the castle."
+        tags: [silver]
+        wiki: "Starscourge Radahn"
+      - name: "Shardbearer Morgott"
+        text: "[[Leyndell, Royal Capital]]: defeat [[Morgott, the Omen King]] up the stairs from the Queen's Bedchamber Site of Grace. Story boss, cannot be missed."
+        tags: [silver]
+        wiki: "Morgott the Omen King"
+      - name: "Shardbearer Rykard"
+        text: "[[Volcano Manor]]: defeat [[Rykard, Lord of Blasphemy]] past the Audience Pathway Site of Grace; pick up the [[Serpent-Hunter]] at the arena entrance."
+        tags: [silver]
+        wiki: "Rykard, Lord of Blasphemy"
+      - name: "Shardbearer Malenia"
+        text: "[[Elphael, Brace of the Haligtree]]: defeat [[Malenia, Blade of Miquella]] below the Haligtree Roots Site of Grace."
+        tags: [silver]
+        wiki: "Malenia, Blade of Miquella"
+      - name: "Shardbearer Mohg"
+        text: "[[Mohgwyn Palace]]: defeat [[Mohg, Lord of Blood]] at the end of the palace (Dynasty Mausoleum Midpoint Site of Grace, then the elevator). The palace is reached through [[White Mask Varre]]'s quest or the waygate in the [[Consecrated Snowfield]]."
+        tags: [silver]
+        wiki: "Mohg, Lord of Blood"
+      - name: "Maliketh the Black Blade"
+        text: "[[Crumbling Farum Azula]]: defeat [[Maliketh, the Black Blade]] (first phase Beast Clergyman) up the stairs from the Beside the Great Bridge Site of Grace. Story boss. Get the [[Bolt of Gransax]] before this fight."
+        tags: [silver]
+        wiki: "Maliketh, the Black Blade"
+      - name: "Hoarah Loux, Warrior"
+        text: "[[Leyndell, Ashen Capital]]: defeat [[Godfrey, First Elden Lord]] at the Elden Throne (his second phase is Hoarah Loux). Story boss. PlayStation name: Hoarah Loux the Warrior."
+        tags: [silver]
+        wiki: "Godfrey, First Elden Lord"
+      - name: "Dragonlord Placidusax"
+        text: "[[Crumbling Farum Azula]]: hidden boss. From the Beside the Great Bridge Site of Grace ride the elevator down into the church, drop to the ledge below, follow it to the stone niche without bones and choose 'Lie down' to warp to [[Dragonlord Placidusax]]."
+        tags: [silver]
+        wiki: "Dragonlord Placidusax"
+      - name: "Rennala, Queen of the Full Moon"
+        text: "[[Raya Lucaria Academy]]: defeat [[Rennala, Queen of the Full Moon]] past the Debate Parlor Site of Grace."
+        tags: [bronze]
+        wiki: "Rennala, Queen of the Full Moon"
+      - name: "Lichdragon Fortissax"
+        text: "[[Deeproot Depths]]: part of [[Fia]]'s quest. Give her the [[Cursemark of Death]] at the Prince of Death's Throne, let her fall asleep by Godwyn, then 'Enter the Deathbed Dream' to fight [[Lichdragon Fortissax]]."
+        tags: [bronze]
+        missable: "Lost for the playthrough if Fia dies before her quest is finished."
+        wiki: "Lichdragon Fortissax"
+      - name: "Godskin Duo"
+        text: "[[Crumbling Farum Azula]]: defeat the [[Godskin Duo]] north of the Dragon Temple Transept Site of Grace. Story boss."
+        tags: [bronze]
+        wiki: "Godskin Duo"
+      - name: "Fire Giant"
+        text: "[[Mountaintops of the Giants]]: defeat the [[Fire Giant]] below the [[Forge of the Giants]]. Story boss."
+        tags: [bronze]
+        wiki: "Fire Giant"
+      - name: "Dragonkin Soldier of Nokstella"
+        text: "[[Ainsel River]]: defeat the [[Dragonkin Soldier of Nokstella]]; from the Ainsel River Downstream Site of Grace follow the river into the ant cave to the north-west fog gate."
+        tags: [bronze]
+        wiki: "Dragonkin Soldier of Nokstella"
+      - name: "Regal Ancestor Spirit"
+        text: "[[Nokron, Eternal City]]: light the six obelisks around the Hallowhorn Grounds north-east of the Ancestral Woods Site of Grace, then touch the deer carcass to fight the [[Regal Ancestor Spirit]]."
+        tags: [bronze]
+        wiki: "Regal Ancestor Spirit"
+      - name: "Valiant Gargoyles"
+        text: "[[Siofra Aqueduct]] (below Nokron): defeat the two [[Valiant Gargoyle]]s; from the Aqueduct-Facing Cliffs Site of Grace follow the buttresses to the waterfall hall."
+        tags: [bronze]
+        wiki: "Valiant Gargoyle"
+      - name: "Margit, the Fell Omen"
+        text: "[[Stormhill]]: defeat [[Margit, the Fell Omen]] at the fog gate behind the Castleward Tunnel Site of Grace, in front of [[Stormveil Castle]]."
+        tags: [bronze]
+        wiki: "Margit, The Fell Omen"
+      - name: "Red Wolf of Radagon"
+        text: "[[Raya Lucaria Academy]]: defeat the [[Red Wolf of Radagon]] on the way to Rennala, beyond the Schoolhouse Classroom Site of Grace."
+        tags: [bronze]
+        wiki: "Red Wolf of Radagon"
+      - name: "Godskin Noble"
+        text: "[[Volcano Manor]]: defeat the [[Godskin Noble]] in the church at the top of the prison town, just above the Prison Town Church Site of Grace (reached from the Guest Hall Site of Grace). This is the fight that grants it, not the Noble at the Divine Tower of Liurnia."
+        tags: [bronze]
+        wiki: "Godskin Noble"
+      - name: "Magma Wyrm Makar"
+        text: "[[Ruin-Strewn Precipice]] (north-east Liurnia): defeat [[Magma Wyrm Makar]] at the top of the dungeon."
+        tags: [bronze]
+        wiki: "Magma Wyrm Makar"
+      - name: "Godfrey, First Elden Lord"
+        text: "[[Leyndell, Royal Capital]]: defeat the golden shade of [[Godfrey, First Elden Lord]]; from the West Capital Rampart Site of Grace climb the tree branch to the balcony and go through the fog gate. Story boss. PlayStation name: Godfrey the First Lord."
+        tags: [bronze]
+        wiki: "Godfrey, First Elden Lord (Golden Shade)"
+      - name: "Mohg, the Omen"
+        text: "[[Subterranean Shunning-Grounds]]: defeat [[Mohg, the Omen]] in the Cathedral of the Forsaken, below the Forsaken Depths Site of Grace."
+        tags: [bronze]
+        wiki: "Mohg, the Omen"
+      - name: "Mimic Tear"
+        text: "[[Nokron, Eternal City]]: defeat the [[Mimic Tear]] behind the fog gate of the ruined temple."
+        tags: [bronze]
+        wiki: "Mimic Tear"
+      - name: "Loretta, Knight of the Haligtree"
+        text: "[[Miquella's Haligtree]]: defeat [[Loretta, Knight of the Haligtree]] at the gateway below the Haligtree Town Site of Grace."
+        tags: [bronze]
+        wiki: "Loretta, Knight of the Haligtree"
+      - name: "Astel, Naturalborn of the Void"
+        text: "[[Grand Cloister]] (Lake of Rot): ride the coffin at the end of the rot river to [[Astel, Naturalborn of the Void]]. Part of [[Ranni the Witch]]'s quest."
+        tags: [bronze]
+        wiki: "Astel Naturalborn of the Void"
+      - name: "Leonine Misbegotten"
+        text: "[[Castle Morne]] (Weeping Peninsula): defeat the [[Leonine Misbegotten]] on the shore at the south end of the castle."
+        tags: [bronze]
+        wiki: "Leonine Misbegotten"
+      - name: "Royal Knight Loretta"
+        text: "[[Caria Manor]]: defeat [[Royal Knight Loretta]] on the Royal Moongazing Grounds at the top of the manor (Manor Upper Level Site of Grace)."
+        tags: [bronze]
+        wiki: "Royal Knight Loretta"
+      - name: "Elemer of the Briar"
+        text: "[[The Shaded Castle]] (Altus Plateau): defeat [[Elemer of the Briar]] at the top of the castle."
+        tags: [bronze]
+        wiki: "Elemer of the Briar"
+      - name: "Ancestor Spirit"
+        text: "[[Siofra River]]: light the eight obelisks around the Hallowhorn Grounds east of the Siofra River Bank Site of Grace, then touch the deer carcass to fight the [[Ancestor Spirit]]."
+        tags: [bronze]
+        wiki: "Ancestor Spirit"
+      - name: "Commander Niall"
+        text: "[[Castle Sol]] (Mountaintops of the Giants): defeat [[Commander Niall]] in the east part of the castle, past the Church of the Eclipse Site of Grace."
+        tags: [bronze]
+        wiki: "Commander Niall"
+
+  - id: collection
+    title: "Collection"
+    order: 30
+    note: "The four Legendary achievements unlock once you have picked up every item on their list; each item is a sub-checkbox."
+    items:
+      - name: "God-Slaying Armament"
+        text: "Upgrade any armament to its highest level: +25 for a regular weapon or +10 for a special (somber) one. The last step needs an [[Ancient Dragon Smithing Stone]] (+24 to +25) or a [[Somber Ancient Dragon Smithing Stone]] (+9 to +10); [[Smithing Master Hewg]] in the [[Roundtable Hold]] does the upgrade. The Upgrades tab lists every source of these stones."
+        tags: [silver]
+        wiki: "Trophy and Achievement Guide"
+      - name: "Legendary Armaments"
+        text: "Own all nine legendary weapons. If it does not pop although you have all nine (reported since patch 1.03), put them all in the storage chest at a Site of Grace and take them back out."
+        tags: [silver]
+        wiki: "Trophy and Achievement Guide"
+        parts:
+          - name: "Grafted Blade Greatsword"
+            text: "[[Castle Morne]]: dropped by the [[Leonine Misbegotten]]."
+          - name: "Sword of Night and Flame"
+            text: "[[Caria Manor]]: chest in a tower reached over the rooftops from the Manor Lower Level Site of Grace."
+          - name: "Ruins Greatsword"
+            text: "[[Redmane Castle]]: dropped by the [[Crucible Knight]] and [[Misbegotten Warrior]] pair in the plaza (before the Radahn Festival or after Radahn is dead)."
+          - name: "Dark Moon Greatsword"
+            text: "[[Cathedral of Manus Celes]]: final reward of [[Ranni the Witch]]'s questline."
+          - name: "Marais Executioner's Sword"
+            text: "[[The Shaded Castle]]: dropped by [[Elemer of the Briar]]."
+          - name: "Eclipse Shotel"
+            text: "[[Castle Sol]]: on the altar of the Church of the Eclipse."
+          - name: "Golden Order Greatsword"
+            text: "[[Cave of the Forlorn]] (Consecrated Snowfield): dropped by the [[Misbegotten Crusader]]."
+          - name: "Bolt of Gransax"
+            text: "[[Leyndell, Royal Capital]]: on the giant spear lodged in the city, west of the Erdtree Sanctuary Site of Grace."
+            missable: "Gone once Leyndell becomes the Ashen Capital after [[Maliketh, the Black Blade]]."
+          - name: "Devourer's Scepter"
+            text: "Dropped by [[Knight Bernahl]]: kill him at the [[Warmaster's Shack]] (Stormhill), or after his [[Volcano Manor]] request he invades as Recusant Bernahl in [[Crumbling Farum Azula]] on the way to the [[Old Lord's Talisman]] chest."
+            missable: "If he has left the shack, he no longer invades if you beat Rykard before doing his Volcano Manor request or if you beat Maliketh first."
+      - name: "Legendary Ashen Remains"
+        text: "Own all six legendary spirit ashes."
+        tags: [silver]
+        wiki: "Trophy and Achievement Guide"
+        parts:
+          - name: "Lhutel the Headless"
+            text: "[[Tombsward Catacombs]] (Weeping Peninsula): dropped by the [[Cemetery Shade]]."
+          - name: "Black Knife Tiche"
+            text: "[[Ringleader's Evergaol]] (Moonlight Altar): dropped by [[Alecto, Black Knife Ringleader]]; needs Ranni's quest to reach the area."
+          - name: "Redmane Knight Ogha"
+            wiki: "Redmane Knight Ogha Ashes"
+            text: "[[War-Dead Catacombs]] (Caelid, opens after Radahn): dropped by the [[Putrid Tree Spirit]]."
+          - name: "Mimic Tear Ashes"
+            text: "[[Night's Sacred Ground]] (Nokron): chest behind an imp-statue door ([[Stonesword Key]])."
+          - name: "Ancient Dragon Knight Kristoff"
+            wiki: "Ancient Dragon Knight Kristoff Ashes"
+            text: "[[Sainted Hero's Grave]] (Altus Plateau): dropped by the [[Ancient Hero of Zamor]]."
+          - name: "Cleanrot Knight Finlay"
+            wiki: "Cleanrot Knight Finlay Ashes"
+            text: "[[Elphael, Brace of the Haligtree]]: chest guarded by a [[Cleanrot Knight]] north of the Prayer Room Site of Grace."
+      - name: "Legendary Sorceries and Incantations"
+        text: "Own all seven legendary spells (four sorceries, three incantations)."
+        tags: [silver]
+        wiki: "Trophy and Achievement Guide"
+        parts:
+          - name: "Ranni's Dark Moon"
+            text: "[[Chelona's Rise]] (Liurnia): chest at the top of the tower, after solving its riddle."
+          - name: "Comet Azur"
+            text: "[[Hermit Village]] (Mt. Gelmir): from the body of [[Primeval Sorcerer Azur]] on the cliff north-east of the village."
+          - name: "Stars of Ruin"
+            text: "[[Sellia Hideaway]]: from [[Master Lusat]], reached during [[Sorceress Sellen]]'s quest."
+          - name: "Founding Rain of Stars"
+            text: "[[Heretical Rise]] (Mountaintops of the Giants): chest at the top of the tower."
+          - name: "Flame of the Fell God"
+            text: "[[Malefactor's Evergaol]] (Liurnia): dropped by [[Adan, Thief of Fire]]."
+          - name: "Greyoll's Roar"
+            text: "[[Cathedral of Dragon Communion]] (Caelid): trade three Dragon Hearts for it after [[Elder Dragon Greyoll]] is dead."
+          - name: "Elden Stars"
+            text: "[[Deeproot Depths]]: on a corpse near the Great Waterfall Crest Site of Grace."
+      - name: "Legendary Talismans"
+        text: "Own all eight legendary talismans."
+        tags: [silver]
+        wiki: "Trophy and Achievement Guide"
+        parts:
+          - name: "Radagon Icon"
+            text: "[[Raya Lucaria Academy]]: chest on the upper floor next to the Debate Parlor Site of Grace."
+          - name: "Radagon's Soreseal"
+            text: "[[Fort Faroth]] (Dragonbarrow): on a corpse in the rafters of the fort."
+          - name: "Godfrey Icon"
+            text: "[[Golden Lineage Evergaol]] (Altus Plateau): dropped by [[Godefroy the Grafted]]."
+          - name: "Moon of Nokstella"
+            text: "[[Nokstella, Eternal City]]: chest under the giant throne in the north-west of the city."
+          - name: "Dragoncrest Greatshield Talisman"
+            text: "[[Elphael, Brace of the Haligtree]]: chest in the church reached over the roots from the Drainage Channel Site of Grace."
+          - name: "Marika's Soreseal"
+            text: "[[Elphael, Brace of the Haligtree]]: on an altar behind an imp-statue door ([[Stonesword Key]])."
+          - name: "Old Lord's Talisman"
+            text: "[[Crumbling Farum Azula]]: chest in a tower on the left of the path up from the Beside the Great Bridge Site of Grace."
+          - name: "Erdtree's Favor +2"
+            text: "[[Leyndell, Ashen Capital]]: on a corpse on a dead tree branch, guarded by Ulcerated Tree Spirits."
+
+  - id: other
+    title: "Other"
+    order: 40
+    items:
+      - name: "Roundtable Hold"
+        text: "Arrive at the [[Roundtable Hold]]. Once you have rested at enough Sites of Grace, [[Melina]] offers to take you there the next time you rest (beating Margit or reaching a grace outside Limgrave and the Weeping Peninsula also triggers it). Story progression, cannot be missed."
+        tags: [bronze]
+        wiki: "Roundtable Hold"
+      - name: "Great Rune"
+        text: "Restore a Great Rune at the top of its Divine Tower. Easiest first: after [[Godrick the Grafted]], cross the bridge and the waygate behind [[Stormveil Castle]] to the [[Divine Tower of Limgrave]] and touch the sigil at the top with [[Godrick's Great Rune]]."
+        tags: [bronze]
+        wiki: "Great Runes"
+      - name: "Erdtree Aflame"
+        text: "[[Forge of the Giants]]: after the [[Fire Giant]], interact with the Forge of the Giants Site of Grace and let [[Melina]] set the Erdtree aflame. If you inherited the Frenzied Flame, choose 'Listen to the sound of flames' at the grace instead. Story progression, cannot be missed."
+        tags: [bronze]
+        wiki: "Trophy and Achievement Guide"
+      - name: "Elden Ring"
+        text: "Unlock all other 41 achievements. Called the Platinum trophy on PlayStation; Steam and Xbox have it as a normal achievement."
+        tags: [platinum]
+        wiki: "Trophy and Achievement Guide"
+
+  - id: endings
+    title: "Endings"
+    order: 50
+    note: "Six endings in total. All four Elden Lord endings give the same Elden Lord achievement, so three endings are enough for the achievements. Each needs the final boss beaten; the choice is made at Fractured Marika."
+    items:
+      - name: "Age of Fracture"
+        id: ending-age-of-fracture
+        text: "Default ending. After [[Elden Beast]] touch Fractured Marika and choose 'Mend the Elden Ring' without using a Mending Rune. You must not have inherited the Frenzied Flame. Grants: Elden Lord."
+        tags: [elden-lord]
+        wiki: "Endings"
+      - name: "Age of the Duskborn"
+        id: ending-age-of-the-duskborn
+        text: "Finish [[Fia]]'s quest (ends with [[Lichdragon Fortissax]] in the [[Deeproot Depths]]) to get the [[Mending Rune of the Death-Prince]], then use it at Fractured Marika. No Frenzied Flame. Grants: Elden Lord."
+        tags: [elden-lord]
+        missable: "Lost if Fia dies before her quest ends."
+        wiki: "Endings"
+      - name: "Age of Order"
+        id: ending-age-of-order
+        text: "Finish the joint quest of [[Brother Corhyn]] and [[Goldmask]] to get the [[Mending Rune of Perfect Order]], then use it at Fractured Marika. No Frenzied Flame. Grants: Elden Lord."
+        tags: [elden-lord]
+        wiki: "Endings"
+      - name: "Blessing of Despair"
+        id: ending-blessing-of-despair
+        text: "Free the [[Dung Eater]] in the [[Subterranean Shunning-Grounds]] and keep giving him [[Seedbed Curse]]s until he hands you the [[Mending Rune of the Fell Curse]], then use it at Fractured Marika. No Frenzied Flame. Grants: Elden Lord."
+        tags: [elden-lord]
+        missable: "Giving the Dung Eater [[Seluvis's Potion]] ends his quest."
+        wiki: "Endings"
+      - name: "Age of the Stars"
+        id: ending-age-of-the-stars
+        text: "Finish [[Ranni the Witch]]'s questline, then after [[Elden Beast]] use Ranni's summon sign near Fractured Marika instead of touching her. The sign is hidden while you carry the Frenzied Flame. Grants: Age of the Stars."
+        tags: [stars]
+        wiki: "Endings"
+      - name: "Lord of Frenzied Flame"
+        id: ending-lord-of-frenzied-flame
+        text: "Inherit the Frenzied Flame from the Three Fingers in the [[Frenzied Flame Proscription]], then touch Fractured Marika and choose 'Become the Lord of Frenzied Flame'. Locks out every other ending unless you use [[Miquella's Needle]] in [[Dragonlord Placidusax]]'s arena (the needle comes from returning the [[Unalloyed Gold Needle]] to the Scarlet Aeonia flower in Malenia's arena). Grants: Lord of Frenzied Flame."
+        tags: [frenzied-flame]
+        wiki: "Endings"
