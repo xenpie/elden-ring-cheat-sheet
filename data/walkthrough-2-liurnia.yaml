@@ -507,10 +507,10 @@ sections:
       - id: liurnia-church-of-vows
         title: Church of Vows
         wiki: Church of Vows
-        note: "On the eastern plateau about 530 m north-west of the Artist's Shack, about 330 m west-north-west of the Eastern Tableland grace and about 100 m above it (a waygate from Raya Lucaria also leads here). Rennala's statue lets you atone with a Celestial Dew, restoring NPCs you angered (dead NPCs stay dead)."
+        note: "On the eastern plateau, about 330 m west-north-west of the Eastern Tableland grace and about 100 m above it (a waygate from Raya Lucaria also leads here). Rennala's statue lets you atone with a Celestial Dew, restoring NPCs you angered (dead NPCs stay dead)."
         items:
           - id: 1
-            text: "Rest at the [[Eastern Tableland]] grace, about 320 m north of the Artist's Shack grace. In the Fire Monk camp to its left (about 120 m south-west of it, about 300 m south-east of the Church of Vows), on a corpse: [[Flame, Cleanse Me]]. The [[Fire Monk]]s of this camp can drop the [[Monk's Flamemace]]."
+            text: "Rest at the [[Eastern Tableland]] grace, about 320 m north of the Artist's Shack grace. In the Fire Monk camp to its left (about 120 m south-west of it), on a corpse: [[Flame, Cleanse Me]]. The [[Fire Monk]]s of this camp can drop the [[Monk's Flamemace]]."
             tags: [incantation, weapon]
             get: ["Flame, Cleanse Me", "Monk's Flamemace"]
             farm: "Monk's Flamemace: 4% from the mace-wielding Fire Monk east/south-east of the Eastern Tableland grace; rest there to respawn him. Later, another stands left of the Giant-Conquering Hero's Grave entrance (Mountaintops of the Giants)."
@@ -577,7 +577,7 @@ sections:
       - id: liurnia-black-knife-catacombs
         title: Black Knife Catacombs
         wiki: Black Knife Catacombs
-        note: "About 470 m north-east of the Ruined Labyrinth grace and about 50 m higher, about 300 m past the Minor Erdtree; a Mausoleum Knight guards the entrance. Stonesword Key x1 for one side room. Kill the Necromancers to stop their skeletons from reviving."
+        note: "About 470 m north-east of the Ruined Labyrinth grace and about 50 m higher, past the Minor Erdtree; a Mausoleum Knight guards the entrance. Stonesword Key x1 for one side room. Kill the Necromancers to stop their skeletons from reviving."
         items:
           - id: 1
             text: "[[Black Knife Catacombs]]: first left after the stairs from the grace, imp statue room (Stonesword Key): [[Rosus' Axe]] on the body against the tombstone."

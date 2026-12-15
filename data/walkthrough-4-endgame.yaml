@@ -89,11 +89,11 @@ sections:
             get: ["Nox Monk Set"]
             farm: "About 3% per piece; rest at Nokstella, Eternal City to respawn them. Use Discovery. The Nox pair fought as a boss in Sellia does not drop the set."
           - id: 6
-            text: "About 50 m north-north-west of the building with the bell bearing chest and 10 m higher (about 110 m west-north-west of the Nokstella, Eternal City grace), behind a building before the bridge, use a [[Stonesword Key]] on the imp statue. Two Nox fighters guard the chest with the [[Nightmaiden & Swordstress Puppets]]."
+            text: "About 50 m north-north-west of the building with the bell bearing chest and 10 m higher, behind a building before the bridge, use a [[Stonesword Key]] on the imp statue. Two Nox fighters guard the chest with the [[Nightmaiden & Swordstress Puppets]]."
             tags: [spirit, key]
             get: [Nightmaiden & Swordstress Puppets, "Imp Seal: Nokstella, Eternal City"]
           - id: 7
-            text: "All three lie about 90 to 160 m north of the imp-statue room (170 to 260 m north-west of the Nokstella, Eternal City grace, 40 to 60 m higher). Kill the three Giant Silver Tears for a [[Larval Tear]] each: the ball that rolls at you on the first bridge, the one hanging from the ceiling in the building on the right after the bridge, and the one in the building at the top of the stairs it rolled down."
+            text: "All three lie about 90 to 160 m north of the imp-statue room and 40 to 60 m higher. Kill the three Giant Silver Tears for a [[Larval Tear]] each: the ball that rolls at you on the first bridge, the one hanging from the ceiling in the building on the right after the bridge, and the one in the building at the top of the stairs it rolled down."
             tags: [upgrade]
             get: ["Larval Tear (Nokstella Bridge)", "Larval Tear (Nokstella Building)", "Larval Tear (Nokstella Stairs)"]
             note: "The hanging one can also be shot from the doorway before it drops; its tear lands on the floor."
@@ -210,7 +210,7 @@ sections:
             tags: [elite, upgrade]
             get: ["First Glintstone Dragon", "Second Glintstone Dragon", "Third Glintstone Dragon"]
           - id: 2
-            text: "[[Lunar Estate Ruins]], about 200 m east-north-east of the Moonlight Altar grace (120 m south-south-west of the Cathedral of Manus Celes grace, 70 m below it): next to a lone imp statue an illusory floor hides a cellar. Open the seal with a [[Stonesword Key]] and loot the chest: [[Cerulean Amber Medallion +2]]."
+            text: "[[Lunar Estate Ruins]], about 200 m east-north-east of the Moonlight Altar grace: next to a lone imp statue an illusory floor hides a cellar. Open the seal with a [[Stonesword Key]] and loot the chest: [[Cerulean Amber Medallion +2]]."
             tags: [talisman, key]
             get: [Cerulean Amber Medallion +2, "Imp Seal: Lunar Estate Ruins"]
           - id: 3
@@ -872,7 +872,7 @@ sections:
             tags: [map]
             get: ["Map: Consecrated Snowfield"]
           - id: 5
-            text: "About 210 m east of the Inner Consecrated Snowfield grace (50 m higher), on the cliffs south-west of [[Albinauric Rise]] (the tower about 260 m east-north-east of the grace), pick up the [[Glintstone Craftsman's Cookbook [8]]]."
+            text: "About 210 m east of the Inner Consecrated Snowfield grace (50 m higher), on the cliffs south-west of [[Albinauric Rise]], pick up the [[Glintstone Craftsman's Cookbook [8]]]."
             tags: [cookbook]
             get: ["Glintstone Craftsman's Cookbook [8]"]
           - id: 6
@@ -1215,7 +1215,7 @@ sections:
             get: [Shard of Alexander, Alexander's Innards, Companion Jar]
             missable: "Only if Alexander's questline was followed; otherwise a dragon sits here. Killing Alexander before this duel ends his questline: he then drops the [[Warrior Jar Shard]] instead of the Shard of Alexander."
           - id: 4
-            text: "Climb the floating rubble to the enclosed ruin at the end, about 200 m south-south-west of the Dragon Temple Lift grace (45 m higher, 50 m west-north-west of the Tempest-Facing Balcony grace): [[Ancient Dragon Apostle's Cookbook [4]]] (two undead Beastmen attack when you pick it up)."
+            text: "Climb the floating rubble to the enclosed ruin at the end, about 200 m south-south-west of the Dragon Temple Lift grace (45 m higher): [[Ancient Dragon Apostle's Cookbook [4]]] (two undead Beastmen attack when you pick it up)."
             tags: [cookbook]
             get: ["Ancient Dragon Apostle's Cookbook [4]"]
           - id: 5

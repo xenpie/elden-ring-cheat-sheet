@@ -276,7 +276,7 @@ sections:
       - id: caelid-swamp-of-aeonia
         title: Swamp of Aeonia
         wiki: Swamp of Aeonia
-        note: "The rot swamp in central Caelid. Graces: Aeonia Swamp Shore, Astray from Caelid Highway North, Inner Aeonia, Heart of Aeonia. From the Caelid Highway South grace ride about 240 m north to the Astray from Caelid Highway North grace. The Aeonia Swamp Shore grace is about 120 m east-south-east of it, at the swamp's edge. Inner Aeonia (about 320 m) and Heart of Aeonia (about 240 m) lie north of the Southern Aeonia Swamp Bank grace."
+        note: "The rot swamp in central Caelid. Graces: Aeonia Swamp Shore, Astray from Caelid Highway North, Inner Aeonia, Heart of Aeonia. From the Caelid Highway South grace ride about 240 m north to the Astray from Caelid Highway North grace. The Aeonia Swamp Shore grace is about 120 m east-south-east of it, at the swamp's edge. The Inner Aeonia and Heart of Aeonia graces are placed in the steps below."
         items:
           - id: 1
             text: "North-west of the [[Astray from Caelid Highway North]] grace, on the road, a [[Teardrop Scarab]] drops the [[Ash of War: Lifesteal Fist]]."
@@ -298,7 +298,7 @@ sections:
             text: "In the south-east of the swamp, near the rot geysers on the way to Commander O'Neil's arena, [[Millicent]] invades as a red phantom. Killing this invader is safe and does not affect her questline."
             tags: [invader]
           - id: 6
-            text: "Optional summon: [[Polyanna, Adopted Daughter]] (sign near the Inner Aeonia grace, about 320 m north of the Southern Aeonia Swamp Bank grace). Boss: [[Commander O'Neil]] in the circle of trees at the Heart of Aeonia, about 240 m north of the Southern Aeonia Swamp Bank grace (about 220 m south-west of Sellia Under-Stair). Drops the [[Commander's Standard]] and the [[Unalloyed Gold Needle]] for Gowry and Millicent."
+            text: "Optional summon: [[Polyanna, Adopted Daughter]] (sign near the Inner Aeonia grace, about 320 m north of the Southern Aeonia Swamp Bank grace). Boss: [[Commander O'Neil]] in the circle of trees at the Heart of Aeonia, about 240 m north of the Southern Aeonia Swamp Bank grace. Drops the [[Commander's Standard]] and the [[Unalloyed Gold Needle]] for Gowry and Millicent."
             tags: [boss, weapon, key, npc]
             get: ["Commander's Standard", "Unalloyed Gold Needle"]
           - id: 7
@@ -358,7 +358,7 @@ sections:
             text: "After killing [[Commander O'Neil]] (Swamp of Aeonia), give Gowry the [[Unalloyed Gold Needle]]: he hands over [[Sellia's Secret]]. Reload the area (quit to menu) and talk again: he hands back the repaired needle."
             tags: [npc, key]
           - id: 4
-            text: "Reach the [[Church of the Plague]] (through the Sellia Backstreets, which open once the three braziers in Sellia are lit, see the next group; the church is about 240 m south-east of the Sellia Backstreets grace and 60 m higher, or down the spiritspring south-west of Fort Faroth, about 300 m south-south-west of that grace). Pick up the [[Sacred Tear]] in front of the Marika statue."
+            text: "Reach the [[Church of the Plague]] (through the Sellia Backstreets, which open once the three braziers in Sellia are lit, see the next group; the church is about 240 m south-east of the Sellia Backstreets grace and 60 m higher, or down the spiritspring south-west of Fort Faroth). Pick up the [[Sacred Tear]] in front of the Marika statue."
             tags: [upgrade]
             get: ["Sacred Tear (Church of the Plague)"]
           - id: 5
@@ -969,7 +969,7 @@ sections:
       - id: altus-grand-lift
         title: Grand Lift of Dectus and Golden Lineage Evergaol
         wiki: Grand Lift of Dectus
-        note: "If you came up the Ruin-Strewn Precipice, the Altus Plateau grace is about 380 m east-south-east of the Abandoned Coffin grace and about 110 m higher, with the top of the lift about 100 m south of it. From Liurnia, raise the Grand Lift at the end of the Bellum Highway with both Dectus Medallion halves. The Stonesword Key listed in the Grand Lift of Dectus group of the Liurnia chapter lies up here, in the Misbegotten encampment about 200 m east-south-east of the Altus Plateau grace."
+        note: "If you came up the Ruin-Strewn Precipice, the Altus Plateau grace is about 380 m east-south-east of the Abandoned Coffin grace and about 110 m higher. From Liurnia, raise the Grand Lift at the end of the Bellum Highway with both Dectus Medallion halves. The Stonesword Key listed in the Grand Lift of Dectus group of the Liurnia chapter lies up here, in the Misbegotten encampment about 200 m east-south-east of the Altus Plateau grace."
         items:
           - id: 1
             text: "Ride the [[Grand Lift of Dectus]] and touch the Altus Plateau grace. [[Rya]] waits beside the lift (or outside the Lux Ruins): talk to her and accept her invitation to be taken to the [[Volcano Manor]] (see that section; if you only want the Mt. Gelmir map first, go outside before talking to anyone)."
@@ -1235,7 +1235,7 @@ sections:
       - id: altus-stormcaller
         title: Stormcaller Church, Sainted Hero's Grave and Rampartside
         wiki: Sainted Hero's Grave
-        note: "The stormy hills west of the Rampartside Path grace, on the eastern edge of the plateau. The Rampartside Path grace is about 270 m east-south-east of the Forest-Spanning Greatbridge grace. The Stormcaller Church lies about 370 m west-south-west of it, only about 210 m east-north-east of the Altus Highway Junction."
+        note: "The stormy hills west of the Rampartside Path grace, on the eastern edge of the plateau. The Rampartside Path grace is about 270 m east-south-east of the Forest-Spanning Greatbridge grace. The Stormcaller Church lies about 370 m west-south-west of it."
         items:
           - id: 1
             text: "[[Stormcaller Church]] (follow the road west from the Rampartside Path grace toward the lightning): take the [[Sacred Tear]] below the statue; facing the entrance from the statue, the chest on the left wall holds [[Dragonbolt Blessing]]."
@@ -1297,7 +1297,7 @@ sections:
             tags: [key, npc]
             get: ["Valkyrie's Prosthesis"]
           - id: 5
-            text: "On the inner east wall (ladder from the courtyard's east side), loot the [[Perfume Bottle]]. Search the castle rooftops for the [[Perfumer's Cookbook [2]]]: it lies about 150 m north-north-west of the Shaded Castle Ramparts grace (about 40 m north of the Shaded Castle Inner Gate grace, about 20 m above it)."
+            text: "On the inner east wall (ladder from the courtyard's east side), loot the [[Perfume Bottle]]. Search the castle rooftops for the [[Perfumer's Cookbook [2]]]: it lies about 40 m north of the Shaded Castle Inner Gate grace and about 20 m above it."
             tags: [cookbook]
             get: ["Perfumer's Cookbook [2]", "Perfume Bottle (Shaded Castle)"]
           - id: 10
@@ -1514,7 +1514,7 @@ sections:
       - id: gelmir-road-of-iniquity
         title: Road of Iniquity, Minor Erdtree and Corpse-Stench Shack
         wiki: Mt. Gelmir
-        note: "The road east of the Volcano Manor, toward the Bridge of Iniquity and the Altus Plateau. The Road of Iniquity grace is about 180 m south-west of the Ninth Mt. Gelmir Campsite grace (and about 140 m north-east of Seethewater Terminus, about 140 m higher)."
+        note: "The road east of the Volcano Manor, toward the Bridge of Iniquity and the Altus Plateau. The Road of Iniquity grace is about 180 m south-west of the Ninth Mt. Gelmir Campsite grace."
         items:
           - id: 1
             text: "Touch the [[Road of Iniquity]] grace: the [[Map: Mt. Gelmir]] stands on its pillar in front of it."

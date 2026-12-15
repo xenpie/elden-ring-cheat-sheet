@@ -933,7 +933,7 @@ sections:
       - id: weeping-crater-pocked-glade
         title: "Beside the Crater-Pocked Glade"
         wiki: Weeping Peninsula
-        note: "About 220 m south-south-east of the Bridge of Sacrifice grace and about 30 m higher (about 150 m south of the Impaler's Catacombs entrance)."
+        note: "About 220 m south-south-east of the Bridge of Sacrifice grace and about 30 m higher."
         items:
           - id: 1
             text: "From the Beside the Crater-Pocked Glade grace, head north to the tip of the high ledge overlooking the Mistwood: a corpse sitting in a chair holds a [[Stonesword Key]]."

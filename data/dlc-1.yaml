@@ -99,7 +99,7 @@ sections:
             text: "Behind the church, in the cave opening to its north-west: [[Blessing of Marika]] (a one-off full heal; only four exist per playthrough)."
             tags: [misc]
           - id: 2
-            text: "At night only: on the cliff edge about 180 m west-south-west of the church and 70 m above it, overlooking the road (some 200 m south-south-east of the Scorched Ruins), collect the [[Larval Tear]] in the ring of blue spirit graves."
+            text: "At night only: on the cliff edge about 180 m west-south-west of the church and 70 m above it, overlooking the road, collect the [[Larval Tear]] in the ring of blue spirit graves."
             tags: [upgrade]
             get: ["Larval Tear (Scorched Ruins)"]
           - id: 3
@@ -286,7 +286,7 @@ sections:
             tags: [misc]
             get: ["\"Incursion\" Painting"]
           - id: 2
-            text: "About 70 m south-south-west of the Artist's Shack and 40 m below it (about 120 m south-south-west of the Gravesite Plain grace), enter the [[Church of Benediction]]: [[Blessed Blue Dew Talisman]] at the Marika statue."
+            text: "About 70 m south-south-west of the Artist's Shack and 40 m below it, enter the [[Church of Benediction]]: [[Blessed Blue Dew Talisman]] at the Marika statue."
             tags: [talisman]
             get: ["Blessed Blue Dew Talisman"]
           - id: 3
@@ -358,7 +358,7 @@ sections:
             tags: [incantation]
             get: ["Electrocharge"]
           - id: 5
-            text: "Stand on the small square ledge beside the falling spike ceiling and ride it up to a hidden chest: [[Ash of War: Blinkbolt]]. (The chest is about 210 m west of the catacombs grace and 85 m below it, roughly 40 m short of the Electrocharge room.) Drop to the platform on the right afterwards: the first of the three [[Stone-Sheathed Sword]] altars."
+            text: "Stand on the small square ledge beside the falling spike ceiling and ride it up to a hidden chest: [[Ash of War: Blinkbolt]]. (The chest is about 210 m west of the catacombs grace and 85 m below it.) Drop to the platform on the right afterwards: the first of the three [[Stone-Sheathed Sword]] altars."
             tags: [aow, weapon]
             get: ["Ash of War: Blinkbolt", "Stone-Sheathed Sword"]
             note: "The sword can be taken at any of the three altars (Fog Rift Catacombs, Ruins of Unte, Ancient Ruins of Rauh); offering it at another altar turns it into the [[Sword of Light]] or the [[Sword of Darkness]]. Taken here, it becomes the Sword of Darkness at the Ruins of Unte altar and the Sword of Light at the Ancient Ruins of Rauh altar; the plain Stone-Sheathed Sword cannot be got back afterwards."
@@ -499,7 +499,7 @@ sections:
       - id: gravesite-rivermouth-cave
         title: Rivermouth Cave
         wiki: Rivermouth Cave
-        note: "Follow the river about 600 m north-west from the Ellac River Cave grace to river level below the Abandoned Ailing Village (the entrance is some 280 m north of the Greatbridge, North grace and 100 m below it), or (easier, recommended by Fextralife) jump down the coffin steps south of the Temple Town Ruins in Rauh Base."
+        note: "Follow the river about 600 m north-west from the Ellac River Cave grace to river level below the Abandoned Ailing Village, or (easier, recommended by Fextralife) jump down the coffin steps south of the Temple Town Ruins in Rauh Base."
         items:
           - id: 1
             text: "Shoot the rope-strung pot on the mountain wall facing the cliffs west of the cave entrance: [[Mushroom-Seller's Bell Bearing [1]]]."
@@ -1000,7 +1000,7 @@ sections:
         title: Scaduview Cross
         items:
           - id: 1
-            text: "The sealed spiritspring is on the cliff edge above Bonny Village, about 180 m north-east of the Moorth Highway, South grace (about 380 m south of the Moorth Ruins grace), east of the forge and some 200 m north of the Fort of Reprimand. Break the stack of stones that seals it, about 40 m east-south-east of the spring and slightly uphill, ride the spring up and cross the plateau to the south-east (about 250 m): Scaduview Cross grace and a [[Scadutree Fragment]] by the cross. The rest of Scaduview is part 2."
+            text: "The sealed spiritspring is on the cliff edge above Bonny Village, about 180 m north-east of the Moorth Highway, South grace, east of the forge. Break the stack of stones that seals it, a few steps east-south-east of the spring and slightly uphill, ride the spring up and cross the plateau to the south-east (about 250 m): Scaduview Cross grace and a [[Scadutree Fragment]] by the cross. The rest of Scaduview is part 2."
             tags: [upgrade]
             get: ["Scadutree Fragment (Scaduview Cross)"]
           - id: 2
@@ -1613,7 +1613,7 @@ sections:
             get: ["Death Knight's Longhaft Axe", "Cerulean Amber Medallion +3"]
       - id: rauh-ancient-ruins-base
         title: Ancient Ruins Base
-        note: "The Ancient Ruins Base grace lies about 280 m north-east of the Church of the Crusade and 120 m below it (about 530 m north of Highroad Cross, about 690 m east of Ravine North)."
+        note: "The Ancient Ruins Base grace lies about 280 m north-east of the Church of the Crusade and 120 m below it."
         items:
           - id: 1
             text: "At night only, about 390 m south-west of the Ancient Ruins Base grace by the cliffs above the Fog Rift Catacombs (about 260 m north-north-west of the Scadu Altus, West grace): [[Larval Tear]]."
@@ -1686,11 +1686,11 @@ sections:
             tags: [key, cookbook]
             get: ["Bondstone", "Antiquity Scholar's Cookbook [2]"]
           - id: 4
-            text: "About 40 m east-south-east of the first Shadowpot and 20 m lower (about 110 m north of the Rauh Ancient Ruins, East grace, east-north-east of where Devonia stands in step 9), kill the second glowing jar-carrying Shadow: [[Scadutree Fragment]]."
+            text: "About 40 m east-south-east of the first Shadowpot and 20 m lower, east-north-east of where Devonia stands in step 9, kill the second glowing jar-carrying Shadow: [[Scadutree Fragment]]."
             tags: [upgrade]
             get: ["Scadutree Fragment (Rauh Shadowpot)"]
           - id: 5
-            text: "About 130 m west-north-west of the Viaduct Minor Tower grace and 40 m below it (about 110 m south-south-east of the Bondstone room), enter the room with a Spider Scorpion suspended in the air, clear the scorpions and loot the corpses: [[Spider Scorpion Ashes]]."
+            text: "About 130 m west-north-west of the Viaduct Minor Tower grace and 40 m below it, enter the room with a Spider Scorpion suspended in the air, clear the scorpions and loot the corpses: [[Spider Scorpion Ashes]]."
             tags: [spirit]
             get: ["Spider Scorpion Ashes"]
           - id: 6
@@ -1731,7 +1731,7 @@ sections:
             tags: [boss, incantation]
             get: ["Divine Beast Tornado"]
           - id: 5
-            text: "About 270 m north-north-east of the Dancing Lion's temple (about 150 m east-north-east of the Rauh Ancient Ruins, East grace and 40 m below it), past the Divine Bird Warrior in the pool, in front of the goddess statue: [[Verdigris Discus]]. (This area is also where the Imbued Sword Key sending gate near Highroad Cross leads.)"
+            text: "About 150 m east-north-east of the Rauh Ancient Ruins, East grace and 40 m below it, past the Divine Bird Warrior in the pool, in front of the goddess statue: [[Verdigris Discus]]. (This area is also where the Imbued Sword Key sending gate near Highroad Cross leads.)"
             tags: [talisman]
             get: ["Verdigris Discus"]
             farm: "Divine Bird Warriors can drop pieces of the Divine Bird Set (Fextralife reports the Gauntlets from this one; the armor tab lists it as a random drop)."

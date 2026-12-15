@@ -50,7 +50,7 @@ sections:
         wiki: Cerulean Coast
         items:
           - id: 1
-            text: "About 160 m northwest of the withered tree, in a lower area past some trees, activate the Cerulean Coast West grace. About 170 m east-southeast of the grace (about 60 m east-northeast of the withered tree), a corpse surrounded by floating blue lightning orbs holds a [[Lost Ashes of War]]."
+            text: "About 160 m northwest of the withered tree, in a lower area past some trees, activate the Cerulean Coast West grace. About 170 m east-southeast of the grace, a corpse surrounded by floating blue lightning orbs holds a [[Lost Ashes of War]]."
             tags: [misc]
             get: ["Lost Ashes of War (Cerulean Coast)"]
           - id: 2
@@ -241,7 +241,7 @@ sections:
             tags: [weapon]
             get: ["Spirit Glaive"]
           - id: 8
-            text: "On the western cliffs about 380 m west of the Death Rite Bird's lake (about 500 m west of the Charo's Hidden Grave grace and about 40 m higher) stands a [[Furnace Golem]] with armored legs that ordinary attacks barely hurt: take the spiritspring to the high ground above it and throw [[Hefty Fire Pot]]s or [[Hefty Furnace Pot]]s into its basket. Drops the [[Glovewort Crystal Tear]] and a [[Furnace Visage]]."
+            text: "On the western cliffs, about 500 m west of the Charo's Hidden Grave grace and about 40 m higher, stands a [[Furnace Golem]] with armored legs that ordinary attacks barely hurt: take the spiritspring to the high ground above it and throw [[Hefty Fire Pot]]s or [[Hefty Furnace Pot]]s into its basket. Drops the [[Glovewort Crystal Tear]] and a [[Furnace Visage]]."
             tags: [elite, crystal]
             get: ["Glovewort Crystal Tear"]
           - id: 9
@@ -269,7 +269,7 @@ sections:
             text: "Go through the cell block east of the raised third room of the frozen floor; in its second room the floor collapses. Follow the path up the stairs: the room off the first landing, about 80 m east-northeast of the Chilling Perfume Bottle and at about the same height, holds [[Call of Tibia]] on a corpse."
             tags: [misc]
           - id: 5
-            text: "Continue up to the room overlooking the Living Jar pit and go down into it. The pit lies about 130 m west-northwest of the Call of Tibia room and about 20 m lower, about 50 m north-northeast of the entrance grace and about 55 m below it. Clear the jars: a [[Hefty Cracked Pot]] lies on top of the pile of remains (ringed by small Living Jars), 6 [[Living Jar Shard]]s are on a body in the southwest corner, and a chest in the southwest section holds the [[Gaol Lower Level Key]]."
+            text: "Continue up to the room overlooking the Living Jar pit and go down into it. The pit lies about 50 m north-northeast of the entrance grace and about 55 m below it. Clear the jars: a [[Hefty Cracked Pot]] lies on top of the pile of remains (ringed by small Living Jars), 6 [[Living Jar Shard]]s are on a body in the southwest corner, and a chest in the southwest section holds the [[Gaol Lower Level Key]]."
             tags: [key]
             get: ["Gaol Lower Level Key", "Hefty Cracked Pot (Lamenter's Gaol)"]
           - id: 6
@@ -393,7 +393,7 @@ sections:
             tags: [upgrade, weapon]
             get: ["Frenzyflame Perfume Bottle", "Scadutree Fragment (Abandoned Church)"]
           - id: 4
-            text: "The [[Aging Untouchable]] nearest to the Abandoned Church, about 360 m west-northwest of the Church Ruins grace (about 240 m south-southwest of the Woodland Trail grace), drops [[Aged One's Exultation]]. A second one stands about 100 m west of it. Parry its grab attack, then punish it while it is vulnerable."
+            text: "The [[Aging Untouchable]] nearest to the Abandoned Church, about 360 m west-northwest of the Church Ruins grace, drops [[Aged One's Exultation]]. A second one stands about 100 m west of it. Parry its grab attack, then punish it while it is vulnerable."
             tags: [talisman]
             get: ["Aged One's Exultation"]
           - id: 5
@@ -405,7 +405,7 @@ sections:
             tags: [cookbook]
             get: ["Mad Craftsman's Cookbook [1]"]
           - id: 7
-            text: "[[Mad Craftsman's Cookbook [2]]]: on a corpse among the large roots of a giant tree in the upper middle part of the woods, about 330 m southwest of the Abyssal Woods grace and about 40 m higher (about 440 m southeast of the Divided Falls grace). The way onto the roots starts at Midra's Manse, which the next group reaches: from the manse head northeast and follow the rock shelf north until you can climb on top of it. If you cannot get up from this side, tick it once you have reached the manse."
+            text: "[[Mad Craftsman's Cookbook [2]]]: on a corpse among the large roots of a giant tree in the upper middle part of the woods, about 330 m southwest of the Abyssal Woods grace and about 40 m higher. The way onto the roots starts at Midra's Manse, which the next group reaches: from the manse head northeast and follow the rock shelf north until you can climb on top of it. If you cannot get up from this side, tick it once you have reached the manse."
             tags: [cookbook]
             get: ["Mad Craftsman's Cookbook [2]"]
       - id: abyssal-midras-manse
@@ -516,7 +516,7 @@ sections:
             tags: [spirit]
             get: ["Fingercreeper Ashes"]
           - id: 4
-            text: "[[Finger Ruins of Dheo]]: the ruins lie south of the Fingercreeper hole, and their bell is about 450 m south of it (about 650 m south-southeast of the Fingerstone Hill grace and about 130 m lower). [[The Two Fingers]] gesture lies on the ground on the north side of the ruins."
+            text: "[[Finger Ruins of Dheo]]: the ruins lie south of the Fingercreeper hole, and their bell is about 450 m south of it. [[The Two Fingers]] gesture lies on the ground on the north side of the ruins."
             tags: [gesture]
             get: ["The Two Fingers"]
           - id: 5
@@ -611,7 +611,7 @@ sections:
             tags: [incantation]
             get: ["Spira"]
           - id: 4
-            text: "Head on toward the Spiral Rise grace, about 160 m west-northwest of the Spira altar and about 30 m higher. Just before it, a set of steps on the left leads down: the room on the right holds the [[Inquisitor Ashes]], about 70 m east-southeast of the grace and about 20 m below it."
+            text: "Head on toward the Spiral Rise grace, about 160 m west-northwest of the Spira altar and about 30 m higher. Just before it, a set of steps on the left leads down: the room on the right holds the [[Inquisitor Ashes]]."
             tags: [spirit]
             get: ["Inquisitor Ashes"]
           - id: 5
