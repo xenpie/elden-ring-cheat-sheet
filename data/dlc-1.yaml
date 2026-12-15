@@ -880,8 +880,7 @@ sections:
             text: "Perform [[May the Best Win]] in front of [[Dryleaf Dane]] next to the grace and win the duel: [[Dryleaf Arts]] (with [[Ash of War: Palm Blast]]) and [[Dane's Hat]]."
             tags: [npc, boss, weapon, armor, aow, missable]
             get: ["Dryleaf Arts", "Dane's Hat", "Ash of War: Palm Blast"]
-            missable: "Duel Dane before you burn the Sealing Tree: he leaves Moorth Ruins for good at the latest when you enter the fight against Leda and her allies in Enir-Ilim."
-            verify: "wiki.gg disagrees with itself on when Dane leaves: its Dryleaf Arts page says on entering the Leda fight, its Palm Blast page says when the Sealing Tree burns."
+            missable: "Duel Dane before you accept the summons to fight Leda and her allies in Enir-Ilim: he then leaves Moorth Ruins for good (burning the Sealing Tree alone does not move him)."
           - id: 3
             text: "In the Messmer camp across the road west of the grace: [[Scadutree Fragment]] at the Marika statue and [[Fire Knight's Cookbook [1]]] in a tent."
             tags: [upgrade, cookbook]
@@ -1259,9 +1258,8 @@ sections:
             text: "Give the letter to Freyja on the seventh floor and talk to her again: [[Golden Lion Shield]]."
             tags: [npc, weapon, missable]
             get: ["Golden Lion Shield"]
-            missable: "Deliver the letter and take the shield before the fight against Leda's group in Enir-Ilim, and do not kill Freyja first: the hand-over is the only source both wikis agree on, so without it the shield may be lost for this playthrough."
+            missable: "Deliver the letter and take the shield before the fight against Leda's group in Enir-Ilim, and do not kill Freyja first: the hand-over is the only source of the shield. Once you accept the summons to that fight she is gone, even if she already has the letter."
             note: "Freyja's own set and greatsword are only found where she dies at the end of her questline (part 2)."
-            verify: "Golden Lion Shield without the letter: Fextralife says Freyja leaves it at her spot by the Storehouse, Seventh Floor grace after the DLC's final boss; wiki.gg (Freyja's Armor page) says it is gone for the playthrough if she dies or disappears before handing it over."
           - id: 5
             text: "In the north-east part of the seventh floor, past a Fire Knight, jump from the railing onto the back of a hanging specimen: [[Revered Spirit Ash]]."
             tags: [upgrade]

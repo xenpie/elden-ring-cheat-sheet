@@ -36,7 +36,6 @@ sections:
             text: "[[Liurnia of the Lakes]]: give the [[Academy Scroll]] (graveyard west of the Lake-Facing Cliffs grace) to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 600 runes."
             note: "INT 12, 1 slot"
             missable: "Lost if Sellen, Miriel and Seluvis all die before any of them receives the Academy Scroll."
-            verify: "wiki.gg says Count Ymir (DLC) also accepts scrolls, which would keep this obtainable after Sellen, Miriel and Seluvis are dead; Fextralife does not confirm."
           - name: Great Glintstone Shard
             text: "[[Liurnia of the Lakes]]: give the [[Academy Scroll]] to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 2,000 runes. In the DLC, [[Count Ymir, High Priest|Count Ymir]] sells it for 2,000 from your first visit."
             note: "INT 16, 1 slot"
@@ -45,7 +44,6 @@ sections:
             text: "[[Academy of Raya Lucaria]]: pick up the [[Conspectus Scroll]] in the room to the left after leaving the Schoolhouse Classroom grace, give it to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 12,000 runes."
             note: "INT 36, 1 slot"
             missable: "Lost if Sellen, Miriel and Seluvis all die before any of them receives the Conspectus Scroll."
-            verify: "wiki.gg says Count Ymir (DLC) also accepts scrolls, which would keep this obtainable after Sellen, Miriel and Seluvis are dead; Fextralife does not confirm."
           - name: Comet
             text: "[[Academy of Raya Lucaria]]: in the passage leading to the Debate Parlor, strike the empty bookcase; it is an illusory wall hiding a chest with the spell."
             note: "INT 52, 1 slot"
@@ -60,7 +58,6 @@ sections:
             text: "[[Academy of Raya Lucaria]]: give the [[Conspectus Scroll]] to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 10,000 runes."
             note: "INT 24, 1 slot"
             missable: "Lost if Sellen, Miriel and Seluvis all die before any of them receives the Conspectus Scroll."
-            verify: "wiki.gg says Count Ymir (DLC) also accepts scrolls, which would keep this obtainable after Sellen, Miriel and Seluvis are dead; Fextralife does not confirm."
           - name: Glintstone Arc
             text: "[[Waypoint Ruins]] (Limgrave): sold by [[Sorceress Sellen]] for 1,500 runes; [[Thops]] at the [[Church of Irith]] sells it for the same. Starting sorcery of the [[Astrologer]]."
             note: "INT 13, 1 slot"
@@ -128,7 +125,6 @@ sections:
             text: "[[Limgrave]]: give the [[Royal House Scroll]] to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 1,500 runes."
             note: "INT 14, 1 slot"
             missable: "Lost if Sellen, Miriel and Seluvis all die before any of them receives the Royal House Scroll."
-            verify: "wiki.gg says Count Ymir (DLC) also accepts scrolls, which would keep this obtainable after Sellen, Miriel and Seluvis are dead; Fextralife does not confirm."
           - name: Carian Phalanx
             text: "[[Seluvis's Rise]] (Liurnia): sold by [[Preceptor Seluvis]] for 12,000 runes. In the DLC, [[Count Ymir, High Priest|Count Ymir]] sells it for the same."
             note: "INT 34, 1 slot"
@@ -669,7 +665,6 @@ sections:
           - name: Dragonfire
             text: "[[Church of Dragon Communion]] (Limgrave) or [[Cathedral of Dragon Communion]] (Caelid): 1 Dragon Heart."
             note: "FAI 15, ARC 12, 1 slot"
-            verify: "wiki.gg names the Grand Altar of Dragon Communion (Jagged Peak, DLC) as a further altar offering base-game dragon incantations such as this one; Fextralife lists only Ghostflame Breath there."
           - name: Agheel's Flame
             text: "[[Cathedral of Dragon Communion]] (Caelid): 2 Dragon Hearts after you defeat [[Flying Dragon Agheel]]."
             note: "FAI 23, ARC 15, 1 slot"

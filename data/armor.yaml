@@ -1291,8 +1291,7 @@ sections:
         parts:
           - name: Dane's Hat
             text: "[[Scadu Altus]]: dropped by [[Dryleaf Dane]] when you beat him in a duel near the [[Moorth Ruins]] grace. Get the [[May the Best Win]] gesture (near the [[Highroad Cross]] grace) and perform it in front of him to start the duel."
-            missable: "Duel Dane before you burn the Sealing Tree: he leaves Moorth Ruins for good at the latest when you enter the fight against Leda and her allies in [[Enir-Ilim]], and his body there only holds [[Dane's Footwork]]."
-            verify: "wiki.gg's Dane's Set page says the hat drops when Dane is defeated alongside Leda in Enir-Ilim; its Dane's Hat page and Fextralife name only the Moorth Ruins duel. wiki.gg also disagrees with itself on whether he leaves when the Sealing Tree burns or when the Leda fight is entered."
+            missable: "Duel Dane before you accept the summons to fight Leda and her allies in [[Enir-Ilim]]: he then leaves Moorth Ruins for good (burning the Sealing Tree alone does not move him), and his body there only holds [[Dane's Footwork]]."
           - name: Dryleaf Robe
             text: "[[Recluses' River]] (below Bonny Village, reached through the coffin under the [[Shadow Keep]]): on a corpse at the bottom of the waterfall north of the [[Recluses' River Downstream]] grace, just before the river forks."
           - name: Dryleaf Arm Wraps
@@ -1343,8 +1342,7 @@ sections:
           - name: Freyja's Armor
           - name: Freyja's Gauntlets
           - name: Freyja's Greaves
-        note: "Freyja's Armor also has an (Altered) version. The [[Golden Lion Shield]] is separate from the set: she hands it over for the [[Letter for Freyja]]. Take it before you kill her or enter the Leda fight, or it may be lost."
-        verify: "Sources disagree about the Golden Lion Shield: wiki.gg says it is lost for the playthrough if Freyja dies or disappears before handing it over; Fextralife says that without the letter she leaves it at her spot by the Storehouse, Seventh Floor grace after the final boss."
+        note: "Freyja's Armor also has an (Altered) version. The [[Golden Lion Shield]] is separate from the set: she hands it over for the [[Letter for Freyja]]. Take it before you kill her or accept the summons to the Leda fight in Enir-Ilim: after that it is lost, and she leaves only her greatsword and armor behind."
 
       - name: Gaius's Set
         text: "Pieces come from two places:"

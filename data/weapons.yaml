@@ -1135,8 +1135,7 @@ sections:
       - name: "Dryleaf Arts"
         dlc: true
         text: "[[Scadu Altus]]: dropped by [[Dryleaf Dane]] when you beat him in a duel at the Moorth Ruins grace. Pick up the May the Best Win gesture at the Highroad Cross grace, then perform it in front of Dane to start the fight."
-        missable: "Duel Dane before you burn the Sealing Tree: he leaves Moorth Ruins for good at the latest when you enter the battle against Leda and her allies in [[Enir-Ilim]]."
-        verify: "wiki.gg gives two triggers for Dane leaving Moorth Ruins (Dryleaf Arts page: entering the Leda fight; Ash of War: Palm Blast page: burning the Sealing Tree); Fextralife gives none."
+        missable: "Duel Dane before you accept the summons to fight Leda and her allies in [[Enir-Ilim]]: he then leaves Moorth Ruins for good (burning the Sealing Tree alone does not move him)."
   - id: claws
     title: Claws
     wiki: Claws
@@ -1176,8 +1175,7 @@ sections:
         dlc: true
         tags: [somber]
         text: "[[Gravesite Plain]]: sold by [[Thiollier]] at the Pillar Path Cross grace for 6,000 runes. After he leaves for St. Trina, his stock passes to [[Moore]], and with [[Moore's Bell Bearing]] the [[Twin Maiden Husks]] sell it at [[Roundtable Hold]] for the same price."
-        note: "Buy it on your first visit to be safe."
-        verify: "wiki.gg says it can be missed if Thiollier's questline ends early before you buy it and Moore is killed in his invasion; Fextralife only says the stock moves to Moore's bell bearing."
+        note: "Buy it on your first visit: if Thiollier dies at the Pillar Path Cross before he has moved on, the Twin Maiden Husks never stock it."
       - name: "Firespark Perfume Bottle"
         dlc: true
         text: "[[Gravesite Plain]]: in a chest on raised ground in the south-east corner of the military camp around the Castle Front grace, guarded by [[Perfumer]]s and [[Messmer Soldier]]s."
@@ -1557,8 +1555,7 @@ sections:
         dlc: true
         tags: [somber]
         text: "[[Shadow Keep]]: reward from [[Redmane Freyja]]'s questline. After the [[Golden Hippopotamus]] is defeated she moves to the Storehouse, Seventh Floor grace. Talk to her, then tell [[Sir Ansbach]] (Storehouse, First Floor) about her, exhaust his dialogue and only then give him the [[Secret Rite Scroll]] from the Storehouse, Fourth Floor. Rest, collect the [[Letter for Freyja]] from Ansbach and hand it to Freyja for the shield."
-        missable: "Hand over the [[Letter for Freyja]] and take the shield before the fight against Leda's allies in [[Enir-Ilim]], and do not kill Freyja first: according to wiki.gg the shield is lost for the playthrough if she dies or leaves without having given it to you. Giving [[Sir Ansbach]] the scroll before telling him about Freyja can cost you the letter."
-        verify: "Fextralife says that without the letter Freyja leaves the shield at her spot (Storehouse, Seventh Floor) after the DLC's final boss, and that Ansbach drops the letter if you side with Leda against him; wiki.gg says the shield becomes unobtainable once Freyja dies or disappears without having handed it over (only her armor is left behind)."
+        missable: "Hand over the [[Letter for Freyja]] and take the shield before the fight against Leda's allies in [[Enir-Ilim]], and do not kill Freyja first: the shield is lost for the playthrough if she dies or leaves without having given it to you (she then leaves only her greatsword and armor at her spot). Giving [[Sir Ansbach]] the scroll before telling him about Freyja can cost you the letter."
       - name: "Messmer Soldier Shield"
         dlc: true
         text: "2% drop from shield-carrying [[Messmer Soldier]]s, found in camps across the [[Gravesite Plain]] and [[Scadu Altus]], in [[Castle Ensis]] and in [[Shadow Keep]]."

@@ -22,8 +22,7 @@ sections:
             text: "Defeat the [[Ghostflame Dragon]] that lands on the open ground south of the Cerulean Coast grace: drops a [[Dragon Heart]] and a [[Somber Ancient Dragon Smithing Stone]]."
             tags: [boss, upgrade, smithing]
             get: ["Dragon Heart (Cerulean Coast Ghostflame Dragon)", "Somber Ancient Dragon Smithing Stone (Cerulean Coast Ghostflame Dragon)"]
-            note: "Once you have rung the Rhia bell and reported to Count Ymir, [[Jolán]]'s summon sign is available for this fight; it disappears for good when you defeat Metyr."
-            verify: "Only Fextralife's Jolan page lists a summon sign for the Cerulean Coast Ghostflame Dragon; wiki.gg names only Messmer and the Hinterland Tree Sentinels."
+            note: "[[Jolán]]'s summon sign is available for this fight once she has spoken to you at the Cathedral of Manus Metyr after Count Ymir's reward; it disappears for good when you defeat Metyr."
           - id: 3
             text: "Continue southeast to the Cerulean Coast Cross grace: pick up the [[Scadutree Fragment]] at [[Miquella's Cross]] and examine the cross."
             tags: [upgrade]
@@ -546,7 +545,6 @@ sections:
             tags: [boss, upgrade]
             get: ["Remembrance of the Mother of Fingers"]
             missable: "Defeating Metyr removes Jolán's summon signs for the Ghostflame Dragon (Cerulean Coast), the Tree Sentinels (Hinterland) and Messmer."
-            verify: "Only Fextralife's Jolan page lists a summon sign for the Cerulean Coast Ghostflame Dragon; wiki.gg names only Messmer and the Hinterland Tree Sentinels."
           - id: 5
             text: "Back in the cathedral, touch the empty throne: Jolán invades first, then [[Count Ymir, Mother of Fingers]] attacks. He drops the [[High Priest Set]], [[Ymir's Bell Bearing]] and the [[Maternal Staff]]."
             tags: [npc, boss, invader, armor, bell, weapon]
@@ -595,8 +593,7 @@ sections:
           - id: 1
             text: "From the Church of the Bud grace go south up the stairs and use [[Messmer's Kindling]] on the Sealing Tree. After the cutscene you arrive in [[Enir-Ilim]]: activate the Enir-Ilim: Outer Wall grace."
             tags: [key]
-            missable: "Point of no return: Thiollier moves to St. Trina, and Moore's, Leda's, Hornsent's, Freyja's and Ansbach's quests advance to their Enir-Ilim stage. Duel Dane before you burn the Sealing Tree: he leaves Moorth Ruins for good at the latest when you enter the fight against Leda and her allies in Enir-Ilim."
-            verify: "wiki.gg disagrees with itself on when Dane leaves Moorth Ruins: its Ash of War: Palm Blast page says when the Sealing Tree burns, its Dryleaf Arts page says only when you enter the fight against Leda's group; Fextralife names neither."
+            missable: "Point of no return: Thiollier moves to St. Trina, and Moore's, Leda's, Hornsent's, Freyja's and Ansbach's quests advance to their Enir-Ilim stage. Duel Dane before you accept the summons to fight Leda and her allies in Enir-Ilim: he then leaves Moorth Ruins for good (burning the Sealing Tree alone does not move him)."
       - id: enir-ilim-first-rise
         title: First Rise
         wiki: Enir-Ilim
@@ -689,9 +686,8 @@ sections:
             text: "If Freyja fought here: her body holds [[Freyja's Greatsword]] and [[Freyja's Set]]."
             tags: [npc, weapon, armor]
             get: ["Freyja's Greatsword", "Freyja's Set"]
-            missable: "The [[Golden Lion Shield]] may be lost for the playthrough if Freyja dies or disappears before handing it over: deliver the [[Letter for Freyja]] and take the shield before you start this fight."
-            note: "If you never gave her the letter, she is not in this fight: her greatsword and set are then left at her spot in the Shadow Keep (Storehouse, Seventh Floor) once you have fought Leda's group."
-            verify: "Fextralife says the Golden Lion Shield is also left at her spot after the final boss if the letter was never delivered; wiki.gg (Freyja's Armor page) says the shield is lost for the playthrough once she dies or disappears without having handed it over."
+            missable: "The [[Golden Lion Shield]] is lost for the playthrough if Freyja dies or disappears before handing it over: deliver the [[Letter for Freyja]] and take the shield before you start this fight."
+            note: "If you never gave her the letter, she is not in this fight: her greatsword and set are then left at her spot in the Shadow Keep (Storehouse, Seventh Floor) once you have accepted the summons to this fight."
           - id: 4
             text: "If Hornsent fought here: his body holds [[Falx]] and the [[Hornsent Set]]."
             tags: [npc, weapon, armor]

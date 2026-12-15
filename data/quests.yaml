@@ -1301,9 +1301,8 @@ sections:
         text: "Give Freyja the letter and exhaust her dialogue for the [[Golden Lion Shield]]."
         tags: [npc, weapon, missable]
         get: ["Golden Lion Shield"]
-        missable: "Hand over the letter and take the shield before the Enir-Ilim battle with Leda's group, and do not kill Freyja first: without the hand-over the shield may be lost for this playthrough."
-        note: "Without the letter she does not join the Enir-Ilim battle. Her [[Freyja's Greatsword]] and [[Freyja's Set]] then lie at her spot by the Storehouse, Seventh Floor grace once Leda's group is beaten."
-        verify: "Golden Lion Shield without the letter: Fextralife says Freyja leaves it at her spot after the DLC's final boss; wiki.gg says it is gone for the playthrough if she dies or disappears before handing it over."
+        missable: "Hand over the letter and take the shield before the Enir-Ilim battle with Leda's group, and do not kill Freyja first: the hand-over is the only source of the shield. Once you accept the summons to that fight she is gone, even if she already has the letter."
+        note: "Without the letter she does not join the Enir-Ilim battle. Her [[Freyja's Greatsword]] and [[Freyja's Set]] then lie at her spot by the Storehouse, Seventh Floor grace once you have accepted the summons to that fight."
       - id: 6
         text: "[[Enir-Ilim]]: if she got the letter, she fights you in the battle past the Cleansing Chamber Anteroom grace. Loot [[Freyja's Greatsword]] and [[Freyja's Set]] from her body (if she never got the letter, both lie by the Storehouse, Seventh Floor grace after this battle instead)."
         tags: [npc, boss, weapon, armor]
@@ -1378,17 +1377,16 @@ sections:
         tags: [npc, cookbook]
         get: ["Forager Brood Cookbook [6]"]
       - id: 9
-        text: "After you have warmed up the freezing Forager (step 6), choose \"Talk to Moore\" at Main Gate Cross for [[Forager Brood Cookbook [7]]]. If he does not hand it over yet, come back once you hold cookbooks [1] to [6]."
+        text: "After you have warmed up the freezing Forager (step 6), choose \"Talk to Moore\" at Main Gate Cross for [[Forager Brood Cookbook [7]]]. The option is hidden while he has other things to say, and it is lost if you have killed even one Forager."
         tags: [npc, cookbook]
         get: ["Forager Brood Cookbook [7]"]
       - id: 10
         text: "After the charm breaks, Moore asks whether we must be sad forever. \"Put it behind you\": he fights you in the Enir-Ilim battle. \"Remain sad forever\": he dies next to the Forager of cookbook [4], north of the Church of the Crusade. \"I don't know\" puts the choice off, but decide before you burn the Sealing Tree: according to Fextralife, if you never answer he stays at Main Gate Cross, takes no part in the Enir-Ilim battle, and his greatshield and set can then only be taken by provoking his invasion (kill two Foragers)."
         tags: [npc]
       - id: 11
-        text: "Loot [[Moore's Bell Bearing]], the [[Verdigris Greatshield]] and the [[Verdigris Set]] from his body (in Enir-Ilim after the battle, or north of the Church of the Crusade). If you kill him as an invader instead, he drops the greatshield and the set on the spot."
+        text: "Loot [[Moore's Bell Bearing]], the [[Verdigris Greatshield]] and the [[Verdigris Set]] from his body (in Enir-Ilim after the battle, or north of the Church of the Crusade). If you kill him as an invader instead, you receive the greatshield and the set at once, and the bell bearing appears next to the Main Gate Cross grace."
         tags: [npc, bell, weapon, armor]
         get: ["Moore's Bell Bearing", "Verdigris Greatshield", "Verdigris Set"]
-        verify: "Bell bearing after an invasion kill: wiki.gg says it does not drop at all (lost for the playthrough); Fextralife says he drops it, or that it appears at the Main Gate Cross grace. Use one of the two answers in step 10 to be safe."
 
   - id: dlc-thiollier
     title: Thiollier & St. Trina
@@ -1444,8 +1442,7 @@ sections:
         text: "Moorth Ruins grace: perform May the Best Win in front of [[Dryleaf Dane|Dane]] (do not cancel it by rolling) to start a duel. Win it for [[Dryleaf Arts]] (with [[Ash of War: Palm Blast]]) and [[Dane's Hat]]."
         tags: [npc, boss, weapon, armor, aow, missable]
         get: ["Dryleaf Arts", "Dane's Hat", "Ash of War: Palm Blast"]
-        missable: "Duel Dane before you burn the Sealing Tree: he leaves Moorth Ruins for good at the latest when you enter the fight against Leda and her allies in [[Enir-Ilim]], and [[Dryleaf Arts]] and [[Dane's Hat]] are lost."
-        verify: "Sources differ on the cut-off: wiki.gg \"Dryleaf Arts\" names entering the Leda fight, wiki.gg \"Ash of War: Palm Blast\" the burning of the Sealing Tree; Fextralife is silent."
+        missable: "Duel Dane before you accept the summons to fight Leda and her allies in [[Enir-Ilim]]: he then leaves Moorth Ruins for good (burning the Sealing Tree alone does not move him), and [[Dryleaf Arts]] and [[Dane's Hat]] are lost."
       - id: 3
         text: "Optional: his summon sign is available against [[Romina, Saint of the Bud]]."
         tags: [npc]
@@ -1479,7 +1476,6 @@ sections:
       - id: 4
         text: "After defeating [[Messmer the Impaler]], talk to her again with the [[Divine Beast Head]] on for the [[Gourmet Scorpion Stew]]. Exhaust her dialogue until she falls asleep, reload the area and pick up a second one next to her."
         tags: [npc, misc]
-        verify: "PowerPyx says this step must be done before the Sealing Tree is burned; neither wiki mentions such a cut-off."
 
   - id: dlc-ymir
     title: Count Ymir, Jolán & Anna

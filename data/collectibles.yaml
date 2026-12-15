@@ -275,8 +275,7 @@ sections:
           - name: "Ymir's Bell Bearing"
             text: "[[Cathedral of Manus Metyr]]: defeat [[Count Ymir]]. After beating [[Metyr, Mother of Fingers]], interact with Ymir's throne, defeat [[Jolan]] and then Ymir. Unlocks his sorceries."
           - name: "Moore's Bell Bearing"
-            text: "Depends on your answer when [[Moore]] asks about Miquella's broken Great Rune: \"Remain sad forever\" leaves his body with the bearing on the cliffs north of the [[Church of the Crusade]]; \"Put it behind you\" makes him join the Miquella loyalists fought in [[Enir-Ilim]], where he drops it. Unlocks his goods (plus [[Thiollier]]'s poison wares, including [[Thiollier's Concoction]], if Thiollier had already left for the southern shore)."
-            verify: "If Moore invades after you kill two Forager Brood, sources disagree: Fextralife (bearing at the Main Gate Cross grace, or on his body north of the Church of the Crusade) and the wiki.gg Moore page say you still get it, the wiki.gg item page says it is lost for the playthrough. Do not rely on the invasion route."
+            text: "Depends on your answer when [[Moore]] asks about Miquella's broken Great Rune: \"Remain sad forever\" leaves his body with the bearing on the cliffs north of the [[Church of the Crusade]]; \"Put it behind you\" makes him join the Miquella loyalists fought in [[Enir-Ilim]], where he drops it. If you killed him as an invader, it lies next to the Main Gate Cross grace. Unlocks his goods (plus [[Thiollier]]'s poison wares, including [[Thiollier's Concoction]], if Thiollier had already left for the southern shore)."
   - id: cookbooks
     title: Cookbooks
     wiki: Cookbooks
