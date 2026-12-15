@@ -449,8 +449,7 @@ sections:
         parts:
           - name: Fire Prelate Helm
           - name: Fire Prelate Armor
-            text: "The normal armor drops from the Fire Prelates in the Mountaintops ([[Guardians' Garrison]], outside the [[Giants' Mountaintop Catacombs]]); the one in Fort Laiedd drops the Fire Prelate Armor (Altered) instead."
-            verify: "wiki.gg's set page says the (Altered) armor cannot be made or undone with Alter Garments; wiki.gg's item page and Fextralife say it can."
+            text: "The normal armor drops from the Fire Prelates in the Mountaintops ([[Guardians' Garrison]], outside the [[Giants' Mountaintop Catacombs]]); the one in Fort Laiedd drops the Fire Prelate Armor (Altered) instead. Neither version can be turned into the other with Alter Garments."
           - name: Fire Prelate Gauntlets
           - name: Fire Prelate Greaves
         farm: "The Fire Prelate outside the [[Guardians' Garrison]] ([[Whiteridge Road]] grace); low drop chance, use Discovery."

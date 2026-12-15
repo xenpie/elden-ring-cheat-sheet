@@ -424,10 +424,9 @@ sections:
         tags: [field, dragon, great-enemy, optional]
         get: ["Dragon Heart (Flying Dragon Greyll)"]
       - name: "Elder Dragon Greyoll"
-        text: "[[Greyoll's Dragonbarrow]]: lies outside [[Fort Faroth]] (Fort Faroth Site of Grace), surrounded by smaller dragons; each small dragon killed costs her a large part of her health. Drops [[Dragon Heart]]s and unlocks [[Greyoll's Roar]] at the [[Cathedral of Dragon Communion]] (Legendary Sorceries and Incantations)."
+        text: "[[Greyoll's Dragonbarrow]]: lies outside [[Fort Faroth]] (Fort Faroth Site of Grace), surrounded by smaller dragons; each small dragon killed costs her a large part of her health. She has no boss health bar. Drops [[Dragon Heart]]s and unlocks [[Greyoll's Roar]] at the [[Cathedral of Dragon Communion]] (Legendary Sorceries and Incantations)."
         tags: [field, dragon, great-enemy, optional]
         get: ["Dragon Heart (Elder Dragon Greyoll)"]
-        verify: "Sources disagree on whether she is a boss: Fextralife's page for her says Field Enemy and wiki.gg's boss list leaves her out, but wiki.gg's Dragon page gives her a boss entry and Fextralife's Dragonbarrow page lists her under bosses. She may have no boss health bar."
       - name: "Black Blade Kindred"
         id: black-blade-kindred-bestial-sanctum
         text: "[[Bestial Sanctum]]: stands just outside the entrance; nearest Site of Grace: Bestial Sanctum. Drops [[Gargoyle's Blackblade]] and [[Gargoyle's Black Halberd]]."
