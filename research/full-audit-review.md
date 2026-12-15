@@ -295,7 +295,8 @@ folder (`gamedata/AGENT_BRIEF.md` describes them). Tick these off here as they a
    talismans 154, Ashes of War 116, sorceries and incantations 213, spirit ashes, crystal tears,
    remembrances, Great Runes and key items all match. Deliberately not listed: ammunition (29
    kinds found or sold), altered armor that is made with Alter Garments (83 pieces), the merchants'
-   "Note:" items and the tutorial "About ..." notes. Items named in the files without any source
+   "Note:" items and the tutorial "About ..." notes (the owner confirmed on 2026-12-15 that
+   these stay out). Items named in the files without any source
    are cut content (Millicent's and the Brave's sets, Deathbed Smalls, crafted bone arrows).
 2. **Source check for every list entry** (done for weapons, armor, talismans, spells, Ashes of War
    and spirit ashes; 1,365 entry texts): every stated price and drop rate matches the tables. The
