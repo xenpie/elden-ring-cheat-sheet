@@ -1478,7 +1478,7 @@ sections:
             text: "Between the Gelmir Hero's Grave and the [[First Mt. Gelmir Campsite]], [[Patches]] crouches in a bush near a message at the cliff edge. Follow his rainbow stones to the edge and let him kick you down; fast travel back and talk to him (he gives the [[Calm Down!]] gesture if you did not get it in Murkwater Cave or at the Scenic Isle). He then joins the Volcano Manor."
             tags: [npc, gesture]
             get: ["Calm Down!"]
-            missable: "Patches only waits here until you meet him in the Volcano Manor. Skipping this costs nothing if you already have the Calm Down! gesture (Murkwater Cave chest trap or Scenic Isle); if not, this is the last chance to get it."
+            missable: "Patches only waits here until you join the Volcano Manor (he then moves there). Skipping this costs nothing if you already have the Calm Down! gesture (Murkwater Cave chest trap or Scenic Isle); if not, this is the last chance to get it."
           - id: 2
             text: "At the fortification by the First Mt. Gelmir Campsite (Mad Pumpkin Head and soldiers), climb the siege tower just west of the grace: corpse with the [[Pulley Bow]]."
             tags: [weapon]
@@ -1544,7 +1544,7 @@ sections:
     wiki: Volcano Manor
     order: 150
     level: "RL 80+, +15-20 / +6-8"
-    note: "**Quest-breaking warning:** killing Rykard ends the Volcano Manor. Before you fight him, finish the requests you can (Istvan, Rileigh, Patches' Tragoth target), Bernahl's request in Leyndell (the Raging Wolf Set is lost if Rykard dies first; Gelmir's Fury then only drops from Bernahl's invasion in Crumbling Farum Azula) and Rya's steps. The third request (Juno Hoslow) needs the Mountaintops of the Giants, so the Rykard fight and the end of the Manor are listed in part 4, after that contract (Mountaintops of the Giants section): do not fight him yet. Joining the Manor costs you nothing at the Roundtable Hold, **but meet Rya in Liurnia first**: entering the Manor before she has asked you for her necklace locks Blackguard Big Boggart's quest and shop for good, and Recusant Henricus (Hammer Talisman) no longer invades once you have joined. Reaching the Manor: Rya's invitation (Altus Plateau), the road from the Road of Iniquity, or being grabbed by the Abductor Virgin at the Raya Lucaria waterwheel."
+    note: "**Quest-breaking warning:** killing Rykard ends the Volcano Manor. Before you fight him, finish the requests you can (Istvan, Rileigh, Patches' Tragoth target), Bernahl's request in Leyndell (get his letter before Rykard dies, or the Raging Wolf Set and Gelmir's Fury are lost) and Rya's steps (give her the Serpent's Amnion). The third request (Juno Hoslow) needs the Mountaintops of the Giants, so the Rykard fight and the end of the Manor are listed in part 4, after that contract (Mountaintops of the Giants section): do not fight him yet. Joining the Manor costs you nothing at the Roundtable Hold, **but meet Rya in Liurnia first**: entering the Manor before she has asked you for her necklace locks Blackguard Big Boggart's quest and shop for good, and Recusant Henricus (Hammer Talisman) no longer invades once you have joined. Reaching the Manor: Rya's invitation (Altus Plateau), the road from the Road of Iniquity, or being grabbed by the Abductor Virgin at the Raya Lucaria waterwheel."
     groups:
       - id: volcano-manor-joining
         title: Joining the Manor and the first requests
@@ -1580,17 +1580,17 @@ sections:
             text: "Second request: invade [[Rileigh the Idle]] at the narrow path near the Bridge of Iniquity on the way to the Shaded Castle (up the lift by the Old Altus Tunnel grace, then north-east). Drops [[Crepus's Vial]]. Report to Tanith: [[Serpentbone Blade]]."
             tags: [npc, invader, talisman, weapon]
             get: ["Crepus's Vial", "Serpentbone Blade"]
-            missable: "Lost if Rykard dies before you have picked up this second letter (it no longer appears). With the letter in hand the request can still be done afterwards; the Serpentbone Blade then lies where Tanith sat."
+            missable: "Lost if Rykard dies before Tanith has rewarded the first contract in person (the second letter then never appears). Once it lies on the table it can still be taken and carried out after his death; the Serpentbone Blade then lies on the drawing-room table where the letters were."
           - id: 8
             text: "Patches' request: invade [[Great Horned Tragoth]] through the red sign in Magma Wyrm Makar's arena (Ruin-Strewn Precipice); he drops the [[Bull-Goat Set]]. Tell Patches, rest at a grace and talk to him again: [[Magma Whip Candlestick]]."
             tags: [npc, invader, weapon, armor]
             get: ["Bull-Goat Set", "Magma Whip Candlestick"]
-            missable: "Do it before Rykard dies: Patches then leaves the Manor and the whip is lost. Once Tragoth is dead he can no longer be summoned: get his Casual Greeting gesture (summon him against Radahn, Makar or the Draconic Tree Sentinel) first."
+            missable: "Get the Letter to Patches, kill Tragoth and report it to Patches before Rykard dies. If you reported it but had not collected the whip yet, it can still be claimed after his death: talk to Patches twice (the first talk is his farewell) before you rest, because he leaves the manor after that. Once Tragoth is dead he can no longer be summoned: get his Casual Greeting gesture (summon him against Radahn, Makar or the Draconic Tree Sentinel) first."
           - id: 9
             text: "After the second request, talk to [[Rya]] again in the room across the hall: she hears noises next door and asks you to investigate (the illusory wall of the next group). Bernahl now hands you the [[Letter to Bernahl]] (two targets in Leyndell's Fortified Manor, see the Leyndell section). Pick up the [[Red Letter]] from the drawing-room table: it names [[Juno Hoslow, Knight of Blood]] in the Mountaintops of the Giants (covered there)."
             tags: [npc, key]
             get: ["Letter to Bernahl", "Red Letter"]
-            missable: "Take the Red Letter before Rykard dies: with it in your inventory the contract can still be finished afterwards (the Taker's Cameo then lies on the drawing-room table). Without it the contract and the talisman are lost."
+            missable: "Have Tanith reward the Rileigh contract before Rykard dies: the Red Letter then appears and can be taken even after his death, and the contract can still be finished (the Taker's Cameo then lies on the drawing-room table). Otherwise the contract and the talisman are lost."
       - id: volcano-manor-prison-town
         title: Illusory wall, Prison Town and Guest Hall
         wiki: Volcano Manor
@@ -1656,7 +1656,7 @@ sections:
           - id: 9
             text: "Rya hides in a small red-candle room down by the lava, past the Man-Serpent bridge of the previous step (through a small window or down a ladder from a big window). Talk to her; the recommended choice is to do nothing and leave."
             tags: [npc]
-            missable: "Giving Rya the Tonic or killing her ends her quest early; all routes still give Daedicar's Woe, but only leaving her alone also yields her letter after Rykard. Meet her here before Rykard dies, or she vanishes from the manor."
+            missable: "Giving Rya the Tonic or killing her ends her quest early; all routes still give Daedicar's Woe, but only leaving her alone (and refusing her once more after Rykard's death) also yields her letter. Give her the Serpent's Amnion before you defeat Rykard, or she vanishes from the manor; meeting her here can wait until after his death."
           - id: 3
             text: "Leave Rya's room through the window to the south-east, hop the thin lava stream and climb through the open window: a body on a cot holds a [[Stonesword Key]]."
             tags: [key]
@@ -1955,7 +1955,7 @@ sections:
             text: "Bernahl's request: use the red sign in the entrance hall and help [[Bernahl]] kill [[Vargram the Raging Wolf]] and [[Errant Sorcerer Wilhelm]]: [[Raging Wolf Set]]. Return to Bernahl in the Volcano Manor for [[Gelmir's Fury]]."
             tags: [npc, invader, armor, sorcery]
             get: ["Raging Wolf Set", "Gelmir's Fury"]
-            missable: "The request and the Raging Wolf Set are only available before Rykard dies and before Maliketh, and Bernahl must be alive. Gelmir's Fury is not lost with them: if Bernahl never handed it over, he drops it when he invades in [[Crumbling Farum Azula]]."
+            missable: "Get the [[Letter to Bernahl]] before you defeat Rykard and before Maliketh. Do the invasion before Maliketh (the Ashen Capital has no sign); after Rykard's death it still works until you next talk to Bernahl in the manor (he then leaves). Gelmir's Fury: from Bernahl if you report before Rykard; if you finished the contract but did not report it, it lies by his chair after he has left; if you held the letter but never finished the contract, he drops it in [[Crumbling Farum Azula]]; without the letter it is lost."
           - id: 4
             text: "Downstairs, in the dining room next to the entrance hall, the [[Two Fingers' Prayerbook]] lies on the floor by the fireplace. The [[By My Sword]] gesture is upstairs, in the bedroom next to Hewg's spot (see the upstairs step below)."
             tags: [gesture, key]

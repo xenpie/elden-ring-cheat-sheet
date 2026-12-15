@@ -220,7 +220,7 @@ sections:
           - name: Bull-Goat Armor
           - name: Bull-Goat Gauntlets
           - name: Bull-Goat Greaves
-        missable: "Quest-locked: needs Patches' questline to reach Volcano Manor, and the contract has to be done before defeating [[Rykard, Lord of Blasphemy]]."
+        missable: "Quest-locked: needs Patches at Volcano Manor, and you must get the [[Letter to Patches]] from him before defeating [[Rykard, Lord of Blasphemy]] (with the letter in hand the invasion still works after his death)."
 
       - name: Carian Knight Set
         text: "[[Raya Lucaria Academy]]: from the [[Church of the Cuckoo]] grace go to the graveyard with the big rotating lift. Right of the gate, drop onto a ledge below and follow the narrow path to Glintstone zombies worshipping a statue; the set is the glowing item next to the statue."
@@ -614,19 +614,19 @@ sections:
         parts:
           - name: Hoslow's Helm
             text: "[[Mountaintops of the Giants]]: final [[Volcano Manor]] contract. Use the red invasion sign east of the [[Shack of the Lofty]] and kill [[Juno Hoslow, Knight of Blood]]; he drops the whole set (and [[Hoslow's Petal Whip]])."
-            missable: "Lost if you defeat [[Rykard, Lord of Blasphemy]] before Tanith's first two contracts are done and you hold the [[Red Letter]]; with the Red Letter in your inventory the invasion still works after Rykard's death."
+            missable: "Lost if you defeat [[Rykard, Lord of Blasphemy]] before Tanith has rewarded the second contract (Rileigh) in person: the [[Red Letter]] then never appears. Once it lies on the drawing-room table it stays there after his death, and the invasion and reward still work."
           - name: Hoslow's Armor
             text: "Same as Hoslow's Helm."
-            missable: "Lost if you defeat Rykard before you hold the Red Letter (see Hoslow's Helm)."
+            missable: "Lost if Rykard dies before the Red Letter has appeared (see Hoslow's Helm)."
           - name: Hoslow's Gauntlets
             text: "Same as Hoslow's Helm."
-            missable: "Lost if you defeat Rykard before you hold the Red Letter (see Hoslow's Helm)."
+            missable: "Lost if Rykard dies before the Red Letter has appeared (see Hoslow's Helm)."
           - name: Hoslow's Greaves
             text: "Same as Hoslow's Helm."
-            missable: "Lost if you defeat Rykard before you hold the Red Letter (see Hoslow's Helm)."
+            missable: "Lost if Rykard dies before the Red Letter has appeared (see Hoslow's Helm)."
           - name: Diallos's Mask
             text: "[[Jarburg]] ([[Liurnia of the Lakes]]): looted where [[Diallos]] dies at the end of his questline; you can also kill him earlier in Liurnia for it."
-            missable: "Talk to Diallos north of the [[Academy Gate Town]] grace before you finish the Volcano Manor (defeat Rykard): otherwise he does not appear there, his questline cannot be completed and the mask is lost for this playthrough."
+            missable: "Before you defeat Rykard, talk to Diallos north of the [[Academy Gate Town]] grace and then again at the [[Roundtable Hold]] (he tells you where the manor is and moves there): otherwise he disappears, his questline cannot be completed and the mask is lost for this playthrough."
 
       - name: House Marais Set
         text: "[[Altus Plateau]]: dropped by [[Maleigh Marais, Shaded Castle Castellan]], a hostile NPC in the rocky fields just west of [[The Shaded Castle]] (outside the walls; a Golem rises near him)."
@@ -993,7 +993,7 @@ sections:
           - name: Raging Wolf Armor
           - name: Raging Wolf Gauntlets
           - name: Raging Wolf Greaves
-        missable: "Lost if you defeat [[Rykard, Lord of Blasphemy]] (ends the Volcano Manor contracts) or [[Maliketh, the Black Blade]] (Leyndell turns into the Ashen Capital) before doing this contract."
+        missable: "Get the [[Letter to Bernahl]] before you defeat [[Rykard, Lord of Blasphemy]] or [[Maliketh, the Black Blade]], and do the invasion before Maliketh (Leyndell turns into the Ashen Capital, which has no sign). Best done before Rykard too; if he is already dead, the sign stays only until you next talk to Bernahl in the manor (he then leaves)."
         note: "The armor also has an (Altered) version."
 
       - name: Raptor's Set
@@ -1114,7 +1114,7 @@ sections:
           - name: Scaled Armor
           - name: Scaled Gauntlets
           - name: Scaled Greaves
-        missable: "Join the Volcano Manor and take the first letter before you defeat [[Rykard, Lord of Blasphemy]]. With the letter taken, the contract can still be carried out afterwards (Tanith's reward then lies on the table where the letter was); only the later letters stop appearing."
+        missable: "Join the Volcano Manor before you defeat [[Rykard, Lord of Blasphemy]] (after his death the manor can no longer be joined). The first letter then lies on the drawing-room table, even after his death, and its contract still works (Tanith's reward then lies on the table); only the later letters stop appearing."
         note: "The armor also has an (Altered) version."
 
       - name: Shaman Set

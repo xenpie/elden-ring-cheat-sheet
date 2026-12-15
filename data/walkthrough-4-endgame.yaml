@@ -452,7 +452,7 @@ sections:
     title: "Mountaintops of the Giants"
     wiki: Mountaintops of the Giants
     level: "RL 110-130, +20-23 / +8-9"
-    note: "Ride the Grand Lift of Rold with the Rold Medallion. Pick up Tanith's Red Letter (Juno Hoslow, Volcano Manor) before you kill Rykard. Before you burn the Erdtree, solve the Law of Regression riddle in Leyndell and meet Corhyn and Goldmask on the bridge south of Stargazers' Ruins, and take Nepheli Loux's quest past the Omenkiller (Village of the Albinaurics) and her Roundtable Hold talk. Resting at the Forge of the Giants after the Fire Giant sends you to Crumbling Farum Azula, so clear this region and the Consecrated Snowfield first if you like to keep the story order tidy."
+    note: "Ride the Grand Lift of Rold with the Rold Medallion. Make sure Tanith's Red Letter (Juno Hoslow, Volcano Manor) has appeared on the drawing-room table before you kill Rykard. Before you burn the Erdtree, solve the Law of Regression riddle in Leyndell and meet Corhyn and Goldmask on the bridge south of Stargazers' Ruins, and take Nepheli Loux's quest past the Omenkiller (Village of the Albinaurics) and her Roundtable Hold talk. Resting at the Forge of the Giants after the Fire Giant sends you to Crumbling Farum Azula, so clear this region and the Consecrated Snowfield first if you like to keep the story order tidy."
     groups:
       - id: mountaintops-zamor
         title: "Zamor Ruins & the western road"
@@ -534,7 +534,7 @@ sections:
             text: "Volcano Manor's last contract: near the Shack of the Lofty use the red invasion sign and kill [[Juno Hoslow]]. He performs the [[Hoslow's Oath]] gesture when you arrive; let him finish. Reward: [[Hoslow's Petal Whip]], [[Hoslow's Helm]], [[Hoslow's Armor]], [[Hoslow's Gauntlets]], [[Hoslow's Greaves]]. Afterwards report to [[Tanith]] at the Volcano Manor for the [[Taker's Cameo]] (Volcano Manor section, Rykard group step 9; if Rykard is already dead, it lies on the drawing-room table where the letter was)."
             tags: [npc, invader, weapon, armor, gesture, missable]
             get: [Hoslow's Oath, Hoslow's Petal Whip, Hoslow's Helm, Hoslow's Armor, Hoslow's Gauntlets, Hoslow's Greaves]
-            missable: "Needs Tanith's Red Letter, which must be picked up before Rykard dies; with the letter in your inventory the sign stays available afterwards. If you attack Juno before he has finished his oath, the gesture is lost."
+            missable: "Needs Tanith's Red Letter: have Tanith reward the Rileigh contract before Rykard dies; the Red Letter then appears and can be taken even after his death, and the sign stays available. If you attack Juno before he has finished his oath, the gesture is lost."
           - id: 7
             text: "[[Stargazers' Ruins]]: summon the [[Spirit Jellyfish Ashes]] from Roderika inside the main building (no Furlcalling Finger Remedy active). The sisters reunite, you learn the [[Fancy Spin]] gesture and the underground door unseals; its chest holds the [[Primal Glintstone Blade]]."
             tags: [gesture, talisman]
@@ -560,12 +560,12 @@ sections:
             text: "Report the third request ([[Juno Hoslow, Knight of Blood]]) to [[Tanith]] at the Volcano Manor: [[Taker's Cameo]]. She then offers to take you to her lord (the same place as the waygate)."
             tags: [npc, talisman]
             get: ["Taker's Cameo"]
-            missable: "Needs the Red Letter picked up before Rykard dies. If Rykard is already dead when you finish the contract, the Taker's Cameo lies on the drawing-room table where the letter was."
+            missable: "Needs the Red Letter, which only appears if Tanith has rewarded the Rileigh contract before Rykard dies (it can be taken afterwards). If Rykard is already dead when you finish the contract, the Taker's Cameo lies on the drawing-room table where the letter was."
           - id: 1
             text: "After all Manor requests: entering the boss arena, pick up the [[Serpent-Hunter]] on the left and use it. Boss: [[God-Devouring Serpent]] / [[Rykard, Lord of Blasphemy]]. Drops [[Rykard's Great Rune]] and the [[Remembrance of the Blasphemous]] (trade at [[Finger Reader Enia]]). Restore the rune at the Divine Tower of West Altus (Capital Outskirts section)."
             tags: [boss, weapon, upgrade]
             get: ["Serpent-Hunter", "Rykard's Great Rune", "Remembrance of the Blasphemous"]
-            missable: "Point of no return: killing Rykard ends the Volcano Manor. Before the fight, have Istvan and Rileigh reported to Tanith, the Red Letter picked up (best: Juno Hoslow killed and reported), Patches' reward for Tragoth collected, Bernahl's Leyndell request done (Raging Wolf Set) and Rya met in her hidden room. Letters that have not appeared by now never will."
+            missable: "Point of no return: killing Rykard ends the Volcano Manor. Before the fight, have Istvan and Rileigh reported to Tanith, the Red Letter picked up (best: Juno Hoslow killed and reported), Patches' reward for Tragoth collected, Bernahl's Leyndell request done (Raging Wolf Set), Rya given the Serpent's Amnion (best: met in her hidden room) and Diallos spoken to at the Roundtable Hold after his Liurnia meeting, so that he has moved to the manor. Letters that have not appeared by now never will."
           - id: 8
             text: "Trade the [[Remembrance of the Blasphemous]] with [[Finger Reader Enia]] for the [[Blasphemous Blade]] or [[Rykard's Rancor]]; a [[Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum) so you can take both."
             tags: [npc]
@@ -1262,7 +1262,7 @@ sections:
             text: "From the Beside the Great Bridge grace go up to the Great Bridge, turn left (north) down to the terrace and climb down the ladder to the tower: [[Bernahl|Recusant Bernahl]] invades. Reward: [[Beast Champion Set]] (with the altered armor), [[Devourer's Scepter]], [[Blasphemous Claw]]."
             tags: [npc, invader, armor, weapon, missable]
             get: [Beast Champion Set, Devourer's Scepter, Blasphemous Claw]
-            missable: "Bernahl only invades if he is alive, Rykard is dead and you have exhausted his dialogue in the Volcano Manor afterwards, so that he leaves the manor (if he does not invade, go back and talk to him there). On current patches he still invades after Maliketh."
+            missable: "Bernahl invades if he is dead (killed at the Warmaster's Shack, or Rykard defeated before you joined the manor), or after Rykard's death once you have talked to him in the Volcano Manor (if he does not invade, go back and talk to him there). On current patches he still invades after Maliketh."
           - id: 9
             text: "Open the chest in that tower: [[Old Lord's Talisman]]."
             tags: [talisman]

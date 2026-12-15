@@ -262,9 +262,9 @@ sections:
             text: "[[Mt. Gelmir]]: corpse inside the [[Hermit's Shack]] on the south side of the mountain, reached by the route that loops around the north of Volcano Manor."
             note: "INT 21, FAI 12, 1 slot"
           - name: Gelmir's Fury
-            text: "[[Volcano Manor]]: reward from [[Recusant Bernahl]] in the Drawing Room after you help him defeat [[Vargram the Raging Wolf]] and [[Errant Sorcerer Wilhelm]] (his request). If he never gave it to you (he leaves the manor once you talk to him after Rykard's death), he drops it when he invades north of the Beside the Great Bridge grace in [[Crumbling Farum Azula]]."
+            text: "[[Volcano Manor]]: reward from [[Recusant Bernahl]] in the Drawing Room after you help him defeat [[Vargram the Raging Wolf]] and [[Errant Sorcerer Wilhelm]] (his request). If you finished the request but did not report it before Rykard's death, it lies by his chair in the drawing room after he has left (he leaves once you talk to him after Rykard's death). If you held his letter but never finished the request, he drops it when he invades north of the Beside the Great Bridge grace in [[Crumbling Farum Azula]]."
             note: "INT 28, FAI 15, 1 slot"
-            missable: "Lost if Bernahl dies before you join Volcano Manor."
+            missable: "Needs the [[Letter to Bernahl]], which he only gives before Rykard and Maliketh are defeated: without it Gelmir's Fury is lost (also if you killed Bernahl at the Warmaster's Shack)."
           - name: Rykard's Rancor
             text: "[[Roundtable Hold]]: trade the [[Remembrance of the Blasphemous]] (from [[Rykard, Lord of Blasphemy]]) with [[Finger Reader Enia]]. The other choice is the [[Blasphemous Blade]]."
             note: "INT 40, FAI 18, 2 slots"

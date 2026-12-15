@@ -666,7 +666,7 @@ sections:
             text: "Talk to [[Bernahl]] and buy his Ashes of War: [[Ash of War: Stamp (Upward Cut)]] (1,500), [[Ash of War: Kick]] (800), [[Ash of War: Endure]] (600), [[Ash of War: War Cry]] (800), [[Ash of War: Spinning Slash]] (1,200), [[Ash of War: Impaling Thrust]] (1,000), [[Ash of War: Quickstep]] (800), [[Ash of War: Storm Blade]] (1,800), [[Ash of War: Parry]] (600) and [[Ash of War: No Skill]] (600)."
             tags: [npc, aow]
             get: ["Ash of War: Stamp (Upward Cut)", "Ash of War: Kick", "Ash of War: Endure", "Ash of War: War Cry", "Ash of War: Spinning Slash", "Ash of War: Impaling Thrust", "Ash of War: Quickstep", "Ash of War: Storm Blade", "Ash of War: Parry", "Ash of War: No Skill"]
-            missable: "Killing Bernahl here is the only way to get Bernahl's Bell Bearing, but it ends his questline (Volcano Manor, Farum Azula) and costs his later rewards."
+            missable: "Killing Bernahl here is the only way to get Bernahl's Bell Bearing, but it ends his Volcano Manor questline (Letter to Bernahl, Raging Wolf Set, Gelmir's Fury); he still invades in Crumbling Farum Azula with the Blasphemous Claw."
           - id: 2
             text: "After talking to Bernahl until his dialogue runs out, pass time to nightfall at the Warmaster's Shack grace, rest once more and walk into the shack: the [[Bell Bearing Hunter]] appears in his place. It drops the [[Bone Peddler's Bell Bearing]]."
             tags: [boss, bell]

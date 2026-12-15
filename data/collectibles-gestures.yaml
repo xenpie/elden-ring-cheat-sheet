@@ -25,7 +25,7 @@ sections:
       - name: Calm Down!
         wiki: Gestures
         text: "[[Murkwater Cave]] (Limgrave): once [[Patches]] runs his shop, open his trapped chest (it teleports you away), then go back and confront him. Two later chances: confront him by the Scenic Isle grace after his tip gets you killed by the Abductor Virgin under the Academy, or west of the First Mt. Gelmir Campsite after he kicks you off the cliff."
-        missable: "Lost if you miss all three confrontations or kill Patches."
+        missable: "Lost if you miss all three confrontations or kill Patches. The Scenic Isle and Mt. Gelmir chances end as soon as you join the Volcano Manor."
       - name: Wave
         wiki: Gestures
         text: "Known from the start of the game."
@@ -144,7 +144,7 @@ sections:
         missable: "Lost if you light the [[Forge of the Giants]] first."
       - name: Extreme Repentance
         wiki: Gestures
-        text: "[[Murkwater Cave]] (Limgrave): once [[Patches]] is friendly, attack him again and let him knock you down to about half health; he then offers this gesture."
+        text: "[[Murkwater Cave]] (Limgrave): once [[Patches]] is friendly, attack him again and let him knock you down to about half health; he then offers this gesture. The same works when you fight him at his Scenic Isle or Mt. Gelmir spot."
         missable: "Lost if you kill Patches."
       - name: Grovel For Mercy
         wiki: Gestures

@@ -175,7 +175,7 @@ sections:
   - id: patches
     title: Patches
     wiki: Patches
-    note: "Starts in the boss room of [[Murkwater Cave]] in Limgrave. Rewards: four gestures, the [[Magma Whip Candlestick]], the [[Dancer's Castanets]] and his merchant shop. Do the Tragoth request before [[Rykard, Lord of Blasphemy]] dies, because Patches leaves Volcano Manor afterwards. Killing him gives [[Patches' Bell Bearing]] but loses everything else."
+    note: "Starts in the boss room of [[Murkwater Cave]] in Limgrave. Rewards: four gestures, the [[Magma Whip Candlestick]], the [[Dancer's Castanets]] and his merchant shop. Get his letter, kill Tragoth and report it to Patches before [[Rykard, Lord of Blasphemy]] dies; Patches leaves Volcano Manor soon afterwards. Killing him gives [[Patches' Bell Bearing]] but loses everything else."
     items:
       - id: 1
         text: "[[Murkwater Cave]]: open the chest in the boss room ([[Cloth Garb]] and [[Cloth Trousers]]) to make [[Patches]] jump down. Bring his health to about half and he begs for mercy. Stop attacking to get the Grovel for Mercy gesture. After a reload he runs a shop here."
@@ -203,12 +203,12 @@ sections:
         text: "Ruin-Strewn Precipice, Magma Wyrm grace (where you fought [[Magma Wyrm Makar]]): use [[Great Horned Tragoth]]'s red invasion sign and defeat him for the [[Bull-Goat Set]]."
         tags: [npc, invader, armor, missable]
         get: ["Bull-Goat Set"]
-        missable: "Must be done before Rykard dies. Killing Tragoth here removes his summon signs for good: if you did not summon him against Magma Wyrm Makar, summon him against Starscourge Radahn or the Draconic Tree Sentinel first, for the Casual Greeting gesture."
+        missable: "Get the Letter to Patches before Rykard dies; the invasion still works afterwards, but Patches' whip needs the kill reported to him before Rykard dies. Killing Tragoth here removes his summon signs for good: if you did not summon him against Magma Wyrm Makar, summon him against Starscourge Radahn or the Draconic Tree Sentinel first, for the Casual Greeting gesture."
       - id: 8
         text: "Report to Patches, exhaust his dialogue, reload and talk again to receive the [[Magma Whip Candlestick]]."
         tags: [npc, weapon, missable]
         get: ["Magma Whip Candlestick"]
-        missable: "Patches leaves Volcano Manor after Rykard is defeated."
+        missable: "Kill Tragoth and report it to Patches before you defeat Rykard. If you reported it but had not collected the whip yet, it can still be claimed after his death: talk to Patches twice (the first talk is his farewell) before you rest, because he leaves the manor after that."
       - id: 9
         text: "After defeating Rykard, talk to Patches in the manor once more."
         tags: [npc]
@@ -760,7 +760,7 @@ sections:
   - id: diallos
     title: Knight Diallos
     wiki: Knight Diallos
-    note: "Meets you at the [[Roundtable Hold]] on your first visit, looking for his servant Lanya. Rewards: [[Diallos's Mask]], [[Hoslow's Petal Whip]] and a [[Numen's Rune]]. Linked to [[Jar-Bairn]] and the Volcano Manor. If you finish the Volcano Manor before meeting him at Academy Gate Town, he does not appear there and the quest cannot be completed."
+    note: "Meets you at the [[Roundtable Hold]] on your first visit, looking for his servant Lanya. Rewards: [[Diallos's Mask]], [[Hoslow's Petal Whip]] and a [[Numen's Rune]]. Linked to [[Jar-Bairn]] and the Volcano Manor. If you defeat Rykard before you have met him at Academy Gate Town and talked to him again at the Roundtable Hold, he disappears and the quest cannot be completed."
     items:
       - id: 1
         text: "[[Roundtable Hold]]: talk to [[Knight Diallos|Diallos]]. He asks you to look for Lanya."
@@ -768,7 +768,7 @@ sections:
       - id: 2
         text: "[[Liurnia of the Lakes]], north of the Academy Gate Town grace (west of it, on the north edge of the ruins): talk to Diallos and exhaust his dialogue."
         tags: [npc, missable]
-        missable: "He does not appear here if you finished the Volcano Manor first."
+        missable: "Before you defeat Rykard, talk to him here and then again at the Roundtable Hold (step 3; he then moves to the manor). Otherwise he disappears and his questline cannot be completed."
       - id: 3
         text: "Roundtable Hold: talk to him again. He tells you about the Volcano Manor."
         tags: [npc]
@@ -839,12 +839,12 @@ sections:
   - id: rya-tanith-bernahl
     title: Rya, Tanith & Bernahl (Volcano Manor)
     wiki: Volcano Manor
-    note: "Bernahl starts at the [[Warmaster's Shack]] in Stormhill; Rya at a folly north of the Laskyar Ruins in Liurnia. Both lead into the [[Volcano Manor]] on Mt. Gelmir, where Tanith hands out assassination contracts. [[Great Horned Tragoth]]'s request comes from [[Patches]] (Patches section). **Defeating Rykard closes every unfinished step here**; only a contract whose letter you already hold can still be carried out (see steps 6 and 13). Entering the Volcano Manor before talking to Rya locks out [[Blackguard Big Boggart]]. Rewards: [[Magma Shot]], [[Scaled Set]], [[Serpentbone Blade]], [[Crepus's Vial]], [[Taker's Cameo]], [[Hoslow's Set]], [[Hoslow's Petal Whip]], [[Gelmir's Fury]], [[Raging Wolf Set]], [[Daedicar's Woe]], [[Aspects of the Crucible: Breath]], [[Consort's Set]], [[Blasphemous Claw]], [[Devourer's Scepter]], [[Beast Champion Set]], the Casual Greeting, Hoslow's Oath and My Thanks gestures, and Bernahl's Ashes of War."
+    note: "Bernahl starts at the [[Warmaster's Shack]] in Stormhill; Rya at a folly north of the Laskyar Ruins in Liurnia. Both lead into the [[Volcano Manor]] on Mt. Gelmir, where Tanith hands out assassination contracts. [[Great Horned Tragoth]]'s request comes from [[Patches]] (Patches section). **Defeating Rykard closes every unfinished step here**; only a contract whose letter has already appeared on the drawing-room table can still be carried out (see steps 6 and 13). Entering the Volcano Manor before talking to Rya locks out [[Blackguard Big Boggart]]. Rewards: [[Magma Shot]], [[Scaled Set]], [[Serpentbone Blade]], [[Crepus's Vial]], [[Taker's Cameo]], [[Hoslow's Set]], [[Hoslow's Petal Whip]], [[Gelmir's Fury]], [[Raging Wolf Set]], [[Daedicar's Woe]], [[Aspects of the Crucible: Breath]], [[Consort's Set]], [[Blasphemous Claw]], [[Devourer's Scepter]], [[Beast Champion Set]], the Casual Greeting, Hoslow's Oath and My Thanks gestures, and Bernahl's Ashes of War."
     items:
       - id: 1
         text: "[[Warmaster's Shack]] (Stormhill): talk to Knight [[Knight Bernahl|Bernahl]] to open his Ash of War shop."
         tags: [npc]
-        note: "Killing him here gives [[Bernahl's Bell Bearing]] (the only way to get it), but ends his quest: no [[Gelmir's Fury]] and no invasion in [[Crumbling Farum Azula]], so the [[Blasphemous Claw]] cannot be had in the same playthrough. His shop stays usable through his sword in the manor later, so leave him alive."
+        note: "Killing him here gives [[Bernahl's Bell Bearing]] (the only way to get it), but ends his quest: no [[Letter to Bernahl]], [[Raging Wolf Set]] or [[Gelmir's Fury]]. He still invades in [[Crumbling Farum Azula]] with the [[Blasphemous Claw]]. His shop stays usable through his sword in the manor later, so leave him alive."
       - id: 2
         text: "[[Liurnia of the Lakes]], folly north of the [[Laskyar Ruins]]: talk to [[Rya]]. She wants her necklace back."
         tags: [npc]
@@ -868,7 +868,7 @@ sections:
         text: "Drawing room (first door on the left in the corridor right of Tanith): take the first [[Letter from Volcano Manor]] and the [[Recusant Finger]]. Use the red sign at the colosseum entrance in Stormhill and defeat [[Old Knight Istvan]], who drops the [[Scaled Set]]. Report to Tanith for [[Magma Shot]]."
         tags: [npc, invader, armor, sorcery, key]
         get: ["Recusant Finger", "Scaled Set", "Magma Shot", "Letter from Volcano Manor (Istvan)"]
-        note: "If Rykard dies after you took this letter but before you used it, the sign still works; [[Magma Shot]] then lies on the table where the letter was, and no further letters appear."
+        note: "If Rykard dies before you have used this letter, it stays on the table and the sign still works; [[Magma Shot]] then lies on the table where the letter was, and no further letters appear."
       - id: 7
         text: "Talk to Bernahl: his shop now also sells [[Ash of War: Eruption]] and [[Ash of War: Assassin's Gambit]]. Talk to Rya in the drawing room, reload, then enter the locked room across the corridor to find Rya in her serpent form. Exhaust her dialogue."
         tags: [npc, aow]
@@ -881,7 +881,7 @@ sections:
         text: "Talk to Bernahl to get the [[Letter to Bernahl]]. [[Leyndell, Royal Capital]], Fortified Manor, First Floor: use the sign in front of the corpse with [[Alberich's Set]] and, with Bernahl, defeat [[Vargram the Raging Wolf]] and [[Errant Sorcerer Wilhelm]] for the [[Raging Wolf Set]]. Report to Bernahl for [[Gelmir's Fury]]."
         tags: [npc, invader, armor, sorcery, key, missable]
         get: ["Letter to Bernahl", "Raging Wolf Set", "Gelmir's Fury"]
-        missable: "Do this before you defeat Rykard (Bernahl's request closes) and before Maliketh (Leyndell becomes the Ashen Capital and the sign is gone). Otherwise the Raging Wolf Set is lost, and Gelmir's Fury only drops from Bernahl when he invades in Crumbling Farum Azula."
+        missable: "Get the Letter to Bernahl before you defeat Rykard and before Maliketh. Do the invasion before Maliketh (the Ashen Capital has no sign); after Rykard's death it still works until you next talk to Bernahl in the manor (he then leaves). Gelmir's Fury: from Bernahl if you report before Rykard; if you finished the contract but did not report it, it lies by his chair after he has left; if you held the letter but never finished the contract, he drops it in Crumbling Farum Azula; without the letter it is lost."
       - id: 10
         text: "Rya: talk to her in the serpent room again. Go through the illusory wall in the room next to it and follow the path to the Prison Town Church grace. Rest there, then go back and talk to Rya."
         tags: [npc]
@@ -893,17 +893,17 @@ sections:
         text: "Talk to Tanith and choose \"Zorayas' absence\" to get the [[Tonic of Forgetfulness]]. (\"Zorayas' troubles\", available after step 10, is dialogue only.)"
         tags: [npc, key, missable]
         get: ["Tonic of Forgetfulness"]
-        missable: "Locked if you kill Juno Hoslow (step 13) before giving Rya the Serpent's Amnion. If Rykard dies first, the tonic lies on Tanith's chair once she has moved to his arena."
+        missable: "Ask Tanith about Zorayas' absence before you kill Juno Hoslow (step 13), or the tonic is not available from her in person. After Rykard's death it lies on Tanith's chair in any case, once she has moved to his arena."
       - id: 18
-        text: "Rya now hides in the small room above the Temple of Eiglay grace, past an Iron Virgin. Choose one: give her the Tonic of Forgetfulness (she sleeps; talk to her in the drawing room after Rykard and reload), kill her, or refuse both. You get [[Daedicar's Woe]] in every case; refusing both also gives [[Zorayas's Letter]] at her spot after Rykard dies."
+        text: "Rya now hides in the small room above the Temple of Eiglay grace, past an Iron Virgin. Choose one: give her the Tonic of Forgetfulness (she sleeps; talk to her in the drawing room after Rykard and reload), kill her, or refuse both. You get [[Daedicar's Woe]] in every case; refusing both (refuse once more when you talk to her after Rykard's death) also gives [[Zorayas's Letter]] at her spot."
         tags: [npc, talisman, missable]
         get: ["Daedicar's Woe"]
-        missable: "Speak to Rya in her hiding place before you defeat Rykard. If Rykard dies first she disappears and Daedicar's Woe is lost."
+        missable: "Give Rya the Serpent's Amnion before you defeat Rykard; otherwise she disappears and Daedicar's Woe is lost. Meeting her in the hiding place can wait until after his death."
       - id: 13
         text: "Take the [[Red Letter]]. [[Mountaintops of the Giants]], [[Shack of the Lofty]]: use the sign and wait. [[Juno Hoslow, Knight of Blood]] walks up and performs the Hoslow's Oath gesture, which you learn once he has finished. Then defeat him for [[Hoslow's Set]] and [[Hoslow's Petal Whip]]. Report to Tanith for the [[Taker's Cameo]]."
         tags: [npc, invader, armor, weapon, talisman, gesture, missable, key]
         get: ["Hoslow's Oath", "Hoslow's Helm", "Hoslow's Armor", "Hoslow's Gauntlets", "Hoslow's Greaves", "Hoslow's Petal Whip", "Taker's Cameo", "Red Letter"]
-        missable: "Do not attack Juno before he has finished his oath, or the Hoslow's Oath gesture is lost. Take the Red Letter before you defeat Rykard: without it this contract is gone. With it in your inventory the sign still works after his death, and the [[Taker's Cameo]] then lies where the letter was."
+        missable: "Do not attack Juno before he has finished his oath, or the Hoslow's Oath gesture is lost. Have Tanith reward the Rileigh contract before Rykard dies: the Red Letter then appears and can be taken even after his death, and the sign still works; the [[Taker's Cameo]] then lies where the letter was. Otherwise this contract is gone."
       - id: 14
         text: "Finish anything still open (Bernahl's request, Patches' Tragoth request, Rya's choice, Diallos), then let Tanith send you to [[Rykard, Lord of Blasphemy]] and defeat him. Exhaust Tanith's and Bernahl's dialogue afterwards. Bernahl leaves; his shop stays on the sword at his seat. Pick up the My Thanks gesture at the end of the manor hallway, where the apparition stood."
         tags: [npc, boss, gesture]
@@ -913,7 +913,7 @@ sections:
         tags: [npc, invader, incantation, armor]
         get: ["Aspects of the Crucible: Breath", "Consort's Set"]
       - id: 16
-        text: "[[Crumbling Farum Azula]]: if you finished his request (step 9), Bernahl can be summoned near the Dragon Temple grace against the [[Godskin Duo]]. Later, once Rykard is dead and Bernahl has left the manor (exhaust his dialogue there, step 14), he invades on the way north from the Beside the Great Bridge grace, in front of the tower with the [[Old Lord's Talisman]]. Defeat him for the [[Blasphemous Claw]], [[Devourer's Scepter]] and [[Beast Champion Set]] (plus [[Gelmir's Fury]] if you did not get it from him in step 9)."
+        text: "[[Crumbling Farum Azula]]: if you finished his request (step 9), Bernahl can be summoned near the Dragon Temple grace against the [[Godskin Duo]]. Later, once Rykard is dead and Bernahl has left the manor (exhaust his dialogue there, step 14), or if you killed him at the Warmaster's Shack, he invades on the way north from the Beside the Great Bridge grace, in front of the tower with the [[Old Lord's Talisman]]. Defeat him for the [[Blasphemous Claw]], [[Devourer's Scepter]] and [[Beast Champion Set]] (plus [[Gelmir's Fury]] if you held his letter but never finished his request)."
         tags: [npc, invader, weapon, armor, key]
         get: ["Blasphemous Claw", "Devourer's Scepter", "Beast Champion Set"]
 

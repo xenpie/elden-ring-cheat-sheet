@@ -185,7 +185,7 @@ sections:
           - name: "Bernahl's Bell Bearing"
             text: "[[Stormhill]]: dropped by [[Knight Bernahl]] if you kill him at the [[Warmaster's Shack]]. If [[Rykard, Lord of Blasphemy]] dies before you join the Volcano Manor, his drops, the bearing included, lie at the shack instead. Unlocks his Ashes of War."
             missable: "Bernahl does not carry it later: once he leaves the shack for [[Volcano Manor]] his shop moves to the sword he leaves behind, and he does not drop the bearing at the end of his quest."
-            note: "Killing him for the bearing ends his questline: no [[Letter to Bernahl]], no [[Gelmir's Fury]] and no invasion in [[Crumbling Farum Azula]], so the [[Blasphemous Claw]] cannot be had in the same playthrough. The Beast Champion set and the [[Devourer's Scepter]] drop either way."
+            note: "Killing him for the bearing ends his questline: no [[Letter to Bernahl]], no [[Raging Wolf Set]] and no [[Gelmir's Fury]]. He still invades in [[Crumbling Farum Azula]] and drops the [[Blasphemous Claw]] there. The Beast Champion set and the [[Devourer's Scepter]] drop either way."
           - name: "Gostoc's Bell Bearing"
             text: "[[Stormveil Castle]]: kill [[Gatekeeper Gostoc]] (he never turns hostile on his own). Unlocks his goods."
             missable: "Once [[Nepheli Loux]]'s questline ends in the Stormveil throne room, Gostoc sells one [[Ancient Dragon Smithing Stone]]. The Husks never stock it from his bearing, so buy it before you kill him."
@@ -213,8 +213,8 @@ sections:
           - name: "Gowry's Bell Bearing"
             text: "[[Gowry's Shack]] in [[Caelid]]: if you side against [[Millicent]] Gowry dies and his items lie in the shack; if you help her, kill Gowry yourself. Unlocks his sorceries and incantations."
           - name: "Blackguard's Bell Bearing"
-            text: "[[Capital Outskirts]]: on [[Blackguard Big Boggart]]'s body after the [[Dung Eater]] kills him by the outer moat (or kill him). Unlocks [[Rya's Necklace]] and, if you bought them from him, [[Boiled Prawn]] and [[Boiled Crab]]."
-            missable: "The Husks only stock [[Boiled Prawn]] and [[Boiled Crab]] if you bought at least one of each from Boggart before he died. He sells the crab only after he has moved to the moat in the [[Capital Outskirts]], so killing him in Liurnia loses it for good."
+            text: "[[Capital Outskirts]]: on [[Blackguard Big Boggart]]'s body after the [[Dung Eater]] kills him by the outer moat (or kill him). Unlocks [[Rya's Necklace]] and, under the conditions below, [[Boiled Prawn]] and [[Boiled Crab]]."
+            missable: "The Husks stock [[Boiled Prawn]] only if Boggart offered you prawns (talk to him after buying the necklace), and [[Boiled Crab]] only if you visited his spot by the moat in the [[Capital Outskirts]] after he moved there. Killing him in Liurnia loses the crab for good."
           - name: "D's Bell Bearing"
             text: "[[Roundtable Hold]]: on the body of [[D, Hunter of the Dead]] after he dies (when you give [[Fia]]'s [[Weathered Dagger]] back to him, or after the [[Forge of the Giants]]). Unlocks his incantations."
       - id: bell-bearings-smithing
@@ -668,7 +668,7 @@ sections:
           - name: "Letter from Volcano Manor (Istvan)"
             wiki: "Letter from Volcano Manor"
             text: "[[Volcano Manor]]: on the drawing-room table (with the [[Recusant Finger]]) once you have joined the manor and received the [[Drawing-Room Key]] from [[Tanith]]. First contract: unlocks the invasion sign of [[Old Knight Istvan]] in Limgrave."
-            missable: "Join the manor and take it before you defeat [[Rykard, Lord of Blasphemy]]. With the letter in hand the contract still works after his death (Tanith's reward then lies where the letter was), but the later letters never appear. After his death the manor can no longer be joined."
+            missable: "Join the Volcano Manor before you defeat [[Rykard, Lord of Blasphemy]] (after his death the manor can no longer be joined). The letter then lies on the drawing-room table, even after his death, and its contract still works (Tanith's reward then lies on the table); only the later letters stop appearing."
           - name: "Letter from Volcano Manor (Rileigh)"
             wiki: "Letter from Volcano Manor"
             text: "[[Volcano Manor]]: appears on the drawing-room table after [[Tanith]] rewards you for the first contract (reload if it is not there yet). Second contract: unlocks the invasion sign of [[Rileigh the Idle]] on the Altus Plateau."
@@ -681,7 +681,7 @@ sections:
             missable: "Not available once you defeat [[Rykard, Lord of Blasphemy]] (Patches leaves the manor); the [[Bull-Goat Set]] from its hunt is then lost too."
           - name: Letter to Bernahl
             text: "[[Volcano Manor]]: given by [[Knight Bernahl]] after you complete the second manor request. Marks his two assassination targets."
-            missable: "Not available once you defeat [[Rykard, Lord of Blasphemy]]; the [[Raging Wolf Set]] from its hunt is then lost too."
+            missable: "Not available once you defeat [[Rykard, Lord of Blasphemy]] or [[Maliketh, the Black Blade]]; the [[Raging Wolf Set]] from its hunt is then lost too."
           - name: "Dancer's Castanets"
             text: "[[The Shaded Castle]]: given by [[Patches]] in the hallway before the Castellan's hall after you defeat [[Rykard, Lord of Blasphemy]] and talk to him at Volcano Manor. Can be given to [[Tanith]]."
           - name: Unalloyed Gold Needle
@@ -811,8 +811,8 @@ sections:
           - name: "Ancestral Infant's Head"
             text: "[[Nokron, Eternal City]]: in a chest in the half-submerged ruin in the north-west of the Ancestral Woods, guarded by an [[Ancestral Follower]]."
           - name: Blasphemous Claw
-            text: "[[Crumbling Farum Azula]]: dropped by [[Knight Bernahl]] when he invades on the path north of the Beside the Great Bridge grace, before the tower with the [[Old Lord's Talisman]] chest. He only invades once [[Rykard, Lord of Blasphemy]] is dead and you have talked to him in the [[Volcano Manor]] afterwards (his own request is not needed); he still comes after Maliketh is defeated. Deflects [[Maliketh, the Black Blade]]'s Black Blade attacks."
-            missable: "Lost if you kill Bernahl before this invasion, or defeat Rykard before joining the Volcano Manor (Bernahl then never moves there; his other drops are left at the [[Warmaster's Shack]])."
+            text: "[[Crumbling Farum Azula]]: dropped by [[Knight Bernahl]] when he invades on the path north of the Beside the Great Bridge grace, before the tower with the [[Old Lord's Talisman]] chest. He invades once he is dead (killed at the [[Warmaster's Shack]], or [[Rykard, Lord of Blasphemy]] defeated before you joined the manor), or once Rykard is dead and you have talked to him in the [[Volcano Manor]] afterwards (his own request is not needed); he still comes after Maliketh is defeated. Deflects [[Maliketh, the Black Blade]]'s Black Blade attacks."
+            missable: "Lost only if none of these happens: Bernahl killed at the Warmaster's Shack, Rykard defeated before you joined the manor, or a talk with Bernahl in the manor after Rykard's death."
           - name: "Pureblood Knight's Medal"
             text: "[[Rose Church]] ([[Liurnia of the Lakes]]): given by [[White Mask Varré]] after you bring back the soaked [[Lord of Blood's Favor]] (talk again after receiving the [[Bloody Finger]]). Teleports you to [[Mohgwyn Palace]]."
           - name: "Prattling Pate \"Hello\""
