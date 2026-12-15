@@ -80,3 +80,37 @@ Shadow of the Erdtree
 - Enir-Ilim: First Rise from the Outer Wall grace (text says east, coordinates say
   south-south-east; the stairs may start east and turn).
 - Lamenter's Gaol: the outside door. The Two Fingers gesture: no position in the files.
+
+## NPC quests page and trim (2026-12-15)
+
+The quests page was checked with a per-step test, because its steps are ordered per NPC and not
+along a route: where is the NPC or spot now, is that place located from a Site of Grace, and is
+a trigger the scripts require mentioned.
+
+| Read | Cannot be found | Vague location | Missing trigger | Wrong direction or place |
+|---|---|---|---|---|
+| 349 steps | 1 | 79 | 5 | 10 |
+
+All 94 findings were re-derived from the coordinates and scripts and applied (63 as proposed,
+31 shortened or corrected). Each addition is limited to one grace and one distance.
+
+In the same pass, 32 walkthrough and DLC texts that named three or more distances were cut to
+one reference point each.
+
+Still needs a look in the game (quests page)
+- Boc: the Coastal Cave entrance distance comes from the cave grace's offset, not from an
+  overworld placement.
+- Hyetta step 1: the nearest Shabriri Grape. The data puts it east-south-east of the
+  Lake-Facing Cliffs grace, inside Stormveil; the old "just south" was removed.
+- Rya's hiding room in Volcano Manor: about 90 m from the Temple of Eiglay grace and about 30 m
+  higher by the data, while the walkthrough says "down by the lava".
+- Rogier step 5: the quests page and the Liurnia walkthrough describe the illusory wall
+  differently.
+- Patches step 5: "then north" was removed because the end point lies west-north-west.
+- Ymir step 4: the O Mother corpse has no position in the files.
+- Millicent step 12: the walkthrough says the two signs need a reload after the Tree Spirit,
+  the quests step does not.
+- Ranni step 24: Blaidd at the Forlorn Hound Evergaol also depends on one flag that could not
+  be identified; only the Darriwil condition is in the text.
+- Compass directions inside dungeons kept from older text and not verifiable: Fia step 7,
+  Ranni steps 6 and 16, Millicent step 12.
