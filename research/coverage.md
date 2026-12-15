@@ -20,7 +20,7 @@ Items on the collection tabs that no walkthrough-style tab (Walkthrough, DLC, NP
 ## Spirit Ashes: 0 of 84 not mentioned
 
 
-## Upgrades & Progression Items: 0 of 319 not mentioned
+## Upgrades & Progression Items: 0 of 320 not mentioned
 
 
 ## Collectibles & Key Items: 0 of 488 not mentioned

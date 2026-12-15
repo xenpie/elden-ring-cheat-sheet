@@ -291,8 +291,9 @@ were left out; several apparent extra items turned out to be such leftovers.
 Done on a test character built from a copy of the owner's save (level raised, graces and three
 quest flags set with a save library; game started offline without anti-cheat).
 
-- Mohgwyn Golden Seed: both spots could be looted in one visit, so a second seed exists. The
-  note now says so and keeps the warning not to rest, travel, die or quit in between.
+- Mohgwyn Golden Seed: both spots could be looted in one visit, so a second seed exists. Both
+  spots are now checkboxes of their own (43 seed checkboxes, 44 seeds in the world), each with
+  the warning not to rest, travel, die or quit in between.
 - Nokstella Larval Tear: the hanging Silver Tear was killed with a crossbow from the doorway;
   the body sank down and the Larval Tear lay on the floor at once. The warning is removed.
 - Dung Eater Puppet: with the potion flag set and Seluvis dead through Ranni's quest, his body

@@ -18,7 +18,7 @@ sections:
     title: Golden Seeds
     wiki: Golden Seed
     order: 10
-    note: "Each seed is spent at a Site of Grace to add Sacred Flask charges. 30 seeds take the flask from 4 to the maximum of 14 charges. The world holds 43 seeds (two trees give two each) plus the optional keepsake, so 42 checkboxes below."
+    note: "Each seed is spent at a Site of Grace to add Sacred Flask charges. 30 seeds take the flask from 4 to the maximum of 14 charges. The world holds 44 seeds (two trees give two each, and the Mohgwyn Palace seed can be looted at both of its spots) plus the optional keepsake, so 43 checkboxes below."
     groups:
       - id: golden-seeds-start
         title: Keepsake
@@ -175,7 +175,11 @@ sections:
           - name: "Golden Seed (Mohgwyn Palace)"
             wiki: Golden Seed
             text: "[[Mohgwyn Palace]]: under a golden tree on an island in the southern part of the blood lake, among the giant crows."
-            note: "The same seed can instead be looted from a corpse on the rocks behind the [[Sanguine Noble]] near the Dynasty Mausoleum Midpoint grace. The two spots share one seed, but both can be looted in the same visit, which gives a second seed (confirmed in a play test): take both without resting, fast-travelling, dying or quitting in between. Guides report that once the area reloads after the first pickup the other spot is empty. The seed counts on this site do not rely on the second one."
+            missable: "One of two spots that hold the same seed. Both can be looted (confirmed in a play test), but only in one go: once you have taken one, do not rest, fast-travel, die or quit before taking the other, or it may be gone."
+          - name: "Golden Seed (Mohgwyn Palace, corpse)"
+            wiki: Golden Seed
+            text: "[[Mohgwyn Palace]]: on a corpse on the rocks behind the [[Sanguine Noble]], about 90 m south-east of the Dynasty Mausoleum Midpoint grace, above the blood lake."
+            missable: "One of two spots that hold the same seed. Both can be looted (confirmed in a play test), but only in one go: once you have taken one, do not rest, fast-travel, die or quit before taking the other, or it may be gone."
           - name: "Golden Seed (Nokstella)"
             wiki: Golden Seed
             text: "[[Nokstella, Eternal City]]: climb to the top of the city, leave the building holding the [[Moon of Nokstella]] and ride the lift beyond it down; the tree is on the western side."

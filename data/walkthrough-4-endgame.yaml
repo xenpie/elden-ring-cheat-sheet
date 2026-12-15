@@ -343,9 +343,9 @@ sections:
             get: [Haligdrake Talisman +2]
           - id: 3
             text: "On the edge of the cliffs past the swamp (south-east) pick up a [[Golden Seed]] and the [[Nomadic Warrior's Cookbook [24]]]."
-            tags: [upgrade, cookbook]
-            get: ["Nomadic Warrior's Cookbook [24]", "Golden Seed (Mohgwyn Palace)"]
-            note: "A second Golden Seed: the same seed also lies on a corpse on the rocks behind the Sanguine Noble south-east of the Dynasty Mausoleum Midpoint grace. Take both spots in one go, without resting, fast-travelling, dying or quitting in between; after a reload the remaining spot is said to be empty."
+            tags: [upgrade, cookbook, missable]
+            get: ["Nomadic Warrior's Cookbook [24]", "Golden Seed (Mohgwyn Palace)", "Golden Seed (Mohgwyn Palace, corpse)"]
+            missable: "The Golden Seed lies at two spots and both can be looted: under the golden tree on the island in the blood lake, and on a corpse on the rocks behind the Sanguine Noble south-east of the Dynasty Mausoleum Midpoint grace. After taking the first, do not rest, fast-travel, die or quit before taking the second, or it may be gone."
           - id: 5
             text: "In the first small cave along the east wall of the lake (counting from the south, north of the Palace Approach Ledge-Road grace) a [[Teardrop Scarab]] drops the [[Ash of War: Blood Tax]]."
             tags: [aow]
