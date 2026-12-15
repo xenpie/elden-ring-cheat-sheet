@@ -636,6 +636,7 @@ sections:
             text: "[[Village of the Albinaurics]] ([[Liurnia of the Lakes]]): hit the pot at the top of the hill (past the [[Depraved Perfumer]]) to reveal [[Albus]], who gives it to you. With both halves the Grand Lift of Rold goes to the [[Consecrated Snowfield]]."
           - name: Sellian Sealbreaker
             text: "Given by [[Sorceress Sellen]] once you have found [[Comet Azur]] on [[Primeval Sorcerer Azur]] and chosen the new dialogue option. Frees [[Master Lusat]] in the [[Sellia Hideaway]]."
+            missable: "Lost if Sellen is killed before she gives it; Lusat then stays sealed."
       - id: key-items-quest
         title: Quest items
         note: "Items handed to or received from NPCs during their questlines."
@@ -662,6 +663,7 @@ sections:
             text: "[[Liurnia of the Lakes]]: after talking to [[Rya]] at the Scenic Isle, buy it from [[Blackguard Big Boggart]] at the Boilprawn Shack for 1,000 runes (or kill him). Give it back to Rya."
           - name: Volcano Manor Invitation
             text: "[[Liurnia of the Lakes]]: given by [[Rya]] in the gazebo east of the Scenic Isle grace after you return her necklace."
+            missable: "Lost if you join the Volcano Manor before returning her necklace: Rya then leaves Liurnia for the manor."
           - name: "Serpent's Amnion"
             text: "[[Volcano Manor]]: on the altar at the Temple of Eiglay after you defeat the [[Godskin Noble]]. Give it to [[Rya]]."
           - name: Tonic of Forgetfulness
@@ -696,6 +698,7 @@ sections:
             missable: "Lost if you kill Alexander before the final duel (he then drops only the [[Warrior Jar Shard]])."
           - name: "Lord of Blood's Favor"
             text: "[[Rose Church]] ([[Liurnia of the Lakes]]): given by [[White Mask Varré]] after three invasions with his Festering Bloody Finger, or after you invade and defeat [[Magnus the Beast Claw]] at the Writheblood Ruins ([[Altus Plateau]]). Soak it in the blood of a Finger Maiden."
+            missable: "Lost if Varré is killed before he gives it."
           - name: "Lord of Blood's Favor (Soaked)"
             wiki: "Lord of Blood's Favor"
             text: "Soak the [[Lord of Blood's Favor]] in a Finger Maiden's blood, for example by interacting with Vyke's dead maiden in the chair at the [[Church of Inhibition]] or with the maiden's body at the [[Chapel of Anticipation]] (reached through [[The Four Belfries]]), then return it to [[White Mask Varré]]."
@@ -714,6 +717,7 @@ sections:
             text: "[[Raya Lucaria Grand Library]]: in the locked chest beside [[Rennala, Queen of the Full Moon]], opened with the [[Discarded Palace Key]]. Give it to Ranni for the Age of the Stars ending."
           - name: "Sellen's Primal Glintstone"
             text: "[[Witchbane Ruins]] ([[Weeping Peninsula]]): taken from [[Sorceress Sellen]]'s imprisoned body under the ruins after you have shown her [[Comet Azur]], defeated [[Starscourge Radahn]] and talked to her again at the [[Waypoint Ruins]]."
+            missable: "Lost if Sellen is killed before this point."
           - name: "Seluvis's Potion"
             text: "[[Seluvis's Rise]]: given by [[Preceptor Seluvis]] when you accept his task. Give it to [[Nepheli Loux]] or the [[Dung Eater]], or let [[Gideon Ofnir]] dispose of it."
             missable: "Seluvis dies once you give [[Ranni the Witch]] the [[Fingerslayer Blade]] (or give her his [[Amber Draught]]); get it from him before that."
@@ -816,6 +820,7 @@ sections:
             missable: "Lost only if none of these happens: Bernahl killed at the Warmaster's Shack, Rykard defeated before you joined the manor, or a talk with Bernahl in the manor after Rykard's death."
           - name: "Pureblood Knight's Medal"
             text: "[[Rose Church]] ([[Liurnia of the Lakes]]): given by [[White Mask Varré]] after you bring back the soaked [[Lord of Blood's Favor]] (talk again after receiving the [[Bloody Finger]]). Teleports you to [[Mohgwyn Palace]]."
+            missable: "Lost if Varré is killed before he gives it (Mohgwyn Palace can still be reached through the Consecrated Snowfield)."
           - name: "Prattling Pate \"Hello\""
             wiki: "Prattling Pate Hello"
             text: "[[Stormfoot Catacombs]] ([[Limgrave]]): on a corpse behind the first fire-spewing pillar."
@@ -863,6 +868,7 @@ sections:
             text: "[[Roundtable Hold]]: bought from the [[Twin Maiden Husks]] for 1,000 runes."
           - name: Bloody Finger
             text: "[[Rose Church]]: given by [[White Mask Varré]] when you return the soaked [[Lord of Blood's Favor]] and join Mohg's Bloody Fingers."
+            missable: "Lost if Varré is killed before he gives it."
           - name: Recusant Finger
             text: "[[Volcano Manor]]: on the table in the drawing room after you join the manor."
       - id: key-items-dlc
