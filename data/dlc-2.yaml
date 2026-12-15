@@ -160,7 +160,7 @@ sections:
             text: "Talk to [[St. Trina]] (the bright purple flower at the back) and choose to imbibe the nectar. Each drink kills you; keep drinking until you hear her voice on the death screen (about 4 drinks)."
             tags: [npc]
           - id: 3
-            text: "If [[Thiollier]] is not here yet, return to him at the Pillar Path Cross grace (Gravesite Plain) and tell him St. Trina's whereabouts; he moves here once you rest. He does not leave by himself: the Golden Hippopotamus's death, entering the Church District or finding the Fissure Depths grace only make him say he is heading south the next time you talk to him, and only burning the Sealing Tree moves him without a visit. Then talk to him lying beside St. Trina and exhaust his dialogue."
+            text: "If [[Thiollier]] is not here yet, return to him at the Pillar Path Cross grace (Gravesite Plain) and tell him St. Trina's whereabouts; he moves here once you rest. He does not leave by himself: the Golden Hippopotamus's death, entering the Church District or finding the Fissure Depths grace only make him say he is heading south the next time you talk to him, and burning the Sealing Tree does not move him either; accepting the summons to fight Leda's group removes him for good. Then talk to him lying beside St. Trina and exhaust his dialogue."
             tags: [npc]
             missable: "Get [[Thiollier's Concoction]] (give him Moore's [[Black Syrup]]) before he leaves the Pillar Path Cross: afterwards neither item can be obtained and the Dragon Communion Priestess's alternative rewards are lost."
           - id: 4
@@ -584,7 +584,7 @@ sections:
     order: 130
     dlc: true
     level: "RL 175+, +24-25 / +10, Scadutree Blessing 18-20, Revered Spirit Ash Blessing 9-10"
-    note: "Needs Romina, Saint of the Bud defeated (Church of the Bud, Ancient Ruins of Rauh) and [[Messmer's Kindling]] from Messmer the Impaler. **Burning the Sealing Tree is a point of no return for several questlines**: before you burn it, finish what you can of Leda, Hornsent, Freyja, Moore, Ansbach, Thiollier, Dryleaf Dane and St. Trina (Moore's Forager Brood Cookbooks and Black Syrup, Thiollier's Concoction, Thiollier's invasion in the Garden of Deep Purple). Who fights for and against you at the Leda fight depends on your earlier choices in the Shadow Keep."
+    note: "Needs Romina, Saint of the Bud defeated (Church of the Bud, Ancient Ruins of Rauh) and [[Messmer's Kindling]] from Messmer the Impaler. **Burning the Sealing Tree is not itself a point of no return, but Enir-Ilim behind it is**: before you walk up to Leda past the Cleansing Chamber Anteroom grace, and at the latest before you accept her summons sign, finish what you can of Leda, Hornsent, Freyja, Moore, Ansbach, Thiollier, Dryleaf Dane and St. Trina (Moore's Forager Brood Cookbooks and Black Syrup, Thiollier's Concoction, Thiollier's invasion in the Garden of Deep Purple). Who fights for and against you at the Leda fight depends on your earlier choices in the Shadow Keep."
     groups:
       - id: enir-ilim-sealing-tree
         title: The Sealing Tree
@@ -593,7 +593,7 @@ sections:
           - id: 1
             text: "From the Church of the Bud grace go south up the stairs and use [[Messmer's Kindling]] on the Sealing Tree. After the cutscene you arrive in [[Enir-Ilim]]: activate the Enir-Ilim: Outer Wall grace."
             tags: [key]
-            missable: "Point of no return: Thiollier moves to St. Trina, and Moore's, Leda's, Hornsent's, Freyja's and Ansbach's quests advance to their Enir-Ilim stage. Duel Dane before you accept the summons to fight Leda and her allies in Enir-Ilim: he then leaves Moorth Ruins for good (burning the Sealing Tree alone does not move him)."
+            missable: "Burning the tree changes no quest, and you can still warp out. The cut-offs come inside Enir-Ilim: when you walk up to Leda past the Cleansing Chamber Anteroom grace she speaks to you and leaves Highroad Cross (her talismans and the Storehouse signs are lost); accepting her summons sign removes Thiollier, Freyja, Ansbach and Dane (and Moore and Hornsent if they joined her) and ends Moore's question."
       - id: enir-ilim-first-rise
         title: First Rise
         wiki: Enir-Ilim

@@ -19,11 +19,13 @@ intro: >-
   fragment and ash on the route so far. A lower number on your own screen means you missed some.
 
 
-  **Biggest missables:** (1) Burning the Sealing Tree after [[Romina, Saint of the Bud]] moves Needle
-  Knight [[Needle Knight Leda|Leda]] and her allies onward and locks the remaining steps of Leda, Hornsent,
-  Freyja, Moore, Ansbach and Dryleaf Dane, and makes Thiollier leave Pillar Path Cross (no more Black
-  Syrup or Thiollier's Concoction; his and St. Trina's quest stays open until the Enir-Ilim battle), so
-  finish everything up to that point first. (2) Never kill a [[Forager Brood]] ("pest"): after the second
+  **Biggest missables:** (1) The points of no return are inside Enir-Ilim, not at the
+  Sealing Tree: burning it after [[Romina, Saint of the Bud]] changes no questline, and you can still warp
+  back out. When you walk up to Needle Knight [[Needle Knight Leda|Leda]] past the Cleansing Chamber
+  Anteroom grace she speaks to you and leaves Highroad Cross for good (no more Crossed-Tree talismans, no
+  Leda/Ansbach signs in the Storehouse). Accepting her summons sign then ends the remaining steps of
+  Freyja, Hornsent, Ansbach, Dryleaf Dane, Thiollier (no more Thiollier's Concoction) and Moore's
+  question, so finish everything before you go near Leda there. (2) Never kill a [[Forager Brood]] ("pest"): after the second
   kill Moore invades, and if Moore dies every Forager disappears and their cookbooks are lost.
   (3) Miquella's Great Rune breaks when you head north from the Bridge Leading to the Village grace in
   eastern Scadu Altus or walk up to the Shadow Keep's front gate, whichever comes first: finish what
@@ -405,7 +407,7 @@ sections:
             text: "Give the Black Syrup to Thiollier, ask about it and answer that you tire of life: you receive [[Thiollier's Concoction]] (used later with the Dragon Communion Priestess at the Grand Altar for an extra reward)."
             tags: [npc, key]
             get: ["Thiollier's Concoction"]
-            missable: "Do steps 4-5 as soon as you have met him, and in any case before Thiollier leaves this spot: he goes once you tell him where St. Trina is (Stone Coffin Fissure, part 2), once you talk to him after beating the Golden Hippopotamus, entering the Shadow Keep's Church District or finding the Fissure Depths grace, and by himself when the Sealing Tree is burned. After that neither the syrup nor the concoction can be obtained."
+            missable: "Do steps 4-5 as soon as you have met him, and in any case before Thiollier leaves this spot: he goes once you tell him where St. Trina is (Stone Coffin Fissure, part 2), once you talk to him after beating the Golden Hippopotamus, entering the Shadow Keep's Church District or finding the Fissure Depths grace, and in any case when you accept the summons to fight Leda's group in Enir-Ilim (burning the Sealing Tree alone does not move him). After that neither the syrup nor the concoction can be obtained."
             note: "wiki.gg also warns that getting close to the Shadow Keep entrance (where Miquella's Great Rune breaks) already locks this step; Fextralife only names Thiollier leaving. Doing it before you go near the keep avoids the question."
           - id: 6
             text: "Continue to the Pillar Path Waypoint grace. On the road between it and the Suppressing Pillar, a corpse sitting on a stone platform: [[Gravebird Bracelets]]."
@@ -1287,7 +1289,7 @@ sections:
             text: "If Ansbach has the scroll and you either helped Leda kill Hornsent or used neither sign and have since entered Messmer's arena: talk to Leda at Highroad Cross until she names Ansbach as her next target, then return to the Storehouse, First Floor grace, where two summon signs lie near [[Sir Ansbach]]. Gold sign, helping Ansbach: [[Ansbach's Longbow]] and Leda's Rune, and Ansbach can be summoned later. Red sign, helping Leda: Ansbach's Longbow and his armor, then talk to Leda at Highroad Cross for the [[Retaliatory Crossed-Tree]]."
             tags: [npc, invader, missable, weapon, talisman]
             get: ["Ansbach's Longbow"]
-            missable: "Must be done before burning the Sealing Tree. The two sides are mutually exclusive: helping Leda kills Ansbach, so the [[Obsidian Lamina]] and [[Furious Blade of Ansbach]] (on his body after the final boss) and his later summon signs are lost; helping Ansbach loses the [[Retaliatory Crossed-Tree]]. Killing Ansbach yourself (outside Leda's invasion) does not give the talisman."
+            missable: "Must be done before you walk up to Leda in Enir-Ilim, past the Cleansing Chamber Anteroom grace (she speaks to you there and then leaves Highroad Cross for good). The two sides are mutually exclusive: helping Leda kills Ansbach, so the [[Obsidian Lamina]] and [[Furious Blade of Ansbach]] (on his body after the final boss) and his later summon signs are lost; helping Ansbach loses the [[Retaliatory Crossed-Tree]]. Killing Ansbach yourself (outside Leda's invasion) does not give the talisman."
       - id: shadow-keep-messmer
         title: Messmer the Impaler
         wiki: Messmer the Impaler
@@ -1777,6 +1779,6 @@ sections:
             text: "At the [[Roundtable Hold]], trade the [[Remembrance of the Saint of the Bud]] with [[Finger Reader Enia]] for the [[Poleblade of the Bud]] or the [[Rotten Butterflies]] incantation. For both, duplicate the remembrance first at a [[Walking Mausoleum]] or a [[Remembrance Duplication Coffin]] (one use each)."
             tags: [weapon, incantation]
           - id: 11
-            text: "**Stop before burning the Sealing Tree** behind the arena (Messmer's Kindling, part 2). Check first: Hornsent/Leda and Ansbach/Leda choices made, Freyja's Golden Lion Shield, Thiollier's Concoction, Dane's duel, Moore's cookbooks [1]-[7], Queelign's reward, and Leda's Crossed-Tree talisman if you sided with her."
+            text: "The Sealing Tree behind the arena (Messmer's Kindling, part 2) is not itself a cut-off, but Enir-Ilim behind it is. **Before you walk up to Leda there**: the Ansbach/Leda choice made and Leda's Crossed-Tree talisman collected if you sided with her. **Before you accept her summons sign**: Freyja's Golden Lion Shield, Thiollier's Concoction, Dane's duel, Moore's cookbooks [1]-[7] and his question. Queelign's reward is not affected."
             tags: [npc, missable]
             missable: "Burning the tree moves Leda's group to Enir-Ilim and ends their remaining steps here."

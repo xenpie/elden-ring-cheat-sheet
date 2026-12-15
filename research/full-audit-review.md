@@ -270,11 +270,19 @@ were left out; several apparent extra items turned out to be such leftovers.
   stone stack stands about 40 m east-south-east of the spring. The plateau it leads to runs
   south-east to the cross (wildlife placed along it at matching height).
 
+- Sealing Tree: burning it changes no questline. Leda leaves Highroad Cross (talismans, Storehouse
+  signs) once she has spoken to you in Enir-Ilim past the Cleansing Chamber Anteroom grace;
+  accepting her summons sign removes Freyja, Ansbach, Thiollier and Dane and ends Moore's question.
+  Either answer to Moore makes him leave Main Gate Cross after a rest.
+
 **Still open**
 
 - Whether both Mohgwyn Golden Seed spots pay out in one visit. The two pickups share one item and
   one flag and no script touches them; three guides say both can be taken without resting,
   travelling or dying in between. Only a play test can confirm it; kept as a note.
+- Thiollier's own triggers for leaving the Pillar Path Cross (Golden Hippopotamus, Church
+  District, Fissure Depths) were not found in the scripts; the only setter found is a counter of
+  rests after his post-charm talk. The checklist text there is still wiki-based.
 - Everything here is read from files, not seen in play.
 
 ## Re-running the checks

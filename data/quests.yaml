@@ -1217,7 +1217,7 @@ sections:
         text: "Choice 1A, help Leda: on the battlements with the burning boats, just before the lift to the Storehouse, First Floor grace in Shadow Keep, use the red sign and kill Hornsent. You get the [[Falx]] and [[Hornsent Set]]. Talk to Leda at Highroad Cross afterwards for the [[Lacerating Crossed-Tree]]."
         tags: [npc, invader, weapon, armor, talisman, missable]
         get: ["Falx", "Hornsent Set", "Lacerating Crossed-Tree"]
-        missable: "The signs vanish when you enter Messmer's arena. Helping Hornsent (1B) or skipping loses only the Lacerating Crossed-Tree: the Falx and Hornsent Set still drop later on every branch (Hornsent section, step 8). Collect the talisman before you burn the Sealing Tree: Leda leaves Highroad Cross for Enir-Ilim then."
+        missable: "The signs vanish when you enter Messmer's arena. Helping Hornsent (1B) or skipping loses only the Lacerating Crossed-Tree: the Falx and Hornsent Set still drop later on every branch (Hornsent section, step 8). Collect the talisman before you walk up to Leda in Enir-Ilim, past the Cleansing Chamber Anteroom grace (she speaks to you there and then leaves Highroad Cross for good)."
       - id: 6
         text: "Choice 1B, help Hornsent: use the gold sign at the same spot and beat Leda for [[Ash of War: Swift Slash]] and a [[Leda's Rune]]. Leda then waits in Enir-Ilim and the Ansbach choice (steps 8 to 9) never happens."
         tags: [npc, invader, aow, missable]
@@ -1230,12 +1230,12 @@ sections:
         text: "Choice 2A (after 1A, or after 1C once Messmer is defeated), help Leda: talk to her at Highroad Cross until she names Ansbach (rest and talk again if needed), then go to the Storehouse, First Floor grace. Two signs appear next to Ansbach once he has the [[Secret Rite Scroll]] (Ansbach section). Use the red sign and kill him for [[Ansbach's Longbow]] and [[Ansbach's Set]] (plus the [[Letter for Freyja]] if he had not given it yet). Talk to Leda again for the [[Retaliatory Crossed-Tree]]."
         tags: [npc, invader, weapon, armor, talisman, missable]
         get: ["Ansbach's Longbow", "Ansbach's Set", "Retaliatory Crossed-Tree"]
-        missable: "Do this, and collect the talisman, before you burn the Sealing Tree in the Ancient Ruins of Rauh: Leda then leaves for Enir-Ilim and the signs are gone. Helping Ansbach or ignoring the signs loses the Retaliatory Crossed-Tree. Killing Ansbach here loses the Obsidian Lamina and Furious Blade of Ansbach (Ansbach section, step 7), so you cannot get everything in one playthrough."
+        missable: "Do this, and collect the talisman, before you walk up to Leda in Enir-Ilim, past the Cleansing Chamber Anteroom grace (she speaks to you there and then leaves Highroad Cross for good); the signs are gone then too. Helping Ansbach or ignoring the signs loses the Retaliatory Crossed-Tree. Killing Ansbach here loses the Obsidian Lamina and Furious Blade of Ansbach (Ansbach section, step 7), so you cannot get everything in one playthrough."
       - id: 9
         text: "Choice 2B, help Ansbach: use the gold sign instead and beat Leda for [[Ansbach's Longbow]] and a [[Leda's Rune]]. Ignoring both signs gives neither reward."
         tags: [npc, invader, weapon, missable]
         get: ["Ansbach's Longbow"]
-        missable: "Only possible before the Sealing Tree is burned. Helping Leda (2A) loses this branch."
+        missable: "Only possible before you meet Leda in Enir-Ilim. Helping Leda (2A) loses this branch."
       - id: 10
         text: "[[Enir-Ilim]], past the Cleansing Chamber Anteroom grace: Leda attacks together with the followers still on her side ([[Dryleaf Dane]] always; Freyja, Moore and Hornsent depending on your earlier choices). Ansbach and Thiollier can be summoned to help you if they are still alive. Win the fight and loot [[Leda's Armor]] and [[Leda's Sword]] from her body. The other allies' gear is listed in their own sections."
         tags: [npc, boss, armor, weapon]
@@ -1379,7 +1379,7 @@ sections:
         tags: [npc, cookbook]
         get: ["Forager Brood Cookbook [7]"]
       - id: 10
-        text: "After the charm breaks, Moore asks whether we must be sad forever. \"Put it behind you\": he fights you in the Enir-Ilim battle. \"Remain sad forever\": he dies next to the Forager of cookbook [4], north of the Church of the Crusade. \"I don't know\" puts the choice off, but decide before you burn the Sealing Tree: according to Fextralife, if you never answer he stays at Main Gate Cross, takes no part in the Enir-Ilim battle, and his greatshield and set can then only be taken by provoking his invasion (kill two Foragers)."
+        text: "After the charm breaks, Moore asks whether we must be sad forever. \"Put it behind you\": he fights you in the Enir-Ilim battle. \"Remain sad forever\": he dies next to the Forager of cookbook [4], north of the Church of the Crusade. \"I don't know\" puts the choice off, but the question is gone once you accept Leda's summons sign in Enir-Ilim. Either answer makes Moore leave Main Gate Cross after your next rest, so take his Black Syrup and cookbook [7] first; \"Remain sad forever\" also removes the other Foragers, so collect cookbooks [1]-[6] before choosing it. If you never answer he stays at Main Gate Cross and takes no part in the Enir-Ilim battle; according to Fextralife his greatshield and set can then only be taken by provoking his invasion (kill two Foragers)."
         tags: [npc]
       - id: 11
         text: "Loot [[Moore's Bell Bearing]], the [[Verdigris Greatshield]] and the [[Verdigris Set]] from his body (in Enir-Ilim after the battle, or north of the Church of the Crusade). If you kill him as an invader instead, you receive the greatshield and the set at once, and the bell bearing appears next to the Main Gate Cross grace."
@@ -1401,7 +1401,7 @@ sections:
         get: ["Thiollier's Concoction"]
         missable: "Only possible before he leaves Pillar Path Cross for the Garden of Deep Purple (step 3 lists what sends him off); after that Moore no longer hands over the [[Black Syrup]] either."
       - id: 3
-        text: "After the charm breaks, talk to him. He leaves for the Garden of Deep Purple after your next rest once you have found St. Trina and told him where she is, or once you talk to him after beating the [[Golden Hippopotamus]], entering the Church District in Shadow Keep or finding the Fissure Depths grace. Burning the Sealing Tree moves him there without talking."
+        text: "After the charm breaks, talk to him. He leaves for the Garden of Deep Purple after your next rest once you have found St. Trina and told him where she is, or once you talk to him after beating the [[Golden Hippopotamus]], entering the Church District in Shadow Keep or finding the Fissure Depths grace. Burning the Sealing Tree does not move him; accepting the summons to fight Leda's group in Enir-Ilim removes him from Pillar Path Cross and the Stone Coffin Fissure for good."
         tags: [npc]
       - id: 4
         text: "[[Stone Coffin Fissure]]: his summon sign is available for the [[Putrescent Knight]] once he has gone south. At the end, in the Garden of Deep Purple, find [[St. Trina]] and Thiollier."
@@ -1430,7 +1430,7 @@ sections:
     title: Dryleaf Dane
     wiki: Dryleaf Dane
     dlc: true
-    note: "A monk who sits at the Moorth Ruins grace in Scadu Altus. Breaking Miquella's charm does not affect him. Rewards: [[Dryleaf Arts]], [[Dane's Hat]], [[Dane's Footwork]] and the rest of [[Dane's Set]]. **Duel him before you burn the Sealing Tree**: later he leaves Moorth Ruins and the duel rewards are lost."
+    note: "A monk who sits at the Moorth Ruins grace in Scadu Altus. Breaking Miquella's charm does not affect him. Rewards: [[Dryleaf Arts]], [[Dane's Hat]], [[Dane's Footwork]] and the rest of [[Dane's Set]]. **Duel him before you accept Leda's summons in Enir-Ilim**: then he leaves Moorth Ruins and the duel rewards are lost."
     items:
       - id: 1
         text: "[[Scadu Altus]], Highroad Cross grace: pick up the [[Monk's Missive]] and the May the Best Win gesture on the ground."

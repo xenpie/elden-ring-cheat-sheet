@@ -1047,7 +1047,7 @@ sections:
         text: "[[Moorth Ruins]]: stands next to the Moorth Ruins Site of Grace; perform the 'May the Best Win' gesture (from the [[Monk's Missive]]) in front of him to start the duel. Drops [[Dane's Hat]] and [[Dryleaf Arts]]."
         tags: [npc, optional]
         get: ["Dane's Hat", "Dryleaf Arts"]
-        missable: "Duel him before you burn the Sealing Tree in the [[Ancient Ruins of Rauh]]: at the latest when you enter the fight against [[Needle Knight Leda]] and her allies in [[Enir-Ilim]] he leaves Moorth Ruins for good, and the duel rewards ([[Dryleaf Arts]] and [[Dane's Hat]]) are lost."
+        missable: "Duel him before you accept the summons to fight [[Needle Knight Leda]] and her allies in [[Enir-Ilim]]: he then leaves Moorth Ruins for good, and the duel rewards ([[Dryleaf Arts]] and [[Dane's Hat]]) are lost. Burning the Sealing Tree alone does not move him."
         wiki: "Dryleaf Dane (Boss)"
       - name: "Rakshasa"
         text: "[[Eastern Nameless Mausoleum]] (Scadu Altus): under the overhanging cliff at the far end of the eastern waterfall; from the Recluses' River Downstream Site of Grace circle the plateau clockwise. Drops [[Rakshasa's Great Katana]] and the [[Rakshasa Set]]."

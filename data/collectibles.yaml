@@ -884,7 +884,7 @@ sections:
             text: "[[Cathedral of Manus Metyr]]: given by [[Count Ymir]] when you first talk to him. Rings the bells in the Finger Ruins."
           - name: Black Syrup
             text: "[[Gravesite Plain]]: given by [[Moore]] (outside [[Belurat, Tower Settlement]]) after you have met [[Thiollier]] at the Pillar Path Cross. Deliver it to Thiollier."
-            missable: "Moore no longer gives it once [[Thiollier]] has left the Pillar Path Cross to look for St. Trina (triggered by defeating the [[Golden Hippopotamus]], entering the Shadow Keep's Church District, burning the sealing tree or telling him where she is), or once Moore has left his spot outside Belurat or died. Get it and hand it over before you approach the [[Shadow Keep]]."
+            missable: "Moore no longer gives it once [[Thiollier]] has left the Pillar Path Cross to look for St. Trina (triggered by defeating the [[Golden Hippopotamus]], entering the Shadow Keep's Church District or telling him where she is), or once Moore has left his spot outside Belurat or died. Get it and hand it over before you approach the [[Shadow Keep]]."
           - name: "Thiollier's Concoction"
             text: "Given by [[Thiollier]] after you deliver the [[Black Syrup]]: ask him about the syrup, then tell him you are tired of life."
             missable: "Lost if you have not given [[Thiollier]] the [[Black Syrup]] before he leaves the Pillar Path Cross."

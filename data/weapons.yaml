@@ -1233,7 +1233,7 @@ sections:
         dlc: true
         tags: [somber]
         text: "[[Shadow Keep]]: after you help [[Needle Knight Leda]] against [[Hornsent]] or skip that fight (enter [[Messmer the Impaler]]'s arena without answering either sign), talk to Leda at the Highroad Cross grace: she goes after [[Sir Ansbach]] next. Once you have also given Ansbach the [[Secret Rite Scroll]] in the Storehouse, two summon signs appear near the Storehouse, First Floor grace: the gold one to help Ansbach, the red one to invade him with Leda. Either choice rewards this bow."
-        missable: "Lost if you help Hornsent against Leda (the Leda-Ansbach confrontation then never happens), if you never give Ansbach the [[Secret Rite Scroll]], or if you burn the Sealing Tree before answering one of the two signs: Leda then moves on to [[Enir-Ilim]]."
+        missable: "Lost if you help Hornsent against Leda (the Leda-Ansbach confrontation then never happens), if you never give Ansbach the [[Secret Rite Scroll]], or if you have not answered one of the two signs by the time you walk up to Leda in [[Enir-Ilim]] (past the Cleansing Chamber Anteroom grace): the signs are gone after that."
         note: "Help Ansbach if you also want the [[Obsidian Lamina]]: siding with Leda ends his questline."
   - id: greatbows
     title: Greatbows
