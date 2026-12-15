@@ -147,7 +147,7 @@ sections:
         wiki: Gestures
         text: "[[Murkwater Cave]] (Limgrave): once [[Patches]] is friendly, attack him again and let him knock you down to about half health; he then offers this gesture."
         missable: "Lost if you kill Patches."
-      - name: Grovel for Mercy
+      - name: Grovel For Mercy
         wiki: Gestures
         text: "[[Murkwater Cave]] (Limgrave): in your first fight with [[Patches]], stop attacking when he surrenders and spare him."
         missable: "Lost if you kill Patches."

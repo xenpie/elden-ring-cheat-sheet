@@ -322,7 +322,7 @@ sections:
             tags: [smithing]
             get: ["Somber Ancient Dragon Smithing Stone (Jagged Peak Mountainside)"]
           - id: 5
-            text: "With the [[Domain of Dragons Painting]] (Shadow Keep) in your inventory: from the Mountainside grace climb toward the spiritspring, drop down to the right at the end of the long ledge, then right again and down two small ledges to the spot where the storm clears: the painter's spirit leaves the [[Rock Heart]]."
+            text: "With the [[\"Domain of Dragons\" Painting]] (Shadow Keep) in your inventory: from the Mountainside grace climb toward the spiritspring, drop down to the right at the end of the long ledge, then right again and down two small ledges to the spot where the storm clears: the painter's spirit leaves the [[Rock Heart]]."
             tags: [misc]
             get: ["Rock Heart"]
           - id: 6

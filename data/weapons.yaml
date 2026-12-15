@@ -1201,7 +1201,7 @@ sections:
         text: "[[Liurnia of the Lakes]]: sold by the [[Nomadic Merchant North Liurnia of the Lakes|Nomadic Merchant]] just down the slope north of [[Bellum Church]] for 3,500 runes."
       - name: "Harp Bow"
         tags: [somber]
-        text: "[[Altus Plateau]]: reward of the [[Champion's Song Painting]]. Examine the painting in the wooden shack by the eastern outer wall of the [[Shaded Castle]] (near the Shaded Castle Ramparts grace), then go to the scene it shows: a cliff just south-west of the Rampartside Path grace (the hill where [[Ancient Dragon Lansseax]] lands), east of [[Sainted Hero's Grave]], where the painter's ghost sits. The bow appears there."
+        text: "[[Altus Plateau]]: reward of the [[\"Champion's Song\" Painting]]. Examine the painting in the wooden shack by the eastern outer wall of the [[Shaded Castle]] (near the Shaded Castle Ramparts grace), then go to the scene it shows: a cliff just south-west of the Rampartside Path grace (the hill where [[Ancient Dragon Lansseax]] lands), east of [[Sainted Hero's Grave]], where the painter's ghost sits. The bow appears there."
       - name: "Misbegotten Shortbow"
         text: "2% drop from [[Winged Misbegotten]] around [[Castle Morne]] ([[Weeping Peninsula]]), in [[Leyndell, Royal Capital]] and around [[Miquella's Haligtree]]."
         farm: "[[Weeping Peninsula]]: in [[Castle Morne]] two Winged Misbegotten perch on a small tower next to the Beside the Rampart Gaol grace; a group of three sits on the cliffs just south-east of the Ailing Village Outskirts grace. Drop chance 2%."
@@ -1410,7 +1410,7 @@ sections:
         text: "[[Shadow Keep]]: Church District. Lower the water level with the lever first; the seal then lies on the floor behind the headless statue of Queen Marika in the district's largest church."
       - name: "Spiraltree Seal"
         dlc: true
-        text: "[[Gravesite Plain]]: reward for solving [[The Sacred Tower Painting]], found in a small cave north-east of the Scorched Ruins. The painter's ghost only appears after the Sealing Tree has been burned (access to [[Enir-Ilim]]): from the Temple Town Ruins use the spiritspring on the north side of the platform to reach the high ground (it is sealed at first: break the pile of stones up along the rock wall south-west of it), go past the Northern Nameless Mausoleum and down the western slope to the cliff edge."
+        text: "[[Gravesite Plain]]: reward for solving [[\"The Sacred Tower\" Painting]], found in a small cave north-east of the Scorched Ruins. The painter's ghost only appears after the Sealing Tree has been burned (access to [[Enir-Ilim]]): from the Temple Town Ruins use the spiritspring on the north side of the platform to reach the high ground (it is sealed at first: break the pile of stones up along the rock wall south-west of it), go past the Northern Nameless Mausoleum and down the western slope to the cliff edge."
   - id: torches
     title: Torches
     wiki: Torches
@@ -1574,7 +1574,7 @@ sections:
         farm: "[[Castle Ensis]]: two Messmer Soldiers stand by the Castle Front grace just outside the castle (a [[Beast-Repellent Torch]] keeps the dogs off). Another four wait by explosive barrels below the Stake of Marika in [[Fog Rift Fort]]. Drop chance 2%."
       - name: "Serpent Crest Shield"
         dlc: true
-        text: "[[Gravesite Plain]]: reward for solving the [[Incursion Painting]], which hangs in the Artist's Shack on the cliffs south-east of [[Prospect Town]]. Ride straight west from the Greatbridge, North grace until the stone bridge to [[Belurat, Tower Settlement]] is in view; the painter's ghost waits on a small hill south-west of the lake west of the Abandoned Ailing Village and gives you the shield."
+        text: "[[Gravesite Plain]]: reward for solving the [[\"Incursion\" Painting]], which hangs in the Artist's Shack on the cliffs south-east of [[Prospect Town]]. Ride straight west from the Greatbridge, North grace until the stone bridge to [[Belurat, Tower Settlement]] is in view; the painter's ghost waits on a small hill south-west of the lake west of the Abandoned Ailing Village and gives you the shield."
       - name: "Wolf Crest Shield"
         dlc: true
         text: "[[Castle Ensis]]: in a chest in a hidden storeroom. In the courtyard where [[Moonrithyll, Carian Knight]] is fought, a gap in the north-west corner of the wall leads down stairs to the storeroom; you can also drop into it from the ledge where the [[Glintblade Trio]] sorcery lies."

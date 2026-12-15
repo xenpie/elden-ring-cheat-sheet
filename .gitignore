@@ -6,3 +6,6 @@ __pycache__/
 # internal working briefs for the research agents (contain local machine paths)
 research/METHODOLOGY.md
 research/*_BRIEF.md
+
+# extracted game files and tools for verification (copyrighted, never commit)
+/gamedata/

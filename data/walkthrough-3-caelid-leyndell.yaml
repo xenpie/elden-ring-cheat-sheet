@@ -409,9 +409,9 @@ sections:
             tags: [armor]
             get: ["Cerulean Tear Scarab"]
           - id: 5
-            text: "Drop into the central alley: the big red painting under the rubble on the right is the [[Redmane Painting]] (its reward is in Dragonbarrow)."
+            text: "Drop into the central alley: the big red painting under the rubble on the right is the [[\"Redmane\" Painting]] (its reward is in Dragonbarrow)."
             tags: [misc]
-            get: ["Redmane Painting"]
+            get: ["\"Redmane\" Painting"]
           - id: 6
             text: "Further north in the alley, a now-unsealed room on the right has a chest with [[Night Comet]]. Before the big staircase take the south-east stairs, first left: another unsealed room with a chest holding an [[Imbued Sword Key]]."
             tags: [sorcery, key]
@@ -668,7 +668,7 @@ sections:
             tags: [boss, crystal]
             get: ["Opaline Hardtear", "Stonebarb Cracked Tear"]
           - id: 2
-            text: "With the [[Redmane Painting]] from Sellia in your inventory, climb down the roots and stone pillars below the cliffs south-east of the Minor Erdtree (a magic-casting [[Golem]] stands nearby) and walk to the edge where the painter's ghost appears: the reward is the [[Ash of War: Rain of Arrows]]."
+            text: "With the [[\"Redmane\" Painting]] from Sellia in your inventory, climb down the roots and stone pillars below the cliffs south-east of the Minor Erdtree (a magic-casting [[Golem]] stands nearby) and walk to the edge where the painter's ghost appears: the reward is the [[Ash of War: Rain of Arrows]]."
             tags: [aow]
             get: ["Ash of War: Rain of Arrows"]
           - id: 3
@@ -1233,7 +1233,7 @@ sections:
             tags: [weapon]
             get: ["Greatbow"]
           - id: 9
-            text: "After you have found the [[Flightless Bird Painting]] in Leyndell, follow the village houses south along the cliff from Windmill Heights to the seated spirit: the reward is [[Fire's Deadly Sin]]."
+            text: "After you have found the [[\"Flightless Bird\" Painting]] in Leyndell, follow the village houses south along the cliff from Windmill Heights to the seated spirit: the reward is [[Fire's Deadly Sin]]."
             tags: [incantation]
             get: ["Fire's Deadly Sin"]
       - id: altus-stormcaller
@@ -1291,9 +1291,9 @@ sections:
             tags: [invader, weapon, armor]
             get: ["Antspur Rapier", "Marais Mask", "Marais Robe"]
           - id: 2
-            text: "Touch the [[Shaded Castle Ramparts]] grace. In the walled pocket on the east side of the outer wall north of the grace, walk down the stone pillar: the [[Champion's Song Painting]] hangs in the wooden shack."
+            text: "Touch the [[Shaded Castle Ramparts]] grace. In the walled pocket on the east side of the outer wall north of the grace, walk down the stone pillar: the [[\"Champion's Song\" Painting]] hangs in the wooden shack."
             tags: [misc]
-            get: ["Champion's Song Painting"]
+            get: ["\"Champion's Song\" Painting"]
           - id: 3
             text: "From the grace go back down the steps, turn left along the rampart to the Perfumer near the ramp, climb through the broken wall and cross the rocks to a stone ledge: corpse with a [[Stonesword Key]]."
             tags: [key]
@@ -1431,9 +1431,9 @@ sections:
             tags: [weapon]
             get: ["Pulley Crossbow"]
           - id: 1
-            text: "[[Hermit Village]] (up the hill east of the Craftsman's Shack): behind the southernmost house, a corpse holds the [[Hierodas Glintstone Crown]]; against the side of the house next to it lies the [[Prattling Pate \"You're Beautiful\"]] (needed for Boc's best outcome)."
+            text: "[[Hermit Village]] (up the hill east of the Craftsman's Shack): behind the southernmost house, a corpse holds the [[Hierodas Glintstone Crown]]; against the side of the house next to it lies the [[Prattling Pate \"You're beautiful\"]] (needed for Boc's best outcome)."
             tags: [armor, misc, npc]
-            get: ["Hierodas Glintstone Crown", "Prattling Pate \"You're Beautiful\""]
+            get: ["Hierodas Glintstone Crown", "Prattling Pate \"You're beautiful\""]
           - id: 2
             text: "In the house at the north-east end of the village, a corpse holds the rest of the [[Errant Sorcerer Set]]: robe, manchettes and boots."
             tags: [armor]
@@ -1855,7 +1855,7 @@ sections:
         wiki: East Capital Rampart
         items:
           - id: 1
-            text: "Touch the [[East Capital Rampart]] grace and rest: [[Boc the Seamster]] appears. If you bought an alterable demigod armor from Enia, give him the [[Gold Sewing Needle]] for the [[My Lord]] gesture. When he asks about his looks, play the [[Prattling Pate \"You're Beautiful\"]] and answer \"That's right\" (a Larval Tear kills him)."
+            text: "Touch the [[East Capital Rampart]] grace and rest: [[Boc the Seamster]] appears. If you bought an alterable demigod armor from Enia, give him the [[Gold Sewing Needle]] for the [[My Lord]] gesture. When he asks about his looks, play the [[Prattling Pate \"You're beautiful\"]] and answer \"That's right\" (a Larval Tear kills him)."
             tags: [npc, gesture]
             get: ["My Lord"]
             note: "Boc stays here in the Ashen Capital, but the grace leaves the map after Maliketh: walk in from the Capital Rampart grace and touch it again."
@@ -1956,9 +1956,9 @@ sections:
             get: ["Gravel Stone Seal"]
             missable: "Lost after Maliketh."
           - id: 2
-            text: "In the entrance hall, the corpse in the centre holds [[Alberich's Set]]. Touch the [[Fortified Manor, First Floor]] grace in the side room and take the [[Flightless Bird Painting]] there (reward at Windmill Heights, Altus section)."
+            text: "In the entrance hall, the corpse in the centre holds [[Alberich's Set]]. Touch the [[Fortified Manor, First Floor]] grace in the side room and take the [[\"Flightless Bird\" Painting]] there (reward at Windmill Heights, Altus section)."
             tags: [armor, misc]
-            get: ["Alberich's Set", "Flightless Bird Painting"]
+            get: ["Alberich's Set", "\"Flightless Bird\" Painting"]
             missable: "Lost after Maliketh."
           - id: 3
             text: "Bernahl's request: use the red sign in the entrance hall and help [[Bernahl]] kill [[Vargram the Raging Wolf]] and [[Errant Sorcerer Wilhelm]]: [[Raging Wolf Set]]. Return to Bernahl in the Volcano Manor for [[Gelmir's Fury]]."

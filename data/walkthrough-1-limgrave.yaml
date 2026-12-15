@@ -382,9 +382,9 @@ sections:
             get: ["Highwayman Set"]
             farm: "Highwaymen inside Murkwater Cave; rest at the Murkwater Cave grace to respawn them. Low drop chance."
           - id: 2
-            text: "In the last room, open the chest for the [[Cloth Garb]] and [[Cloth Trousers]]: [[Patches]] attacks. Bring him to about half health and stop when he grovels: you get [[Grovel for Mercy]]."
+            text: "In the last room, open the chest for the [[Cloth Garb]] and [[Cloth Trousers]]: [[Patches]] attacks. Bring him to about half health and stop when he grovels: you get [[Grovel For Mercy]]."
             tags: [boss, npc, armor, gesture]
-            get: ["Cloth Garb", "Cloth Trousers", "Grovel for Mercy"]
+            get: ["Cloth Garb", "Cloth Trousers", "Grovel For Mercy"]
             missable: "Do not kill him: that ends his questline (he then drops Patches' Bell Bearing, a Spear and the Leather armor, which you can still collect at the very end of his quest)."
           - id: 3
             text: "Before talking to him, hit him once more and let him bring you to about half health: he teaches [[Extreme Repentance]]. Perform it to make peace, then talk to him."
@@ -414,9 +414,9 @@ sections:
         note: "South-west of Summonwater Village and north-east of the Murkwater Coast grace; reach it with the nearby spiritspring."
         items:
           - id: 1
-            text: "Examine the painting in the shack for the [[Homing Instinct Painting]]."
+            text: "Examine the painting in the shack for the [[\"Homing Instinct\" Painting]]."
             tags: [key]
-            get: ["Homing Instinct Painting"]
+            get: ["\"Homing Instinct\" Painting"]
           - id: 2
             text: "Take it to the painter's spirit beside the gravestones west of the Dragon-Burnt Ruins (north-west of the Seaside Ruins grace) to claim the [[Incantation Scarab]]."
             tags: [armor]
@@ -998,7 +998,7 @@ sections:
             tags: [weapon]
             get: ["Gilded Iron Shield"]
           - id: 3
-            text: "Later, with the [[Prophecy Painting]] from Stormveil Castle: the painter's spirit sits in a chair on the cliff edge at the northern tip, north of the church. Find the view and claim the [[Warhawk Ashes]]."
+            text: "Later, with the [[\"Prophecy\" Painting]] from Stormveil Castle: the painter's spirit sits in a chair on the cliff edge at the northern tip, north of the church. Find the view and claim the [[Warhawk Ashes]]."
             tags: [spirit]
             get: ["Warhawk Ashes"]
           - id: 4
@@ -1352,9 +1352,9 @@ sections:
             get: ["Omen Cleaver"]
             farm: "The Omen in the Stormveil courtyard, 4% drop; rest at the Liftside Chamber grace."
           - id: 7
-            text: "In the study room on the west side of the courtyard, examine the glowing painting for the [[Prophecy Painting]] (its reward is in the Weeping Peninsula)."
+            text: "In the study room on the west side of the courtyard, examine the glowing painting for the [[\"Prophecy\" Painting]] (its reward is in the Weeping Peninsula)."
             tags: [key]
-            get: ["Prophecy Painting"]
+            get: ["\"Prophecy\" Painting"]
       - id: stormveil-crypt
         title: "Crypt below Stormveil (Godwyn's face)"
         wiki: Stormveil Castle

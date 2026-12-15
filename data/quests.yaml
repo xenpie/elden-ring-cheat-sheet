@@ -113,7 +113,7 @@ sections:
   - id: boc
     title: Boc the Seamster
     wiki: Boc the Seamster
-    note: "Starts on the road east of the Gatefront Ruins in Limgrave. Boc alters armor for free. Rewards: the My Lord gesture and the option to alter demigod armor. His ending is decided at the East Capital Rampart: the Prattling Pate \"You're Beautiful\" keeps him alive, and a Larval Tear or the honest answer kills him."
+    note: "Starts on the road east of the Gatefront Ruins in Limgrave. Boc alters armor for free. Rewards: the My Lord gesture and the option to alter demigod armor. His ending is decided at the East Capital Rampart: the Prattling Pate \"You're beautiful\" keeps him alive, and a Larval Tear or the honest answer kills him."
     items:
       - id: 1
         text: "[[Limgrave]], road east of the [[Gatefront Ruins]]: a small lone tree talks to you. Hit it or roll into it and [[Boc the Seamster|Boc]] appears. Exhaust his dialogue."
@@ -134,11 +134,11 @@ sections:
         tags: [npc, gesture]
         get: ["My Lord"]
       - id: 6
-        text: "Before you continue: get the [[Prattling Pate \"You're Beautiful\"]] from the [[Hermit Village]] on [[Mt. Gelmir]] if you want Boc to live."
+        text: "Before you continue: get the [[Prattling Pate \"You're beautiful\"]] from the [[Hermit Village]] on [[Mt. Gelmir]] if you want Boc to live."
         tags: [key]
-        get: ["Prattling Pate \"You're Beautiful\""]
+        get: ["Prattling Pate \"You're beautiful\""]
       - id: 7
-        text: "Option A (keeps Boc alive): at the East Capital Rampart, after [[Rennala, Queen of the Full Moon]] is dead, use the Prattling Pate \"You're Beautiful\" in front of Boc. He stays at the Rampart for the rest of the game and keeps altering for you."
+        text: "Option A (keeps Boc alive): at the East Capital Rampart, after [[Rennala, Queen of the Full Moon]] is dead, use the Prattling Pate \"You're beautiful\" in front of Boc. He stays at the Rampart for the rest of the game and keeps altering for you."
         tags: [npc, missable]
         missable: "Only works before options B or C."
       - id: 8
@@ -180,7 +180,7 @@ sections:
       - id: 1
         text: "[[Murkwater Cave]]: open the chest in the boss room ([[Cloth Garb]] and [[Cloth Trousers]]) to make [[Patches]] jump down. Bring his health to about half and he begs for mercy. Stop attacking to get the Grovel for Mercy gesture. After a reload he runs a shop here."
         tags: [npc, gesture, armor]
-        get: ["Cloth Garb", "Cloth Trousers", "Grovel for Mercy"]
+        get: ["Cloth Garb", "Cloth Trousers", "Grovel For Mercy"]
       - id: 2
         text: "Optional: provoke him again and let him bring your health low. He offers the Extreme Repentance gesture; use it and the fight ends."
         tags: [npc, gesture]

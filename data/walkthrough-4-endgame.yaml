@@ -692,9 +692,9 @@ sections:
             tags: [weapon]
             get: [Stormhawk Axe]
           - id: 4
-            text: "Kill the ballista operators on the central building, then drop down its ladder into the locked room for the [[Sorcerer Painting]]."
+            text: "Kill the ballista operators on the central building, then drop down its ladder into the locked room for the [[\"Sorcerer\" Painting]]."
             tags: [misc]
-            get: ["Sorcerer Painting"]
+            get: ["\"Sorcerer\" Painting"]
           - id: 5
             text: "Inside the Church of the Eclipse, take the [[Eclipse Shotel]] from the altar."
             tags: [weapon]
@@ -973,9 +973,9 @@ sections:
             tags: [armor]
             get: [Envoy Crown]
           - id: 2
-            text: "Further north down the wide Giant Ant branch, at the corpse lying on pink mushrooms, turn around and go up the thinner branch on the right: [[Prattling Pate \"My Beloved\"]]."
+            text: "Further north down the wide Giant Ant branch, at the corpse lying on pink mushrooms, turn around and go up the thinner branch on the right: [[Prattling Pate \"My beloved\"]]."
             tags: [misc]
-            get: ["Prattling Pate \"My Beloved\""]
+            get: ["Prattling Pate \"My beloved\""]
           - id: 5
             text: "Past the large Oracle Envoy on the thin branch, climb the branch going up behind the group of envoys to the [[Oracle Envoy Ashes]]."
             tags: [spirit]

@@ -134,9 +134,9 @@ sections:
         title: Cliffs north-east of the Scorched Ruins
         items:
           - id: 1
-            text: "Follow the north-eastern cliffs from the Scorched Ruins to a lit cave: interact with the painting to get [[The Sacred Tower Painting]]. Its reward ([[Spiraltree Seal]]) appears south of the Northern Nameless Mausoleum in Rauh Base only after the Sealing Tree is burned (see Rauh section)."
+            text: "Follow the north-eastern cliffs from the Scorched Ruins to a lit cave: interact with the painting to get [[\"The Sacred Tower\" Painting]]. Its reward ([[Spiraltree Seal]]) appears south of the Northern Nameless Mausoleum in Rauh Base only after the Sealing Tree is burned (see Rauh section)."
             tags: [misc]
-            get: ["The Sacred Tower Painting"]
+            get: ["\"The Sacred Tower\" Painting"]
           - id: 2
             text: "Outside, past the fire and magic Inquisitors, a small four-pillared gazebo holds the [[Backhand Blade]] (with [[Ash of War: Blind Spot]])."
             tags: [weapon, aow]
@@ -204,7 +204,7 @@ sections:
             tags: [weapon, aow]
             get: ["Great Katana", "Ash of War: Overhead Stance"]
           - id: 3
-            text: "On the small hill south-west of the lake, facing the natural stone bridge to Belurat: the painter of the Incursion painting. Once you own [[Incursion Painting]] (Artist's Shack, below) the reward here is the [[Serpent Crest Shield]]."
+            text: "On the small hill south-west of the lake, facing the natural stone bridge to Belurat: the painter of the Incursion painting. Once you own [[\"Incursion\" Painting]] (Artist's Shack, below) the reward here is the [[Serpent Crest Shield]]."
             tags: [weapon]
             get: ["Serpent Crest Shield"]
           - id: 4
@@ -280,9 +280,9 @@ sections:
         wiki: Church of Benediction
         items:
           - id: 1
-            text: "On the cliffs south-east of Prospect Town (above the starting grace), the [[Artist's Shack (Gravesite Plain)|Artist's Shack]]: [[Incursion Painting]]. Its reward is the Serpent Crest Shield by the Ghostflame Dragon lake (above)."
+            text: "On the cliffs south-east of Prospect Town (above the starting grace), the [[Artist's Shack (Gravesite Plain)|Artist's Shack]]: [[\"Incursion\" Painting]]. Its reward is the Serpent Crest Shield by the Ghostflame Dragon lake (above)."
             tags: [misc]
-            get: ["Incursion Painting"]
+            get: ["\"Incursion\" Painting"]
           - id: 2
             text: "In the [[Church of Benediction]], at the Marika statue: [[Blessed Blue Dew Talisman]]."
             tags: [talisman]
@@ -1174,9 +1174,9 @@ sections:
             get: ["Shadow Militiaman Set"]
             farm: "1.5% per piece; use Discovery / Silver Scarab. Four of them appear right outside the south-east door of the Main Gate Plaza grace: kill them, rest, repeat. More stand before the lift to the Storehouse, First Floor grace and inside the Specimen Storehouse."
           - id: 3
-            text: "Head south-east past the burning boats and Shadow Militiamen. By the railing next to the body with a Silver-Pickled Fowl Foot, climb down the ladder, pass through the waterfall and take the second ladder down: [[Domain of Dragons Painting]] in the small storeroom. Its reward ([[Rock Heart]]) is at the Jagged Peak (part 2)."
+            text: "Head south-east past the burning boats and Shadow Militiamen. By the railing next to the body with a Silver-Pickled Fowl Foot, climb down the ladder, pass through the waterfall and take the second ladder down: [[\"Domain of Dragons\" Painting]] in the small storeroom. Its reward ([[Rock Heart]]) is at the Jagged Peak (part 2)."
             tags: [misc]
-            get: ["Domain of Dragons Painting"]
+            get: ["\"Domain of Dragons\" Painting"]
             verify: "The compass direction is unconfirmed: wiki.gg places the hidden room north-east of the Main Gate Plaza grace, by the moat on the way to the Specimen Storehouse; Fextralife only says the ladder is on the east side of the bridge with the burning boats."
           - id: 4
             text: "Hit the blank wall in that storeroom (illusory) and follow the water down to a coffin: resting in it carries you to the Castle Watering Hole (Shadow Keep Depths section below)."

@@ -576,9 +576,9 @@ sections:
             text: "[[Fort Gael]] (Caelid): corpse on the east side behind the fort, between two flamethrower carts."
             note: "FAI 15, 1 slot"
           - name: Fire's Deadly Sin
-            text: "[[Dominula, Windmill Village]] (Altus Plateau): once you have the [[Flightless Bird Painting]] from the Fortified Manor in Leyndell, Royal Capital, go to the cliff edge south of the Windmill Heights grace; the painter's spirit leaves the spell there."
+            text: "[[Dominula, Windmill Village]] (Altus Plateau): once you have the [[\"Flightless Bird\" Painting]] from the Fortified Manor in Leyndell, Royal Capital, go to the cliff edge south of the Windmill Heights grace; the painter's spirit leaves the spell there."
             note: "FAI 19, 1 slot"
-            missable: "Lost if you defeat [[Maliketh, the Black Blade]] before taking the [[Flightless Bird Painting]]: the Fortified Manor cannot be entered in the Ashen Capital."
+            missable: "Lost if you defeat [[Maliketh, the Black Blade]] before taking the [[\"Flightless Bird\" Painting]]: the Fortified Manor cannot be entered in the Ashen Capital."
       - id: inc-black-flame
         title: Black Flame
         items:

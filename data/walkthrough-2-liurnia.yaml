@@ -448,9 +448,9 @@ sections:
         note: "On the eastern plateau south-east of the Eastern Liurnia Lake Shore grace, north of Gate Town Bridge."
         items:
           - id: 1
-            text: "Rest at the [[Artist's Shack]] grace and look at the painting inside: [[Resurrection Painting]]. Its reward waits on the cliffs behind Caria Manor (Caria Manor chapter)."
+            text: "Rest at the [[Artist's Shack]] grace and look at the painting inside: [[\"Resurrection\" Painting]]. Its reward waits on the cliffs behind Caria Manor (Caria Manor chapter)."
             tags: [misc]
-            get: ["Resurrection Painting"]
+            get: ["\"Resurrection\" Painting"]
           - id: 2
             text: "A [[Leyndell Knight]] on horseback patrols south of the Artist's Shack. Defeat it: [[Dragon Cult Prayerbook]]. Leyndell Knights can also drop the [[Leyndell Knight Set]] and the [[Golden Greatshield]]."
             tags: [key, armor, weapon]
@@ -1206,7 +1206,7 @@ sections:
             tags: [spirit]
             get: ["Albinauric Ashes"]
           - id: 2
-            text: "With the [[Resurrection Painting]] from the Artist's Shack, go south-south-east of the grace to the graveyard on the eastern cliffs: the painter's spirit (invisible until you get close) waits by a toppled rock pillar behind a big rock. Reward: the [[Juvenile Scholar Set]] and a [[Larval Tear]]."
+            text: "With the [[\"Resurrection\" Painting]] from the Artist's Shack, go south-south-east of the grace to the graveyard on the eastern cliffs: the painter's spirit (invisible until you get close) waits by a toppled rock pillar behind a big rock. Reward: the [[Juvenile Scholar Set]] and a [[Larval Tear]]."
             tags: [armor, upgrade]
             get: ["Juvenile Scholar Set", "Larval Tear (Resurrection Painting)"]
           - id: 3

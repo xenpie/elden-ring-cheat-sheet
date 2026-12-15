@@ -841,13 +841,13 @@ sections:
           - name: "Prattling Pate \"Apologies\""
             wiki: "Prattling Pate Apologies"
             text: "[[Unsightly Catacombs]] ([[Altus Plateau]]): on a corpse by the lever that opens the gate to the boss room."
-          - name: "Prattling Pate \"You're Beautiful\""
+          - name: "Prattling Pate \"You're beautiful\""
             wiki: "Prattling Pate You're Beautiful"
             text: "[[Hermit Village]] ([[Mt. Gelmir]]): on a body against a house on the south side of the village."
           - name: "Prattling Pate \"Let's get to it\""
             wiki: "Prattling Pate Let's get to it"
             text: "[[Sainted Hero's Grave]] ([[Altus Plateau]]): by the entrance to the room with the shadow enemy whose death opens the boss door."
-          - name: "Prattling Pate \"My Beloved\""
+          - name: "Prattling Pate \"My beloved\""
             wiki: "Prattling Pate My Beloved"
             text: "[[Miquella's Haligtree]]: on a branch in the canopy, two branches down from where the [[Ordina, Liturgical Town]] teleporter drops you."
       - id: key-items-multiplayer
@@ -913,7 +913,7 @@ sections:
           - name: Perfumed Oil of Ranah
             text: "[[Cerulean Coast]]: on a corpse on the hill north-west of the [[Southern Nameless Mausoleum]] island, reached through the underground cave on the shore south of the Cerulean Coast West grace."
           - name: Rock Heart
-            text: "[[Jagged Peak]]: the reward of the [[Domain of Dragons Painting]], left by the painter's spirit at the vista south-west of the Jagged Peak Mountainside grace (see Paintings). Turns you into an ancient dragon when used while disrobed."
+            text: "[[Jagged Peak]]: the reward of the [[\"Domain of Dragons\" Painting]], left by the painter's spirit at the vista south-west of the Jagged Peak Mountainside grace (see Paintings). Turns you into an ancient dragon when used while disrobed."
           - name: "Lamenter's Mask"
             text: "[[Lamenter's Gaol]]: dropped by the [[Lamenter]] boss."
           - name: "Prattling Pate \"Lamentation\""
@@ -1090,28 +1090,28 @@ sections:
     order: 60
     note: "Pick up a wandering artist's painting, then go to the spot it was painted from (shown in the picture). The artist's spirit appears as you get close and leaves the reward on the ground."
     items:
-      - name: Homing Instinct Painting
+      - name: "\"Homing Instinct\" Painting"
         text: "[[Artist's Shack (Limgrave)]]: on the hill past the road north of the [[Waypoint Ruins]]. **Vista:** by a ruined arch at the cliffs north-west of the Seaside Ruins grace (south of the [[Dragon-Burnt Ruins]]). **Reward:** [[Incantation Scarab]]."
-      - name: Prophecy Painting
+      - name: "\"Prophecy\" Painting"
         text: "[[Stormveil Castle]]: in a room west of the heavily barricaded courtyard. **Vista:** at the cliff edge just north of the [[Church of Pilgrimage]] ([[Weeping Peninsula]]). **Reward:** [[Warhawk Ashes]]."
-      - name: Resurrection Painting
+      - name: "\"Resurrection\" Painting"
         text: "[[Artist's Shack (Liurnia of the Lakes)]]: on a cliff in eastern Liurnia. **Vista:** on a fallen stone pillar in the graveyard on the eastern cliffs behind [[Caria Manor]], south-south-east of the Behind Caria Manor grace. **Reward:** [[Juvenile Scholar Cap]], [[Juvenile Scholar Robe]] and a [[Larval Tear]]."
-      - name: Redmane Painting
+      - name: "\"Redmane\" Painting"
         text: "[[Sellia, Town of Sorcery]]: half-buried in sand under a balcony. **Vista:** at the edge of the ruins on the lower cliffs south to south-east of the [[Minor Erdtree (Dragonbarrow)]], north-east of [[Fort Faroth]]. **Reward:** [[Ash of War: Rain of Arrows]]."
-      - name: "Champion's Song Painting"
+      - name: "\"Champion's Song\" Painting"
         text: "[[The Shaded Castle]]: in a wooden structure north of the Shaded Castle Ramparts grace. **Vista:** on the high ground above the Rampartside Path grace where [[Ancient Dragon Lansseax]] can be fought, near the [[Sainted Hero's Grave]]. **Reward:** [[Harp Bow]]."
-      - name: Flightless Bird Painting
+      - name: "\"Flightless Bird\" Painting"
         text: "[[Leyndell, Royal Capital]]: in the bedroom with the Fortified Manor, First Floor grace. **Vista:** at the southern cliff edge of [[Dominula, Windmill Village]], south-south-east of the Windmill Heights grace. **Reward:** [[Fire's Deadly Sin]]."
         missable: "The painting is gone once you defeat [[Maliketh, the Black Blade]]."
-      - name: Sorcerer Painting
+      - name: "\"Sorcerer\" Painting"
         text: "[[Castle Sol]]: in the building in the middle of the castle, entered from above via the northern and western ramparts (ballista-manning [[Exile Soldier|Exile Soldier]] spirits). **Vista:** on the eastern edge of the giant stone bridge north-west of the [[Stargazers' Ruins]]; from the Snow Valley Ruins Overlook grace head west to the second bridge over the valley. **Reward:** [[Greathood]]."
-      - name: Incursion Painting
+      - name: "\"Incursion\" Painting"
         dlc: true
         text: "[[Artist's Shack (Gravesite Plain)]]: on the cliffs south-east of [[Prospect Town]]. **Vista:** on the rocks west of the Greatbridge, North grace (south of the lake north of the greatbridge), looking at the bridge to [[Belurat, Tower Settlement]]. **Reward:** [[Serpent Crest Shield]]."
-      - name: The Sacred Tower Painting
+      - name: "\"The Sacred Tower\" Painting"
         dlc: true
         text: "[[Gravesite Plain]]: in a small cave north-east of the [[Scorched Ruins]]. **Vista:** at a cliff edge south of the [[Northern Nameless Mausoleum]], above the Temple Town Ruins ([[Rauh Base]]); take the spiritspring on the north side of the Temple Town Ruins platform (sealed at first: break the stones up the rock wall south-west of it). The painter only appears once the Sealing Tree has been burned, which needs [[Messmer the Impaler]] and [[Romina, Saint of the Bud]] defeated. **Reward:** [[Spiraltree Seal]]."
-      - name: Domain of Dragons Painting
+      - name: "\"Domain of Dragons\" Painting"
         dlc: true
         text: "[[Shadow Keep]]: in a hidden storeroom below the area with the burning boats near the Main Gate Plaza grace. At the gap in the railing beside the corpse holding a Silver-Pickled Fowl Foot, climb down the ladder to the moat, walk through the waterfall next to it and take the second ladder down to the painting. **Vista:** at a north-facing cliff edge south-west of the Jagged Peak Mountainside grace: ride the spiritspring up, cross the natural stone bridge and drop down a short ledge. **Reward:** [[Rock Heart]]."
   - id: pots-bottles
