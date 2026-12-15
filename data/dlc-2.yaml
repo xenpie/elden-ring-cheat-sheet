@@ -54,7 +54,7 @@ sections:
             tags: [misc]
             get: ["Lost Ashes of War (Cerulean Coast)"]
           - id: 2
-            text: "From the grace go northeast around the fallen structure and through the opening in the cliff to a large gravestone guarded by a [[Demi-Human Swordmaster]] with a glowing sword. Head east past the blue worms into the triangular ravine: the [[Spirit Sword]] lies at the foot of the tall gravestone in the right-hand corner, among demi-humans."
+            text: "From the grace go northeast around the fallen structure and through the opening in the cliff to a large gravestone guarded by a [[Demi-Human Swordmaster]] with a glowing sword: this is [[Demi-Human Swordmaster Onze]], and killing him drops [[Starlight Shards]] once. Head east past the blue worms into the triangular ravine: the [[Spirit Sword]] lies at the foot of the tall gravestone in the right-hand corner, among demi-humans."
             tags: [weapon]
             get: ["Spirit Sword"]
           - id: 3

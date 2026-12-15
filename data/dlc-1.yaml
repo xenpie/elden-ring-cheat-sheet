@@ -704,6 +704,12 @@ sections:
         items:
           - id: 1
             text: "Drop down right of the gate into the cavern, follow the cliffside path left to the waterfall, climb the ladder into the room and pull the lever across the hall to open the gate."
+          - id: 6
+            text: "On the way to the lever, about 90 m south-south-west of the Castle Ensis Checkpoint grace, a corpse on a rooftop by the waterfall holds [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
+          - id: 7
+            text: "About 70 m south-west of the Castle Ensis Checkpoint grace, a glowing pickup on a lookout platform: [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 2
             text: "Cross the bridge with four Messmer Soldiers, go south along the cliff and up the stairs past the Noble Sorcerers: defeat [[Moonrithyll, Carian Knight]] outside the chapel for [[Moonrithyll's Knight Sword]]."
             tags: [invader, weapon]
@@ -1138,6 +1144,9 @@ sections:
             text: "On the eastern shore of the lake around the cathedral: [[Greater Potentate's Cookbook [4]]]."
             tags: [cookbook]
             get: ["Greater Potentate's Cookbook [4]"]
+          - id: 6
+            text: "About 150 m south-east of the Cathedral of Manus Metyr grace, pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 5
             text: "South-west of the cathedral, at the edge of the shallow lake: a [[Remembrance Duplication Coffin]]. Like a [[Walking Mausoleum]] it copies one Remembrance of a boss you have beaten (even one already traded), once per playthrough, so you can take both of [[Finger Reader Enia]]'s rewards for it. The other two coffins are at the Finger Ruins of Rhia and below Fingerstone Hill (part 2)."
             tags: [misc]

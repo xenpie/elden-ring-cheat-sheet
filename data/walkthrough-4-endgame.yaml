@@ -196,6 +196,9 @@ sections:
             text: "About 280 m east-north-east of the Moonlight Altar grace (40 m higher), in front of the [[Cathedral of Manus Celes]] fight [[Glintstone Dragon Adula]] (it appears here even if you drove it off at the Three Sisters). Reward: 120,000 runes, [[Adula's Moonblade]], three [[Dragon Heart]]s."
             tags: [boss, sorcery, upgrade]
             get: [Adula's Moonblade, "Dragon Heart (Glintstone Dragon Adula)"]
+          - id: 3
+            text: "In and around the cathedral, all within about 70 m of the Cathedral of Manus Celes grace and on its level (most of them west of it), pick up 11 [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 2
             text: "Inside the cathedral, drop through the hole in the floor at the back, next to the Cathedral of Manus Celes grace, and follow the tunnel to the chamber with Ranni's body. Place the [[Dark Moon Ring]] on her hand and, after the cutscene, take the [[Dark Moon Greatsword]]."
             tags: [npc, weapon]
@@ -681,6 +684,9 @@ sections:
             text: "A [[Death Rite Bird]] waits on the middle ledge west of the Castle Sol Main Gate grace (down from the Snow Valley Ruins Overlook); unlike the other base-game Death Rite Birds it is there day and night. Reward: 77,000 runes, [[Death Ritual Spear]]."
             tags: [boss, weapon]
             get: [Death Ritual Spear]
+          - id: 14
+            text: "About 250 m west-south-west of the Castle Sol Main Gate grace (about 40 m higher), a short way north-west of the Death Rite Bird, pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 2
             text: "On the dagger-shaped cliff just south of the Castle Sol Main Gate grace, defeat the [[Tibia Mariner]]. Reward: a [[Deathroot]] and [[Helphen's Steeple]]."
             tags: [boss, key, weapon]
@@ -751,6 +757,9 @@ sections:
             text: "About 220 m north-east of the Foot of the Forge grace (south of Giants' Gravepost), a [[Golden Seed]] lies under a golden tree."
             tags: [upgrade]
             get: ["Golden Seed (Flame Peak)"]
+          - id: 9
+            text: "About 310 m north-east of the Foot of the Forge grace (about 30 m higher), a little further on past that golden tree, pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 6
             text: "Follow the cliff path that starts north-east of Foot of the Forge (watch for Fingercreepers) to a stone basin on a ledge above Giants' Gravepost: [[Crimsonwhorl Bubbletear]]."
             tags: [crystal]

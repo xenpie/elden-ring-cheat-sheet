@@ -11,7 +11,7 @@ sections:
     groups:
       - id: liurnia-lake-facing-cliffs
         title: Lake-Facing Cliffs
-        note: "First grace of Liurnia, on the cliff above the Stillwater Cave. Buy 3 Stonesword Keys before the Liurnia dungeons, from the Twin Maiden Husks (4,000 each) or the Isolated Merchant on the Weeping Peninsula (2,000 each). With the key below the Ruined Labyrinth they pay for the Cliffbottom (1), Black Knife (1) and Academy Crystal Cave (2) seals."
+        note: "First grace of Liurnia, on the cliff above the Stillwater Cave. You may want to stock up on Stonesword Keys: the Cliffbottom (1), Black Knife (1) and Academy Crystal Cave (2) seals ahead need 4, and the list finds only one before them (below the Ruined Labyrinth). The Twin Maiden Husks sell three (4,000 each), the Isolated Merchant on the Weeping Peninsula three (2,000 each)."
         items:
           - id: 1
             text: "Rest at the [[Lake-Facing Cliffs]] grace. If you freed [[Boc the Seamster]] in Limgrave and helped him in the Coastal Cave, he kneels by the grace (rest once if he is not there yet). Exhaust his dialogue: from now on he alters armor wherever he sits."

@@ -393,7 +393,7 @@ sections:
             tags: [npc, gesture]
             get: ["Extreme Repentance"]
           - id: 4
-            text: "Rest or reload and talk to Patches again: his shop opens. Buy [[Margit's Shackle]] (5,000), the [[Parrying Dagger]], [[Horse Crest Wooden Shield]] and [[Missionary's Cookbook [2]]], plus his [[Stonesword Key]] (5,000): the Fringefolk Hero's Grave needs it. He also stocks a [[Sacrificial Twig]] (5,000), [[Grace Mimic]] and [[Fan Daggers]]. His [[Estoc]] only appears once he has left Murkwater Cave."
+            text: "Rest or reload and talk to Patches again: his shop opens. Buy [[Margit's Shackle]] (5,000), the [[Parrying Dagger]], [[Horse Crest Wooden Shield]] and [[Missionary's Cookbook [2]]]. He also stocks a [[Stonesword Key]] (5,000), a [[Sacrificial Twig]] (5,000), [[Grace Mimic]] and [[Fan Daggers]]. You may want his key: the Fringefolk Hero's Grave seal needs 2, and the list finds one fewer than its seals need on this page. His [[Estoc]] only appears once he has left Murkwater Cave."
             tags: [npc, weapon, cookbook, key, talisman]
             get: ["Margit's Shackle", "Parrying Dagger", "Horse Crest Wooden Shield", "Missionary's Cookbook [2]", "Sacrificial Twig"]
           - id: 5

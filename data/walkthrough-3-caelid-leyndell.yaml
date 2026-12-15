@@ -194,6 +194,9 @@ sections:
             text: "On the cliff south of the grace, a group of [[Wandering Noble|Wandering Nobles]] kneels among stone coffins. The one kneeling at the western end is a disguised [[Troll]]: kill it for a [[Larval Tear]]."
             tags: [elite, upgrade]
             get: ["Larval Tear (Caelid Highway South)"]
+          - id: 11
+            text: "About 80 m west-south-west of the Caelid Highway South grace, pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 10
             text: "Optional farm: the same nobles rarely drop the [[Noble's Slender Sword]] (only the sword-wielding ones, not those carrying a sword and a torch)."
             tags: [weapon]
@@ -361,6 +364,9 @@ sections:
             text: "Reach the [[Church of the Plague]] (through the Sellia Backstreets, which open once the three braziers in Sellia are lit, see the next group; the church is about 240 m south-east of the Sellia Backstreets grace and 60 m higher, or down the spiritspring south-west of Fort Faroth). Pick up the [[Sacred Tear]] in front of the Marika statue."
             tags: [upgrade]
             get: ["Sacred Tear (Church of the Plague)"]
+          - id: 9
+            text: "About 70 m east-north-east of the Church of the Plague grace, pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 5
             text: "Talk to [[Millicent]] slumped against the wall and give her the [[Unalloyed Gold Needle]]. Rest at the grace, talk to her again once she stands: she gives you the [[Prosthesis-Wearer Heirloom]]. Exhaust her dialogue."
             tags: [npc, talisman]
@@ -598,7 +604,7 @@ sections:
             tags: [boss, sorcery]
             get: ["Crystal Torrent"]
           - id: 6
-            text: "Later, after Mt. Gelmir (Sellen's quest): once Sellen has given you the [[Sellian Sealbreaker]] (after you showed her the [[Comet Azur]] from Primeval Sorcerer Azur on Mt. Gelmir), open the magic barrier near the bottom of the cave, guarded by a sorcerer. Talk to [[Master Lusat]] for [[Stars of Ruin]], then report back to Sellen at the Waypoint Ruins."
+            text: "Later, after Mt. Gelmir (Sellen's quest): once Sellen has given you the [[Sellian Sealbreaker]] (after you showed her the [[Comet Azur]] from Primeval Sorcerer Azur on Mt. Gelmir), open the magic barrier near the bottom of the cave, guarded by a sorcerer. Talk to [[Master Lusat]] for [[Stars of Ruin]], then report back to Sellen at the Waypoint Ruins: she gives you [[Starlight Shards]]."
             tags: [npc, sorcery]
             get: ["Stars of Ruin"]
           - id: 7
@@ -691,6 +697,9 @@ sections:
             text: "Boss: [[Flying Dragon Greyll]] on the [[Farum Greatbridge]] (grace at its northern end). Drops a [[Dragon Heart]]."
             tags: [boss, upgrade]
             get: ["Dragon Heart (Flying Dragon Greyll)"]
+          - id: 4
+            text: "About 150 m north-east of the Farum Greatbridge grace (about 40 m higher), pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 2
             text: "[[Lenne's Rise]]: the door is sealed. Use the spiritspring next to the tower to jump with Torrent onto the roof and drop onto the southern balcony, then ride the lift and climb to the top: chest with a [[Memory Stone]]. Watch out for the poison swamp around the tower."
             tags: [upgrade]
@@ -1104,7 +1113,7 @@ sections:
         note: "Follow the road north-east from the Altus Highway Junction to the broken bridge."
         items:
           - id: 1
-            text: "Touch the [[Forest-Spanning Greatbridge]] grace. The Nomadic Merchant here sells the [[Ancient Dragon Apostle's Cookbook [2]]], the [[Red Crest Heater Shield]], [[Scorpion Kite Shield]], [[Crossed-Tree Towershield]], [[Tree Surcoat]], Stonesword Keys and two notes. Buy his three Stonesword Keys now (4,000 each): the seals of Wyndham Ruins, Seethewater Cave and Wyndham Catacombs need more keys than you will have found by then."
+            text: "Touch the [[Forest-Spanning Greatbridge]] grace. The Nomadic Merchant here sells the [[Ancient Dragon Apostle's Cookbook [2]]], the [[Red Crest Heater Shield]], [[Scorpion Kite Shield]], [[Crossed-Tree Towershield]], [[Tree Surcoat]], Stonesword Keys and two notes. You may want to stock up here: he sells three Stonesword Keys (4,000 each), and the seals of Wyndham Ruins, Seethewater Cave and Wyndham Catacombs ahead need more keys than the list finds by then."
             tags: [cookbook, weapon, armor]
             get: ["Ancient Dragon Apostle's Cookbook [2]", "Red Crest Heater Shield", "Scorpion Kite Shield", "Crossed-Tree Towershield", "Tree Surcoat"]
           - id: 2
@@ -1300,6 +1309,9 @@ sections:
             text: "On the inner east wall (ladder from the courtyard's east side), loot the [[Perfume Bottle]]. Search the castle rooftops for the [[Perfumer's Cookbook [2]]]: it lies about 40 m north of the Shaded Castle Inner Gate grace and about 20 m above it."
             tags: [cookbook]
             get: ["Perfumer's Cookbook [2]", "Perfume Bottle (Shaded Castle)"]
+          - id: 11
+            text: "About 80 m north of the Shaded Castle Inner Gate grace, pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 10
             text: "The Depraved Perfumers in and around the castle drop the pieces of the [[Depraved Perfumer Set]]; the [[Cleanrot Knight]]s here can drop the [[Cleanrot Knight's Sword]]."
             tags: [armor, weapon]
@@ -1429,6 +1441,9 @@ sections:
             text: "[[Hermit Village]] (up the hill east of the Craftsman's Shack): behind the southernmost house, a corpse holds the [[Hierodas Glintstone Crown]]; against the side of the house next to it lies the [[Prattling Pate \"You're beautiful\"]] (needed for Boc's best outcome)."
             tags: [armor, misc, npc]
             get: ["Hierodas Glintstone Crown", "Prattling Pate \"You're beautiful\""]
+          - id: 8
+            text: "In [[Hermit Village]], about 230 m east-north-east of the Craftsman's Shack grace (about 30 m higher), pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 2
             text: "In the house at the north-west end of the village, a corpse holds the rest of the [[Errant Sorcerer Set]]: the robe (in its altered form; change it back with Alter Garments), manchettes and boots."
             tags: [armor]
@@ -1488,7 +1503,7 @@ sections:
             tags: [weapon]
             get: ["Scavenger's Curved Sword"]
           - id: 5
-            text: "Climb the ladder past the Grafted Scion and take the next ladder on the left to the Nomadic Merchant (Mt. Gelmir) on his ledge (from the Ninth Mt. Gelmir Campsite: cross the rope bridge east, climb the rocks and take the ladder down): [[Nomadic Warrior's Cookbook [20]]], [[Confessor Set]], [[Guilty Hood]] and one Stonesword Key (5,000; buy it)."
+            text: "Climb the ladder past the Grafted Scion and take the next ladder on the left to the Nomadic Merchant (Mt. Gelmir) on his ledge (from the Ninth Mt. Gelmir Campsite: cross the rope bridge east, climb the rocks and take the ladder down): [[Nomadic Warrior's Cookbook [20]]], [[Confessor Set]], [[Guilty Hood]] and one Stonesword Key (5,000)."
             tags: [cookbook, armor]
             get: ["Nomadic Warrior's Cookbook [20]", "Confessor Set", "Guilty Hood"]
           - id: 6
@@ -1507,6 +1522,9 @@ sections:
             text: "Boss: [[Full-Grown Fallingstar Beast]] in the large crater south of the [[Ninth Mt. Gelmir Campsite]] grace. Drops the [[Fallingstar Beast Jaw]]."
             tags: [boss, weapon]
             get: ["Fallingstar Beast Jaw"]
+          - id: 10
+            text: "About 100 m south of the Ninth Mt. Gelmir Campsite grace (about 50 m higher), pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
           - id: 7
             text: "West of the Ninth Mt. Gelmir Campsite (north-west of the Road of Iniquity), past the Fallingstar Beast's crater, a [[Golden Seed]] lies under a golden sapling."
             tags: [upgrade]

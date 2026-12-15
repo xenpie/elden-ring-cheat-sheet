@@ -19,9 +19,8 @@ Question per step: can it be done now, having done only what the list said so fa
 
 Fixed by wording and pointers; no step was moved, so saved ticks stay valid.
 - Stonesword Keys: following the list, the stock fell to -4 in early Liurnia and to -1 at
-  Wyndham Catacombs. Purchase instructions were added (3 keys before the Liurnia dungeons,
-  Patches's key before the Fringefolk Hero's Grave, the Forest-Spanning Greatbridge merchant's
-  3 keys and the Mt. Gelmir merchant's key). An unlisted free key below the Ruined Labyrinth was
+  Wyndham Catacombs. Advice to stock up was added at the points before the shortage (first Liurnia grace, Patches,
+  the Forest-Spanning Greatbridge merchant). An unlisted free key below the Ruined Labyrinth was
   added as a step. The seal costs were read from the scripts (1 or 2 keys).
 - Imbued Sword Keys: exactly three exist for three waygates. The third belfry and the Chapel of
   Anticipation return now say which key they wait for.
@@ -69,12 +68,20 @@ hold. Corrected: Patches does not sell the Estoc at Murkwater Cave; the Twin Mai
 grace in Liurnia has been reached; Gostoc's bell bearing does carry the Ancient Dragon Smithing
 Stone once he has been spoken to in the throne room.
 
-## Remembrance duplication (open decision)
+## Remembrance duplication (no change needed)
 
-Verified from the scripts: 10 duplications per playthrough (7 Walking Mausoleums, 3 Remembrance
+Verified from the scripts: 10 duplications per journey (7 Walking Mausoleums, 3 Remembrance
 Duplication Coffins), one use each. The two at the Mausoleum Compound cannot copy demigod
-Remembrances. 25 Remembrances give 51 rewards, so 15 or 16 rewards cannot be obtained in one
-playthrough. Most boss steps still say "duplicate it to get both".
+Remembrances. 25 Remembrances give 51 rewards, so the rest waits for a later journey, which the
+checklist's NG+ tracking is for. Owner's decision: this is as intended.
+
+## Owner's feedback applied
+
+- Stonesword Key advice is worded as advice ("you may want to stock up"), inside existing steps
+  and notes, never as its own checkbox: the player decides when to buy and spend keys.
+- Every Starlight Shards pickup is a step: 27 fixed pickups (11 of them in one step at the
+  Cathedral of Manus Celes), Sellen's gift and the one-time drop of Demi-Human Swordmaster Onze
+  on the Cerulean Coast.
 
 ## Still needs a look in the game (added by these checks)
 
@@ -82,7 +89,8 @@ playthrough. Most boss steps still say "duplicate it to get both".
   refuted in the scripts.
 - Verdigris Discus: reachable on foot, or only through the Imbued Sword Key sending gate.
 - New steps located by coordinates only, way in not in the data: the Stonesword Key below the
-  Ruined Labyrinth; the Starlight Shards on the platform above the Gate Town Bridge grace.
+  Ruined Labyrinth; the Starlight Shards above the Gate Town Bridge grace, the two at Castle
+  Ensis, and whether any of the eleven at the Cathedral of Manus Celes lie inside the building.
 - Converted Tower: whether the Torrent double-jump onto the balcony works.
 - Corhyn at the Roundtable Hold: if he says nothing new after an Altus grace, rest and retry.
 - Diallos: when exactly he leaves for Jarburg. Bernahl: whether he sells before the first
