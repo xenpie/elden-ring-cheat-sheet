@@ -36,6 +36,7 @@ sections:
             text: "[[Liurnia of the Lakes]]: give the [[Academy Scroll]] (graveyard west of the Lake-Facing Cliffs grace) to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 600 runes."
             note: "INT 12, 1 slot"
             missable: "Lost if Sellen, Miriel and Seluvis all die before any of them receives the Academy Scroll."
+            verify: "wiki.gg says Count Ymir (DLC) also accepts scrolls, which would keep this obtainable after Sellen, Miriel and Seluvis are dead; Fextralife does not confirm."
           - name: Great Glintstone Shard
             text: "[[Liurnia of the Lakes]]: give the [[Academy Scroll]] to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 2,000 runes. In the DLC, [[Count Ymir, High Priest|Count Ymir]] sells it for 2,000 from your first visit."
             note: "INT 16, 1 slot"
@@ -44,20 +45,23 @@ sections:
             text: "[[Academy of Raya Lucaria]]: pick up the [[Conspectus Scroll]] in the room to the left after leaving the Schoolhouse Classroom grace, give it to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 12,000 runes."
             note: "INT 36, 1 slot"
             missable: "Lost if Sellen, Miriel and Seluvis all die before any of them receives the Conspectus Scroll."
+            verify: "wiki.gg says Count Ymir (DLC) also accepts scrolls, which would keep this obtainable after Sellen, Miriel and Seluvis are dead; Fextralife does not confirm."
           - name: Comet
-            text: "[[Academy of Raya Lucaria]]: in the passage leading to the Debate Parlor, strike the empty bookcase; it is an illusory wall hiding a corpse with the spell."
+            text: "[[Academy of Raya Lucaria]]: in the passage leading to the Debate Parlor, strike the empty bookcase; it is an illusory wall hiding the spell."
             note: "INT 52, 1 slot"
+            verify: "Fextralife's Academy walkthrough puts Comet in a chest in this hidden room; wiki.gg's Comet page says it is on a corpse."
           - name: Shard Spiral
             text: "[[Academy of Raya Lucaria]]: sold by [[Sorceress Sellen]] for 8,000 runes once you take her side against [[Witch-Hunter Jerren]] in the Grand Library, late in her quest."
             note: "INT 27, 1 slot"
-            missable: "Lost if Sellen dies before you reach that point of her quest."
+            missable: "Lost if you side with [[Witch-Hunter Jerren]] (the red sign) or Sellen dies earlier in her quest; her Bell Bearing does not carry this spell."
           - name: Glintstone Stars
-            text: "[[Waypoint Ruins]] (Limgrave): sold by [[Sorceress Sellen]] for 3,000 runes. [[Gowry]] at [[Gowry's Shack]] (Caelid) also sells it for 3,000 once his shop opens."
+            text: "[[Waypoint Ruins]] (Limgrave): sold by [[Sorceress Sellen]] for 3,000 runes. [[Gowry]] at [[Gowry's Shack]] (Caelid) also sells it for 3,000 once his shop opens. Also sold by the [[Twin Maiden Husks]] once you give them [[Sellen's Bell Bearing]] or [[Gowry's Bell Bearing]]."
             note: "INT 12, 1 slot"
           - name: Star Shower
             text: "[[Academy of Raya Lucaria]]: give the [[Conspectus Scroll]] to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 10,000 runes."
             note: "INT 24, 1 slot"
             missable: "Lost if Sellen, Miriel and Seluvis all die before any of them receives the Conspectus Scroll."
+            verify: "wiki.gg says Count Ymir (DLC) also accepts scrolls, which would keep this obtainable after Sellen, Miriel and Seluvis are dead; Fextralife does not confirm."
           - name: Glintstone Arc
             text: "[[Waypoint Ruins]] (Limgrave): sold by [[Sorceress Sellen]] for 1,500 runes; [[Thops]] at the [[Church of Irith]] sells it for the same. Starting sorcery of the [[Astrologer]]."
             note: "INT 13, 1 slot"
@@ -68,11 +72,11 @@ sections:
             text: "[[Weeping Peninsula]]: dropped by the [[Demi-Human Queen]] in the [[Demi-Human Forest Ruins]] in the middle of the peninsula's forest."
             note: "INT 18, 1 slot"
           - name: Cannon of Haima
-            text: "[[Liurnia of the Lakes]]: chest at the top of the [[Converted Fringe Tower]] in the northeast. Put on a glintstone crown and perform the [[Gestures|Erudition]] gesture on the message inside to reveal the ladder. Same chest as [[Gavel of Haima]]."
+            text: "[[Liurnia of the Lakes]]: chest at the top of the [[Converted Fringe Tower]] in the northeast. Put on a Karolos, Lazuli, Olivinus, Twinsage or Witch's Glintstone Crown (the Haima, Hierodas, Azur and Lusat crowns do not work) and perform the [[Gestures|Erudition]] gesture in front of the statue inside to break the seal. Same chest as [[Gavel of Haima]]."
             note: "INT 25, 1 slot"
             missable: "Erudition comes only from [[Thops]]; killing him before you give him the spare Academy Glintstone Key locks this chest."
           - name: Gavel of Haima
-            text: "[[Liurnia of the Lakes]]: same chest as [[Cannon of Haima]] at the top of the [[Converted Fringe Tower]] (glintstone crown plus the [[Gestures|Erudition]] gesture)."
+            text: "[[Liurnia of the Lakes]]: same chest as [[Cannon of Haima]] at the top of the [[Converted Fringe Tower]] (Karolos, Lazuli, Olivinus, Twinsage or Witch's Glintstone Crown plus the [[Gestures|Erudition]] gesture)."
             note: "INT 25, 1 slot"
             missable: "Erudition comes only from [[Thops]]; killing him before you give him the spare Academy Glintstone Key locks this chest."
           - name: Shatter Earth
@@ -106,6 +110,7 @@ sections:
             text: "[[Sellia Hideaway]] (Caelid): show [[Sorceress Sellen]] the [[Comet Azur]] to receive the [[Sellian Sealbreaker]], then break the seal at the bottom of the hideaway and talk to [[Master Lusat|Primeval Sorcerer Lusat]]. The hideaway entrance is an illusory wall in the cliff behind a large gravestone north of the [[Church of the Plague]]."
             note: "INT 43, 1 slot"
             tags: [legendary]
+            missable: "Lost if Sellen is killed before she gives you the Sellian Sealbreaker."
           - name: Founding Rain of Stars
             text: "[[Mountaintops of the Giants]]: chest at the top of [[Heretical Rise]]. Walk across the invisible bridge that starts northeast of the Snow Valley Ruins Overlook grace, then follow the faint trail of mist up to a balcony entrance."
             note: "INT 52, 2 slots"
@@ -124,6 +129,7 @@ sections:
             text: "[[Limgrave]]: give the [[Royal House Scroll]] to [[Sorceress Sellen]], [[Miriel, Pastor of Vows]] or [[Preceptor Seluvis]], then buy it for 1,500 runes."
             note: "INT 14, 1 slot"
             missable: "Lost if Sellen, Miriel and Seluvis all die before any of them receives the Royal House Scroll."
+            verify: "wiki.gg says Count Ymir (DLC) also accepts scrolls, which would keep this obtainable after Sellen, Miriel and Seluvis are dead; Fextralife does not confirm."
           - name: Carian Phalanx
             text: "[[Seluvis's Rise]] (Liurnia): sold by [[Preceptor Seluvis]] for 12,000 runes. In the DLC, [[Count Ymir, High Priest|Count Ymir]] sells it for the same."
             note: "INT 34, 1 slot"
@@ -134,7 +140,7 @@ sections:
             text: "[[Cuckoo's Evergaol]] (west Liurnia): dropped by [[Bols, Carian Knight]]."
             note: "INT 29, 1 slot"
           - name: Magic Downpour
-            text: "[[Carian Study Hall]] (Liurnia): dropped by [[Preceptor Miriam]], who invades in the normal, upright study hall. Fight her before you place the [[Carian Inverted Statue]]."
+            text: "[[Carian Study Hall]] (Liurnia): dropped by [[Preceptor Miriam]], who attacks you in the normal, upright study hall. If you have already placed the [[Carian Inverted Statue]], take it off the pedestal to turn the hall upright again."
             note: "INT 15, 1 slot"
           - name: Lucidity
             text: "[[Carian Study Hall]] (Liurnia): place the [[Carian Inverted Statue]] (from [[Ranni the Witch]]'s questline) on the altar, then defeat [[Preceptor Miriam]] when she invades the inverted hall."
@@ -180,16 +186,16 @@ sections:
             text: "[[Witchbane Ruins]] (Weeping Peninsula): corpse in the underground cell next to the imprisoned Sellen."
             note: "INT 23, 1 slot"
           - name: Night Shard
-            text: "[[Gowry's Shack]] (Caelid): sold by [[Gowry]] for 4,000 runes once his shop opens, after [[Millicent]] receives the [[Unalloyed Gold Needle]]."
+            text: "[[Gowry's Shack]] (Caelid): sold by [[Gowry]] for 4,000 runes once his shop opens, after [[Millicent]] receives the [[Unalloyed Gold Needle]]. Also sold by the [[Twin Maiden Husks]] once you give them [[Gowry's Bell Bearing]]."
             note: "INT 18, 1 slot"
           - name: Night Comet
             text: "[[Sellia, Town of Sorcery]] (Caelid): chest in the middle of town behind a magic barrier; light the brazier on top of the southwest tower to remove it."
             note: "INT 38, 1 slot"
           - name: Night Maiden's Mist
-            text: "[[Gowry's Shack]] (Caelid): sold by [[Gowry]] for 5,000 runes once his shop opens."
+            text: "[[Gowry's Shack]] (Caelid): sold by [[Gowry]] for 5,000 runes once his shop opens. Also sold by the [[Twin Maiden Husks]] once you give them [[Gowry's Bell Bearing]]."
             note: "INT 14, 1 slot"
           - name: Unseen Blade
-            text: "[[Mirage Rise]] (north Altus Plateau): chest at the top of the tower. Touch the three seals (southwest, east, and further east behind an illusory rock) to make the tower appear."
+            text: "[[Mirage Rise]] (north Altus Plateau): chest at the top of the tower. Touch the three seals (one right beside the imp statue, one in an alcove to the south-southwest, and one further east near the broken bridge, under an illusory rock) to make the tower appear."
             note: "INT 12, 1 slot"
           - name: Unseen Form
             text: "[[Mirage Rise]] (north Altus Plateau): same chest as [[Unseen Blade]] at the top of the tower."
@@ -257,14 +263,14 @@ sections:
           - name: Magma Shot
             text: "[[Volcano Manor]]: reward from [[Tanith]] for your first assassination request ([[Old Knight Istvan]]). If you complete that request after defeating Rykard, the spell lies in the Drawing Room instead."
             note: "INT 19, FAI 10, 1 slot"
+            verify: "Both wikis say the first request still works after Rykard (the spell then lies in the Drawing Room); no source says whether the first Letter from Volcano Manor can still be picked up if you had not taken it before he died."
           - name: Roiling Magma
             text: "[[Mt. Gelmir]]: corpse inside the [[Hermit's Shack]] on the south side of the mountain, reached by the route that loops around the north of Volcano Manor."
             note: "INT 21, FAI 12, 1 slot"
           - name: Gelmir's Fury
-            text: "[[Volcano Manor]]: reward from [[Recusant Bernahl]] in the Drawing Room after you help him defeat [[Vargram the Raging Wolf]] and [[Errant Sorcerer Wilhelm]] (his request)."
+            text: "[[Volcano Manor]]: reward from [[Recusant Bernahl]] in the Drawing Room after you help him defeat [[Vargram the Raging Wolf]] and [[Errant Sorcerer Wilhelm]] (his request). If he never gave it to you (he leaves the manor once you talk to him after Rykard's death), he drops it when he invades north of the Beside the Great Bridge grace in [[Crumbling Farum Azula]]."
             note: "INT 28, FAI 15, 1 slot"
             missable: "Lost if Bernahl dies before you join Volcano Manor."
-            verify: "Roundtable Hold alone says the request must also be done before Rykard is killed and before reaching Crumbling Farum Azula; Fextralife and wiki.gg do not mention this."
           - name: Rykard's Rancor
             text: "[[Roundtable Hold]]: trade the [[Remembrance of the Blasphemous]] (from [[Rykard, Lord of Blasphemy]]) with [[Finger Reader Enia]]. The other choice is the [[Blasphemous Blade]]."
             note: "INT 40, FAI 18, 2 slots"
@@ -314,7 +320,7 @@ sections:
             text: "[[Liurnia of the Lakes]]: dropped by a lone thorn sorcerer standing among fire slugs northwest of the Artist's Shack, below the Fire Monk camp by the [[Church of Vows]]."
             note: "FAI 24, 1 slot"
           - name: Briars of Punishment
-            text: "[[Mountaintops of the Giants]]: next to a dead tree on the western cliff edge beside three Fire Monks, at the south end of the long stone bridge north of the [[Zamor Ruins]] (an archer golem stands at the far end)."
+            text: "[[Mountaintops of the Giants]]: next to a dead tree on the western cliff edge beside three thorn sorcerers, at the south end of the long stone bridge north of the [[Zamor Ruins]] (an archer golem stands at the far end)."
             note: "FAI 21, 1 slot"
           - name: Mantle of Thorns
             dlc: true
@@ -354,8 +360,9 @@ sections:
       Incantation teachers: [[Brother Corhyn]] (Roundtable Hold, later the Altus Plateau,
       Leyndell and the Mountaintops), [[Miriel, Pastor of Vows]] ([[Church of Vows]]),
       [[D, Hunter of the Dead]] (Roundtable Hold) and [[Gowry]] (Caelid). Prayerbooks add stock
-      to Corhyn or Miriel; prayerbook spells are lost only if both of them die before either
-      receives the book.
+      to Corhyn or Miriel; prayerbook spells are lost if both of them die before either
+      receives the book. The [[Two Fingers' Prayerbook]] (Fortified Manor, Leyndell) must also
+      be picked up before [[Maliketh, the Black Blade]] is defeated.
     groups:
       - id: inc-two-fingers
         title: Two Fingers
@@ -371,16 +378,16 @@ sections:
             note: "FAI 15, 1 slot"
             missable: "Lost if you light the [[Forge of the Giants]] before it appears in Corhyn's stock."
           - name: Lord's Heal
-            text: "[[Roundtable Hold]] / [[Church of Vows]]: give the [[Two Fingers' Prayerbook]] (Leyndell) to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]], then buy it for 8,000 runes."
+            text: "[[Roundtable Hold]] / [[Church of Vows]]: give the [[Two Fingers' Prayerbook]] (Fortified Manor, Leyndell, Royal Capital) to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]], then buy it for 8,000 runes."
             note: "FAI 20, 1 slot"
-            missable: "Lost if Corhyn and Miriel both die before either receives the prayerbook."
+            missable: "Lost if you defeat [[Maliketh, the Black Blade]] before picking up the [[Two Fingers' Prayerbook]] (the Fortified Manor is sealed once Leyndell turns to ash), or if Corhyn and Miriel both die before either receives the prayerbook."
           - name: Cure Poison
             text: "[[Roundtable Hold]]: sold by [[Brother Corhyn]] for 1,000 runes."
             note: "FAI 10, 1 slot"
           - name: Lord's Aid
             text: "[[Roundtable Hold]] / [[Church of Vows]]: give the [[Two Fingers' Prayerbook]] to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]], then buy it for 2,500 runes."
             note: "FAI 12, 1 slot"
-            missable: "Lost if Corhyn and Miriel both die before either receives the prayerbook."
+            missable: "Lost if you defeat [[Maliketh, the Black Blade]] before picking up the [[Two Fingers' Prayerbook]] (the Fortified Manor is sealed once Leyndell turns to ash), or if Corhyn and Miriel both die before either receives the prayerbook."
           - name: Magic Fortification
             text: "[[Roundtable Hold]]: sold by [[Brother Corhyn]] for 3,500 runes."
             note: "FAI 10, 1 slot"
@@ -419,7 +426,7 @@ sections:
             text: "[[Corpse-Stench Shack]] (Mt. Gelmir): inside the shack east of the broken stone bridge on the Road of Iniquity; [[Anastasia, Tarnished-Eater]] invades here."
             note: "FAI 25, 1 slot"
           - name: Barrier of Gold
-            text: "[[Leyndell, Royal Capital]]: invisible teardrop scarab (follow its glowing footprints) rolling along the lower path reached by the lift north of the Erdtree Sanctuary grace, near where Godfrey's golden shade is fought."
+            text: "[[Leyndell, Royal Capital]]: invisible teardrop scarab (follow its glowing footprints) rolling along the lower path north of the Erdtree Sanctuary, reached by the lift west of the Erdtree Sanctuary grace (where Godfrey's golden shade is fought)."
             note: "FAI 24, 1 slot"
             missable: "Lost once [[Maliketh, the Black Blade]] is defeated and Leyndell turns to ash."
           - name: Golden Lightning Fortification
@@ -488,7 +495,7 @@ sections:
           - name: Discus of Light
             text: "[[Altus Plateau]]: sold by [[Brother Corhyn]] for 11,000 runes once you tell him where [[Goldmask]] is and he moves next to him."
             note: "INT 13, FAI 13, 1 slot"
-            missable: "Lost if Corhyn dies before it appears in his stock."
+            missable: "Lost if Corhyn dies, or you light the [[Forge of the Giants]], before it appears in his stock."
           - name: Triple Rings of Light
             text: "[[Elphael, Brace of the Haligtree]]: from the Prayer Room grace go out onto the walkway and drop one level using the roofs on the right. The sealed room under the Prayer Room needs one [[Stonesword Key]]; the chest inside holds the spell."
             note: "INT 23, FAI 23, 1 slot"
@@ -531,7 +538,7 @@ sections:
             text: "[[Roundtable Hold]]: sold by [[Brother Corhyn]] for 800 runes."
             note: "FAI 10, 1 slot"
           - name: Giantsflame Take Thee
-            text: "[[Roundtable Hold]] / [[Church of Vows]]: give the [[Giant's Prayerbook]] (Guardian's Garrison, Mountaintops of the Giants) to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]], then buy it for 13,000 runes."
+            text: "[[Roundtable Hold]] / [[Church of Vows]]: give the [[Giant's Prayerbook]] ([[Guardians' Garrison]], Mountaintops of the Giants) to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]], then buy it for 13,000 runes."
             note: "FAI 30, 2 slots"
             missable: "Lost if Corhyn and Miriel both die before either receives the prayerbook."
           - name: Flame, Fall Upon Them
@@ -569,8 +576,9 @@ sections:
             text: "[[Fort Gael]] (Caelid): corpse on the east side behind the fort, between two flamethrower carts."
             note: "FAI 15, 1 slot"
           - name: Fire's Deadly Sin
-            text: "[[Dominula, Windmill Village]] (Altus Plateau): once you have the \"Flightless Bird\" painting from Leyndell, go to the cliff edge south of the Windmill Heights grace; the painter's spirit leaves the spell there."
+            text: "[[Dominula, Windmill Village]] (Altus Plateau): once you have the [[Flightless Bird Painting]] from the Fortified Manor in Leyndell, Royal Capital, go to the cliff edge south of the Windmill Heights grace; the painter's spirit leaves the spell there."
             note: "FAI 19, 1 slot"
+            missable: "Lost if you defeat [[Maliketh, the Black Blade]] before taking the [[Flightless Bird Painting]]: the Fortified Manor cannot be entered in the Ashen Capital."
       - id: inc-black-flame
         title: Black Flame
         items:
@@ -589,7 +597,7 @@ sections:
             note: "FAI 17, 1 slot"
             missable: "Lost if Corhyn and Miriel both die before either receives the prayerbook."
           - name: Black Flame's Protection
-            text: "[[Roundtable Hold]]: once you hold both halves of the [[Haligtree Secret Medallion (Left)|Haligtree Secret Medallion]], ask [[Sir Gideon Ofnir, the All-Knowing|Gideon]] about the secret medallion. If you never ask, the [[Twin Maiden Husks]] sell it for 2,500 runes after [[Maliketh, the Black Blade]] falls."
+            text: "[[Roundtable Hold]]: after you have reached [[Miquella's Haligtree]] (both halves of the [[Haligtree Secret Medallion (Left)|Haligtree Secret Medallion]] are needed to get there), ask [[Sir Gideon Ofnir, the All-Knowing|Gideon]] about the secret medallion. If you never ask, the [[Twin Maiden Husks]] sell it for 2,500 runes after [[Maliketh, the Black Blade]] falls."
             note: "FAI 30, 1 slot"
           - name: Noble Presence
             text: "[[Volcano Manor]]: dropped by the [[Godskin Noble]] at the Temple of Eiglay."
@@ -620,18 +628,21 @@ sections:
             text: "[[Roundtable Hold]] / [[Church of Vows]]: give the [[Ancient Dragon Prayerbook]] to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]], then buy it for 10,000 runes."
             note: "FAI 26, 1 slot"
             missable: "Lost if Corhyn and Miriel both die before either receives the prayerbook."
+            verify: "Price: wiki.gg lists 10,500 runes (item page and prayerbook table); Fextralife and other guides list 10,000."
           - name: Lansseax's Glaive
             text: "[[Altus Plateau]]: dropped by [[Ancient Dragon Lansseax]] at her final spot, south of the Rampartside Path grace outside the wall of the Capital Outskirts."
             note: "FAI 40, 1 slot"
           - name: Fortissax's Lightning Spear
             text: "[[Roundtable Hold]]: trade the [[Remembrance of the Lichdragon]] (from [[Lichdragon Fortissax]]) with [[Finger Reader Enia]]. The other choice is [[Death Lightning]]."
             note: "FAI 46, 1 slot"
+            missable: "Lost if you kill [[Fia]] in the Deeproot Depths before entering the Deathbed Dream: [[Lichdragon Fortissax]] can then no longer be fought."
           - name: Frozen Lightning Spear
             text: "[[Ainsel River]]: dropped by the [[Dragonkin Soldier of Nokstella]]."
             note: "FAI 34, 1 slot"
           - name: Death Lightning
             text: "[[Roundtable Hold]]: trade the [[Remembrance of the Lichdragon]] (from [[Lichdragon Fortissax]]) with [[Finger Reader Enia]]. The other choice is [[Fortissax's Lightning Spear]]."
             note: "FAI 47, 2 slots"
+            missable: "Lost if you kill [[Fia]] in the Deeproot Depths before entering the Deathbed Dream: [[Lichdragon Fortissax]] can then no longer be fought."
           - name: Electrify Armament
             text: "[[Roundtable Hold]] / [[Church of Vows]]: give the [[Dragon Cult Prayerbook]] to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]], then buy it for 4,000 runes."
             note: "FAI 15, 1 slot"
@@ -650,7 +661,7 @@ sections:
             dlc: true
             text: "[[Grand Altar of Dragon Communion]] (Jagged Peak): give the [[Dragon Communion Priestess]] [[Thiollier's Concoction]] at night and wait a day for her to wake, then defeat [[Bayle the Dread]] and talk to her."
             note: "FAI 52, 1 slot"
-            missable: "Lost if Bayle dies before the priestess drinks the concoction; she then leaves the [[Priestess Heart]] and [[Flowerstone Gavel]] instead. The concoction comes from [[Thiollier]] once you pass him [[Moore]]'s Black Syrup, which must happen before both leave the Gravesite Plain (before Shadow Keep)."
+            missable: "Lost if Bayle dies before the priestess drinks the concoction; she then leaves the [[Priestess Heart]] and [[Flowerstone Gavel]] instead. The concoction comes from [[Thiollier]]: bring him [[Moore]]'s [[Black Syrup]], ask him about it and answer that you are weary of life. Do this before Miquella's charm breaks (nearing the main gate of the Shadow Keep, or riding north from the Bridge Leading to the Village grace past [[Bonny Village]]): once Thiollier leaves the Pillar Path Cross to look for St. Trina, the concoction can no longer be obtained."
       - id: inc-dragon-communion
         title: Dragon Communion
         note: >-
@@ -662,6 +673,7 @@ sections:
           - name: Dragonfire
             text: "[[Church of Dragon Communion]] (Limgrave) or [[Cathedral of Dragon Communion]] (Caelid): 1 Dragon Heart."
             note: "FAI 15, ARC 12, 1 slot"
+            verify: "wiki.gg names the Grand Altar of Dragon Communion (Jagged Peak, DLC) as a further altar offering base-game dragon incantations such as this one; Fextralife lists only Ghostflame Breath there."
           - name: Agheel's Flame
             text: "[[Cathedral of Dragon Communion]] (Caelid): 2 Dragon Hearts after you defeat [[Flying Dragon Agheel]]."
             note: "FAI 23, ARC 15, 1 slot"
@@ -755,17 +767,17 @@ sections:
           - name: Bloodflame Talons
             text: "[[Subterranean Shunning-Grounds]]: dropped by [[Mohg, the Omen]] at the Cathedral of the Forsaken."
             note: "FAI 13, ARC 15, 1 slot"
+          - name: Furious Blade of Ansbach
+            dlc: true
+            text: "[[Enir-Ilim]]: give [[Sir Ansbach]] the [[Secret Rite Scroll]] in the [[Specimen Storehouse]] and keep him alive when [[Needle Knight Leda]] turns on him (help him with the gold sign, or leave both signs alone), then defeat [[Promised Consort Radahn]]. His body near the arena entrance holds the spell, his armor and the [[Obsidian Lamina]]."
+            note: "FAI 19, ARC 27, 1 slot"
+            missable: "Lost if Ansbach dies before the final fight (helping Leda with the red sign kills him) or never receives the [[Secret Rite Scroll]]."
           - name: Bloodboon
             text: "[[Roundtable Hold]]: trade the [[Remembrance of the Blood Lord]] (from [[Mohg, Lord of Blood]]) with [[Finger Reader Enia]]. The other choice is [[Mohgwyn's Sacred Spear]]."
             note: "FAI 14, ARC 17, 1 slot"
           - name: Bloodflame Blade
             text: "[[Liurnia of the Lakes]]: teardrop scarab in the marsh northwest of [[Rose Church]], in the southwest of the lake."
             note: "FAI 12, ARC 10, 1 slot"
-          - name: Furious Blade of Ansbach
-            dlc: true
-            text: "[[Enir-Ilim]]: follow [[Sir Ansbach]]'s quest to the end, side with him against [[Needle Knight Leda]], then defeat [[Promised Consort Radahn]]. His body near the arena entrance holds the spell, his armor and the [[Obsidian Lamina]]."
-            note: "FAI 19, ARC 27, 1 slot"
-            missable: "Lost if Ansbach dies or you side against him before the final fight."
       - id: inc-servants-of-rot
         title: Servants of Rot
         items:
@@ -776,15 +788,16 @@ sections:
             text: "[[Caelid]]: invisible teardrop scarab (watch for its glowing footprints) on the northeast shore of the [[Swamp of Aeonia]], west of the Sellia Under-Stair grace."
             note: "FAI 10, 1 slot"
           - name: Pest Threads
-            text: "[[Gowry's Shack]] (Caelid): sold by [[Gowry]] for 7,500 runes after you give [[Millicent]] the [[Valkyrie's Prosthesis]]."
+            text: "[[Gowry's Shack]] (Caelid): sold by [[Gowry]] for 7,500 runes after you give [[Millicent]] the [[Valkyrie's Prosthesis]]. Also sold by the [[Twin Maiden Husks]] once you give them [[Gowry's Bell Bearing]]."
             note: "FAI 11, 1 slot"
-          - name: Scarlet Aeonia
-            text: "[[Roundtable Hold]]: trade the [[Remembrance of the Rot Goddess]] (from [[Malenia, Blade of Miquella]]) with [[Finger Reader Enia]]. The other choice is the [[Hand of Malenia]]."
-            note: "FAI 35, 3 slots"
+            verify: "Neither wiki says whether Gowry or his Bell Bearing still offers it if [[Millicent]] dies before she receives the Valkyrie's Prosthesis."
           - name: Pest-Thread Spears
             dlc: true
             text: "[[Ancient Ruins of Rauh]]: from the Church of the Bud, Main Entrance grace go back down the stairs into the ruins and walk round behind the staircase; one enemy guards the corpse."
             note: "FAI 26, 1 slot"
+          - name: Scarlet Aeonia
+            text: "[[Roundtable Hold]]: trade the [[Remembrance of the Rot Goddess]] (from [[Malenia, Blade of Miquella]]) with [[Finger Reader Enia]]. The other choice is the [[Hand of Malenia]]."
+            note: "FAI 35, 3 slots"
           - name: Rotten Butterflies
             dlc: true
             text: "[[Roundtable Hold]]: trade the [[Remembrance of the Saint of the Bud]] (from [[Romina, Saint of the Bud]]) with [[Finger Reader Enia]]. The other choice is the [[Poleblade of the Bud]]."
@@ -798,6 +811,10 @@ sections:
           - name: Unendurable Frenzy
             text: "[[Yelough Anix Ruins]] (Consecrated Snowfield): chest in a cellar under a small doorless building in the southern part of the ruins; jump onto it from the larger ruined church next door."
             note: "FAI 31, 1 slot"
+          - name: Midra's Flame of Frenzy
+            dlc: true
+            text: "[[Roundtable Hold]]: trade the [[Remembrance of the Lord of Frenzied Flame]] (from [[Midra, Lord of Frenzied Flame]]) with [[Finger Reader Enia]]. The other choice is the [[Greatsword of Damnation]]."
+            note: "FAI 41, 2 slots"
           - name: Frenzied Burst
             text: "[[Liurnia of the Lakes]]: teardrop scarab among frenzied rats in a small wood just south of the [[Church of Inhibition]]."
             note: "FAI 22, 1 slot"
@@ -807,17 +824,13 @@ sections:
           - name: Inescapable Frenzy
             text: "[[Subterranean Shunning-Grounds]]: after defeating [[Mohg, the Omen]], strike the altar in his arena to open the [[Frenzied Flame Proscription]]. Drop down the stone coffins; the corpse is near the bottom."
             note: "FAI 21, 1 slot"
-          - name: Midra's Flame of Frenzy
-            dlc: true
-            text: "[[Roundtable Hold]]: trade the [[Remembrance of the Lord of Frenzied Flame]] (from [[Midra, Lord of Frenzied Flame]]) with [[Finger Reader Enia]]. The other choice is the [[Greatsword of Damnation]]."
-            note: "FAI 41, 2 slots"
       - id: inc-spiral-tower
         title: Spiral Tower
         dlc: true
         items:
           - name: Golden Arcs
             dlc: true
-            text: "[[Scadu Altus]]: in the pit southeast of the [[Moorth Ruins]]. From the chest with the Shattered Stone Talisman drop down platform by platform to the floor, beat the three Inquisitors and open the chest in the small shrine."
+            text: "[[Moorth Ruins]] (Scadu Altus): in the pit inside the ruins, entered through the collapsed building southeast of the Moorth Ruins grace. From the corpse with the [[Shattered Stone Talisman]] drop down platform by platform to the floor, beat the three Inquisitors and take the spell from the already opened chest in the small shrine."
             note: "FAI 22, 1 slot"
           - name: Giant Golden Arc
             dlc: true

@@ -12,7 +12,7 @@ intro: >-
   The three ending achievements (Elden Lord, Age of the Stars, Lord of Frenzied Flame) need either three
   playthroughs or a save backup: after the final boss, rest at the Fractured Marika Site of Grace, back up or
   cloud-upload your save before touching Marika, finish one ending, then restore the backup and pick the next.
-  The two Legendary items that can be lost (Bolt of Gransax, Devourer's Scepter) are marked missable. The last
+  The one Legendary item that can be lost (Bolt of Gransax) is marked missable. The last
   section lists all six endings and which achievement each one grants.
 sections:
   - id: story-endings
@@ -58,7 +58,7 @@ sections:
         tags: [silver]
         wiki: "Malenia, Blade of Miquella"
       - name: "Shardbearer Mohg"
-        text: "[[Mohgwyn Palace]]: defeat [[Mohg, Lord of Blood]] at the end of the palace (Dynasty Mausoleum Midpoint Site of Grace, then the elevator). The palace is reached through [[White Mask Varre]]'s quest or the waygate in the [[Consecrated Snowfield]]."
+        text: "[[Mohgwyn Palace]]: defeat [[Mohg, Lord of Blood]] at the end of the palace (Dynasty Mausoleum Midpoint Site of Grace, then the elevator). The palace is reached through [[White Mask Varré]]'s quest or the waygate in the [[Consecrated Snowfield]]."
         tags: [silver]
         wiki: "Mohg, Lord of Blood"
       - name: "Maliketh the Black Blade"
@@ -99,7 +99,7 @@ sections:
         tags: [bronze]
         wiki: "Regal Ancestor Spirit"
       - name: "Valiant Gargoyles"
-        text: "[[Siofra Aqueduct]] (below Nokron): defeat the two [[Valiant Gargoyle]]s; from the Aqueduct-Facing Cliffs Site of Grace follow the buttresses to the waterfall hall."
+        text: "[[Siofra Aqueduct]] (below Nokron): defeat the two [[Valiant Gargoyle]]s; from the Aqueduct-Facing Cliffs Site of Grace follow the buttresses to the waterfall hall. PlayStation name: Valiant Gargoyle."
         tags: [bronze]
         wiki: "Valiant Gargoyle"
       - name: "Margit, the Fell Omen"
@@ -191,8 +191,8 @@ sections:
             text: "[[Leyndell, Royal Capital]]: on the giant spear lodged in the city, west of the Erdtree Sanctuary Site of Grace."
             missable: "Gone once Leyndell becomes the Ashen Capital after [[Maliketh, the Black Blade]]."
           - name: "Devourer's Scepter"
-            text: "Dropped by [[Knight Bernahl]]: kill him at the [[Warmaster's Shack]] (Stormhill), or after his [[Volcano Manor]] request he invades as Recusant Bernahl in [[Crumbling Farum Azula]] on the way to the [[Old Lord's Talisman]] chest."
-            missable: "If he has left the shack, he no longer invades if you beat Rykard before doing his Volcano Manor request or if you beat Maliketh first."
+            text: "Dropped by [[Knight Bernahl]]: kill him at the [[Warmaster's Shack]] (Stormhill), or, once he has moved to the [[Volcano Manor]], defeat [[Rykard, Lord of Blasphemy]] and exhaust Bernahl's dialogue in the manor; he then invades as Recusant Bernahl in [[Crumbling Farum Azula]] on the way to the [[Old Lord's Talisman]] chest, even if Maliketh is already dead."
+            note: "If he does not invade, talk to him in the Volcano Manor after Rykard until he leaves. Up to about patch 1.03 the invasion was lost once Maliketh was dead; that has been fixed."
       - name: "Legendary Ashen Remains"
         text: "Own all six legendary spirit ashes."
         tags: [silver]
@@ -240,7 +240,7 @@ sections:
           - name: "Radagon Icon"
             text: "[[Raya Lucaria Academy]]: chest on the upper floor next to the Debate Parlor Site of Grace."
           - name: "Radagon's Soreseal"
-            text: "[[Fort Faroth]] (Dragonbarrow): on a corpse in the rafters of the fort."
+            text: "[[Fort Faroth]] (Dragonbarrow): on a corpse in the rat-filled room under the roof; drop through a hole in the roof and follow the wooden walkways down to it."
           - name: "Godfrey Icon"
             text: "[[Golden Lineage Evergaol]] (Altus Plateau): dropped by [[Godefroy the Grafted]]."
           - name: "Moon of Nokstella"
@@ -259,7 +259,7 @@ sections:
     order: 40
     items:
       - name: "Roundtable Hold"
-        text: "Arrive at the [[Roundtable Hold]]. Once you have rested at enough Sites of Grace, [[Melina]] offers to take you there the next time you rest (beating Margit or reaching a grace outside Limgrave and the Weeping Peninsula also triggers it). Story progression, cannot be missed."
+        text: "Arrive at the [[Roundtable Hold]]. [[Melina]] offers to take you there the next time you rest at a Site of Grace after you have either found an open-world grace outside Limgrave and the Weeping Peninsula (Liurnia or Caelid; dungeon graces do not count) or fought [[Margit, the Fell Omen]] once, win or lose. Story progression, cannot be missed."
         tags: [bronze]
         wiki: "Roundtable Hold"
       - name: "Great Rune"
@@ -267,7 +267,7 @@ sections:
         tags: [bronze]
         wiki: "Great Runes"
       - name: "Erdtree Aflame"
-        text: "[[Forge of the Giants]]: after the [[Fire Giant]], interact with the Forge of the Giants Site of Grace and let [[Melina]] set the Erdtree aflame. If you inherited the Frenzied Flame, choose 'Listen to the sound of flames' at the grace instead. Story progression, cannot be missed."
+        text: "[[Forge of the Giants]]: after the [[Fire Giant]], interact with the Forge of the Giants Site of Grace and let [[Melina]] set the Erdtree aflame. If you inherited the Frenzied Flame, choose 'Listen to the sounds of flame' at the grace instead. Story progression, cannot be missed."
         tags: [bronze]
         wiki: "Trophy and Achievement Guide"
       - name: "Elden Ring"
@@ -295,12 +295,13 @@ sections:
         id: ending-age-of-order
         text: "Finish the joint quest of [[Brother Corhyn]] and [[Goldmask]] to get the [[Mending Rune of Perfect Order]], then use it at Fractured Marika. No Frenzied Flame. Grants: Elden Lord."
         tags: [elden-lord]
+        missable: "Lost if you burn the Erdtree at the [[Forge of the Giants]] before solving Goldmask's riddle in [[Leyndell, Royal Capital]] (cast [[Law of Regression]] at the Radagon statue and tell him the secret)."
         wiki: "Endings"
       - name: "Blessing of Despair"
         id: ending-blessing-of-despair
         text: "Free the [[Dung Eater]] in the [[Subterranean Shunning-Grounds]] and keep giving him [[Seedbed Curse]]s until he hands you the [[Mending Rune of the Fell Curse]], then use it at Fractured Marika. No Frenzied Flame. Grants: Elden Lord."
         tags: [elden-lord]
-        missable: "Giving the Dung Eater [[Seluvis's Potion]] ends his quest."
+        missable: "Killing the Dung Eater in his cell or giving him [[Seluvis's Potion]] ends his quest without the rune."
         wiki: "Endings"
       - name: "Age of the Stars"
         id: ending-age-of-the-stars

@@ -22,11 +22,12 @@ sections:
             text: "Defeat the [[Ghostflame Dragon]] that lands on the open ground south of the Cerulean Coast grace: drops a [[Dragon Heart]] and a [[Somber Ancient Dragon Smithing Stone]]."
             tags: [boss, upgrade, smithing]
             note: "Once you have rung the Rhia bell and reported to Count Ymir, [[Jolán]]'s summon sign is available for this fight; it disappears for good when you defeat Metyr."
+            verify: "Only Fextralife's Jolan page lists a summon sign for the Cerulean Coast Ghostflame Dragon; wiki.gg names only Messmer and the Hinterland Tree Sentinels."
           - id: 3
             text: "Continue southeast to the Cerulean Coast Cross grace: pick up the [[Scadutree Fragment]] at [[Miquella's Cross]] and examine the cross."
             tags: [upgrade]
           - id: 4
-            text: "From Cerulean Coast Cross ride north across the wrecked coffin ship and double-jump with Torrent onto the hill with a large withered tree guarded by a [[Cemetery Shade]]: the corpse sitting under the tree holds [[St. Trina Disciple's Cookbook [1]]]."
+            text: "From Cerulean Coast Cross ride north across the wrecked coffin ship and double-jump with Torrent onto the hill with a large withered tree guarded by a [[Lesser Cemetery Shade]]: the corpse sitting under the tree holds [[St. Trina Disciple's Cookbook [1]]]."
             tags: [cookbook]
             get: ["St. Trina Disciple's Cookbook [1]"]
           - id: 5
@@ -49,7 +50,6 @@ sections:
           - id: 1
             text: "Northwest of the withered tree, in a lower area past some trees, activate the Cerulean Coast West grace. Southeast of the grace, a corpse surrounded by floating blue lightning orbs holds a [[Lost Ashes of War]]."
             tags: [misc]
-            verify: "Only Fextralife lists this Lost Ashes of War (Cerulean Coast page and Lost Ashes of War page); no second source found."
           - id: 2
             text: "From the grace go northeast around the fallen structure and through the opening in the cliff to a large gravestone guarded by a [[Demi-Human Swordmaster]] with a glowing sword. Head east past the blue worms into the triangular ravine: the [[Spirit Sword]] lies at the foot of the tall gravestone in the right-hand corner, among demi-humans."
             tags: [weapon]
@@ -87,7 +87,7 @@ sections:
             text: "On the way down from the grace, a side path on the right climbs to a Remembrance Duplication Coffin: it duplicates one Remembrance like a Walking Mausoleum, so you can take both rewards from [[Enia]]."
             tags: [misc]
           - id: 3
-            text: "Follow the trail to the bottom of the hill and ride past the [[Man-Serpent]]s to the bell hanging from one of the downward-pointing fingers: ring it for the [[Crimson Seed Talisman +1]]."
+            text: "Follow the trail to the bottom of the hill and ride past the [[Lamprey]]s to the bell hanging from one of the downward-pointing fingers: ring it for the [[Crimson Seed Talisman +1]]."
             tags: [talisman, npc]
             get: ["Crimson Seed Talisman +1"]
           - id: 4
@@ -95,7 +95,7 @@ sections:
             tags: [cookbook]
             get: ["Finger-Weaver's Cookbook [1]"]
           - id: 5
-            text: "Return to [[Count Ymir]] at the [[Cathedral of Manus Metyr]] and report the bell: he gives the [[Ruins Map (2nd)]] and the [[Beloved Stardust]] talisman, and adds [[Glintstone Nail]] and [[Glintstone Nails]] (12,000 runes each) to his shop. Reload the area: [[Jolán]] now leans against a pillar in the cathedral; talk to her. The next bell is in the [[Finger Ruins of Dheo]] (Scaduview section)."
+            text: "Return to [[Count Ymir]] at the [[Cathedral of Manus Metyr]] and report the bell: he gives the [[Ruins Map (2nd)]] and the [[Beloved Stardust]] talisman, and adds [[Glintstone Nail]] and [[Glintstone Nails]] (12,000 runes each) to his shop. Talk to [[Jolán]], who leans against a pillar in the cathedral, for new dialogue. The next bell is in the [[Finger Ruins of Dheo]] (Scaduview section)."
             tags: [npc, key, talisman, sorcery]
             get: ["Ruins Map (2nd)", "Beloved Stardust", "Glintstone Nail", "Glintstone Nails"]
       - id: cerulean-charos-hidden-grave
@@ -159,7 +159,7 @@ sections:
             text: "Go through the cell block east of the raised third room; in its second room the floor collapses. Follow the path up the stairs: the room off the first landing holds [[Call of Tibia]] on a corpse."
             tags: [misc]
           - id: 5
-            text: "Continue up to the room overlooking the Living Jar pit and go down into it. Clear the jars: [[Living Jar Shard]]s lie on the pile of remains, a [[Hefty Cracked Pot]] on a body in the southwest corner, and a chest in the southwest section holds the [[Gaol Lower Level Key]]."
+            text: "Continue up to the room overlooking the Living Jar pit and go down into it. Clear the jars: a [[Hefty Cracked Pot]] lies on top of the pile of remains (ringed by small Living Jars), 6 [[Living Jar Shard]]s are on a body in the southwest corner, and a chest in the southwest section holds the [[Gaol Lower Level Key]]."
             tags: [key]
             get: ["Gaol Lower Level Key"]
           - id: 6
@@ -171,7 +171,7 @@ sections:
             tags: [talisman]
             get: ["Clarifying Horn Charm +2"]
           - id: 8
-            text: "In the northernmost jar room of the frozen area, open the locked gate with the Lower Level Key and climb down the ladder: defeat the [[Lamenter]] for the [[Lamenter's Mask]]. The exit to the southeast leads back up to the Gravesite Plain."
+            text: "In the northernmost jar room of the frozen area, open the locked gate with the Lower Level Key and climb down the ladder: defeat the [[Lamenter]] for the [[Lamenter's Mask]]. The exit is on the southeast side of the arena."
             tags: [boss, armor]
             get: ["Lamenter's Mask"]
 
@@ -231,7 +231,7 @@ sections:
             text: "Talk to [[St. Trina]] (the bright purple flower at the back) and choose to imbibe the nectar. Each drink kills you; keep drinking until you hear her voice on the death screen (about 4 drinks)."
             tags: [npc]
           - id: 3
-            text: "If [[Thiollier]] is not here yet, return to him at the Pillar Path Cross grace (Gravesite Plain) and tell him St. Trina's whereabouts, or let him leave on his own (he heads south after the Golden Hippopotamus dies, you enter the Church District or you discover Fissure Depths; burning the Sealing Tree moves him automatically). Rest, then talk to him lying beside St. Trina and exhaust his dialogue."
+            text: "If [[Thiollier]] is not here yet, return to him at the Pillar Path Cross grace (Gravesite Plain) and tell him St. Trina's whereabouts; he moves here once you rest. He does not leave by himself: the Golden Hippopotamus's death, entering the Church District or finding the Fissure Depths grace only make him say he is heading south the next time you talk to him, and only burning the Sealing Tree moves him without a visit. Then talk to him lying beside St. Trina and exhaust his dialogue."
             tags: [npc]
             missable: "Get [[Thiollier's Concoction]] (give him Moore's [[Black Syrup]]) before he leaves the Pillar Path Cross: afterwards neither item can be obtained and the Dragon Communion Priestess's alternative rewards are lost."
           - id: 4
@@ -243,7 +243,7 @@ sections:
             get: ["St. Trina's Smile"]
             missable: "Thiollier's invasion must be beaten before you fight Leda's group in Enir-Ilim; otherwise he vanishes and his questline ends."
           - id: 6
-            text: "Talk to Thiollier again, imbibe the nectar once more and pass on St. Trina's words; reload and talk to him until his dialogue is exhausted. He can now be summoned in Enir-Ilim. St. Trina's last reward comes after the final boss (Enir-Ilim section)."
+            text: "Talk to Thiollier again, then imbibe the nectar until St. Trina has nothing new to say (six drinks in total, two more after the first four) and pass on her words; reload and talk to him until his dialogue is exhausted. He can now be summoned in Enir-Ilim. St. Trina's last reward comes after the final boss (Enir-Ilim section)."
             tags: [npc]
 
   # ---------------------------------------------------------------------------
@@ -324,6 +324,7 @@ sections:
             text: "Enter the summit arena; once [[Bayle the Dread]] lands, summon Igon from his sign just inside on the left (it cannot be used from outside). Defeat Bayle for the [[Heart of Bayle]]; the Rest of the Dread Dragon grace appears."
             tags: [boss, npc, key]
             get: ["Heart of Bayle"]
+            missable: "Summon Igon in the attempt that kills Bayle (he need not survive): otherwise [[Ash of War: Igon's Drake Hunt]] is not on his body afterwards."
           - id: 2
             text: "Return to Igon's spot by the twin-drake arena near the Foot of the Jagged Peak: his body holds [[Igon's Greatbow]], [[Igon's Set]], [[Igon's Bell Bearing]] and, if he was summoned for the successful Bayle attempt, [[Ash of War: Igon's Drake Hunt]]."
             tags: [npc, weapon, armor, bell, aow]
@@ -424,9 +425,8 @@ sections:
             tags: [boss, upgrade]
             get: ["Remembrance of the Lord of Frenzied Flame"]
           - id: 8
-            text: "The dual-wielding [[Horned Warrior]]s in the manse can drop the [[Horned Warrior's Sword]]."
+            text: "Farm reminder: the dual-wielding [[Horned Warrior]]s in the manse can drop a second [[Horned Warrior's Sword]] for dual-wielding (the first is a guaranteed drop from the dual-sword Horned Warrior in the swamp of Belurat's Well Depths)."
             tags: [weapon]
-            get: ["Horned Warrior's Sword"]
             farm: "[[Horned Warrior's Sword]]: 4% drop from dual-wielding Horned Warriors (Midra's Manse, Belurat, Rauh Base, Ancient Ruins of Rauh); rest at the Manse Hall grace to respawn them."
 
   # ---------------------------------------------------------------------------
@@ -436,7 +436,7 @@ sections:
     order: 120
     dlc: true
     level: "RL 150+, +22-25 / +9-10, Scadutree Blessing 12-15"
-    note: "Scaduview starts at the Shadow Keep, Back Gate grace, reached by the ladders and lifts down from the Storehouse, Loft (Shadow Keep section, which also covers the Scadutree Base and the Scadutree Avatar). The Hinterland needs the [[O Mother]] gesture from north of Bonny Village. Count Ymir's questline (Dheo and Miyr bells) finishes here; defeating Metyr removes Jolán's summon signs for the Ghostflame Dragon, the Tree Sentinels and Messmer."
+    note: "Scaduview starts at the Shadow Keep, Back Gate grace, reached by the ladders and lifts down from the Storehouse, Loft (Shadow Keep section, which also covers the Scadutree Base and the Scadutree Avatar). The Hinterland needs the [[O Mother]] gesture from north of Bonny Village. Count Ymir's questline (Dheo and Miyr bells) finishes here; defeating Metyr removes Jolán's summon signs for good (see the Metyr step), so use them first if you want her help."
     groups:
       - id: scaduview-back-gate
         title: "Shadow Keep, Back Gate (Commander Gaius)"
@@ -458,15 +458,15 @@ sections:
             tags: [armor, talisman]
             get: ["Gaius's Greaves", "Sharpshot Talisman"]
           - id: 2
-            text: "Through the archway in the large wall to the north lies the [[Scadutree Chalice]]: pick up 5 [[Scadutree Fragment]]s and a [[Blessed Bone Shard]] around the giant chalice."
+            text: "Through the archway in the large wall to the north lies the [[Scadutree Chalice]]: pick up 5 [[Scadutree Fragment]]s by the giant chalice and 6 [[Blessed Bone Shard]]s from the skeletons around it."
             tags: [upgrade]
       - id: scaduview-hinterland
         title: Hinterland & Shaman Village
         wiki: Shaman Village
-        note: "Needs the [[O Mother]] gesture (in front of a headless statue north of Bonny Village, Scadu Altus)."
+        note: "Needs the [[O Mother]] gesture (from a headless corpse under a tree on the cliffs north-east of Bonny Village, Scadu Altus)."
         items:
           - id: 1
-            text: "In the Back Gate side room, perform the [[O Mother]] gesture in front of the altar: it slides aside and opens a tunnel to the Hinterland grace."
+            text: "In the Back Gate side room, perform the [[O Mother]] gesture in front of the Marika statue at the altar: it slides aside and opens a tunnel to the Hinterland grace."
             tags: [misc]
           - id: 2
             text: "Follow the main path to the right: near the ramp a [[Tree Sentinel]] patrols (Jolán's summon sign lies just before it while her questline is active). Each of the two Tree Sentinels here drops a [[Blessing of Marika]]."
@@ -527,6 +527,7 @@ sections:
             tags: [boss, upgrade]
             get: ["Remembrance of the Mother of Fingers"]
             missable: "Defeating Metyr removes Jolán's summon signs for the Ghostflame Dragon (Cerulean Coast), the Tree Sentinels (Hinterland) and Messmer."
+            verify: "Only Fextralife's Jolan page lists a summon sign for the Cerulean Coast Ghostflame Dragon; wiki.gg names only Messmer and the Hinterland Tree Sentinels."
           - id: 5
             text: "Back in the cathedral, touch the empty throne: Jolán invades first, then [[Count Ymir, Mother of Fingers]] attacks. He drops the [[High Priest Set]], [[Ymir's Bell Bearing]] and the [[Maternal Staff]]."
             tags: [boss, npc, armor, bell, weapon]
@@ -575,15 +576,15 @@ sections:
           - id: 1
             text: "From the Church of the Bud grace go south up the stairs and use [[Messmer's Kindling]] on the Sealing Tree. After the cutscene you arrive in [[Enir-Ilim]]: activate the Enir-Ilim: Outer Wall grace."
             tags: [key]
-            missable: "Point of no return: Dryleaf Dane leaves Moorth Ruins, Thiollier moves to St. Trina, and Moore's, Leda's, Hornsent's, Freyja's and Ansbach's quests advance to their Enir-Ilim stage."
+            missable: "Point of no return: Thiollier moves to St. Trina, and Moore's, Leda's, Hornsent's, Freyja's and Ansbach's quests advance to their Enir-Ilim stage. Duel Dane before you burn the Sealing Tree: he leaves Moorth Ruins for good at the latest when you enter the fight against Leda and her allies in Enir-Ilim."
+            verify: "wiki.gg disagrees with itself on when Dane leaves Moorth Ruins: its Ash of War: Palm Blast page says when the Sealing Tree burns, its Dryleaf Arts page says only when you enter the fight against Leda's group; Fextralife names neither."
       - id: enir-ilim-first-rise
         title: First Rise
         wiki: Enir-Ilim
         items:
           - id: 1
-            text: "Follow the stairs east past a [[Divine Bird Warrior]] and up the left staircase to the First Rise grace. Go up the stairs to the southwest into the courtyards: a [[Revered Spirit Ash]] is in the middle of the eastern courtyard, guarded by a [[Greater Tree Shaman]]."
+            text: "Follow the stairs east past a [[Divine Bird Warrior]] and up the left staircase to the First Rise grace. Go up the stairs to the southwest into the courtyards and kill the large Inquisitor patrolling the eastern courtyard: it drops a [[Revered Spirit Ash]]."
             tags: [upgrade]
-            verify: "Fextralife: lying in the middle of the courtyard; Roundtable Hold: dropped by the large enemy there."
           - id: 2
             text: "Take the stairs down beside the courtyard to the base of the giant tree and follow the path west of the roots to a room with three praying [[Man-Fly|Man-Flies]]: 2 [[Revered Spirit Ash]] lie on the tree-like remains."
             tags: [upgrade]
@@ -625,17 +626,16 @@ sections:
             text: "Continue up the stairs to the room with a [[Scadutree Fragment]] on an altar."
             tags: [upgrade]
           - id: 4
-            text: "Cross the rooftops past the frost-wielding warrior back into the First Rise tower above its broken staircase. Drop from the broken section onto the central altar platform below: [[Gravebird Helm]] (you can also reach it by jumping off the lift halfway down)."
+            text: "Cross the rooftops past the frost-wielding warrior back into the Spiral Rise tower, above its broken staircase. Drop from the broken section onto the central altar platform below: [[Gravebird Helm]] (you can also reach it by jumping off the lift halfway down)."
             tags: [armor]
             get: ["Gravebird Helm"]
           - id: 5
             text: "From that platform take the staircase east down to the lever room; through the room with a hidden [[Curseblade]], the broken staircase outside ends at a corpse with a [[Somber Ancient Dragon Smithing Stone]]."
             tags: [smithing]
           - id: 6
-            text: "Pull the lever, ride the lift up and climb the stairs south: defeat the wind-wielding greatsword warrior for the [[Horned Warrior's Greatsword]]."
+            text: "Pull the lever, ride the lift up and climb the stairs south: defeat the wind-aspected [[Divine Beast Warrior]] on the bridge for the [[Horned Warrior's Greatsword]] (guaranteed drop)."
             tags: [weapon]
             get: ["Horned Warrior's Greatsword"]
-            verify: "Roundtable Hold calls this enemy a wind-aspected Horned Warrior, wiki.gg a wind-aspected Divine Beast Warrior; Fextralife uses both names."
           - id: 7
             text: "Activate the Cleansing Chamber Anteroom grace: a [[Scadutree Fragment]] lies just southeast of it."
             tags: [upgrade]
@@ -649,9 +649,10 @@ sections:
         wiki: Needle Knight Leda
         items:
           - id: 1
-            text: "Up the stairs east of the grace, [[Needle Knight Leda]] challenges you. Summon [[Sir Ansbach]] (alive and given the Secret Rite Scroll) and [[Thiollier]] (invasion beaten) from the signs beside hers. Her allies invade one after another: [[Redmane Freyja]] (if you delivered the Letter for Freyja), [[Hornsent]] (if alive and not summoned against Messmer), [[Moore]] (if you told him \"Put it behind you\") and always [[Dryleaf Dane]]; then Leda herself. Defeating her gives [[Leda's Sword]]."
+            text: "Up the stairs east of the grace, [[Needle Knight Leda]] challenges you. Summon [[Sir Ansbach]] (alive and given the Secret Rite Scroll; otherwise [[Sanguine Noble Nataan]] offers his sign instead) and [[Thiollier]] (invasion beaten and his dialogue afterwards exhausted) from the signs beside hers. Her allies invade one after another: [[Redmane Freyja]] (if you delivered the Letter for Freyja), [[Hornsent]] (if alive and either not summoned against Messmer or not spoken to after that fight), [[Moore]] (if you told him \"Put it behind you\") and always [[Dryleaf Dane]]; then Leda herself. Defeating her gives [[Leda's Sword]]."
             tags: [boss, npc, weapon]
             get: ["Leda's Sword"]
+            missable: "Starting this fight is a point of no return: beat Thiollier's invasion in the Garden of Deep Purple and exhaust his dialogue first (otherwise he vanishes and his Hidden Needle and set are lost). Dryleaf Dane has left Moorth Ruins by now at the latest (Dryleaf Arts, Dane's Hat)."
             note: "Summon Ansbach and Thiollier here if you want them for the final boss and their extra dialogue; they drop their gear after Radahn either way."
           - id: 2
             text: "Loot Dryleaf Dane's body in the hall: [[Dane's Footwork]]."
@@ -661,11 +662,13 @@ sections:
             text: "If Freyja fought here: her body holds [[Freyja's Greatsword]] and [[Freyja's Set]]."
             tags: [npc, weapon, armor]
             get: ["Freyja's Greatsword", "Freyja's Set"]
-            note: "If you never gave her the letter, she stays in the Shadow Keep and her [[Golden Lion Shield]] can be picked up at her spot (Storehouse, Seventh Floor) after the final boss."
+            missable: "The [[Golden Lion Shield]] may be lost for the playthrough if Freyja dies or disappears before handing it over: deliver the [[Letter for Freyja]] and take the shield before you start this fight."
+            note: "If you never gave her the letter, she is not in this fight: her greatsword and set are then left at her spot in the Shadow Keep (Storehouse, Seventh Floor) once you have fought Leda's group."
+            verify: "Fextralife says the Golden Lion Shield is also left at her spot after the final boss if the letter was never delivered; wiki.gg (Freyja's Armor page) says the shield is lost for the playthrough once she dies or disappears without having handed it over."
           - id: 4
-            text: "If Hornsent fought here: his body holds [[Falx]], the [[Hornsent Set]] and the [[Soiled Loincloth]]."
+            text: "If Hornsent fought here: his body holds [[Falx]] and the [[Hornsent Set]]."
             tags: [npc, weapon, armor]
-            get: ["Falx", "Hornsent Set", "Soiled Loincloth"]
+            get: ["Falx", "Hornsent Set"]
           - id: 5
             text: "If Moore fought here: his body holds [[Moore's Bell Bearing]], the [[Verdigris Greatshield]] and the [[Verdigris Set]]."
             tags: [npc, bell, weapon, armor]
@@ -690,9 +693,10 @@ sections:
             tags: [gesture, armor]
             get: ["Let Us Go Together", "Circlet of Light"]
           - id: 3
-            text: "Southeast of the grace, near the arena entrance, Thiollier's body holds [[Thiollier's Hidden Needle]] and [[Thiollier's Set]]."
+            text: "Southeast of the grace, near the arena entrance, Thiollier's body (only if his summon sign was available at the Leda fight) holds [[Thiollier's Hidden Needle]] and [[Thiollier's Set]]."
             tags: [npc, weapon, armor]
             get: ["Thiollier's Hidden Needle", "Thiollier's Set"]
+            missable: "Lost if you did not beat Thiollier's invasion in the Garden of Deep Purple and exhaust his dialogue before fighting Leda's group."
           - id: 4
             text: "Ansbach's body nearby (if he was alive and given the Secret Rite Scroll) holds [[Ansbach's Set]], [[Obsidian Lamina]] and [[Furious Blade of Ansbach]]."
             tags: [npc, weapon, armor, incantation]

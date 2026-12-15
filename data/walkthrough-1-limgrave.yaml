@@ -10,9 +10,10 @@ intro: >-
   filters to show only bosses, NPC steps, missables or a single item type. NPC questline steps sit
   at the place and moment they have to happen; steps that need later progress start with
   "Later" and name what you must do first. The biggest missables of the whole game:
-  Leyndell, Royal Capital is replaced by the Ashen Capital once the Erdtree is burned (after the
-  Fire Giant, at the Forge of the Giants), so finish the capital and every quest that passes
-  through it before that; several questlines end or fail once you reach Crumbling Farum Azula;
+  Leyndell, Royal Capital is replaced by the Ashen Capital once Maliketh, the Black Blade is
+  defeated at the end of Crumbling Farum Azula, so finish the capital and every quest that passes
+  through it before that; several questlines already end or fail once you burn the Erdtree at the
+  Forge of the Giants (after the Fire Giant) and arrive in Crumbling Farum Azula;
   killing an NPC or merchant ends their questline (their shop can return through a Bell Bearing
   given to the Twin Maiden Husks, their quest rewards cannot); the Limgrave invaders Bloody Finger
   Nerijus and Recusant Henricus can stop appearing once the main Limgrave bosses and Margit are
@@ -40,10 +41,9 @@ sections:
             text: "Cross the wooden bridge and face the [[Grafted Scion]]. The fight is meant to be lost: dying sends you on to the Stranded Graveyard. If you do win, it drops the [[Ornamental Straight Sword]] and [[Golden Beast Crest Shield]] (tick the return-visit step below)."
             tags: [boss]
           - id: 3
-            text: "[[The Ring]] gesture cannot be found in the world: it was a pre-order bonus and can also be learned online."
+            text: "[[The Ring]] gesture cannot be found in the world: it was a pre-order bonus, and can otherwise only be learned online by defeating a boss together with a player who owns it from the pre-order bonus."
             tags: [gesture, misc]
             get: ["The Ring"]
-            verify: "Fextralife lists it as a pre-order bonus only; Roundtable Hold says it can also be learned by helping another player who has it defeat a boss as a summoned phantom."
       - id: stranded-graveyard
         title: "Stranded Graveyard & Cave of Knowledge"
         wiki: Stranded Graveyard
@@ -108,6 +108,7 @@ sections:
             tags: [npc, key, cookbook, weapon, armor]
             get: ["Crafting Kit", "Telescope", "Torch", "Nomadic Warrior's Cookbook [1]", "Nomadic Warrior's Cookbook [2]", "Missionary's Cookbook [1]", "Large Leather Shield", "Chain Coif", "Chain Armor", "Gauntlets", "Chain Leggings"]
             missable: "Killing Kalé gives Kalé's Bell Bearing, but you need him alive to learn Finger Snap for Blaidd's questline."
+            verify: "wiki.gg says Finger Snap is lost if Kalé dies before teaching it; Fextralife lists the gesture among his drops when he is killed."
           - id: 2
             text: "Defeat the [[Tree Sentinel]] patrolling on horseback south of the church: drops the [[Golden Halberd]]."
             tags: [boss, weapon]
@@ -118,6 +119,7 @@ sections:
             tags: [bell, npc]
             get: ["Kalé's Bell Bearing"]
             missable: "Closes his shop at the church for good. Do it only after Blaidd's questline no longer needs him (he teaches Finger Snap) and after buying what you want."
+            verify: "wiki.gg says Finger Snap is lost if Kalé dies before teaching it; Fextralife lists the gesture among his drops when he is killed."
       - id: limgrave-gatefront-ruins
         title: Gatefront Ruins
         wiki: Gatefront Ruins
@@ -143,10 +145,10 @@ sections:
             tags: [key, aow]
             get: ["Whetstone Knife", "Ash of War: Storm Stomp"]
           - id: 6
-            text: "Farm the camp's soldiers for gear: [[Godrick Soldier]]s drop the [[Godrick Soldier Set]], [[Lordsworn's Straight Sword]], [[Warpick]] and [[Heavy Crossbow]], the ones with a round shield the [[Brass Shield]] and the spear-and-greatshield ones the [[Lordsworn's Shield]]; the mounted [[Godrick Knight]] drops the [[Godrick Knight Set]] and the [[Gilded Greatshield]]; [[Godrick Foot Soldier]]s across Limgrave drop the [[Godrick Foot Soldier Set]]."
+            text: "Farm the camp's soldiers for gear: [[Godrick Soldier]]s drop the [[Godrick Soldier Set]], [[Lordsworn's Straight Sword]], [[Warpick]] and [[Heavy Crossbow]], the ones with a round shield the [[Brass Shield]] and the spear-and-greatshield ones the [[Lordsworn's Shield]]; the spear-and-greatshield [[Godrick Knight]] patrolling the middle of the camp drops the [[Godrick Knight Set]], the [[Partisan]] and the [[Gilded Greatshield]]; [[Godrick Foot Soldier]]s across Limgrave drop the [[Godrick Foot Soldier Set]]."
             tags: [armor, weapon]
-            get: ["Godrick Soldier Set", "Lordsworn's Straight Sword", "Warpick", "Heavy Crossbow", "Brass Shield", "Lordsworn's Shield", "Gilded Greatshield", "Godrick Knight Set", "Godrick Foot Soldier Set"]
-            farm: "Gatefront Ruins, rest at the Gatefront grace to respawn the camp. Weapons are 2% drops from soldiers wielding them (Lordsworn's Shield 1.5-2%; four soldiers around the campfires south of the grace carry the Brass Shield; one greatshield soldier stands just south of the grace, others at the western and southern entrances); the Gilded Greatshield is 4% from the knight; armor pieces are low-chance drops."
+            get: ["Godrick Soldier Set", "Lordsworn's Straight Sword", "Warpick", "Heavy Crossbow", "Brass Shield", "Lordsworn's Shield", "Partisan", "Gilded Greatshield", "Godrick Knight Set", "Godrick Foot Soldier Set"]
+            farm: "Gatefront Ruins, rest at the Gatefront grace to respawn the camp. Weapons are 2% drops from soldiers wielding them (Lordsworn's Shield 1.5-2%; four soldiers around the campfires south of the grace carry the Brass Shield; one greatshield soldier stands just south of the grace, others at the western and southern entrances); the Partisan and the Gilded Greatshield are 4% each from the knight; armor pieces are low-chance drops."
             verify: "Lordsworn's Shield drop chance: wiki.gg says 2%, Fextralife 1.5%."
       - id: limgrave-agheel-lake-north
         title: Agheel Lake North
@@ -249,7 +251,7 @@ sections:
         note: "On the island reached through the back of the Coastal Cave."
         items:
           - id: 1
-            text: "At the altar, trade one [[Dragon Heart]] each for the incantations [[Dragonfire]], [[Dragonclaw]] and [[Dragonmaw]] (the first heart comes from Flying Dragon Agheel)."
+            text: "Later (needs Dragon Hearts: the first drops from [[Flying Dragon Agheel]] at the Dragon-Burnt Ruins, the next ones from dragons in later regions): at the altar, trade one [[Dragon Heart]] each for the incantations [[Dragonfire]], [[Dragonclaw]] and [[Dragonmaw]]."
             tags: [incantation]
             get: ["Dragonfire", "Dragonclaw", "Dragonmaw"]
       - id: limgrave-west-merchant
@@ -296,9 +298,9 @@ sections:
         wiki: Limgrave
         items:
           - id: 1
-            text: "In the camp by the fallen ruins east of the Agheel Lake South grace, open the chest for the [[Great Epee]]."
+            text: "In the camp by the fallen ruins east of the Agheel Lake South grace, open the chest for the [[Great Epee|Great Épée]]."
             tags: [weapon]
-            get: ["Great Epee"]
+            get: ["Great Épée"]
           - id: 2
             text: "On the hill directly east of the grace, a corpse on top of a small stone ruin holds the [[Royal House Scroll]]; give it to Sellen."
             tags: [key]
@@ -361,10 +363,11 @@ sections:
             tags: [boss, npc, weapon]
             get: ["Reduvia"]
             missable: "Nerijus may never invade once Flying Dragon Agheel, the Mad Pumpkin Head, the Tibia Mariner, the Tree Sentinel and Margit are all dead."
+            verify: "Only wiki.gg's Reduvia page states this for Nerijus; Fextralife says it of Recusant Henricus (\"as with most invader NPCs\") but not on its Nerijus page."
           - id: 2
             text: "Continue north up the stream and talk to Yura under the next overpass. His questline continues in Liurnia (Raya Lucaria bridge) and Altus Plateau."
             tags: [npc]
-            missable: "Keep Yura alive during the Nerijus fight; his Nagakiba also comes from finishing his questline."
+            missable: "Do Yura's Limgrave steps before you help him at the Raya Lucaria bridge in Liurnia, or he skips them. Do not attack Yura himself: killing him ends his questline (his Nagakiba otherwise comes from finishing it)."
       - id: limgrave-murkwater-cave
         title: Murkwater Cave
         wiki: Murkwater Cave
@@ -386,7 +389,7 @@ sections:
             get: ["Extreme Repentance"]
           - id: 4
             text: "Rest or reload and talk to Patches again: his shop opens. Buy [[Margit's Shackle]] (5,000), the [[Parrying Dagger]], [[Estoc]], [[Horse Crest Wooden Shield]] and [[Missionary's Cookbook [2]]]; he also stocks a [[Stonesword Key]], a [[Sacrificial Twig]] (5,000), [[Grace Mimic]] and [[Fan Daggers]]."
-            tags: [npc, weapon, cookbook, key]
+            tags: [npc, weapon, cookbook, key, talisman]
             get: ["Margit's Shackle", "Parrying Dagger", "Estoc", "Horse Crest Wooden Shield", "Missionary's Cookbook [2]", "Sacrificial Twig"]
           - id: 5
             text: "Reload once more and he points you to a chest: open it and you are teleported into the Mistwood next to a bear (by [[Nomadic Warrior's Cookbook [4]]], see Mistwood). Travel back and talk to Patches for the [[Calm Down!]] gesture."
@@ -422,7 +425,7 @@ sections:
           - id: 1
             text: "On top of the ruin north of the Mistwood Outskirts grace, [[Kenneth Haight]] calls for help. He asks you to free [[Fort Haight]] from the knight at its top."
             tags: [npc]
-            missable: "Do not kill Kenneth (he only drops a Golden Seed): he is needed for the end of Nepheli's questline."
+            missable: "Kenneth drops a [[Golden Seed]] only when killed (it has its own checkbox on the Upgrades tab). Killing him ends his questline, so wait until you have his [[Erdsteel Dagger]] and, to be safe, until after his scene in Godrick's throne room at the end of Nepheli's questline (her quest itself does not need him)."
           - id: 2
             text: "The fallen bridge-like structure by Kenneth's tower leads to the graveyard south of Summonwater Village: a corpse there holds [[Fevor's Cookbook [1]]]."
             tags: [cookbook]
@@ -453,12 +456,14 @@ sections:
             text: "In the Mistwood Ruins you hear a strange, almost human howl. Ride back to [[Merchant Kalé]] at the Church of Elleh and ask him about it: he teaches you [[Finger Snap]]."
             tags: [npc, gesture]
             get: ["Finger Snap"]
+            missable: "Lost if you reach the Altus Plateau without having heard the howl in the Mistwood; keep Kalé alive until he has taught it."
           - id: 5
             text: "Return to the north part of the Mistwood Ruins (do not wake the bear) and use Finger Snap: [[Blaidd]] appears. Talk to him; he sends you to the Forlorn Hound Evergaol. Then talk to Kalé once more."
             tags: [npc]
           - id: 6
             text: "On a cliff west of the Mistwood Ruins, a corpse lying in front of a large gravestone holds a [[Sacrificial Twig]]."
-            tags: [misc]
+            tags: [talisman]
+            get: ["Sacrificial Twig"]
           - id: 7
             text: "Kill the [[Scarab]] south-west of the Minor Erdtree for [[Ash of War: Ground Slam]]."
             tags: [aow]
@@ -493,14 +498,15 @@ sections:
             text: "The [[Mad Pumpkin Head]] guarding the entrance can drop the [[Chainlink Flail]] and [[Pumpkin Helm]]."
             tags: [weapon, armor]
             get: ["Chainlink Flail", "Pumpkin Helm"]
-            farm: "Chainlink Flail 4%, Pumpkin Helm 3% base; rest at a nearby grace to respawn him."
+            farm: "Chainlink Flail 4%, Pumpkin Helm 3% base; rest at the Fort Haight West grace to respawn him. He and the fort's soldiers stop appearing once the blood-crazed knight on top of the fort is dead (step 4 of this group), so farm him first; later, a Mad Pumpkin Head with this flail stands in the camp north of the Foot of the Four Belfries grace in Liurnia."
           - id: 3
-            text: "In a room on the lower level (under the stairs), a corpse holds [[Nomadic Warrior's Cookbook [6]]]."
+            text: "In the dark side room at the top of the first flight of stairs, a corpse holds [[Nomadic Warrior's Cookbook [6]]]."
             tags: [cookbook]
             get: ["Nomadic Warrior's Cookbook [6]"]
+            verify: "The exact room: Fextralife says the dark room after the first set of stairs (its Cookbooks table: at the top of the main stairs); wiki.gg only says a room on the lower level of the fort."
           - id: 4
             text: "Defeat the blood-crazed [[Godrick Knight]] on top of the fort: drops [[Ash of War: Bloody Slash]]."
-            tags: [boss, aow]
+            tags: [aow]
             get: ["Ash of War: Bloody Slash"]
           - id: 5
             text: "Climb the ladder of the tower next to him: the chest at the top holds the [[Dectus Medallion (Left)]]."
@@ -513,6 +519,22 @@ sections:
           - id: 7
             text: "Meet Kenneth again on top of Fort Haight, where the knight stood: he cannot knight you until Limgrave has a new lord. His story continues much later in Godrick's throne room (Stormveil section)."
             tags: [npc]
+      - id: limgrave-forlorn-hound-evergaol
+        title: Forlorn Hound Evergaol
+        wiki: Forlorn Hound Evergaol
+        note: "At the very south of Limgrave. A hidden Torrent jump on the cliffs near the evergaol crosses into the Weeping Peninsula."
+        items:
+          - id: 1
+            text: "Use Blaidd's summon sign at the evergaol (after meeting him in the Mistwood) and defeat [[Bloodhound Knight Darriwil]]: drops [[Bloodhound's Fang]]."
+            tags: [boss, weapon, npc]
+            get: ["Bloodhound's Fang"]
+          - id: 2
+            text: "Talk to Blaidd outside the evergaol until his dialogue runs out: he gives a [[Somber Smithing Stone [2]]] and tells you to mention him to the blacksmith [[Iji]] in Liurnia; choosing \"Blaidd sent me\" there adds the [[Carian Filigreed Crest]] to Iji's shop. He continues in Siofra River (Liurnia part)."
+            tags: [npc]
+          - id: 3
+            text: "Take the spiritspring south-south-east of the evergaol and head west: a corpse near a group of Demi-Humans on the cliffs holds the [[Large Club]]."
+            tags: [weapon]
+            get: ["Large Club"]
       - id: limgrave-third-church-of-marika
         title: Third Church of Marika
         wiki: Third Church of Marika
@@ -535,22 +557,6 @@ sections:
           - id: 5
             text: "The waygate in the water north of the church leads to the [[Bestial Sanctum]] in Dragonbarrow, where [[Gurranq, Beast Clergyman]] trades for Deathroot (covered in the Caelid part; D marks it on your map in Summonwater Village)."
             tags: [npc, misc]
-      - id: limgrave-forlorn-hound-evergaol
-        title: Forlorn Hound Evergaol
-        wiki: Forlorn Hound Evergaol
-        note: "At the very south of Limgrave. A hidden Torrent jump on the cliffs near the evergaol crosses into the Weeping Peninsula."
-        items:
-          - id: 1
-            text: "Use Blaidd's summon sign at the evergaol (after meeting him in the Mistwood) and defeat [[Bloodhound Knight Darriwil]]: drops [[Bloodhound's Fang]]."
-            tags: [boss, weapon, npc]
-            get: ["Bloodhound's Fang"]
-          - id: 2
-            text: "Talk to Blaidd outside the evergaol for a reward. He continues in Siofra River (Liurnia part)."
-            tags: [npc]
-          - id: 3
-            text: "Take the spiritspring south-south-east of the evergaol and head west: a corpse near a group of Demi-Humans on the cliffs holds the [[Large Club]]."
-            tags: [weapon]
-            get: ["Large Club"]
       - id: limgrave-saintsbridge
         title: Saintsbridge
         wiki: Limgrave
@@ -560,6 +566,7 @@ sections:
             text: "On the cliffs above the Saintsbridge grace, [[Iron Fist Alexander]] is stuck in the ground. Hit him until he pops free: [[Triumphant Delight]] gesture and an [[Exalted Flesh]]. He next appears at the Gael Tunnel (Caelid part)."
             tags: [npc, gesture]
             get: ["Triumphant Delight"]
+            missable: "Triumphant Delight is lost if the Radahn Festival starts before you free him here and you then reach Mt. Gelmir before finding him stuck again west of Jarburg in Liurnia."
           - id: 2
             text: "At the graves east of the Saintsbridge grace, talk to [[D, Hunter of the Dead]]: he warns you about the dead in Summonwater Village."
             tags: [npc]
@@ -622,6 +629,7 @@ sections:
             text: "Talk to [[Roderika]] in the shack until her dialogue runs out: you get the [[Spirit Jellyfish Ashes]] and the [[Sitting Sideways]] gesture."
             tags: [npc, spirit, gesture]
             get: ["Spirit Jellyfish Ashes", "Sitting Sideways"]
+            missable: "Talk to her here before you defeat Godrick or rest at a grace in Liurnia: she then moves to the Roundtable Hold on her own and the Sitting Sideways gesture is lost (she still offers the Spirit Jellyfish Ashes at the Hold)."
           - id: 3
             text: "On the front of the shack, a corpse at the top of the little wooden stairs holds a [[Stonesword Key]]."
             tags: [key]
@@ -662,7 +670,7 @@ sections:
             get: ["Ash of War: Stamp (Upward Cut)", "Ash of War: Kick", "Ash of War: Endure", "Ash of War: War Cry", "Ash of War: Spinning Slash", "Ash of War: Impaling Thrust", "Ash of War: Quickstep", "Ash of War: Storm Blade", "Ash of War: Parry", "Ash of War: No Skill"]
             missable: "Killing Bernahl here is the only way to get Bernahl's Bell Bearing, but it ends his questline (Volcano Manor, Farum Azula) and costs his later rewards."
           - id: 2
-            text: "After buying something from Bernahl, rest at the Warmaster's Shack grace at night (pass time if needed): the [[Bell Bearing Hunter]] attacks. It drops the [[Bone Peddler's Bell Bearing]]."
+            text: "After talking to Bernahl until his dialogue runs out, pass time to nightfall at the Warmaster's Shack grace, rest once more and walk into the shack: the [[Bell Bearing Hunter]] appears in his place. It drops the [[Bone Peddler's Bell Bearing]]."
             tags: [boss, bell]
             get: ["Bone Peddler's Bell Bearing"]
           - id: 3
@@ -683,7 +691,7 @@ sections:
             get: ["Lance"]
           - id: 7
             text: "On the hill north-east of the shack, above the Deathtouched Catacombs, kill the mounted [[Godrick Knight]] for [[Ash of War: Golden Vow]]."
-            tags: [boss, aow]
+            tags: [aow]
             get: ["Ash of War: Golden Vow"]
           - id: 8
             text: "Optional farm: in the soldier camp north-east of the shack (south-west of the Deathtouched Catacombs), the two sword-wielding [[Godrick Knight]]s drop the [[Knight's Greatsword]] and the [[Gilded Greatshield]]. On the cliff just east of the Deathtouched Catacombs, overlooking the Saintsbridge grace, two crossbow [[Godrick Foot Soldier]]s drop the [[Soldier's Crossbow]]."
@@ -732,11 +740,11 @@ sections:
       - id: limgrave-fringefolk-heros-grave
         title: "Fringefolk Hero's Grave"
         wiki: Fringefolk Hero's Grave
-        note: "Behind the imp statue next to the Stranded Graveyard grace; needs 2 Stonesword Keys (Dragon-Burnt Ruins and Stormhill Shack have one each). Poison swamps, a deadly chariot and a hard boss: easier after Stormveil. Hide from the chariot in the openings along the ramps."
+        note: "Behind the imp statue next to the Stranded Graveyard grace; needs 2 Stonesword Keys. Limgrave has only two free ones outside this grave (Dragon-Burnt Ruins and Stormhill Shack) and the Summonwater Village cellar takes one, so also buy Patches's key (5,000, Murkwater Cave) or bring keys from the Weeping Peninsula or Stormveil Castle; one key is found inside the grave. Poison swamps, a deadly chariot and a hard boss: easier after Stormveil. Hide from the chariot in the openings along the ramps."
         items:
           - id: 1
             text: "At the top of the narrow ramp, drop off to the right onto the ledge below and follow the hallway past imps and a flame pillar (a bow shot stops it) to a candle-lit statue room: take [[Erdtree's Favor]] from the altar. Two [[Grafted Scion]]s drop from the ceiling."
-            tags: [talisman, boss]
+            tags: [talisman]
             get: ["Erdtree's Favor"]
           - id: 2
             text: "From that room drop down twice to the water and ride the lift up to the overlook above the chariot track: a corpse here holds a [[Stonesword Key]]."
@@ -767,7 +775,7 @@ sections:
             text: "Cross the long bridge past the [[Golem]]s (or run through them); they can drop the [[Golem's Halberd]] and the archer golems the [[Golem Greatbow]]."
             tags: [weapon]
             get: ["Golem's Halberd", "Golem Greatbow"]
-            farm: "Golems on the Divine Tower bridge, nearest grace Limgrave Tower Bridge. Low drop chance."
+            farm: "Golems on the Divine Tower bridge (two with halberds, one archer just before the break), nearest grace Limgrave Tower Bridge. 10% per kill from a golem wielding the weapon."
           - id: 3
             text: "Before using the waygate at the far end, drop down safely behind the ledge: a corpse there holds the [[Ash-of-War Scarab]] head."
             tags: [armor]
@@ -781,14 +789,15 @@ sections:
         note: "Questline steps that bring you back to Limgrave much later. Each step names what must happen first."
         items:
           - id: 1
-            text: "Later (after defeating Starscourge Radahn, during Ranni's questline): read Blaidd's message at the Mistwood Ruins, then find him imprisoned in the [[Forlorn Hound Evergaol]] and decide whether to free him; ask [[Iji]] about it in Liurnia."
+            text: "Later (after defeating Starscourge Radahn and leaving the Wailing Dunes, during Ranni's questline): read the message Blaidd left at the Mistwood Ruins (optional), then find him imprisoned in the [[Forlorn Hound Evergaol]] and decide whether to free him; ask [[Iji]] about it in Liurnia."
             tags: [npc]
+            verify: "Only Fextralife's dialogue list for Blaidd names a message left at the Mistwood Ruins; neither wiki's quest steps mention it, so there may be nothing to read there. The evergaol part is confirmed by both."
           - id: 2
             text: "Later (after joining Volcano Manor and receiving Tanith's first request): ride past the troll toward the Limgrave Colosseum in Stormhill, use the red summon sign there and kill [[Old Knight Istvan]] in his world: drops the [[Scaled Set]], a [[Rune Arc]] and a [[Furlcalling Finger Remedy]]. Report back to Tanith."
             tags: [boss, npc, armor]
             get: ["Scaled Set"]
           - id: 3
-            text: "Later (end of Patches's questline, after his Shaded Castle step): he returns to Murkwater Cave. Rough him up there and accept his surrender for [[Patches' Crouch]]."
+            text: "Later (end of Patches's questline, after his Shaded Castle step): he returns to Murkwater Cave as a boss. Open the chest and do not attack him: after a few seconds he recognizes you and gives up, and you learn [[Patches' Crouch]]. Reload the area to reopen his shop."
             tags: [npc, gesture]
             get: ["Patches' Crouch"]
           - id: 4
@@ -824,6 +833,11 @@ sections:
             text: "Climb to the top of the lookout tower and open the chest for the [[Hand Ballista]]."
             tags: [weapon]
             get: ["Hand Ballista"]
+          - id: 2
+            text: "Between the lookout tower and the South of the Lookout Tower grace to its south, a group of four sword-and-shield [[Demi-Human]]s can drop the [[Rickety Shield]]."
+            tags: [weapon]
+            get: ["Rickety Shield"]
+            farm: "Four shield-carrying Demi-Humans just north of the South of the Lookout Tower grace; 2% drop."
       - id: weeping-castle-morne-rampart
         title: "Main road & Castle Morne Rampart"
         wiki: Weeping Peninsula
@@ -879,6 +893,22 @@ sections:
             tags: [misc]
           - id: 2
             text: "With the seal broken, climb the tower and open the chest at the top for a [[Memory Stone]]."
+            tags: [upgrade]
+      - id: weeping-ailing-village
+        title: "Ailing Village & Callu Baptismal Church"
+        wiki: Ailing Village
+        note: "In the woods north of the Castle Morne Rampart grace, on the eastern half of the peninsula (grace: Ailing Village Outskirts, just north of the village)."
+        items:
+          - id: 1
+            text: "In the northern hut of [[Ailing Village]], a corpse holds the [[Flame Crest Wooden Shield]]."
+            tags: [weapon]
+            get: ["Flame Crest Wooden Shield"]
+          - id: 2
+            text: "In the ruined [[Callu Baptismal Church]] directly south of the village (rats and a Giant Rat), a corpse by a pillar on the left holds [[The Flame of Frenzy]]."
+            tags: [incantation]
+            get: ["The Flame of Frenzy"]
+          - id: 3
+            text: "Collect the [[Sacred Tear]] at the foot of the statue in Callu Baptismal Church."
             tags: [upgrade]
       - id: weeping-impalers-catacombs
         title: "Impaler's Catacombs"
@@ -964,20 +994,20 @@ sections:
             text: "The skeletal bandits around here drop the [[Bandit's Curved Sword]]."
             tags: [weapon]
             get: ["Bandit's Curved Sword"]
-            farm: "Skeletal bandits near the Church of Pilgrimage, 2% drop; kill them for good before they revive."
+            farm: "Skeletal bandits near the Church of Pilgrimage (one stands in the graveyard next to it), 1.5% rolled twice per kill (about 3%); kill them for good before they revive."
       - id: weeping-tombsward-catacombs
         title: Tombsward Catacombs
         wiki: Tombsward Catacombs
         note: "Directly south of the Church of Pilgrimage, toward the Minor Erdtree."
         items:
-          - id: 1
-            text: "Pick up [[Prattling Pate \"Thank you\"]] inside the catacombs."
-            tags: [misc]
-            get: ["Prattling Pate \"Thank you\""]
           - id: 2
-            text: "Open the imp-statue seal with 1 [[Stonesword Key]]: the room behind it holds [[Nomadic Warrior's Cookbook [9]]]."
+            text: "Right after the grace, open the imp-statue seal with 1 [[Stonesword Key]]: the room behind it holds [[Nomadic Warrior's Cookbook [9]]]."
             tags: [cookbook, key]
             get: ["Nomadic Warrior's Cookbook [9]"]
+          - id: 1
+            text: "Deeper in, at the end of the first level, the room left of the fire-spitting pillar holds [[Prattling Pate \"Thank you\"]]."
+            tags: [misc]
+            get: ["Prattling Pate \"Thank you\""]
           - id: 3
             text: "Defeat the [[Cemetery Shade]]: drops [[Lhutel the Headless]]."
             tags: [boss, spirit]
@@ -1023,25 +1053,10 @@ sections:
             tags: [incantation]
             get: ["Divine Fortification"]
           - id: 3
-            text: "The [[Page]]s around the ruins (two of them in the underground room) drop the [[Page Hood]] and the [[Red Branch Shortbow]]."
+            text: "The [[Page]]s around the ruins (two of them in the underground room) drop the [[Page Set]] (hood, garb and trousers) and the [[Red Branch Shortbow]]."
             tags: [armor, weapon]
-            get: ["Page Hood", "Red Branch Shortbow"]
-            farm: "Pages around the Tombsward Ruins; low drop chance for the hood, 4% for the shortbow. Later the three Pages on the stairs up to the Royal Moongazing Grounds grace in Caria Manor are a quicker loop."
-      - id: weeping-ailing-village
-        title: "Ailing Village & Callu Baptismal Church"
-        wiki: Ailing Village
-        items:
-          - id: 1
-            text: "In the northern hut of [[Ailing Village]], a corpse holds the [[Flame Crest Wooden Shield]]."
-            tags: [weapon]
-            get: ["Flame Crest Wooden Shield"]
-          - id: 2
-            text: "In the ruined [[Callu Baptismal Church]] directly south of the village (rats and a Giant Rat), a corpse by a pillar on the left holds [[The Flame of Frenzy]]."
-            tags: [incantation]
-            get: ["The Flame of Frenzy"]
-          - id: 3
-            text: "Collect the [[Sacred Tear]] at the foot of the statue in Callu Baptismal Church."
-            tags: [upgrade]
+            get: ["Page Set", "Red Branch Shortbow"]
+            farm: "Pages around the Tombsward Ruins; low drop chance for the armor pieces, 4% for the shortbow. Later the three Pages on the stairs up to the Royal Moongazing Grounds grace in Caria Manor are a quicker loop."
       - id: weeping-fourth-church
         title: "Fourth Church of Marika & Weeping Evergaol"
         wiki: Fourth Church of Marika
@@ -1125,15 +1140,12 @@ sections:
             get: ["Claymore"]
           - id: 2
             text: "Find [[Edgar]] sitting on a bench on a quiet part of the ramparts (after the lift, go right past the worshippers, through a room and up two ladders). He gives you a [[Sacrificial Twig]] at your first meeting; then give him Irina's Letter."
-            tags: [npc]
+            tags: [npc, talisman]
+            get: ["Sacrificial Twig"]
           - id: 3
             text: "On the upper ramparts, a corpse guarded by two [[Misbegotten]] holds the [[Steel-Wire Torch]]."
             tags: [weapon]
             get: ["Steel-Wire Torch"]
-          - id: 4
-            text: "Drop through an opening in a roof onto the wooden beams: the [[Whip]] lies on the ground floor of that building."
-            tags: [weapon]
-            get: ["Whip"]
           - id: 5
             text: "From the Behind the Castle grace, descend a couple of ledges to the first rooftop and drop onto the wooden platform halfway down: a corpse there holds a [[Stonesword Key]]."
             tags: [key]
@@ -1141,6 +1153,10 @@ sections:
             text: "Drop down to the west of the Behind the Castle grace to the top of a tower: the chest there holds the [[Twinblade Talisman]]."
             tags: [talisman]
             get: ["Twinblade Talisman"]
+          - id: 4
+            text: "Further east, drop through the square opening onto the wooden beams: a corpse on the ground floor of that cell (rats and a Misbegotten) holds the [[Whip]]. The Beside the Rampart Gaol grace is just around the corner."
+            tags: [weapon]
+            get: ["Whip"]
           - id: 7
             text: "Defeat the [[Leonine Misbegotten]] at the Beside the Rampart Gaol grace (Edgar's summon sign is outside the fog): drops the [[Grafted Blade Greatsword]]."
             tags: [boss, weapon]
@@ -1148,7 +1164,7 @@ sections:
           - id: 8
             text: "Return to Edgar on the ramparts and tell him, then go back to where Irina sat by the Bridge of Sacrifice: Edgar stands there swearing revenge. He returns as Edgar the Revenger in Liurnia."
             tags: [npc]
-            missable: "Do not kill Irina or Edgar here. If you rest at the Revenger's Shack grace in Liurnia before this scene, his Shabriri Grape may be lost."
+            missable: "Do not kill Irina (Edgar turns hostile and Hyetta never appears) or Edgar here. If you already killed Edgar the Revenger at the Revenger's Shack in Liurnia before the Leonine Misbegotten, his summon and this scene are skipped. His Shabriri Grape drops where he dies (reload the area)."
           - id: 9
             text: "The castle's soldiers and Misbegotten drop the [[Iron Cleaver]], [[Longhaft Axe]] and (winged Misbegotten) the [[Misbegotten Shortbow]]."
             tags: [weapon]
@@ -1160,7 +1176,7 @@ sections:
         note: "Sellen's questline brings you back to the Witchbane Ruins."
         items:
           - id: 1
-            text: "Later (Sellen's questline, after finding Primeval Sorcerer Azur in Mt. Gelmir and Master Lusat in the Sellia Hideaway in Caelid): talk to Sellen's body in the Witchbane Ruins cellar to receive [[Sellen's Primal Glintstone]]."
+            text: "Later (Sellen's questline: show her Comet Azur from Primeval Sorcerer Azur on Mt. Gelmir, defeat Starscourge Radahn, then talk to her at the Waypoint Ruins so she sends you to her real body; Master Lusat in the Sellia Hideaway can wait): talk to Sellen's body in the Witchbane Ruins cellar and accept [[Sellen's Primal Glintstone]]."
             tags: [npc, key]
             get: ["Sellen's Primal Glintstone"]
           - id: 2
@@ -1203,14 +1219,14 @@ sections:
             text: "Talk to [[Gatekeeper Gostoc]] in the gatehouse by the Stormveil Main Gate grace. Take his advice and use the side path on the left; refusing makes him open the main gate into a hail of ballista bolts."
             tags: [npc]
             missable: "Taking the side path lets you catch him stalking you for a Grace Mimic. Do not kill him: he is needed to buy a second Ancient Dragon Smithing Stone at the end of Nepheli's questline."
-          - id: 2
-            text: "Buy from Gostoc: the [[Caestus]] (800), [[Buckler]] (1,500), [[Bandit Garb]] (1,500), [[Bandit Manchettes]] (1,000) and [[Bandit Boots]] (1,000)."
-            tags: [npc, weapon, armor]
-            get: ["Caestus", "Buckler", "Bandit Garb", "Bandit Manchettes", "Bandit Boots"]
-            note: "He steals some runes when you die near him. His shop also opens if you go through the castle without his advice and open the main gate yourself."
           - id: 3
             text: "On the side path, turn around at the top of the stairs past the birds when entering the tower: Gostoc stands above the grace watching you. Talk to him to receive a [[Grace Mimic]]."
             tags: [npc]
+          - id: 2
+            text: "Later (once you hold the [[Rusty Key]] from the dark room past the wine cellar; catching him stalking you or killing Godrick also opens his shop): return to Gostoc in the gatehouse, who now trades. Buy the [[Caestus]] (800), [[Buckler]] (1,500), [[Bandit Garb]] (1,500), [[Bandit Manchettes]] (1,000) and [[Bandit Boots]] (1,000)."
+            tags: [npc, weapon, armor]
+            get: ["Caestus", "Buckler", "Bandit Garb", "Bandit Manchettes", "Bandit Boots"]
+            note: "He does not trade at the first meeting. While he stalks you he takes 30% of the runes you drop when you die inside the castle."
       - id: stormveil-cliffside
         title: "Stormveil Cliffside & wine cellar"
         wiki: Stormveil Castle
@@ -1274,7 +1290,7 @@ sections:
             text: "In the room next to the hall, take the [[Chrysalids' Memento]] from the top of the pile of wrapped bodies, then give it to Roderika at the Stormhill Shack and talk to her: she leaves for the Roundtable Hold."
             tags: [npc, key]
             get: ["Chrysalids' Memento"]
-            missable: "Do this before killing Godrick; otherwise her Golden Seed ends up at the Stormhill Shack instead of in her hands (it is not lost)."
+            note: "Do this before killing Godrick; otherwise her Golden Seed ends up at the Stormhill Shack instead of in her hands (it is not lost)."
           - id: 3
             text: "Under the large painting in the middle of the hall, a corpse leaning on the wall holds the [[Highland Axe]]."
             tags: [weapon]
@@ -1319,7 +1335,7 @@ sections:
             tags: [misc]
           - id: 6
             text: "Defeat the [[Omen]] in the courtyard: it can drop the [[Omen Cleaver]]."
-            tags: [boss, weapon]
+            tags: [weapon]
             get: ["Omen Cleaver"]
             farm: "The Omen in the Stormveil courtyard, 4% drop; rest at the Liftside Chamber grace."
           - id: 7
@@ -1348,6 +1364,7 @@ sections:
           - id: 5
             text: "Examine Rogier's bloodstain next to the face (part of his questline). The ladder on the left leads back up near the Grafted Scion's hall."
             tags: [npc]
+            note: "The bloodstain only shows once you have talked to Rogier in the chapel (or killed Godrick). Viewing it before Godrick is dead makes Rogier leave the chapel until he turns up in the Roundtable Hold after Godrick: buy his Ashes of War first."
       - id: stormveil-secluded-cell
         title: Secluded Cell & Nepheli
         wiki: Stormveil Castle
@@ -1360,9 +1377,13 @@ sections:
           - id: 2
             text: "Just outside, down the steps (a Troll guards this area), pick up the [[Golden Seed]] under the small golden tree."
             tags: [upgrade]
+          - id: 5
+            text: "South-west of the Secluded Cell grace, in the yard guarded by [[Living Jar|Living Jars]] opposite the grace room, pick up the two [[Cracked Pot|Cracked Pots]]."
+            tags: [misc]
           - id: 3
             text: "In a small side room on the way toward the main gate, talk to [[Nepheli Loux]] until her dialogue runs out: her summon sign appears at Godrick's fog."
-            tags: [npc]
+            tags: [npc, missable]
+            missable: "Talk to her before you defeat Godrick: otherwise she does not give you the [[Arsenal Charm]] at the Roundtable Hold."
           - id: 4
             text: "From the Secluded Cell grace, go back through the tunnel to the wooden platform where the Kukri lie, jump to the ledge on the north-east wall and through the window: in a room full of Commoners beyond, the [[Manor Towershield]] stands next to the stairs."
             tags: [weapon]
@@ -1426,6 +1447,7 @@ sections:
             tags: [weapon]
             get: ["Weathered Straight Sword", "Torchpole"]
             farm: "Both about 2%. Commoners: from the Secluded Cell grace climb the ramp west toward the Living Jars, turn back along the wooden walkway on the wall, hop onto the thin golden ledge and go in through the window; a storeroom further on holds about ten sleeping Commoners. Torchpole: one torch soldier waits up the wooden stairs by the Stormveil Cliffside grace (fight him away from the edge), three more in the courtyard east of the Liftside Chamber grace."
+            verify: "The wikis disagree on the Weathered Straight Sword drop rate: Fextralife gives 2%, wiki.gg 4%."
       - id: stormveil-later
         title: "Stormveil Castle: later visits"
         wiki: Stormveil Castle
@@ -1435,9 +1457,11 @@ sections:
             tags: [armor, npc]
             get: ["Crimson Hood"]
           - id: 2
-            text: "Later (Kenneth Haight met at Fort Haight, The Stormhawk King given to Nepheli, and Morgott, the Omen King defeated): Nepheli, Kenneth and Gostoc gather in Godrick's throne room. Talk to Nepheli for an [[Ancient Dragon Smithing Stone]] and buy a second one from Gostoc (20,000)."
-            tags: [npc, smithing]
-            missable: "Lost if Nepheli is given Seluvis's potion, if Kenneth or Nepheli dies, or (for the second stone) if Gostoc is dead."
+            text: "Later (The Stormhawk King given to Nepheli at the Roundtable Hold before Maliketh, and Morgott, the Omen King defeated): Nepheli and Gostoc gather in Godrick's throne room; Kenneth Haight joins them if you did his Fort Haight steps, but he is not required. Talk to Nepheli for an [[Ancient Dragon Smithing Stone]] and buy a second one from Gostoc (20,000)."
+            tags: [npc, smithing, missable]
+            missable: "Lost if Nepheli is given Seluvis's potion or dies, or if she did not get The Stormhawk King before Maliketh was defeated. If Gostoc is dead, the second stone is lost for certain: his Bell Bearing does not add it to the Twin Maiden Husks."
+            note: "If they do not show up, exhaust Gostoc's dialogue by Godrick's corpse and rest at the Godrick the Grafted grace."
+            verify: "wiki.gg says Nepheli's quest also fails if Gostoc is killed; Fextralife says it still completes and only his Ancient Dragon Smithing Stone is lost."
           - id: 3
             text: "Optional, end of playthrough only: kill [[Gatekeeper Gostoc]] for [[Gostoc's Bell Bearing]], which adds his wares to the [[Twin Maiden Husks]]."
             tags: [bell, npc]
@@ -1460,10 +1484,11 @@ sections:
             tags: [npc]
           - id: 2
             text: "Talk to [[Brother Corhyn]] and tell him you can still see the guidance of grace: you get the [[Prayer]] gesture."
-            tags: [npc, gesture]
+            tags: [npc, gesture, missable]
             get: ["Prayer"]
+            missable: "Lost if you light the Forge of the Giants before you have talked to Corhyn."
           - id: 3
-            text: "Buy Corhyn's incantations: [[Urgent Heal]] (1,000), [[Heal]] (1,500), [[Cure Poison]] (1,000), [[Magic Fortification]] (3,500), [[Flame Fortification]] (3,000), [[Rejection]] (1,500), [[Catch Flame]] (600) and [[Flame Sling]] (600)."
+            text: "Buy Corhyn's incantations: [[Urgent Heal]] (1,000), [[Heal]] (1,500), [[Cure Poison]] (1,000), [[Magic Fortification]] (3,500), [[Flame Fortification]] (3,000), [[Rejection]] (1,500), [[Catch Flame]] (600) and [[Flame Sling]] (800)."
             tags: [npc, incantation]
             get: ["Urgent Heal", "Heal", "Cure Poison", "Magic Fortification", "Flame Fortification", "Rejection", "Catch Flame", "Flame Sling"]
           - id: 4
@@ -1476,16 +1501,18 @@ sections:
           - id: 6
             text: "Talk to [[D, Hunter of the Dead]] and [[Smithing Master Hewg]] (weapon upgrades; he also turns Lost Ashes of War into copies of Ashes you own)."
             tags: [npc]
+            verify: "Sources disagree on whether D is already here on a first visit: wiki.gg says he always is, Fextralife says that if you never spoke to him in Limgrave he only arrives after Godrick or a grace in Caelid or Altus. Come back later if he is missing."
           - id: 7
             text: "Try to talk to the silent [[Ensha]] by Gideon's door: you learn the [[What Do You Want?]] gesture."
-            tags: [npc, gesture]
+            tags: [npc, gesture, missable]
             get: ["What Do You Want?"]
+            missable: "Lost once you pick up either half of the Haligtree Secret Medallion: Ensha then turns hostile."
           - id: 8
             text: "Let [[Fia]] hold you: you receive [[Baldachin's Blessing]]. Being held also lowers your maximum HP until you use the blessing."
             tags: [npc, misc]
           - id: 9
             text: "[[Twin Maiden Husks]]: buy the [[Blue Cipher Ring]] and [[White Cipher Ring]] (1,000 each), [[Finger Seal]] (800), [[Host's Trick-Mirror]] and [[Furled Finger's Trick-Mirror]] (5,000 each), the [[Dagger]], [[Longsword]], [[Rapier]], [[Scimitar]], [[Battle Axe]], [[Mace]], [[Short Spear]], [[Longbow]] and [[Heater Shield]], and the [[Knight Set]] (13,500 for all four pieces). They also sell a [[Memory Stone]] (3,000), [[Stonesword Key|Stonesword Keys]] (4,000) and [[Rune Arc|Rune Arcs]] (4,000)."
-            tags: [npc, weapon, armor, misc, upgrade]
+            tags: [npc, weapon, armor, talisman, misc, upgrade]
             get: ["Blue Cipher Ring", "White Cipher Ring", "Finger Seal", "Host's Trick-Mirror", "Furled Finger's Trick-Mirror", "Dagger", "Longsword", "Rapier", "Scimitar", "Battle Axe", "Mace", "Short Spear", "Longbow", "Heater Shield", "Knight Set"]
             note: "Hand every Bell Bearing you find (merchants, Bell Bearing Hunters, smithing and glovewort bearings) to the Husks to add their stock."
           - id: 18
@@ -1540,7 +1567,7 @@ sections:
             text: "Talk to Gideon again: after the Two Fingers he stops sneering and tells you about the Shardbearers."
             tags: [npc]
           - id: 4
-            text: "Talk to [[Nepheli Loux]] near the Twin Maiden Husks: she gives you the [[Arsenal Charm]]."
+            text: "Talk to [[Nepheli Loux]] near the Twin Maiden Husks: she gives you the [[Arsenal Charm]] (only if you talked to her in Stormveil before Godrick died)."
             tags: [npc, talisman]
             get: ["Arsenal Charm"]
           - id: 5
@@ -1568,15 +1595,20 @@ sections:
           - id: 2
             text: "Later (after defeating two Shardbearers): talk to Enia for a [[Talisman Pouch]]."
             tags: [npc, upgrade]
+          - id: 6
+            text: "Later (after the Omenkiller in the Village of the Albinaurics is dead, with [[The Stormhawk King]] from the return visit to the Chapel of Anticipation, and Roderika already the Spirit Tuner): [[Nepheli Loux]] now sits at the bottom of the stairs past Hewg. Talk to her, ask Gideon about \"Nepheli's despair\", talk to her again, then give her The Stormhawk King and exhaust her dialogue. Once Morgott is dead she moves to Godrick's throne room (Stormveil Castle: later visits)."
+            tags: [npc, missable]
+            missable: "Never give her Seluvis's Potion. Finish the Omenkiller and her dialogue here before you rest at the Forge of the Giants, and hand over The Stormhawk King before Maliketh is defeated: otherwise she leaves for good and both Ancient Dragon Smithing Stones of her questline are lost."
           - id: 3
-            text: "Later (after reaching the Altus Plateau and giving Fia's Weathered Dagger to D): reload, and in the newly opened room behind Hewg loot D's body for the [[Twinned Set]] and [[D's Bell Bearing]]."
-            tags: [npc, armor, bell]
-            get: ["Twinned Set", "D's Bell Bearing"]
+            text: "Later (once the Radahn Festival at Redmane Castle has started): let [[Fia]] hold you again; she asks a favor and gives you the [[Weathered Dagger]]. Give it to [[D, Hunter of the Dead]] (buy his incantations first) and reload: in the newly opened room behind Hewg, exhaust Fia's dialogue and loot D's body for the [[Twinned Set]] and [[D's Bell Bearing]]. Take the set to D's twin at the Siofra Aqueduct (Nokron)."
+            tags: [npc, key, armor, bell]
+            get: ["Weathered Dagger", "Twinned Set", "D's Bell Bearing"]
           - id: 4
-            text: "Later (end of Rogier's questline, after Ranni's Cursemark of Death is found): loot Rogier's body for the [[Spellblade Set]] and [[Rogier's Bell Bearing]]."
+            text: "Later (Rogier's questline, after you have entered Ranni's service at Ranni's Rise): tell [[Sorcerer Rogier]] that you serve Ranni; he says he will soon fall asleep. Reload: he is unresponsive. Reload again (arriving from a newly lit grace helps): loot his body on the balcony for the [[Spellblade Set]], [[Rogier's Bell Bearing]] and [[Rogier's Letter]], which points to D's twin in Nokron."
             tags: [npc, armor, bell]
             get: ["Spellblade Set", "Rogier's Bell Bearing"]
           - id: 5
-            text: "Later (after picking up either half of the Haligtree Secret Medallion): [[Ensha]] attacks you in the Hold. Defeat him and loot the spot where he stood for the [[Clinging Bone]] and the [[Royal Remains Set]]."
-            tags: [boss, weapon, armor]
+            text: "Later (after picking up either half of the Haligtree Secret Medallion): [[Ensha]] attacks you in the Hold. Defeat him for the [[Clinging Bone]], then loot the spot where he used to stand outside Gideon's study for the [[Royal Remains Set]]."
+            tags: [boss, weapon, armor, missable]
             get: ["Clinging Bone", "Royal Remains Set"]
+            missable: "Ensha leaves the Hold for good if you hold neither medallion half when you rest at the Forge of the Giants grace after the Fire Giant: without his invasion both rewards are lost."

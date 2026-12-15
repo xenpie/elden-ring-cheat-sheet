@@ -19,11 +19,13 @@ sections:
     title: Rune Farming Spots
     wiki: Runes
     order: 10
-    note: "Wear the Gold Scarab and eat a Gold-Pickled Fowl Foot before a long session (see the last group). Every spot below resets when you rest at the nearby Site of Grace."
+    note: "Wear the Gold Scarab and eat a Gold-Pickled Fowl Foot before a long session (see the last group). Every spot below resets when you rest at the nearby Site of Grace; resting keeps the foot's effect, but fast travel ends it, so on loops that warp back eat it after the warp."
     groups:
       - id: runes-early
         title: Early game
         items:
+          - name: "Gatefront Ruins Soldiers"
+            text: "[[Limgrave]]: the [[Godrick Soldier|Godrick soldiers]] camped in [[Gatefront Ruins]], right next to the Gatefront grace, are the first repeatable farm, reachable minutes into the game. Sneak in, use Spirit Ashes, kill the knight as well for the most runes, and rest to repeat."
           - name: "Limgrave Trolls"
             text: "[[Limgrave]]: the [[Troll|Trolls]] in the field south-east of [[Warmaster's Shack]], and the lone one near the [[Third Church of Marika]], are worth about 1,000 runes each. They hit hard but slowly; take them one at a time from [[Torrent]] and rest to respawn them."
           - name: "Bestial Sanctum Vulgar Militia"
@@ -44,6 +46,8 @@ sections:
       - id: runes-late
         title: Late game
         items:
+          - name: "Dragonbarrow Fork Guardians"
+            text: "[[Greyoll's Dragonbarrow]]: from the Dragonbarrow Fork grace go up the slope towards the [[Minor Erdtree (Dragonbarrow)|Minor Erdtree]]. Sixteen poisoned [[Guardian|Guardians]] stand on the way, and fifteen more on the upper cliff leading back west. They have close to 1,000 HP each, so bring real damage; a melee alternative to the Mohgwyn spots."
           - name: "Mohgwyn Palace Albinaurics"
             text: "[[Mohgwyn Palace]]: the sleeping [[Second-Generation Albinauric|Albinaurics]] on the slope next to the Palace Approach Ledge-Road grace give about 2,000 runes each and only wake when hit; the red-faced guards further down are dangerous. A wide area skill clears them in seconds; the [[Sacred Relic Sword]]'s Wave of Gold (from the [[Elden Remembrance]]) is the usual choice. Combine with the Giant Crow for the best rate in the base game."
           - name: "Haligtree Prayer Room Loop"
@@ -54,11 +58,11 @@ sections:
         dlc: true
         items:
           - name: "Sunken Chapel Church"
-            text: "[[Shadow Keep, Church District]]: from the Sunken Chapel grace go round to the large church to the north-east. Burning undead keep spawning inside and explode when hit, often taking their neighbours with them. Keep the red-robed mage alive: killing it stops the spawns."
+            text: "[[Shadow Keep, Church District]] (after you have lowered the water level): from the Sunken Chapel grace go round to the large church to the north-east. Wego, Fire Knight Elder, stands in the middle and keeps summoning Burning Putrid Corpses that explode when hit, often taking their neighbours with them. Farm here before you kill Wego: he drops the [[Death Mask Helm]] and does not come back, and without him the corpses stop spawning."
           - name: "Specimen Storehouse First Floor"
-            text: "[[Specimen Storehouse]] ([[Shadow Keep]]): from the Storehouse, First Floor grace kill the spectral scholars (about 1,500 runes each) and the [[Vulgar Militia|Vulgar Militiamen]] (close to 3,000 each) among the shelves, then warp back before the tougher Messmer soldiers."
+            text: "[[Specimen Storehouse]] ([[Shadow Keep]]): from the Storehouse, First Floor grace kill the spectral scholars (about 1,500 runes each) and the [[Shadow Militiamen]] (close to 3,000 each) among the shelves, then warp back before the tougher Messmer soldiers."
           - name: "Rauh Furnace Golem Bridge"
-            text: "[[Ancient Ruins of Rauh]]: at the Rauh Ancient Ruins, East grace, wait at the ledge above the bridge. A [[Furnace Golem]] wakes up and burns the crowd of enemies on the bridge, and you collect every kill. Resting just as its attack starts respawns the crowd while the attack still lands. Do not kill the golem."
+            text: "[[Ancient Ruins of Rauh]]: at the Rauh Ancient Ruins, East grace, wait by the stone pillar on the ledge above the bridge. A [[Furnace Golem]] wakes up and burns the crowd of enemies on the bridge, and you collect every kill. Resting just as its attack starts respawns the crowd while the attack still lands. Farm here before you kill the golem: it is the same one the walkthrough has you defeat for the [[Crimson-Sapping Cracked Tear]], and it never respawns, so the farm ends with it."
 
       - id: runes-boosts
         title: Boosting rune gain
@@ -72,13 +76,13 @@ sections:
           - name: "Rune Boost: Golden Horn Tender"
             wiki: Golden Horn Tender
             dlc: true
-            text: "[[Realm of Shadow]]: a stronger version of the [[Gold-Pickled Fowl Foot]], found in a handful of places; the first is dropped by the pot-carrying shadow in [[Belurat, Tower Settlement]] that also drops a Revered Spirit Ash. Save them for a long farming run."
+            text: "[[Realm of Shadow]]: a stronger version of the [[Gold-Pickled Fowl Foot]] (40% more runes for 3 minutes; the two do not stack with each other, but either stacks with the [[Gold Scarab]]), found in a handful of places; the first is dropped by the pot-carrying shadow in [[Belurat, Tower Settlement]] that also drops a Revered Spirit Ash. Save them for a long farming run."
 
   - id: smithing-stones
     title: Smithing Stones and Miner's Bell Bearings
     wiki: Smithing Stones
     order: 20
-    note: "Give a Miner's Bell Bearing to the [[Twin Maiden Husks]] at the [[Roundtable Hold]] and they sell the matching stones in unlimited numbers, which is far faster than farming. Use the enemy spots below until you have the bearing you need. Ancient Dragon stones (regular and Somber) cannot be bought or farmed; see the Upgrades tab."
+    note: "Give a Miner's Bell Bearing to the [[Twin Maiden Husks]] at the [[Roundtable Hold]] and they sell the matching stones in unlimited numbers, which is far faster than farming. Use the enemy spots below until you have the bearing you need. Ancient Dragon stones (regular and Somber) cannot be farmed, and only a single regular one is sold ([[Gatekeeper Gostoc]], 20,000 runes, after [[Nepheli Loux]]'s questline); see the Upgrades tab."
     groups:
       - id: smithing-stones-bearings
         title: Smithing-Stone Miner's Bell Bearings
@@ -125,7 +129,7 @@ sections:
           - name: "Bellum Church Miners"
             text: "[[Liurnia of the Lakes]]: from the [[Bellum Church]] grace ride down the ramp past the Nomadic Merchant; the miners at the camp below drop [[Smithing Stone [2]]]."
           - name: "South Raya Lucaria Gate Soldiers"
-            text: "[[Liurnia of the Lakes]]: the [[Raya Lucaria Soldier|Raya Lucaria soldiers]] on the bridge below the South Raya Lucaria Gate grace drop [[Smithing Stone [2]]] and [[Smithing Stone [3]]]. The lone ones by the barricades are easy to ride down; warp back to reset."
+            text: "[[Liurnia of the Lakes]]: the [[Raya Lucaria Soldier|Raya Lucaria soldiers]] on the bridge below the South Raya Lucaria Gate grace drop [[Smithing Stone [1]]] to [[Smithing Stone [3]]]. The lone ones by the barricades are easy to ride down; warp back to reset."
           - name: "Radahn Soldiers"
             text: "[[Caelid]]: [[Radahn Soldier|Radahn soldiers]] drop [[Smithing Stone [2]]] to [[Smithing Stone [4]]]. Farm them at the Impassable Greatbridge battle (see Rune Farming Spots) or in [[Gael Tunnel]], whose miners also drop [4]."
           - name: "Ruin-Strewn Precipice Miners"
@@ -134,6 +138,8 @@ sections:
             text: "[[Old Altus Tunnel]] and [[Sealed Tunnel]]: the miners drop [[Smithing Stone [5]]] (8% each)."
           - name: "Yelough Anix Tunnel Miners"
             text: "[[Yelough Anix Tunnel]] ([[Consecrated Snowfield]]): the miners drop [[Smithing Stone [6]]] (4%), [[Smithing Stone [7]]] (3%) and [[Smithing Stone [8]]] (1%), a base-game source of the top stones before you own Bell Bearing [4]."
+          - name: "Glintstone Miners (Somber Smithing Stones)"
+            text: "[[Raya Lucaria Crystal Tunnel]], [[Sellia Hideaway]] and [[Altus Tunnel]]: the crystal-covered [[Glintstone Miner|Glintstone Miners]] have a small chance (1-2% per stone) to drop Somber Smithing Stones: [[Somber Smithing Stone [2]]] and [3] in Raya Lucaria Crystal Tunnel, [3] and [4] in Sellia Hideaway, [4] and [[Somber Smithing Stone [5]]] in Altus Tunnel. Slow, so use it only until you own the matching Somberstone bearing."
 
   - id: gloveworts
     title: Gloveworts and Picker's Bell Bearings
@@ -187,7 +193,9 @@ sections:
       - name: "Rune Arcs from the Twin Maiden Husks"
         text: "[[Roundtable Hold]]: the [[Twin Maiden Husks]] sell five [[Rune Arc|Rune Arcs]] for 4,000 runes each."
       - name: "Rune Arcs from the Bellum Church Merchant"
-        text: "[[Bellum Church]] ([[Liurnia of the Lakes]]): the Nomadic Merchant here sells Rune Arcs for 4,000 runes each."
+        text: "[[Bellum Church]] ([[Liurnia of the Lakes]]): the Nomadic Merchant here sells three Rune Arcs for 4,000 runes each."
+      - name: "Rune Arcs from Other Merchants"
+        text: "Three each are also sold by the Hermit Merchant at the [[Hermit Merchant's Shack]] in the [[Capital Outskirts]] (4,000 runes each), the Hermit Merchant in the east of the [[Mountaintops of the Giants]] (8,000), the Imprisoned Merchant in the [[Mohgwyn Dynasty Mausoleum]] (8,000) and, in the DLC, [[Moore]] (8,000)."
       - name: "Giant Rats in Earthbore Cave and Castle Morne"
         text: "[[Earthbore Cave]] and the Rampart Gaol tower in [[Castle Morne]] (Beside the Rampart Gaol grace), both in the [[Weeping Peninsula]]: [[Giant Rat|Giant Rats]] have a small chance to drop a Rune Arc and a better one to drop low-value Golden Runes. Both groups are a short loop from a grace; eat a Silver-Pickled Fowl Foot first (see Item Discovery)."
       - name: "Rune Arcs from Multiplayer"
@@ -199,7 +207,7 @@ sections:
     title: Crafting Materials Worth Farming
     wiki: Crafting Materials
     order: 50
-    note: "Plants, fireflies and other gathered materials respawn whenever you rest at a Site of Grace. Bell Bearings that make a material buyable are noted where they exist."
+    note: "Common plants, fireflies and other gathered materials in the open world respawn whenever you rest at a Site of Grace (rare ones such as [[Arteria Leaf]] are one-time pickups). Bell Bearings that make a material buyable are noted where they exist."
     items:
       - name: "Root Resin at Warmaster's Shack"
         text: "[[Warmaster's Shack]] ([[Limgrave]]): three [[Root Resin]] grow under the tree right next to the grace. Used for greases such as [[Blood Grease]] and [[Fire Grease]]."
@@ -238,6 +246,9 @@ sections:
       - name: "Discovery: Silver Tear Mask"
         wiki: Silver Tear Mask
         text: "[[Nokron, Eternal City]]: reward for defeating the [[Mimic Tear]]. The [[Silver Tear Mask]] adds 8 Arcane, and with it 8 Discovery, at the cost of some physical attack."
+      - name: "Discovery: Other Arcane Boosts"
+        wiki: Arcane
+        text: "Anything that raises [[Arcane]] raises Discovery by the same amount: [[Marika's Soreseal]] (+5), [[Godrick's Great Rune]] with a Rune Arc (+5), the [[Albinauric Mask]] (+4), [[Marika's Scarseal]] (+3) and the [[Mask of Confidence]] (+3). Small gains, but they stack with the Silver Scarab and the fowl foot."
 
   - id: dlc
     title: Shadow of the Erdtree Farming
@@ -246,13 +257,17 @@ sections:
     note: "DLC-only sources. The DLC rune spots are listed under Rune Farming Spots. The material Bell Bearings below hang in rope-strung pots; shoot the pot down with a bow or crossbow, then give the bearing to the [[Twin Maiden Husks]]."
     items:
       - name: "Fire Knights in Shadow Keep"
-        text: "[[Shadow Keep]]: [[Fire Knight|Fire Knights]] drop [[Smithing Stone [6]]], [[Smithing Stone [7]]] and [[Smithing Stone [8]]], plus pieces of their armor and weapons. Several stand in the Church District, on the Western Rampart and outside Messmer's Dark Chamber."
+        text: "[[Shadow Keep]]: [[Fire Knight|Fire Knights]] drop [[Smithing Stone [6]]], [[Smithing Stone [7]]] and [[Smithing Stone [8]]], plus pieces of their armor and weapons. The ordinary knights stand throughout the [[Specimen Storehouse]] and on the West Rampart; the one next to the Storehouse, Seventh Floor grace is the quickest to repeat. The named knights (Kood outside Messmer's Dark Chamber, Salza past the West Rampart grace, Wego in the Church District) are unique enemies with their own drops."
       - name: "Black Knights in the Fort of Reprimand"
-        text: "[[Fort of Reprimand]] and [[Fog Rift Fort]]: [[Black Knight|Black Knights]] drop [[Smithing Stone [6]]] along with their armor set."
+        text: "[[Fort of Reprimand]] and [[Fog Rift Fort]]: [[Black Knight|Black Knights]] drop [[Smithing Stone [5]]], [[Smithing Stone [6]]] and [[Smithing Stone [7]]] along with their armor set."
       - name: "Rada Fruit (Herbalist's Bell Bearing)"
         text: "[[Gravesite Plain]]: the Herbalist's Bell Bearing hangs in a pot on the west wall of the channel running south to the [[Dragon's Pit]], between the Pillar Path Waypoint and Dragon's Pit graces. Unlocks unlimited [[Rada Fruit]]."
       - name: "String (String-Seller's Bell Bearing)"
         text: "[[Gravesite Plain]]: the String-Seller's Bell Bearing hangs in a pot on the west side of the hill of [[Prospect Town]], south-west of the Cliffroad Terminus grace. Unlocks unlimited [[String]]."
+      - name: "Mushroom and Redflesh Mushroom (Mushroom-Seller's Bell Bearing [1])"
+        text: "[[Ellac River]]: the [[Mushroom-Seller's Bell Bearing [1]]] hangs in a pot on the cliff wall west of the [[Rivermouth Cave]] entrance (see the Collectibles tab for the route). Unlocks unlimited [[Mushroom]] and [[Redflesh Mushroom]]."
+      - name: "Toxic and Whiteflesh Mushroom (Mushroom-Seller's Bell Bearing [2])"
+        text: "[[Gravesite Plain]]: the [[Mushroom-Seller's Bell Bearing [2]]] hangs in a pot over the waterfall south-east of the Ellac River Downstream grace. Unlocks unlimited [[Toxic Mushroom]] and [[Whiteflesh Mushroom]]."
       - name: "Root Resin and Knot Resin (Greasemonger's Bell Bearing)"
         text: "[[Scadu Altus]]: the Greasemonger's Bell Bearing hangs in a pot on the rock wall west of the road between the Bridge Leading to the Village and Church District Highroad graces, below a ledge with a wolf pack. Unlocks unlimited [[Root Resin]] and [[Knot Resin]]."
       - name: "Fly Mold (Moldmonger's Bell Bearing)"

@@ -86,7 +86,7 @@ Fextralife boss page and every map in scripterswar's entry).
 | --- | --- | --- |
 | Battlemage Hugues (Sellia Evergaol) | Fextralife, RTH, scripterswar | Included (evergaol boss) |
 | Mad Pumpkin Head Duo (Caelem Ruins) | Fextralife, RTH, scripterswar, wiki.gg Enemies/Bosses | Included |
-| Elder Dragon Greyoll | Fextralife page, RTH, scripterswar, wiki.gg Enemies/Bosses | Included |
+| Elder Dragon Greyoll | Fextralife Dragonbarrow page, RTH, scripterswar, wiki.gg Dragon page (not in wiki.gg Enemies/Bosses; Fextralife's own page says Field Enemy) | Included, flagged `verify` |
 | Black Knife Assassin (Sage's Cave) | Fextralife, RTH, scripterswar | Included; wiki.gg lists only the one outside Sainted Hero's Grave |
 | Night's Cavalry (Altus Plateau) | Fextralife, RTH, wiki.gg Night's Cavalry page | Included |
 | Draconic Tree Sentinel (Farum Azula) | Fextralife, RTH, scripterswar, wiki.gg boss page | Included |
@@ -145,9 +145,10 @@ included without `verify`.
 - **Death Rite Bird, Mountaintops**: RTH lists it with the night-only birds; Fextralife and wiki.gg say it is
   there day and night. Majority kept: no `night` tag, text says day and night. The Charo's Hidden Grave bird
   is also day and night (Fextralife, wiki.gg).
-- **Evergaols and Stonesword Keys**: some Fextralife pages mention a Stonesword Key for the Weeping and
-  Golden Lineage evergaols; evergaols need no key (Fextralife's own walkthrough enters Cuckoo's Evergaol
-  without one, RTH has no key note). Not stated in the file.
+- **Evergaols and Stonesword Keys**: most evergaols need no key (Fextralife's own walkthrough enters
+  Cuckoo's Evergaol without one), but the Weeping Evergaol and the Golden Lineage Evergaol are each sealed
+  by an imp statue that takes one Stonesword Key (Fextralife and wiki.gg location pages). The file states the
+  key for these two. (Corrected in the full audit; the earlier note here said no evergaol needs a key.)
 - **Talisman Pouch (Margit / Morgott)**: Fextralife "NG only"; the text says first playthrough only.
 - **Great Runes for Leyndell**: Fextralife says two of the five shardbearers reachable
   before Leyndell must be beaten (Godrick, Rennala, Radahn, Rykard, Mohg); the intro uses that wording.

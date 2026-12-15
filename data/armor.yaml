@@ -8,8 +8,10 @@ kind: list
 tab_order: 70
 intro: >-
   Every armor piece in the base game and Shadow of the Erdtree (616 pieces), grouped by set. Each
-  piece has its own checkbox. "(Altered)" variants are not listed separately: you make them from the
-  normal piece with Alter Garments at a Site of Grace (after getting the [[Tailoring Tools]]).
+  piece has its own checkbox. "(Altered)" variants are not listed separately: nearly all are made
+  from the normal piece with Alter Garments at a Site of Grace (after getting the
+  [[Tailoring Tools]]; demigod sets need the [[Golden Tailoring Tools]]). A few altered pieces are
+  enemy drops that cannot be made; they are named in the note of their set.
 sections:
   - id: base-sets
     title: Armor Sets - Base Game
@@ -75,12 +77,12 @@ sections:
           - name: Bandit Mask
             text: "Bought from the [[Nomadic Merchant]] in northern [[Limgrave]] for 1,500 runes."
           - name: Bandit Garb
-            text: "Sold by [[Gatekeeper Gostoc]] in [[Stormveil Castle]] (1,500 runes) until Godrick is defeated; afterwards from the [[Twin Maiden Husks]] once you hand over [[Gostoc's Bell Bearing]]."
+            text: "Sold by [[Gatekeeper Gostoc]] in [[Stormveil Castle]] for 1,500 runes. He keeps trading after Godrick is defeated (talk to him in the boss room until his dialogue is exhausted). If he is dead, the [[Twin Maiden Husks]] sell it once you hand over [[Gostoc's Bell Bearing]]."
           - name: Bandit Manchettes
-            text: "Sold by [[Gatekeeper Gostoc]] (1,000 runes), later by the [[Twin Maiden Husks]] with [[Gostoc's Bell Bearing]]."
+            text: "Sold by [[Gatekeeper Gostoc]] (1,000 runes); if he is dead, by the [[Twin Maiden Husks]] with [[Gostoc's Bell Bearing]]."
           - name: Bandit Boots
-            text: "Sold by [[Gatekeeper Gostoc]] (1,000 runes), later by the [[Twin Maiden Husks]] with [[Gostoc's Bell Bearing]]."
-        note: "Once Godrick is dead, Gostoc only gives his bell bearing when killed."
+            text: "Sold by [[Gatekeeper Gostoc]] (1,000 runes); if he is dead, by the [[Twin Maiden Husks]] with [[Gostoc's Bell Bearing]]."
+        note: "Gostoc drops [[Gostoc's Bell Bearing]] only when killed; the pieces cannot be lost."
 
       - name: Banished Knight Set
         text: "Enemy drop from Banished Knights ([[Stormveil Castle]], [[Cathedral of Dragon Communion]], [[Castle Sol]], [[Crumbling Farum Azula]]). Gauntlets and greaves drop from any of them; the normal helm and armor only from knights wearing them:"
@@ -103,14 +105,13 @@ sections:
           - name: Battlemage Legwraps
 
       - name: Beast Champion Set
-        text: "Dropped by [[Knight Bernahl]]: kill him when he invades you as Recusant Bernahl north of the great bridge in [[Crumbling Farum Azula]], or kill him at the [[Warmaster's Shack]] ([[Limgrave]]) where you first meet him."
+        text: "Dropped by [[Knight Bernahl]]: once [[Rykard, Lord of Blasphemy]] is defeated and Bernahl has left [[Volcano Manor]], he invades you as Recusant Bernahl past the [[Beside the Great Bridge]] grace in [[Crumbling Farum Azula]], on the walkway to the tower with the [[Old Lord's Talisman]] chest; kill him there. Or kill him earlier at the [[Warmaster's Shack]] ([[Limgrave]]) where you first meet him, which ends his questline."
         parts:
           - name: Beast Champion Helm
           - name: Beast Champion Armor
             note: "The Farum Azula invasion gives the Beast Champion Armor (Altered); use Alter Garments to get the normal one."
           - name: Beast Champion Gauntlets
           - name: Beast Champion Greaves
-        verify: "Fextralife says you can kill him at the Warmaster's Shack on first meeting; wiki.gg only mentions the shack drop if you never joined Volcano Manor and killed Rykard."
 
       - name: Black Knife Set
         text: "[[Ordina, Liturgical Town]] ([[Consecrated Snowfield]]): on a corpse under an archway beneath the big stairway on the north side of the town."
@@ -135,12 +136,12 @@ sections:
           - name: Black Wolf Mask
             text: "On a corpse on top of the broken wall behind [[Seluvis's Rise]]; run and jump up the crumbled part near the tower entrance."
           - name: Blaidd's Armor
-            text: "[[Ranni's Rise]]: once [[Ranni]] has the [[Dark Moon Ring]], [[Blaidd]] stands in front of the tower talking to himself and turns hostile; he drops the armor, gauntlets and greaves (plus the [[Royal Greatsword]])."
+            text: "[[Ranni's Rise]]: after you give [[Ranni]] the [[Dark Moon Ring]] at the Cathedral of Manus Celes (he may already turn up once [[Astel, Naturalborn of the Void]] is dead and you hold the ring), [[Blaidd]] stands in front of the tower talking to himself and turns hostile; he drops the armor, gauntlets and greaves (plus the [[Royal Greatsword]])."
           - name: Blaidd's Gauntlets
             text: "Same as Blaidd's Armor."
           - name: Blaidd's Greaves
             text: "Same as Blaidd's Armor."
-        missable: "Armor, gauntlets and greaves need Ranni's questline to reach the Dark Moon Ring step."
+        missable: "Armor, gauntlets and greaves only drop from the hostile Blaidd in front of [[Ranni's Rise]] late in Ranni's questline (Dark Moon Ring step). If you kill him anywhere earlier he drops nothing and the pieces are lost."
 
       - name: Bloodhound Knight Set
         text: "[[Gelmir Hero's Grave]] ([[Mt. Gelmir]]): dropped by the [[Bloodhound Knight]] who guards the Gelmir Knight Set corpse (drop into the pit beside the first chariot corridor, go through the small window and down the ladder)."
@@ -177,7 +178,7 @@ sections:
         farm: "Blue-clad Celebrants around the [[Windmill Village]] Site of Grace; low drop chance, use Discovery."
 
       - name: Blue Silver Set
-        text: "[[Consecrated Snowfield]]: enemy drop from Albinauric Archers, both the wolf-riding ones and the ones on foot (around [[Ordina, Liturgical Town]])."
+        text: "[[Consecrated Snowfield]]: enemy drop from Albinauric Archers, both the wolf-riding ones and the ones on foot (around [[Ordina, Liturgical Town]]). [[Latenna]] also drops the full set if you kill her at the [[Slumbering Wolf's Shack]] ([[Liurnia of the Lakes]]), but that costs you her Spirit Ash, so farm the archers instead."
         parts:
           - name: Blue Silver Mail Hood
           - name: Blue Silver Mail Armor
@@ -194,7 +195,7 @@ sections:
           - name: Briar Greaves
 
       - name: Bull-Goat Set
-        text: "[[Mt. Gelmir]]: [[Patches]]' [[Volcano Manor]] contract. After joining the Manor and doing one contract, Patches (now at the Manor) asks you to kill [[Great Horned Tragoth]]; invade him in [[Magma Wyrm Makar]]'s arena at the [[Ruin-Strewn Precipice]] and he drops the whole set."
+        text: "[[Mt. Gelmir]]: [[Patches]]' [[Volcano Manor]] contract. After joining the Manor and doing one contract, Patches (now at the Manor) asks you to kill [[Great Horned Tragoth]]; defeat [[Magma Wyrm Makar]] first, then use the red invasion sign in his arena at the [[Ruin-Strewn Precipice]]. Tragoth drops the whole set."
         parts:
           - name: Bull-Goat Helm
           - name: Bull-Goat Armor
@@ -264,7 +265,7 @@ sections:
           - name: Confessor Boots
 
       - name: Consort's Set
-        text: "[[Volcano Manor]]: after defeating [[Rykard, Lord of Blasphemy]], [[Tanith]] sits by his head at the Rykard grace. Attack her, defeat the Crucible Knight bodyguard she summons, then loot her corpse."
+        text: "[[Volcano Manor]]: after defeating [[Rykard, Lord of Blasphemy]], talk to [[Tanith]] in the manor until her dialogue is exhausted and reload; she then sits by Rykard's head at the Rykard, Lord of Blasphemy grace. Attack her, defeat the Crucible Knight bodyguard she summons, then loot her corpse."
         parts:
           - name: Consort's Mask
           - name: Consort's Robe
@@ -321,18 +322,18 @@ sections:
           - name: Duelist Helm
           - name: Gravekeeper Cloak
           - name: Duelist Greaves
-        farm: "The two colosseum Duelists; low drop chance, use Discovery."
+        farm: "The two colosseum Duelists; 3% per piece, use Discovery."
         missable: "The Leyndell Duelists are gone once the capital becomes the Ashen Capital (after [[Maliketh, the Black Blade]])."
-        verify: "wiki.gg also mentions Duelist enemies in the Altus Plateau, which would make the set farmable later; Fextralife lists only Leyndell."
+        note: "The only other Duelist, the shadow-wrapped one in the [[Sainted Hero's Grave]], does not respawn, so the set cannot be farmed once the capital is ash."
 
       - name: Eccentric Set
-        text: "[[Raya Lucaria Academy]]: dropped by [[Witch-Hunter Jerren]] during [[Sorceress Sellen]]'s questline. Side with Sellen and defeat Jerren, or side with Jerren and then kill him outside the academy library after he hands over his reward."
+        text: "[[Raya Lucaria Academy]]: dropped by [[Witch-Hunter Jerren]] during [[Sorceress Sellen]]'s questline. Side with Sellen and defeat Jerren, or side with Jerren and then kill him outside the academy library after he hands over his reward. He also drops it if you kill him one stage earlier at the [[Witchbane Ruins]] ([[Weeping Peninsula]]), where he stands by Sellen's cellar once she has given you [[Sellen's Primal Glintstone]]."
         parts:
           - name: Eccentric's Hood
           - name: Eccentric's Armor
           - name: Eccentric's Manchettes
           - name: Eccentric's Breeches
-        missable: "Quest-locked: Sellen's questline has to reach the Raya Lucaria Academy stage (after defeating Rennala)."
+        missable: "Quest-locked: Jerren drops the set from the Witchbane Ruins stage of [[Sorceress Sellen]]'s questline onwards (after Radahn is defeated and Sellen has given you her Primal Glintstone)."
 
       - name: Elden Lord Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Godfrey, First Elden Lord]] (Hoarah Loux) in Leyndell, Ashen Capital."
@@ -348,12 +349,11 @@ sections:
           - name: Hierodas Glintstone Crown
             text: "On a corpse behind a house at the southern end of the village."
           - name: Errant Sorcerer Robe
-            text: "On a corpse inside a house at the north end of the village, together with the manchettes and boots. It may be in its (Altered) form; use Alter Garments to get the normal robe."
+            text: "On a corpse inside a house in the north-west corner of the village, together with the manchettes and boots. It is picked up in its (Altered) form; use Alter Garments to get the normal robe."
           - name: Errant Sorcerer Manchettes
             text: "Same corpse as the robe."
           - name: Errant Sorcerer Boots
             text: "Same corpse as the robe."
-        verify: "Fextralife's pages disagree on whether the robe's house is in the north-west or north-east corner of the village."
 
       - name: Exile Set
         text: "[[Stormveil Castle]]: enemy drop from Exile Soldiers."
@@ -373,11 +373,11 @@ sections:
         note: "[[Festive Garb (Altered)]] drops from Celebrants already wearing it; the player cannot make it."
 
       - name: Fia's Set
-        text: "[[Deeproot Depths]]: finish [[Fia]]'s questline by defeating [[Lichdragon Fortissax]] in Godwyn's dream. Back in the Depths, take the [[Mending Rune of the Death-Prince]] from Fia, then reload the area; her hood and robe lie where she was, at the base of Godwyn's corpse."
+        text: "[[Deeproot Depths]]: finish [[Fia]]'s questline by defeating [[Lichdragon Fortissax]] in Godwyn's dream. Back in the Depths, take the [[Mending Rune of the Death-Prince]] from Fia at the base of Godwyn's corpse. Her hood and robe are left once she is dead: if you gave the [[Twinned Set]] to [[D's Twin Brother|D's twin brother]] at the Siofra Aqueduct, reload the area and he has killed her (the set lies beside her); otherwise attack her sleeping body yourself."
         parts:
           - name: Fia's Hood
           - name: Fia's Robe
-        verify: "wiki.gg also ties the drop to giving the Twinned Armor to D's brother; Fextralife (item pages and progress route) does not."
+        verify: "Sources differ on whether the set already lies there after a plain reload (Fextralife item pages) or only once Fia has been killed by D's brother or by you (wiki.gg item pages, Fextralife Fia page)."
 
       - name: Finger Maiden Set
         text: "[[Church of Inhibition]] ([[Liurnia of the Lakes]]): on a corpse right beside the Site of Grace inside the church. An NPC invader appears here; you can run past and touch the grace first."
@@ -404,11 +404,12 @@ sections:
         farm: "The camp a few seconds east of the [[Eastern Tableland]] grace (Liurnia); low drop chance, use Discovery."
 
       - name: Fire Prelate Set
-        text: "Enemy drop from Fire Prelates: one outside the [[Guardians' Garrison]] near the [[Whiteridge Road]] grace, one by the long chain bridge outside the [[Giants' Mountaintop Catacombs]] (both [[Mountaintops of the Giants]]), and one in [[Fort Laiedd]] ([[Mt. Gelmir]])."
+        text: "Enemy drop from Fire Prelates: one outside the [[Guardians' Garrison]] near the [[Whiteridge Road]] grace, one by the long chain bridge outside the [[Giants' Mountaintop Catacombs]], one inside the [[Giant-Conquering Hero's Grave]] (all [[Mountaintops of the Giants]]), and one in [[Fort Laiedd]] ([[Mt. Gelmir]])."
         parts:
           - name: Fire Prelate Helm
           - name: Fire Prelate Armor
-            text: "The normal armor drops from the Fire Prelate at the [[Guardians' Garrison]]; the one in Fort Laiedd drops the Fire Prelate Armor (Altered) instead."
+            text: "The normal armor drops from the Fire Prelates in the Mountaintops ([[Guardians' Garrison]], outside the [[Giants' Mountaintop Catacombs]]); the one in Fort Laiedd drops the Fire Prelate Armor (Altered) instead."
+            verify: "wiki.gg's set page says the (Altered) armor cannot be made or undone with Alter Garments; wiki.gg's item page and Fextralife say it can."
           - name: Fire Prelate Gauntlets
           - name: Fire Prelate Greaves
         farm: "The Fire Prelate outside the [[Guardians' Garrison]] ([[Whiteridge Road]] grace); low drop chance, use Discovery."
@@ -419,7 +420,7 @@ sections:
           - name: Great Horned Headband
           - name: Fur Raiment
           - name: Fur Leggings
-        farm: "Ancestral Followers around the Hallowhorn Grounds / Ancestral Woods in [[Siofra River]]; low drop chance, use Discovery."
+        farm: "Ancestral Followers around the Hallowhorn Grounds in [[Siofra River]] or around the [[Ancestral Woods]] grace in [[Nokron, Eternal City]]; low drop chance (1.5% per piece), use Discovery."
 
       - name: Gelmir Knight Set
         text: "[[Gelmir Hero's Grave]] ([[Mt. Gelmir]]): in the first chariot corridor, drop into the left-hand pit onto wooden beams, go through a small window and down a ladder; the set is on a corpse guarded by a [[Bloodhound Knight]]."
@@ -438,7 +439,7 @@ sections:
           - name: Radahn's Greaves
 
       - name: Godrick Foot Soldier Set
-        text: "Enemy drop from Godrick Foot Soldiers (the lightly armored spear/sword soldiers of [[Limgrave]], e.g. [[Stormhill]], [[Stormveil Castle]], [[Castle Morne]])."
+        text: "Enemy drop from Godrick Foot Soldiers (the lightly armored spear/sword soldiers found in camps and on patrol all over [[Limgrave]] and the [[Weeping Peninsula]], e.g. in [[Stormhill]], south of the [[Agheel Lake South]] grace and near the [[Tower of Return]])."
         parts:
           - name: Foot Soldier Cap
           - name: Chain-Draped Tabard
@@ -475,7 +476,7 @@ sections:
           - name: Godskin Apostle Trousers
 
       - name: Godskin Noble Set
-        text: "[[Liurnia of the Lakes]]: dropped by the [[Godskin Noble]] fought on the bridge to the [[Divine Tower of Liurnia]] (Liurnia Tower Bridge)."
+        text: "[[Liurnia of the Lakes]]: dropped by the [[Godskin Noble]] on the bridge from the inverted [[Carian Study Hall]] to the [[Divine Tower of Liurnia]] (Liurnia Tower Bridge grace). You need the [[Carian Inverted Statue]] from [[Ranni]]'s questline to invert the hall and reach the bridge."
         parts:
           - name: Godskin Noble Hood
           - name: Godskin Noble Robe
@@ -493,7 +494,7 @@ sections:
             text: "Same as Goldmask's Rags."
           - name: Gold Waistwrap
             text: "Same as Goldmask's Rags."
-        missable: "The questline needs [[Law of Regression]] cast at the Radagon statue in Leyndell, Royal Capital; it cannot be finished once Leyndell becomes the Ashen Capital."
+        missable: "The questline needs [[Law of Regression]] cast at the Radagon statue in Leyndell, Royal Capital, and Goldmask told about it, before you burn the Erdtree at the [[Forge of the Giants]]; afterwards Corhyn and Goldmask are gone and the rags, bracelets and waistwrap are lost for this playthrough (the Radiant Gold Mask is not affected)."
 
       - name: Guardian Set
         text: "Enemy drop from [[Erdtree Guardian]]s around the Minor Erdtrees ([[Weeping Peninsula]], [[Caelid]], [[Consecrated Snowfield]] and others)."
@@ -513,6 +514,7 @@ sections:
         parts:
           - name: Guilty Hood
             text: "Bought from the [[Nomadic Merchant]] on [[Mt. Gelmir]] for 500 runes, or found on a corpse in the sewer ditch north of the [[Avenue Balcony]] grace in [[Leyndell, Royal Capital]]."
+            note: "The Leyndell corpse is lost once the city becomes the Ashen Capital; the merchant still sells the hood, so it cannot be missed."
           - name: Cloth Garb
             text: "[[Murkwater Cave]] ([[Limgrave]]): in the chest in [[Patches]]' room at the end of the cave."
           - name: Cloth Trousers
@@ -569,21 +571,22 @@ sections:
         parts:
           - name: Hoslow's Helm
             text: "[[Mountaintops of the Giants]]: final [[Volcano Manor]] contract. Use the red invasion sign east of the [[Shack of the Lofty]] and kill [[Juno Hoslow, Knight of Blood]]; he drops the whole set (and [[Hoslow's Petal Whip]])."
-            missable: "Lost if you defeat [[Rykard, Lord of Blasphemy]] before this contract."
+            missable: "Lost if you defeat [[Rykard, Lord of Blasphemy]] before Tanith's first two contracts are done and you hold the [[Red Letter]]; with the Red Letter in your inventory the invasion still works after Rykard's death."
           - name: Hoslow's Armor
             text: "Same as Hoslow's Helm."
-            missable: "Lost if you defeat Rykard before the contract."
+            missable: "Lost if you defeat Rykard before you hold the Red Letter (see Hoslow's Helm)."
           - name: Hoslow's Gauntlets
             text: "Same as Hoslow's Helm."
-            missable: "Lost if you defeat Rykard before the contract."
+            missable: "Lost if you defeat Rykard before you hold the Red Letter (see Hoslow's Helm)."
           - name: Hoslow's Greaves
             text: "Same as Hoslow's Helm."
-            missable: "Lost if you defeat Rykard before the contract."
+            missable: "Lost if you defeat Rykard before you hold the Red Letter (see Hoslow's Helm)."
           - name: Diallos's Mask
             text: "[[Jarburg]] ([[Liurnia of the Lakes]]): looted where [[Diallos]] dies at the end of his questline; you can also kill him earlier in Liurnia for it."
+            missable: "Talk to Diallos north of the [[Academy Gate Town]] grace before you finish the Volcano Manor (defeat Rykard): otherwise he does not appear there, his questline cannot be completed and the mask is lost for this playthrough."
 
       - name: House Marais Set
-        text: "[[The Shaded Castle]]: dropped by [[Maleigh Marais, Shaded Castle Castellan]]."
+        text: "[[Altus Plateau]]: dropped by [[Maleigh Marais, Shaded Castle Castellan]], a hostile NPC in the rocky fields just west of [[The Shaded Castle]] (outside the walls; a Golem rises near him)."
         parts:
           - name: Marais Mask
           - name: Marais Robe
@@ -643,12 +646,12 @@ sections:
           - name: Black Hood
             text: "[[Sage's Cave]] ([[Altus Plateau]]): in a chest behind an illusory wall (turn right at the top of the waterfall)."
           - name: Leather Armor
-            text: "Dropped by [[Patches]] whenever you kill him: in his [[Murkwater Cave]] fight (finish him instead of sparing him) or at any later spot, up to his final location in [[The Shaded Castle]]."
+            text: "Dropped by [[Patches]] whenever you kill him: in his [[Murkwater Cave]] fight (finish him instead of sparing him) or at any later spot of his questline (Scenic Isle, [[Volcano Manor]], [[The Shaded Castle]], or back in Murkwater Cave at its end)."
           - name: Leather Gloves
             text: "Dropped by [[Patches]] (see Leather Armor)."
           - name: Leather Boots
             text: "Dropped by [[Patches]] (see Leather Armor)."
-        note: "Killing Patches ends his questline, so you may prefer to wait until his last appearance at the Shaded Castle."
+        note: "Killing Patches ends his questline. To lose nothing, wait until it is over: after the Shaded Castle he returns to Murkwater Cave, gives the [[Patches' Crouch]] gesture and reopens his shop; kill him only after that."
 
       - name: Leyndell Foot Soldier Set
         text: "Enemy drop from Leyndell Foot Soldiers, found along the roads of the [[Altus Plateau]], in the camps of [[Mt. Gelmir]] and in [[Leyndell, Royal Capital]]."
@@ -685,7 +688,7 @@ sections:
         missable: "Pick it up before defeating [[Maliketh, the Black Blade]]; once Leyndell becomes the Ashen Capital it is gone for this playthrough."
 
       - name: Lusat's Set
-        text: "[[Sellia Hideaway]] ([[Caelid]]): after finishing [[Sorceress Sellen]]'s questline on her side, return to [[Master Lusat]]'s spot in the pit near the end of the cave; the set lies there."
+        text: "[[Sellia Hideaway]] ([[Caelid]]): after finishing [[Sorceress Sellen]]'s questline on her side, return to [[Master Lusat]]'s spot behind the seal at the bottom of the big crystal cavern (drop to the floor below the overlapping crystals; the small side cave is in its north-west corner); the set lies there."
         parts:
           - name: Lusat's Glintstone Crown
           - name: Lusat's Robe
@@ -731,11 +734,12 @@ sections:
         note: "No gauntlets or greaves exist for this set."
 
       - name: Mausoleum Foot Soldier Set
-        text: "Enemy drop from the headless Mausoleum Foot Soldiers (they carry horns) that escort the [[Walking Mausoleum]]s, e.g. in the [[Consecrated Snowfield]] south of the [[Apostate Derelict]]."
+        text: "Enemy drop from the headless Mausoleum Foot Soldiers (they carry horns). They only appear in the [[Consecrated Snowfield]], in the escort of the [[Walking Mausoleum]] in the north-west, south of the [[Apostate Derelict]]."
         parts:
           - name: Bloodsoaked Tabard
+        missable: "Farm the tabard before you bring down the Consecrated Snowfield mausoleum: a mausoleum's escort reportedly stops appearing once it is down, and these foot soldiers exist nowhere else."
         note: "Only the tabard is unique; arms and legs are the [[Foot Soldier Gauntlets]] and [[Foot Soldier Greaves]] (listed under Godrick Foot Soldier Set)."
-        verify: "scripterswar says Mausoleum troops disappear once every Walking Mausoleum is brought down; Fextralife says some Mausoleum Soldiers remain (e.g. Weeping Peninsula). Grab it before downing all the mausoleums to be safe."
+        verify: "Fextralife (Walking Mausoleum, Mausoleum Soldier pages) says an escort disappears or mostly despawns once its mausoleum is brought down; no source confirms it for the Snowfield foot soldiers specifically."
 
       - name: Mausoleum Knight Set
         text: "Enemy drop from the headless Mausoleum Knights that escort [[Walking Mausoleum]]s, mostly in [[Liurnia of the Lakes]] (also the Weeping Peninsula, Consecrated Snowfield and Deeproot Depths)."
@@ -743,9 +747,10 @@ sections:
           - name: Mausoleum Knight Armor
           - name: Mausoleum Knight Gauntlets
           - name: Mausoleum Knight Greaves
-        farm: "The Mausoleum Knight right outside the [[Black Knife Catacombs]] entrance (Liurnia), reset at that grace; low drop chance, use Discovery."
+        farm: "The Mausoleum Knight right outside the [[Black Knife Catacombs]] entrance (Liurnia), reset at that grace; about 3% per piece, use Discovery."
+        missable: "The Mausoleum Knights guarding a [[Walking Mausoleum]] vanish once that mausoleum has been brought down; farm the set before toppling the mausoleums."
         note: "No helmet exists for this set. The armor also has an (Altered) version."
-        verify: "scripterswar says Mausoleum troops disappear once every Walking Mausoleum is brought down; Fextralife does not mention this. Collect it before downing all the mausoleums to be safe."
+        verify: "Fextralife says the knights around a mausoleum disappear once it is brought down (Deeproot Depths: 'may stop spawning'); no source says whether the lone knight outside the Black Knife Catacombs is affected."
 
       - name: Mausoleum Soldier Set
         text: "Enemy drop from the headless Mausoleum Soldiers escorting [[Walking Mausoleum]]s ([[Liurnia of the Lakes]], [[Consecrated Snowfield]], [[Deeproot Depths]], [[Weeping Peninsula]])."
@@ -753,9 +758,10 @@ sections:
           - name: Mausoleum Surcoat
           - name: Mausoleum Gauntlets
           - name: Mausoleum Greaves
-        farm: "[[Liurnia of the Lakes]]: about 20 Mausoleum Soldiers patrol the Walking Mausoleum east of the [[East Gate Bridge Trestle]] grace; low drop chance, use Discovery."
+        farm: "[[Liurnia of the Lakes]]: about 20 Mausoleum Soldiers patrol the Walking Mausoleum east of the [[East Gate Bridge Trestle]] grace; about 1.5% per piece, use Discovery."
+        missable: "Most Mausoleum Soldiers escorting a [[Walking Mausoleum]] vanish once that mausoleum has been brought down; farm the set before toppling the mausoleums. The five outside the [[Fourth Church of Marika]] ([[Weeping Peninsula]]) reportedly stay."
         note: "No helmet exists for this set."
-        verify: "scripterswar says Mausoleum troops disappear once every Walking Mausoleum is brought down; Fextralife says the group outside the Fourth Church of Marika (Weeping Peninsula) stays. Collect it before downing all the mausoleums to be safe."
+        verify: "Only Fextralife (Mausoleum Soldier page) states that most escort soldiers despawn with their mausoleum and that the Fourth Church of Marika group stays; wiki.gg is silent."
 
       - name: Mushroom Set
         text: "[[Seethewater Cave]] ([[Mt. Gelmir]]): Head, Body, Arms and Legs are on one corpse in the cavern full of mushroom people and a giant poison flower."
@@ -807,7 +813,7 @@ sections:
         note: "No gauntlets exist for this set."
 
       - name: Nox Monk Set
-        text: "Enemy drop from Nox Monks in [[Nokron, Eternal City]], [[Nokstella, Eternal City]] and [[Night's Sacred Ground]]."
+        text: "Enemy drop from Nox Monks, which only appear in [[Nokstella, Eternal City]]; the hood and armor drop from them alone."
         parts:
           - name: Nox Monk Hood
           - name: Nox Monk Armor
@@ -837,7 +843,7 @@ sections:
         farm: "[[Limgrave]]: the noble caravan on the roads near the [[Agheel Lake South]] grace includes Old Nobles. Other spots: around the [[Church of Vows]] grace (Liurnia). Low drop chance; use Discovery."
 
       - name: Omen Set
-        text: "[[Subterranean Shunning-Grounds]] (under [[Leyndell, Royal Capital]]): taken from the [[Dung Eater]]'s body. Either finish his questline and reload the area to find the set on his body, or kill him right after giving him [[Seluvis's Potion]] (which also gives the [[Dung Eater Puppet]])."
+        text: "[[Subterranean Shunning-Grounds]] (under [[Leyndell, Royal Capital]]): taken from the [[Dung Eater]]'s body. Three ways: kill his real body in the cell opened with the [[Sewer-Gaol Key]] (he drops the set and the [[Sword of Milos]], which ends his questline); finish his questline and reload the area to find the set on his body; or kill him right after giving him [[Seluvis's Potion]] (which also gives the [[Dung Eater Puppet]])."
         parts:
           - name: Omen Helm
           - name: Omen Armor
@@ -868,7 +874,7 @@ sections:
         farm: "[[Caria Manor]]: three Pages partway down the stairs from the [[Royal Moongazing Grounds]] Site of Grace. Low drop chance; use Discovery."
 
       - name: Perfumer Set
-        text: "Enemy drop from [[Perfumer]]s: [[Leyndell, Royal Capital]], [[Perfumer's Ruins]] (two) and [[Perfumer's Grotto]] (four right at the start)."
+        text: "Enemy drop from [[Perfumer]]s: [[Leyndell, Royal Capital]], [[Perfumer's Ruins]] (two) and [[Perfumer's Grotto]] (four right at the start). With Shadow of the Erdtree, a camp of seven Perfumers also stands south of the [[Shadow Keep]] (down the lift and south from the Shadow Keep Main Gate grace)."
         parts:
           - name: Perfumer Hood
           - name: Perfumer Robe
@@ -877,7 +883,7 @@ sections:
         farm: "[[Perfumer's Grotto]] ([[Altus Plateau]]): the four Perfumers near the entrance; low drop chance, use Discovery."
 
       - name: Perfumer Traveler's Set
-        text: "[[Street of Sages Ruins]] ([[Caelid]], north of the [[Swamp of Aeonia]]): the whole set is on a corpse in the corner of one of the ruined buildings."
+        text: "[[Street of Sages Ruins]] ([[Caelid]], in the north-west of the [[Swamp of Aeonia]]): the whole set is on a corpse in the corner of one of the ruined buildings."
         parts:
           - name: Traveler's Hat
           - name: Perfumer's Traveling Garb
@@ -885,7 +891,7 @@ sections:
           - name: Traveler's Slops
 
       - name: Preceptor's Set
-        text: "[[Seluvis's Rise]] ([[Liurnia of the Lakes]]): looted from [[Preceptor Seluvis]]'s body once he dies during [[Ranni]]'s questline (after you give Ranni the [[Fingerslayer Blade]])."
+        text: "[[Seluvis's Rise]] ([[Liurnia of the Lakes]]): looted from [[Preceptor Seluvis]]'s body once he dies: after you give [[Ranni]] the [[Fingerslayer Blade]], or earlier if you try to give her his [[Amber Draught]] (that angers Ranni; her questline continues only after absolution at the [[Church of Vows]])."
         parts:
           - name: Preceptor's Big Hat
           - name: Mask of Confidence
@@ -994,7 +1000,7 @@ sections:
         farm: "Any of the knights listed; low drop chance, use Discovery."
 
       - name: Ronin's Set
-        text: "[[Mountaintops of the Giants]]: follow [[Bloody Finger Hunter Yura]]'s questline until he is possessed by Shabriri at the [[Zamor Ruins]]; kill him there for the whole set. Alternatively, after accepting the Frenzied Flame from the Three Fingers, the set is left at that spot instead."
+        text: "[[Mountaintops of the Giants]]: [[Shabriri]], in the body of [[Bloody Finger Hunter Yura]], waits by the [[Zamor Ruins]] Site of Grace (he appears whatever the state of Yura's questline, even if it was never started); kill him there for the whole set. Alternatively, after accepting the Frenzied Flame from the Three Fingers, the set is left at that spot instead."
         parts:
           - name: Iron Kasa
           - name: Ronin's Armor
@@ -1013,7 +1019,7 @@ sections:
             text: "The Rotten Duelist facing the cliff edge a little north-west of [[Ordina, Liturgical Town]]."
 
       - name: Royal Knight Set
-        text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Loretta, Knight of the Haligtree]] (the Haligtree fight, not the spirit in Caria Manor)."
+        text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Loretta, Knight of the Haligtree]] (the Haligtree fight, not the spirit in Caria Manor). Helm, gauntlets and greaves cost 4,000 runes each; the armor 6,000."
         parts:
           - name: Royal Knight Helm
           - name: Royal Knight Armor
@@ -1021,12 +1027,13 @@ sections:
           - name: Royal Knight Greaves
 
       - name: Royal Remains Set
-        text: "[[Roundtable Hold]]: once you have the [[Haligtree Secret Medallion]] (Right), Ensha of the Royal Remains invades on your next visit; the whole set is left where he usually stands after you kill him."
+        text: "[[Roundtable Hold]]: once you have picked up either half of the [[Haligtree Secret Medallion]] (right half from Albus in the [[Village of the Albinaurics]], left half at [[Castle Sol]]), Ensha of the Royal Remains invades on your next visit; the whole set is left where he usually stands after you kill him."
         parts:
           - name: Royal Remains Helm
           - name: Royal Remains Armor
           - name: Royal Remains Gauntlets
           - name: Royal Remains Greaves
+        missable: "Pick up one half of the [[Haligtree Secret Medallion]] before you defeat the [[Fire Giant]] and rest at the Forge of the Giants grace; otherwise Ensha leaves the Roundtable Hold without invading."
 
       - name: Ruler's Set
         text: "[[Altus Plateau]]: on a corpse lying face-down on a wrecked carriage north-east of the [[Abandoned Coffin]] Site of Grace."
@@ -1056,14 +1063,16 @@ sections:
           - name: Scaled Armor
           - name: Scaled Gauntlets
           - name: Scaled Greaves
-        missable: "Lost if you defeat [[Rykard, Lord of Blasphemy]] before doing this contract."
+        missable: "Join the Volcano Manor and take the first letter before you defeat [[Rykard, Lord of Blasphemy]]. With the letter taken, the contract can still be carried out afterwards (Tanith's reward then lies on the table where the letter was); only the later letters stop appearing."
         note: "The armor also has an (Altered) version."
+        verify: "wiki.gg (Old Knight Istvan) and both Magma Shot pages say the first contract still works after Rykard; no source says whether the letter can still be obtained if you had not joined the manor before he died."
 
       - name: Shaman Set
         text: "[[Siofra River]]: enemy drop from the singing [[Ancestral Follower Shaman]]s in the Ancestral Woods (the area is reached through [[Nokron, Eternal City]])."
         parts:
           - name: Shining Horned Headband
-            verify: "wiki.gg lists the headband as a random drop (1.5%) from any shaman; Fextralife says one particular shaman singing in the small ruins north-east of the Ancestral Woods grace always drops it."
+            text: "Reported as a guaranteed drop from one particular shaman: the one singing in the small ruins north-east of the [[Ancestral Woods]] Site of Grace, west of the Hallowhorn Grounds."
+            verify: "wiki.gg instead lists a 1.5% random drop from any shaman; Fextralife says this one shaman always drops it."
           - name: Shaman Furs
           - name: Shaman Leggings
         farm: "Shamans near the [[Ancestral Woods]] Site of Grace; low drop chance, use Discovery."
@@ -1115,10 +1124,10 @@ sections:
           - name: Twinned Armor
           - name: Twinned Gauntlets
           - name: Twinned Greaves
-        note: "During [[Fia]]'s questline, D's twin brother in the Roundtable Hold asks for this set; you get it back after the questline ends."
+        note: "Optional in [[Fia]]'s questline: [[D's Twin Brother|D's twin brother]], on the balcony outside the Valiant Gargoyles' arena at the Siofra Aqueduct ([[Nokron, Eternal City]]), takes the whole unaltered set. You get it back in [[Deeproot Depths]]: once Fia has given you the [[Mending Rune of the Death-Prince]] he stands over her body; reload and the set lies there with the [[Inseparable Sword]]. If you got the set by killing D yourself, the brother instead turns hostile on the next reload and drops both when killed."
 
       - name: Vagabond Knight Set
-        text: "Starting gear of the [[Vagabond]] class. Any class can buy it from the [[Hermit Merchant]] in the eastern [[Mountaintops of the Giants]]."
+        text: "Starting gear of the [[Vagabond]] class. Any class can buy it from the [[Hermit Merchant]] in the eastern [[Mountaintops of the Giants]] (helm, gauntlets and greaves 1,000 runes each; armor 1,500)."
         parts:
           - name: Vagabond Knight Helm
           - name: Vagabond Knight Armor
@@ -1177,13 +1186,14 @@ sections:
     dlc: true
     items:
       - name: Ansbach's Set
-        text: "Two ways: help [[Sir Ansbach]] against [[Needle Knight Leda]] in the [[Specimen Storehouse]], finish his questline and defeat the final boss; his body sits by the wall near the arena entrance with the set. Or side with Leda and invade him; you get the set earlier but lose his later rewards ([[Obsidian Lamina]], [[Furious Blade of Ansbach]])."
+        text: "Two ways, both after giving [[Sir Ansbach]] the [[Secret Rite Scroll]] in the [[Specimen Storehouse]]: keep him alive (help him against [[Needle Knight Leda]] with the gold sign, or leave the signs alone) and defeat the final boss; his body sits by the wall near the arena entrance with the set. Or side with Leda and invade him (red sign); you get the set earlier but lose his later rewards ([[Obsidian Lamina]], [[Furious Blade of Ansbach]])."
         parts:
           - name: Wise Man's Mask
           - name: Ansbach's Attire
           - name: Ansbach's Manchettes
           - name: Ansbach's Boots
-        missable: "Quest-locked: needs Ansbach's questline to reach the Leda/Ansbach confrontation in the Specimen Storehouse."
+        missable: "Quest-locked: Ansbach must be given the [[Secret Rite Scroll]] in the Specimen Storehouse; without it his questline stops and neither way opens."
+        note: "Ansbach's Attire also has an (Altered) version."
 
       - name: Ascetic's Set
         text: "Enemy drop from Curseblades (the masked blade-wielders) in the Realm of Shadow."
@@ -1195,13 +1205,13 @@ sections:
         farm: "Any Curseblade near a grace; 3% per piece, use Discovery."
 
       - name: Black Knight Set
-        text: "Enemy drop from Black Knights: the camp south of the [[Castle Front]] grace, by the [[Castle Ensis Checkpoint]] grace, west of the [[Castle Ensis]] grace, and below the lift next to the [[Castle-Lord's Chamber]] grace."
+        text: "Enemy drop from Black Knights: the camp south of the [[Castle Front]] grace, by the [[Castle Ensis Checkpoint]] grace, on the west side of [[Castle Ensis]], and below the lift next to the [[Castle-Lord's Chamber]] grace."
         parts:
           - name: Black Knight Helm
           - name: Black Knight Armor
           - name: Black Knight Gauntlets
           - name: Black Knight Greaves
-        farm: "[[Castle Ensis]]: from the [[Castle-Lord's Chamber]] grace ride the lift down, send it back up and backstab the waiting Black Knight; low drop chance, use Discovery."
+        farm: "[[Castle Ensis]]: from the [[Castle-Lord's Chamber]] grace ride the lift down, send it back up and backstab the waiting Black Knight; 3% per piece, use Discovery."
 
       - name: Common Soldier Set
         text: "Enemy drop from [[Messmer Foot Soldier]]s (Messmer's rank-and-file troops), e.g. in [[Castle Ensis]] and the [[Fort of Reprimand]]."
@@ -1219,12 +1229,15 @@ sections:
           - name: Dancer's Dress
           - name: Dancer's Bracer
           - name: Dancer's Trousers
+        note: "Dancer's Dress also has an (Altered) version."
 
       - name: Dane's Set
         text: "Pieces come from two places:"
         parts:
           - name: Dane's Hat
             text: "[[Scadu Altus]]: dropped by [[Dryleaf Dane]] when you beat him in a duel near the [[Moorth Ruins]] grace. Get the [[May the Best Win]] gesture (near the [[Highroad Cross]] grace) and perform it in front of him to start the duel."
+            missable: "Duel Dane before you burn the Sealing Tree: he leaves Moorth Ruins for good at the latest when you enter the fight against Leda and her allies in [[Enir-Ilim]], and his body there only holds [[Dane's Footwork]]."
+            verify: "wiki.gg's Dane's Set page says the hat drops when Dane is defeated alongside Leda in Enir-Ilim; its Dane's Hat page and Fextralife name only the Moorth Ruins duel. wiki.gg also disagrees with itself on whether he leaves when the Sealing Tree burns or when the Leda fight is entered."
           - name: Dryleaf Robe
             text: "[[Recluses' River]] (below Bonny Village, reached through the coffin under the [[Shadow Keep]]): on a corpse at the bottom of the waterfall north of the [[Recluses' River Downstream]] grace, just before the river forks."
           - name: Dryleaf Arm Wraps
@@ -1242,11 +1255,11 @@ sections:
           - name: Death Knight Greaves
 
       - name: Divine Beast Set
-        text: "[[Enir-Ilim]]: enemy drop from Divine Beast Warriors (the warriors that conjure snowstorms)."
+        text: "[[Enir-Ilim]]: enemy drop from Divine Beast Warriors (the lion-masked warriors that attack with ice, wind or lightning)."
         parts:
           - name: Divine Beast Helm
           - name: Divine Beast Warrior Armor
-        farm: "The Divine Beast Warrior on the rooftops before the [[Spiral Rise]]; low drop chance, use Discovery."
+        farm: "The Divine Beast Warrior just east of the [[Spiral Rise]] grace, or the one on the rooftops between the Spiral Rise and the [[Cleansing Chamber Anteroom]] grace; 5% per piece, use Discovery."
         note: "Not to be confused with the [[Divine Beast Head]] (single piece). No gauntlets or greaves exist for this set."
 
       - name: Divine Bird Set
@@ -1256,7 +1269,7 @@ sections:
           - name: Divine Bird Warrior Armor
           - name: Divine Bird Warrior Gauntlets
           - name: Divine Bird Warrior Greaves
-        farm: "The Divine Bird Warrior near the [[Enir-Ilim: Outer Wall]] grace; low drop chance, use Discovery."
+        farm: "The Divine Bird Warrior at the top of the stairs between the [[Enir-Ilim: Outer Wall]] and [[First Rise]] graces in Enir-Ilim (closest from First Rise); 5% per piece, use Discovery."
 
       - name: Fire Knight Set
         text: "Enemy drop from Fire Knights in the [[Shadow Keep]] and the [[Specimen Storehouse]]."
@@ -1266,6 +1279,7 @@ sections:
           - name: Fire Knight Gauntlets
           - name: Fire Knight Greaves
         farm: "Any Shadow Keep Fire Knight near a grace; 3% per piece, use Discovery."
+        note: "Fire Knight Armor also has an (Altered) version."
 
       - name: Freyja's Set
         text: "Dropped by [[Redmane Freyja]] wherever she dies: kill her by the [[Storehouse, Seventh Floor]] grace; or ignore her and the set is left by that grace after the Leda fight; or give her the [[Letter for Freyja]] and she joins Leda's group in [[Enir-Ilim]], with the set on her body after that fight."
@@ -1274,7 +1288,8 @@ sections:
           - name: Freyja's Armor
           - name: Freyja's Gauntlets
           - name: Freyja's Greaves
-        note: "If she dies or leaves before giving you the [[Golden Lion Shield]], the shield is lost."
+        note: "Freyja's Armor also has an (Altered) version. The [[Golden Lion Shield]] is separate from the set: she hands it over for the [[Letter for Freyja]]. Take it before you kill her or enter the Leda fight, or it may be lost."
+        verify: "Sources disagree about the Golden Lion Shield: wiki.gg says it is lost for the playthrough if Freyja dies or disappears before handing it over; Fextralife says that without the letter she leaves it at her spot by the Storehouse, Seventh Floor grace after the final boss."
 
       - name: Gaius's Set
         text: "Pieces come from two places:"
@@ -1338,7 +1353,7 @@ sections:
         farm: "Just north of the [[Small Private Altar]] grace in Belurat; 3% per piece, use Discovery."
 
       - name: Hornsent Set
-        text: "Dropped by [[Hornsent]] wherever he dies: help [[Needle Knight Leda]] invade him in the [[Shadow Keep]] (sign at the top of the stairs north-east of the [[Main Gate Plaza]] grace, before Messmer dies); or summon him against Messmer, after which he invades you near the [[Church of the Bud]] in the [[Ancient Ruins of Rauh]]; otherwise he joins Leda's group in [[Enir-Ilim]] and the set is on his body after that fight."
+        text: "Dropped by [[Hornsent]] wherever he dies: help [[Needle Knight Leda]] invade him in the [[Shadow Keep]] (sign at the top of the stairs north-east of the [[Main Gate Plaza]] grace, before you first enter Messmer's arena); or summon him against Messmer, after which he invades you near the [[Church of the Bud]] in the [[Ancient Ruins of Rauh]]; otherwise he joins Leda's group in [[Enir-Ilim]] and the set is on his body after that fight."
         parts:
           - name: Caterpillar Mask
           - name: Braided Cord Robe
@@ -1353,7 +1368,7 @@ sections:
           - name: Igon's Gauntlets
           - name: Igon's Loincloth
         missable: "Quest-locked: follow Igon's questline; do not kill him when you first meet him near the [[Pillar Path Waypoint]] grace."
-        note: "The helm also has an (Altered) version."
+        note: "The helm and the armor also have (Altered) versions."
 
       - name: Iron Rivet Set
         text: "Pieces come from two bosses:"
@@ -1361,7 +1376,7 @@ sections:
           - name: Pelt of Ralva
             text: "[[Scadu Altus]]: dropped by [[Ralva the Great Red Bear]], who roams a pond in the forest north-east of the [[Highroad Cross]] grace."
           - name: Fang Helm
-            text: "[[Northern Nameless Mausoleum]] (east of the Temple Ruins): dropped by the Red Bear, the NPC boss inside."
+            text: "[[Northern Nameless Mausoleum]] (reached from [[Rauh Base]] by two spiritsprings east of the [[Temple Town Ruins]] grace): dropped by the Red Bear, the NPC boss inside."
           - name: Iron Rivet Armor
             text: "Dropped by the Red Bear (see Fang Helm)."
           - name: Iron Rivet Gauntlets
@@ -1377,6 +1392,7 @@ sections:
           - name: Messmer Soldier Gauntlets
           - name: Messmer Soldier Greaves
         farm: "Any group of Messmer Soldiers near a grace; 1.5% per piece, use Discovery."
+        note: "Messmer Soldier Armor also has an (Altered) version."
 
       - name: Messmer's Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Messmer the Impaler]] (helm, gauntlets, greaves 10,000 runes each; armor 15,000)."
@@ -1385,6 +1401,7 @@ sections:
           - name: Messmer's Armor
           - name: Messmer's Gauntlets
           - name: Messmer's Greaves
+        note: "Messmer's Helm also has an (Altered) version."
 
       - name: Night Set
         text: "[[Bonny Gaol]] ([[Scadu Altus]]): ride the moving jar lift down to the stone bridge level (pull the switch there if needed), then stay on it as it rises all the way to the top floor; the set is on a body lying on a table."
@@ -1425,7 +1442,7 @@ sections:
           - name: Shadow Militiaman Armor
           - name: Shadow Militiaman Gauntlets
           - name: Shadow Militiaman Greaves
-        farm: "Out the south-east door of the [[Main Gate Plaza]] grace: four spawn right outside; low drop chance, use Discovery."
+        farm: "Out the south-east door of the [[Main Gate Plaza]] grace: four spawn right outside; 1.5% per piece, use Discovery."
 
       - name: Solitude Set
         text: "[[Gravesite Plain]]: dropped by the [[Blackgaol Knight]] in the [[Western Nameless Mausoleum]], west of the [[Scorched Ruins]] grace (entrance marked by two fires and a Stake of Marika)."
@@ -1434,15 +1451,16 @@ sections:
           - name: Armor of Solitude
           - name: Gauntlets of Solitude
           - name: Greaves of Solitude
+        note: "Armor of Solitude also has an (Altered) version."
 
       - name: Thiollier's Set
-        text: "[[Enir-Ilim]]: finish [[Thiollier]]'s questline, summon him for the final boss fight, then loot his body in the arena afterwards."
+        text: "[[Enir-Ilim]]: finish [[Thiollier]]'s questline so that his summon sign appears in Enir-Ilim (summoning him is optional), defeat [[Promised Consort Radahn]], reload the area and loot his body inside the arena, near the entrance."
         parts:
           - name: Thiollier's Mask
           - name: Thiollier's Garb
           - name: Thiollier's Gloves
           - name: Thiollier's Trousers
-        missable: "Quest-locked: needs Thiollier's questline (with St. Trina) completed before the final boss."
+        missable: "Quest-locked: finish Thiollier's questline with St. Trina (beat his invasion at the [[Garden of Deep Purple]] and exhaust his dialogue afterwards) before the fight against [[Needle Knight Leda]] and her allies in [[Enir-Ilim]]; otherwise he disappears and the set is lost."
         note: "Thiollier's Garb also has an (Altered) version."
 
       - name: Verdigris Set
@@ -1460,6 +1478,7 @@ sections:
           - name: Young Lion's Armor
           - name: Young Lion's Gauntlets
           - name: Young Lion's Greaves
+        note: "Young Lion's Armor also has an (Altered) version."
 
   - id: tp-sets
     title: Armor Sets - Tarnished Pack
@@ -1468,7 +1487,7 @@ sections:
       - name: Golden Order Set
         text: "[[Leyndell, Royal Capital]]: dropped by [[The Noble Broken Mask]], who invades after you cast [[Law of Regression]] at the Radagon statue (west lift down from the [[Erdtree Sanctuary]]). He also drops the [[Golden Order Flail]]."
         missable: "Fight him before you tell Goldmask what the statue revealed, and before Maliketh: he does not appear once Goldmask's quest has moved on or Leyndell has become the Ashen Capital."
-        note: "wiki.gg calls it the Broken Mask's Set. The chest tattoo raises Faith by 2."
+        note: "wiki.gg calls it the Broken Mask's Set. The tattoos raise Faith: chest +2, arm +1, leg +1."
         parts:
           - name: Broken Gold Mask
           - name: Gold Tattoo (Chest)
@@ -1508,8 +1527,8 @@ sections:
         text: "[[Divine Tower of Limgrave]]: on the broken end of the Limgrave Tower Bridge behind the waygate (past the golems); drop down behind the waygate instead of using it."
 
       - name: Black Dumpling
-        text: "Enemy drop from the crawling First-Generation Albinaurics that wear it, in the prison town area of [[Volcano Manor]] and in the lower parts of [[Leyndell, Royal Capital]]."
-        farm: "The crawling Albinaurics in Volcano Manor's prison town; low drop chance, use Discovery."
+        text: "Enemy drop (0.5%) from the crawling First-Generation Albinaurics that wear it: in the prison town area of [[Volcano Manor]], in the lower parts of [[Leyndell, Royal Capital]] and in [[Castle Sol]] (a few in the tower south-east of the [[Church of the Eclipse]] grace)."
+        farm: "The crawling Albinaurics in Volcano Manor's prison town; 0.5% drop chance, use Discovery."
 
       - name: Blackguard's Iron Mask
         text: "Dropped by [[Blackguard Big Boggart]] when he dies: kill him, or loot it from him at the end of his questline."
@@ -1547,7 +1566,7 @@ sections:
         missable: "Quest-locked: needs Ranni's questline to reach Blaidd's confrontation."
 
       - name: Imp Head (Cat)
-        text: "Rare enemy drop from cat-headed imps in catacombs, e.g. [[Murkwater Catacombs]] and [[Impaler's Catacombs]]."
+        text: "Rare enemy drop (0.5%) from cat-headed imps in catacombs, e.g. [[Murkwater Catacombs]] and [[Impaler's Catacombs]]."
         farm: "[[Murkwater Catacombs]] (several cat-headed imps close together) or the two imps by the [[Impaler's Catacombs]] grace; use Discovery."
 
       - name: Imp Head (Corpse)
@@ -1558,7 +1577,7 @@ sections:
         text: "[[Consecrated Snowfield Catacombs]]: on a corpse in a room on the second level, guarded by a burial watchdog."
 
       - name: Imp Head (Fanged)
-        text: "Rare enemy drop from fanged-headed imps, e.g. in the [[Cliffbottom Catacombs]] ([[Liurnia of the Lakes]]) and the [[Wyndham Catacombs]] ([[Altus Plateau]])."
+        text: "Rare enemy drop (0.5%) from fanged-headed imps, e.g. in the [[Cliffbottom Catacombs]] ([[Liurnia of the Lakes]]) and the [[Wyndham Catacombs]] ([[Altus Plateau]])."
         farm: "[[Wyndham Catacombs]]: after the boss, ride the lift down and clear the imp pairs in the next rooms; use Discovery."
 
       - name: Imp Head (Long-Tongued)
@@ -1566,23 +1585,25 @@ sections:
         farm: "From the [[Underground Roadside]] grace go south through the shortcut door; the room beyond has several long-tongued imps."
 
       - name: Imp Head (Wolf)
-        text: "[[Minor Erdtree Catacombs]] ([[Caelid]]): on a body lying over a sarcophagus. Wolf-headed imps in catacombs can also drop it."
+        text: "[[Minor Erdtree Catacombs]] ([[Caelid]]): on a body lying over a sarcophagus (guaranteed). Wolf-headed imps in catacombs can also drop it (1.5%)."
 
       - name: Incantation Scarab
         text: "[[Limgrave]]: after viewing the [[\"Homing Instinct\" Painting]] at the [[Artist's Shack (Limgrave)]], talk to the painter's ghost by a gravestone south-west of the [[Dragon-Burnt Ruins]]."
 
       - name: Jar
         text: "[[Mt. Gelmir]]: follow [[Iron Fist Alexander]]'s questline until you find him near the [[Seethewater Terminus]]; exhaust his dialogue there and he gives you the Jar."
+        missable: "Lost if you kill Alexander before talking to him on Mt. Gelmir (he then drops only the [[Warrior Jar Shard]])."
 
       - name: Lord of Blood's Robe
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] for 20,000 runes after you defeat [[Mohg, Lord of Blood]]."
+        note: "Also has an (Altered) version."
 
       - name: Nox Mirrorhelm
         text: "[[Cliffbottom Catacombs]] ([[Liurnia of the Lakes]]): on a body in the sealed room behind the imp statue (one [[Stonesword Key]])."
 
       - name: Octopus Head
-        text: "Enemy drop from the small Land Octopuses (not the giant ones), e.g. the lake south of the [[Saintsbridge]] grace in northern [[Limgrave]]."
-        farm: "About a dozen Land Octopuses in the small lake south of the [[Saintsbridge]] grace; low drop chance, use Discovery."
+        text: "Enemy drop (0.5%) from the small Land Octopuses (not the giant ones), e.g. the lake south of the [[Saintsbridge]] grace in northern [[Limgrave]]."
+        farm: "About a dozen Land Octopuses in the small lake south of the [[Saintsbridge]] grace; 0.5% drop chance, use Discovery."
 
       - name: Pumpkin Helm
         text: "Enemy drop from the lesser Mad Pumpkin Heads (not the boss): [[Saintsbridge]], [[Fort Haight]], [[Castle Morne]], [[Raya Lucaria Academy]], [[Redmane Castle]] and elsewhere."

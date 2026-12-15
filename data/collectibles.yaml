@@ -72,7 +72,7 @@ sections:
             text: "[[Lake of Rot]]: just south of the Lake of Rot Shoreside grace, at the water's edge where the area begins."
           - name: "Map: Mohgwyn Palace"
             wiki: "Map (Mohgwyn Palace)"
-            text: "[[Mohgwyn Palace]]: at the stele north-west of the Dynasty Mausoleum Entrance grace."
+            text: "[[Mohgwyn Palace]]: on a corpse in the middle of the ruin at the foot of the stairs up to the Dynasty Mausoleum Entrance grace, past the horn-blowing Albinaurics that summon giant skeletons."
           - name: "Map: Deeproot Depths"
             wiki: "Map (Deeproot Depths)"
             text: "[[Deeproot Depths]]: in a gazebo among the sunken ruins east of The Nameless Eternal City grace."
@@ -99,15 +99,15 @@ sections:
           - name: Mirage Riddle
             text: "[[Altus Plateau]]: taken from the imp statue outside the vanished [[Mirage Rise]], west of the Bower of Bounty grace. It marks the three phantom crests that reveal the rise."
           - name: Weathered Map
-            text: "[[Caria Manor]]: sold by [[Pidia, Carian Servant]] (the [[Twin Maiden Husks]] stock it after you hand over [[Pidia's Bell Bearing]]). It points to the [[Amber Starlight]]."
+            text: "[[Caria Manor]]: sold by [[Pidia, Carian Servant]] for 600 runes (the [[Twin Maiden Husks]] stock it after you hand over [[Pidia's Bell Bearing]]). It points to the [[Amber Starlight]]."
           - name: Knifeprint Clue
-            text: "[[Roundtable Hold]]: given by [[Fia]] once [[Rogier]] has told you about the dead god under [[Stormveil Castle]]. It points to the [[Black Knife Catacombs]] and the [[Black Knifeprint]]."
+            text: "[[Roundtable Hold]]: once [[Rogier]] has told you about the corpse under [[Stormveil Castle]] and the Black Knives, let [[Fia]] hold you and choose \"Talk in secret\"; she hands it over. It points to the [[Black Knife Catacombs]] and the [[Black Knifeprint]]."
           - name: Cross Map
             dlc: true
             text: "[[Gravesite Plain]]: given by [[Hornsent]] at the Three-Path Cross grace (where [[Redmane Freyja]] also waits) once you exhaust his dialogue. Marks the golden Miquella's Crosses."
           - name: New Cross Map
             dlc: true
-            text: "[[Scadu Altus]]: given by [[Hornsent]] at the Highroad Cross grace just past [[Castle Ensis]], after you defeat [[Rellana, Twin Moon Knight]] and go out the back of the castle."
+            text: "[[Scadu Altus]]: given by [[Hornsent]] at the Highroad Cross grace just past [[Castle Ensis]], where he moves once you first enter Scadu Altus (normally by beating [[Rellana, Twin Moon Knight]] and leaving through the back of the castle)."
           - name: Ruins Map
             dlc: true
             text: "[[Cathedral of Manus Metyr]]: given by [[Count Ymir]] when you first meet him. Shows the Finger Ruins of Rhia."
@@ -125,10 +125,10 @@ sections:
     groups:
       - id: bell-bearings-peddlers
         title: Peddlers' Bell Bearings
-        note: "Dropped by the [[Bell Bearing Hunter]], who appears at night when you approach or rest at these four spots."
+        note: "Dropped by the [[Bell Bearing Hunter]], who appears at night when you approach or rest at these four spots (pass time to night at the nearby grace, then rest again or reload). At the [[Warmaster's Shack]] and the [[Church of Vows]] first exhaust the dialogue of [[Knight Bernahl]] / [[Miriel, Pastor of Vows]]; the merchant or NPC is gone during the fight and returns afterwards."
         items:
           - name: "Bone Peddler's Bell Bearing"
-            text: "[[Stormhill]]: [[Warmaster's Shack]] at night; defeat the [[Bell Bearing Hunter]]. Unlocks [[Thin Animal Bones]] and [[Hefty Beast Bone]]."
+            text: "[[Stormhill]]: [[Warmaster's Shack]] at night; defeat the [[Bell Bearing Hunter]]. Unlocks [[Thin Beast Bones]] and [[Hefty Beast Bone]]."
           - name: "Meat Peddler's Bell Bearing"
             text: "[[Liurnia of the Lakes]]: [[Church of Vows]] at night; defeat the [[Bell Bearing Hunter]]. Unlocks [[Sliver of Meat]], [[Lump of Flesh]] and [[Turtle Neck Meat]]."
           - name: "Medicine Peddler's Bell Bearing"
@@ -159,13 +159,13 @@ sections:
           - name: "Nomadic Merchant's Bell Bearing [8]"
             text: "[[Mt. Gelmir]]: kill the [[Nomadic Merchant]] on the ledge east of the Ninth Mt. Gelmir Campsite grace (cross the rope bridge, climb east, then take the ladder down). Unlocks [[Nomadic Warrior's Cookbook [20]]], a [[Stonesword Key]] and the Confessor set among others."
           - name: "Nomadic Merchant's Bell Bearing [9]"
-            text: "[[Caelid]]: kill the [[Nomadic Merchant]] just east of the Caelid Highway North grace, towards the Aeonia Swamp Shore. Unlocks [[Preserving Boluses]], poisoned stones and the [[Aeonian Butterfly]] among others."
+            text: "[[Caelid]]: kill the [[Nomadic Merchant]] just east of the Astray from Caelid Highway North grace, on the cliff above the Swamp of Aeonia. Unlocks [[Preserving Boluses]], poisoned stones and the [[Aeonian Butterfly]] among others."
           - name: "Nomadic Merchant's Bell Bearing [10]"
             text: "[[Caelid]]: kill the [[Nomadic Merchant]] a little south-west of the Southern Aeonia Swamp Bank grace. Unlocks [[Nomadic Warrior's Cookbook [15]]], a [[Cracked Pot]], a [[Stonesword Key]] and the Champion set among others."
           - name: "Isolated Merchant's Bell Bearing [1]"
-            text: "[[Weeping Peninsula]]: kill the [[Isolated Merchant]] at his shack in the south-west. Unlocks the [[Lantern]], a [[Stonesword Key]], [[Lost Ashes of War]] and the [[Zweihander]] among others."
+            text: "[[Weeping Peninsula]]: kill the [[Isolated Merchant]] at the Isolated Merchant's Shack on the far west coast. Unlocks the [[Lantern]], a [[Stonesword Key]], [[Lost Ashes of War]] and the [[Zweihander]] among others."
           - name: "Isolated Merchant's Bell Bearing [2]"
-            text: "[[Liurnia of the Lakes]]: kill the [[Isolated Merchant]] below the Main Academy Gate (walk through the sealed South Raya Lucaria Gate portal instead of using it and follow the path down). Unlocks [[Fevor's Cookbook [2]]], [[Fanged Imp Ashes]], a [[Stonesword Key]] and [[Lost Ashes of War]] among others."
+            text: "[[Liurnia of the Lakes]]: kill the [[Isolated Merchant]] at the end of the bridge that leads south-east from the Main Academy Gate grace (walk around the portal sigil instead of using it and follow the path down). Unlocks [[Fevor's Cookbook [2]]], [[Fanged Imp Ashes]], a [[Stonesword Key]] and [[Lost Ashes of War]] among others."
           - name: "Isolated Merchant's Bell Bearing [3]"
             text: "[[Greyoll's Dragonbarrow]]: kill the [[Isolated Merchant]] at his shack. Unlocks a [[Ritual Pot]], [[Dragonwound Grease]], [[Lost Ashes of War]] and the Land of Reeds set among others."
           - name: "Hermit Merchant's Bell Bearing [1]"
@@ -185,24 +185,27 @@ sections:
           - name: "Bernahl's Bell Bearing"
             text: "[[Stormhill]]: only dropped if you kill [[Knight Bernahl]] at the [[Warmaster's Shack]]. Unlocks his Ashes of War."
             missable: "Bernahl does not carry it later: once he leaves the shack for [[Volcano Manor]] his shop moves to the sword he leaves behind, and he does not drop the bearing at the end of his quest."
+            note: "Killing him for the bearing ends his questline: no [[Letter to Bernahl]], no [[Gelmir's Fury]] and no invasion in [[Crumbling Farum Azula]], so the [[Blasphemous Claw]] cannot be had in the same playthrough. The Beast Champion set and the [[Devourer's Scepter]] drop either way."
+            verify: "wiki.gg (Knight Bernahl, notes) says his regular drops lie in the Warmaster's Shack if Rykard is killed (reached via the Raya Lucaria Abductor Virgin) before Bernahl has moved to Volcano Manor; unconfirmed whether that includes the bearing."
           - name: "Gostoc's Bell Bearing"
             text: "[[Stormveil Castle]]: kill [[Gatekeeper Gostoc]] (he never turns hostile on his own). Unlocks his goods."
-            note: "His shop gains a rare item at the end of his questline, so kill him late if you want it."
+            missable: "Once [[Nepheli Loux]]'s questline ends in the Stormveil throne room, Gostoc sells one [[Ancient Dragon Smithing Stone]]. The Husks never stock it from his bearing, so buy it before you kill him."
           - name: "Patches' Bell Bearing"
             text: "Kill [[Patches]] anywhere he is peaceful (for example in [[Murkwater Cave]]). Unlocks his goods, including [[Margit's Shackle]], [[Missionary's Cookbook [2]]] and a [[Stonesword Key]]."
+            missable: "Killing him early ends his questline and loses its rewards (his gestures, the [[Magma Whip Candlestick]], the [[Dancer's Castanets]]). Wait until he is back in [[Murkwater Cave]] at the very end and has taught you the Patches' Crouch gesture; killing him then loses nothing."
           - name: "Rogier's Bell Bearing"
             text: "[[Roundtable Hold]]: on [[Sorcerer Rogier]]'s body at the end of his questline. Unlocks his Ashes of War."
           - name: "Sellen's Bell Bearing"
-            text: "[[Witchbane Ruins]]: on [[Sorceress Sellen]]'s body if you side with [[Jerren]] against her at the end of her questline (or if you kill her). Unlocks her sorceries."
+            text: "[[Raya Lucaria Grand Library]]: awarded with the [[Witch's Glintstone Crown]] when you use the red sign outside the library door and help [[Witch-Hunter Jerren]] defeat [[Sorceress Sellen]] at the end of her questline. Also dropped if you kill her in her new body in the hidden cellar at the [[Three Sisters]]. Unlocks her sorceries."
             missable: "If you side with Sellen she moves to the combat-free [[Raya Lucaria Grand Library]] and the bearing can no longer be obtained."
           - name: "Thops's Bell Bearing"
-            text: "[[Academy of Raya Lucaria]]: on [[Sorcerer Thops]]'s body, sitting on a chair outside near the Schoolhouse Classroom grace after you gave him an [[Academy Glintstone Key]]. Unlocks his sorceries."
+            text: "[[Academy of Raya Lucaria]]: on [[Sorcerer Thops]]'s body, sitting on a chair outside near the Schoolhouse Classroom grace after you gave him an [[Academy Glintstone Key]]. Killing him at the [[Church of Irith]] instead also drops it, but then you never get [[Thops's Barrier]]. Unlocks his sorceries."
           - name: "Seluvis's Bell Bearing"
-            text: "[[Seluvis's Rise]]: on [[Preceptor Seluvis]]'s body at the end of his and Ranni's questlines (or kill him). Unlocks his sorceries."
+            text: "[[Seluvis's Rise]]: on [[Preceptor Seluvis]]'s body once you have given [[Ranni the Witch|Ranni]] the [[Fingerslayer Blade]] (or tried to give her the [[Amber Draught]]); he cannot be attacked before that. Unlocks his sorceries."
           - name: "Pidia's Bell Bearing"
-            text: "[[Caria Manor]]: on [[Pidia, Carian Servant]]'s body on the upper floor of the church after Ranni's questline progresses (or kill him). Unlocks his goods, including a [[Ritual Pot]], [[Glintstone Craftsman's Cookbook [7]]] and the [[Weathered Map]]."
+            text: "[[Caria Manor]]: on [[Pidia, Carian Servant]]'s body on the balcony above the Manor Lower Level grace, once you have given [[Ranni the Witch|Ranni]] the [[Fingerslayer Blade]] (or tried to give her the [[Amber Draught]]); his puppets kill him then, and he cannot be attacked before. Unlocks his goods, including a [[Ritual Pot]], [[Glintstone Craftsman's Cookbook [7]]] and the [[Weathered Map]]."
           - name: "Iji's Bell Bearing"
-            text: "[[Liurnia of the Lakes]]: on [[War Counselor Iji]]'s anvil at his forge north of the Foot of the Four Belfries grace, on the way to [[Caria Manor]], once his and [[Blaidd]]'s questlines end (tell him of Blaidd's death, leave and return). Unlocks Somber Smithing Stones [1] to [4] and the [[Carian Filigreed Crest]]."
+            text: "[[Liurnia of the Lakes]]: on [[War Counselor Iji]]'s anvil at his forge beside the Road to the Manor grace, just north of the [[Kingsrealm Ruins]] on the way to [[Caria Manor]], once his and [[Blaidd]]'s questlines end (tell him of Blaidd's death, leave and return). Unlocks Somber Smithing Stones [1] to [4] and the [[Carian Filigreed Crest]]."
           - name: "Miriel's Bell Bearing"
             text: "[[Church of Vows]]: only by killing [[Miriel, Pastor of Vows]] (he never turns hostile). Unlocks his sorceries and incantations."
             note: "Killing Miriel removes a teacher who can use both scrolls and prayerbooks."
@@ -211,31 +214,32 @@ sections:
           - name: "Gowry's Bell Bearing"
             text: "[[Gowry's Shack]] in [[Caelid]]: if you side against [[Millicent]] Gowry dies and his items lie in the shack; if you help her, kill Gowry yourself. Unlocks his sorceries and incantations."
           - name: "Blackguard's Bell Bearing"
-            text: "[[Capital Outskirts]]: on [[Blackguard Big Boggart]]'s body after the [[Dung Eater]] kills him by the outer moat (or kill him). Unlocks his boiled prawns and crab and [[Rya's Necklace]]."
+            text: "[[Capital Outskirts]]: on [[Blackguard Big Boggart]]'s body after the [[Dung Eater]] kills him by the outer moat (or kill him). Unlocks [[Rya's Necklace]] and, if you bought them from him, [[Boiled Prawn]] and [[Boiled Crab]]."
+            missable: "The Husks only stock [[Boiled Prawn]] and [[Boiled Crab]] if you bought at least one of each from Boggart before he died. He sells the crab only after he has moved to the moat in the [[Capital Outskirts]], so killing him in Liurnia loses it for good."
           - name: "D's Bell Bearing"
             text: "[[Roundtable Hold]]: on the body of [[D, Hunter of the Dead]] after he dies (when you give [[Fia]]'s [[Weathered Dagger]] back to him, or after the [[Forge of the Giants]]). Unlocks his incantations."
       - id: bell-bearings-smithing
         title: "Miner's and Glovewort Picker's Bell Bearings"
-        note: "Each lets the Husks sell unlimited upgrade materials of the listed levels (the higher bearings also need the lower ones)."
+        note: "Each lets the Husks sell unlimited upgrade materials of the listed levels."
         items:
           - name: "Smithing-Stone Miner's Bell Bearing [1]"
-            text: "[[Raya Lucaria Crystal Tunnel]]: dropped by the [[Crystalian]] boss at the end of the tunnel. Unlocks [[Smithing Stone [1]]] and [[Smithing Stone [2]]]."
+            text: "[[Raya Lucaria Crystal Tunnel]]: dropped by the [[Crystalian]] boss at the end of the tunnel. Unlocks [[Smithing Stone [1]]], [[Smithing Stone [2]]] and [[Glintstone Scrap]]."
           - name: "Smithing-Stone Miner's Bell Bearing [2]"
-            text: "[[Sealed Tunnel]] (outer moat below the Leyndell walls): in a chest behind the last illusory wall before the lift. Unlocks [[Smithing Stone [3]]] and [[Smithing Stone [4]]]."
+            text: "[[Sealed Tunnel]] (outer moat below the Leyndell walls): in a chest in the first hidden chamber, behind the illusory wall in the cave with the grace (a second illusory wall right behind the chest hides the lift). Unlocks [[Smithing Stone [3]]], [[Smithing Stone [4]]] and [[Explosive Stone]]."
           - name: "Smithing-Stone Miner's Bell Bearing [3]"
             text: "[[Zamor Ruins]]: in a chest down the stairs into the cellar of the ruins. Unlocks [[Smithing Stone [5]]] and [[Smithing Stone [6]]]."
           - name: "Smithing-Stone Miner's Bell Bearing [4]"
-            text: "[[Crumbling Farum Azula]]: dropped by the [[Godskin Duo]]. Unlocks [[Smithing Stone [7]]] and [[Smithing Stone [8]]]."
+            text: "[[Crumbling Farum Azula]]: dropped by the [[Godskin Duo]]. Unlocks [[Smithing Stone [7]]], [[Smithing Stone [8]]] and [[Ruin Fragment]]."
           - name: "Somberstone Miner's Bell Bearing [1]"
-            text: "[[Sellia Crystal Tunnel]]: dropped by the [[Fallingstar Beast]] boss. Unlocks [[Somber Smithing Stone [1]]] and [[Somber Smithing Stone [2]]]."
+            text: "[[Sellia Crystal Tunnel]]: dropped by the [[Fallingstar Beast]] boss. Unlocks [[Somber Smithing Stone [1]]], [[Somber Smithing Stone [2]]] and [[Glintstone Scrap]]."
           - name: "Somberstone Miner's Bell Bearing [2]"
-            text: "[[Altus Tunnel]]: dropped by the [[Crystalian]] duo boss (Spear and Ringblade). Unlocks [[Somber Smithing Stone [3]]] and [[Somber Smithing Stone [4]]]."
+            text: "[[Altus Tunnel]]: dropped by the [[Crystalian]] duo boss (Spear and Ringblade). Unlocks [[Somber Smithing Stone [3]]], [[Somber Smithing Stone [4]]] and [[Cracked Crystal]]."
           - name: "Somberstone Miner's Bell Bearing [3]"
             text: "[[Mountaintops of the Giants]]: on a corpse at the [[First Church of Marika]]. Unlocks [[Somber Smithing Stone [5]]] and [[Somber Smithing Stone [6]]]."
           - name: "Somberstone Miner's Bell Bearing [4]"
-            text: "[[Crumbling Farum Azula]]: on a corpse at the cliff edge right after the Tempest-Facing Balcony grace. Unlocks [[Somber Smithing Stone [7]]] and [[Somber Smithing Stone [8]]]."
+            text: "[[Crumbling Farum Azula]]: on a corpse at the cliff edge right after the Tempest-Facing Balcony grace. Unlocks [[Somber Smithing Stone [7]]], [[Somber Smithing Stone [8]]] and [[Sanctuary Stone]]."
           - name: "Somberstone Miner's Bell Bearing [5]"
-            text: "[[Crumbling Farum Azula]]: on a corpse in front of an altar with [[Beastman of Farum Azula|Beastmen]], past the dragon below the Dragon Temple Rooftop grace (also reachable by the lift next to the Beside the Great Bridge grace). Unlocks [[Somber Smithing Stone [9]]]."
+            text: "[[Crumbling Farum Azula]]: on a corpse in front of an altar with [[Azula Beastman|Azula Beastmen]], past the dragon below the Dragon Temple Rooftop grace (also reachable by the lift next to the Beside the Great Bridge grace). Unlocks [[Somber Smithing Stone [9]]]."
           - name: "Glovewort Picker's Bell Bearing [1]"
             text: "[[Wyndham Catacombs]]: dropped by the [[Erdtree Burial Watchdog]] boss. Unlocks [[Grave Glovewort [1]]] to [[Grave Glovewort [3]]]."
           - name: "Glovewort Picker's Bell Bearing [2]"
@@ -257,7 +261,7 @@ sections:
           - name: "String-Seller's Bell Bearing"
             text: "[[Gravesite Plain]]: in a pot hanging on the west side of the hill of [[Prospect Town]], south-west of the Cliffroad Terminus grace; shoot it down. Unlocks [[String]]."
           - name: "Mushroom-Seller's Bell Bearing [1]"
-            text: "[[Rauh Base]]: in a pot hanging on the cliff just west of the [[Rivermouth Cave]] exit. From the Temple Town Ruins grace follow the water south-east to the waterfall, climb down the big gravestones to the pond, then follow the cliff west and shoot the pot. Unlocks [[Mushroom]] and [[Redflesh Mushroom]]."
+            text: "[[Gravesite Plain]] ([[Ellac River]]): in a pot hanging on the cliff just west of the [[Rivermouth Cave]] entrance. From the Temple Town Ruins grace in [[Rauh Base]] follow the water south-east to the waterfall, climb down the big gravestones to the pond, then follow the cliff west and shoot the pot. Unlocks [[Mushroom]] and [[Redflesh Mushroom]]."
           - name: "Mushroom-Seller's Bell Bearing [2]"
             text: "[[Gravesite Plain]]: in a pot hanging over the waterfall south-east of the Ellac River Downstream grace; shoot it down and collect it at the bottom. Unlocks [[Toxic Mushroom]] and [[Whiteflesh Mushroom]]."
           - name: "Greasemonger's Bell Bearing"
@@ -265,15 +269,15 @@ sections:
           - name: "Moldmonger's Bell Bearing"
             text: "[[Scadu Altus]]: in a pot hanging on the rock wall right next to (east of) the Recluses' River Downstream grace; shoot it down and drop down the graves by the waterfall to grab it. Unlocks [[Fly Mold]]."
           - name: "Spellmachinist's Bell Bearing"
-            text: "[[Rabbath's Rise]]: on a corpse in a secret chamber of the tower, reachable only from above: head south-east from [[Shaman Village]] and drop down the ledges to the balcony of the rise."
+            text: "[[Rabbath's Rise]]: on a corpse in a secret chamber of the tower, reachable only from above: head south-east from [[Shaman Village]] and drop down the ledges to the balcony of the rise. Unlocks [[Rabbath's Greatbolt]]."
           - name: "Igon's Bell Bearing"
-            text: "[[Jagged Peak]]: on [[Igon]]'s body where you last spoke to him after you defeat [[Bayle the Dread]]. Also dropped if you kill Igon."
+            text: "[[Jagged Peak]]: on [[Igon]]'s body where you last spoke to him after you defeat [[Bayle the Dread]]. Also dropped if you kill Igon. Unlocks [[Igon's Harpoon]]."
             missable: "Killing Igon in the [[Gravesite Plain]] costs you [[Igon's Furled Finger]] and his Ash of War; killing him at the Jagged Peak still costs the Ash of War."
           - name: "Ymir's Bell Bearing"
             text: "[[Cathedral of Manus Metyr]]: defeat [[Count Ymir]]. After beating [[Metyr, Mother of Fingers]], interact with Ymir's throne, defeat [[Jolan]] and then Ymir. Unlocks his sorceries."
           - name: "Moore's Bell Bearing"
-            text: "Depends on your answer when [[Moore]] asks about Miquella's broken Great Rune: \"Remain sad forever\" leaves his body with the bearing on the cliffs north of the [[Church of the Crusade]]; \"Put it behind you\" makes him join the Miquella loyalists fought in [[Enir-Ilim]], where he drops it. Unlocks his goods."
-            verify: "Fextralife says Moore also drops it when he invades after you kill two Forager Brood; wiki.gg says he does not."
+            text: "Depends on your answer when [[Moore]] asks about Miquella's broken Great Rune: \"Remain sad forever\" leaves his body with the bearing on the cliffs north of the [[Church of the Crusade]]; \"Put it behind you\" makes him join the Miquella loyalists fought in [[Enir-Ilim]], where he drops it. Unlocks his goods (plus [[Thiollier]]'s poison wares, including [[Thiollier's Concoction]], if Thiollier had already left for the southern shore)."
+            verify: "If Moore invades after you kill two Forager Brood, sources disagree: Fextralife (bearing at the Main Gate Cross grace, or on his body north of the Church of the Crusade) and the wiki.gg Moore page say you still get it, the wiki.gg item page says it is lost for the playthrough. Do not rely on the invasion route."
   - id: cookbooks
     title: Cookbooks
     wiki: Cookbooks
@@ -284,17 +288,18 @@ sections:
         title: "Nomadic Warrior's Cookbooks"
         items:
           - name: "Nomadic Warrior's Cookbook [1]"
-            text: "[[Church of Elleh]]: sold by [[Merchant Kalé]]."
+            text: "[[Church of Elleh]]: sold by [[Merchant Kalé]] for 500 runes."
           - name: "Nomadic Warrior's Cookbook [2]"
-            text: "[[Church of Elleh]]: sold by [[Merchant Kalé]]."
+            text: "[[Church of Elleh]]: sold by [[Merchant Kalé]] for 500 runes."
           - name: "Nomadic Warrior's Cookbook [3]"
-            text: "[[Limgrave]]: sold by the [[Nomadic Merchant]] by the road east of the Saintsbridge grace."
+            text: "[[Limgrave]]: sold by the [[Nomadic Merchant]] by the road east of the Saintsbridge grace for 500 runes."
           - name: "Nomadic Warrior's Cookbook [4]"
             text: "[[Mistwood]]: on a corpse by the road in the south of the forest, next to a [[Runebear]] scratching a big tree near the Limgrave, East map stele."
           - name: "Nomadic Warrior's Cookbook [5]"
             text: "[[Limgrave]]: sold by the [[Nomadic Merchant]] between Mistwood and [[Fort Haight]] for 1,500 runes."
           - name: "Nomadic Warrior's Cookbook [6]"
-            text: "[[Fort Haight]]: on a corpse in a room on the lower level of the fort, under the main stairs."
+            text: "[[Fort Haight]]: on a corpse in the dark side room at the top of the first flight of stairs, below the ramparts."
+            verify: "Fextralife puts the room at the top of the first flight of stairs; wiki.gg only says a room on the lower level of the fort."
           - name: "Nomadic Warrior's Cookbook [7]"
             text: "[[Stormhill]]: on a corpse at the very end of the broken bridge east of [[Stormveil Castle]], on the same span as the [[Finger Reader Crone]]."
           - name: "Nomadic Warrior's Cookbook [8]"
@@ -304,25 +309,25 @@ sections:
           - name: "Nomadic Warrior's Cookbook [10]"
             text: "[[Stormveil Castle]]: on a corpse on the ramparts above the central courtyard. From the Rampart Tower grace go out the north door, jump onto the roof to the east, follow the ledge down past two soldiers and cross the bridge."
           - name: "Nomadic Warrior's Cookbook [11]"
-            text: "[[Liurnia of the Lakes]]: sold by the [[Nomadic Merchant]] at the Liurnia Lake Shore grace."
+            text: "[[Liurnia of the Lakes]]: sold by the [[Nomadic Merchant]] at the Liurnia Lake Shore grace for 1,500 runes."
           - name: "Nomadic Warrior's Cookbook [12]"
             text: "[[Rose Church]] ([[Liurnia of the Lakes]]): on a corpse along the southern wall of the church."
           - name: "Nomadic Warrior's Cookbook [13]"
-            text: "[[Liurnia of the Lakes]]: sold by the [[Nomadic Merchant]] under the rock overpass just north of [[Bellum Church]]."
+            text: "[[Liurnia of the Lakes]]: sold by the [[Nomadic Merchant]] under the rock overpass just north of [[Bellum Church]] for 2,000 runes."
           - name: "Nomadic Warrior's Cookbook [14]"
             text: "[[Smoldering Church]] (north-west [[Caelid]]): on one of the two corpses in the church."
           - name: "Nomadic Warrior's Cookbook [15]"
-            text: "[[Caelid]]: sold by the [[Nomadic Merchant]] south-west of the Southern Aeonia Swamp Bank grace."
+            text: "[[Caelid]]: sold by the [[Nomadic Merchant]] south-west of the Southern Aeonia Swamp Bank grace for 4,000 runes."
           - name: "Nomadic Warrior's Cookbook [16]"
-            text: "[[Ainsel River]]: sold by the [[Hermit Merchant]] in the Uhl Palace Ruins."
+            text: "[[Ainsel River]]: sold by the [[Hermit Merchant]] in the Uhl Palace Ruins for 2,500 runes."
           - name: "Nomadic Warrior's Cookbook [17]"
-            text: "[[Siofra River]]: sold by the [[Abandoned Merchant]] in his hideout above the river."
+            text: "[[Siofra River]]: sold by the [[Abandoned Merchant]] in his hideout above the river for 1,000 runes."
           - name: "Nomadic Warrior's Cookbook [18]"
-            text: "[[Siofra River]]: sold by the [[Abandoned Merchant]] in his hideout above the river."
+            text: "[[Siofra River]]: sold by the [[Abandoned Merchant]] in his hideout above the river for 6,000 runes."
           - name: "Nomadic Warrior's Cookbook [19]"
             text: "[[Woodfolk Ruins]] ([[Altus Plateau]]): on the ground inside the smaller ruined building, just north of the [[Minor Erdtree (Altus Plateau)|Minor Erdtree]]."
           - name: "Nomadic Warrior's Cookbook [20]"
-            text: "[[Mt. Gelmir]]: sold by the [[Nomadic Merchant]] on the ledge east of the Ninth Mt. Gelmir Campsite grace."
+            text: "[[Mt. Gelmir]]: sold by the [[Nomadic Merchant]] on the ledge east of the Ninth Mt. Gelmir Campsite grace for 3,000 runes."
           - name: "Nomadic Warrior's Cookbook [21]"
             text: "[[Volcano Manor]]: on a corpse at the dead end of the corridor behind an illusory wall, reached through the first room on the right upstairs from the lobby (the hidden door next to it leads to the [[Depraved Perfumer Carmaan Ashes]])."
           - name: "Nomadic Warrior's Cookbook [22]"
@@ -337,13 +342,13 @@ sections:
           - name: "Armorer's Cookbook [1]"
             text: "[[Limgrave]]: in the middle of a small [[Kaiden Sellsword]] camp north-east of the Agheel Lake North grace (south-south-west of the Murkwater Coast grace)."
           - name: "Armorer's Cookbook [2]"
-            text: "[[Limgrave]]: sold by the [[Nomadic Merchant]] under the collapsed stone ruin south-east of [[Coastal Cave]]."
+            text: "[[Limgrave]]: sold by the [[Nomadic Merchant]] under the collapsed stone ruin south-east of [[Coastal Cave]] for 600 runes."
           - name: "Armorer's Cookbook [3]"
             text: "[[Limgrave]]: sold by the [[Nomadic Merchant]] north-west of [[Fort Haight]] for 2,000 runes."
           - name: "Armorer's Cookbook [4]"
             text: "[[Redmane Castle]]: in the western gatehouse, in the room just west of the gate behind some barrels."
           - name: "Armorer's Cookbook [5]"
-            text: "[[Redmane Castle]]: on a corpse in the back-door shortcut room on the south side of the castle (through the south-west door, past the room with the assassin; the doors open after the castle's bosses fall)."
+            text: "[[Redmane Castle]]: on a corpse in the stable-like back-door shortcut room on the south side of the castle, where [[Commoner|Commoners]] rest. From the cliff path around the south of the castle climb the ladder by the graveyard, follow the rooftops west and take the ladder down; this route is open during the festival too."
           - name: "Armorer's Cookbook [6]"
             text: "[[Siofra River]]: on a corpse on the cliff ledge north-west of the Siofra River Bank grace, among [[Ancestral Follower|Ancestral Followers]]; jump up the ledges behind the grace with [[Torrent]]."
           - name: "Armorer's Cookbook [7]"
@@ -364,7 +369,7 @@ sections:
           - name: "Glintstone Craftsman's Cookbook [6]"
             text: "[[Caria Manor]]: in a small room in the south-eastern wall at ground level, by the gardens."
           - name: "Glintstone Craftsman's Cookbook [7]"
-            text: "[[Caria Manor]]: sold by [[Pidia, Carian Servant]] (drop onto the manor's rampart from the cliffs east of [[Seluvis's Rise]] after clearing the manor)."
+            text: "[[Caria Manor]]: sold by [[Pidia, Carian Servant]] for 2,500 runes (drop onto the manor's rampart from the cliffs east of [[Seluvis's Rise]] after clearing the manor)."
           - name: "Glintstone Craftsman's Cookbook [8]"
             text: "[[Consecrated Snowfield]]: on a corpse south-west of [[Albinauric Rise]], circled by [[Arcane Sphere of Faces|spheres]]."
       - id: cookbooks-missionary
@@ -377,7 +382,7 @@ sections:
           - name: "Missionary's Cookbook [3]"
             text: "[[Smoldering Church]] (north-west [[Caelid]]): on one of the two corpses in the church."
           - name: "Missionary's Cookbook [4]"
-            text: "[[Minor Erdtree Church]] ([[Altus Plateau]], south-west of the [[Capital Outskirts]]): inside the church."
+            text: "[[Minor Erdtree Church]] (southern [[Capital Outskirts]], outside the west gate of Leyndell): on the ground just inside the entrance, in front of the jar."
           - name: "Missionary's Cookbook [5]"
             text: "[[Siofra Aqueduct]]: on a corpse in the round room behind the [[Crucible Knight]] who guards the bridge. From the Aqueduct-Facing Cliffs grace go north-east, drop onto the slanted beam and into the round building, then cross the bridge."
           - name: "Missionary's Cookbook [6]"
@@ -394,28 +399,27 @@ sections:
           - name: "Perfumer's Cookbook [3]"
             text: "[[Auriza Side Tomb]]: on a corpse in the room reached through the first transporter chest (follow the stairs down and left, then open the chest straight ahead)."
           - name: "Perfumer's Cookbook [4]"
-            text: "[[Ainsel River]]: sold by the [[Hermit Merchant]] in the Uhl Palace Ruins."
+            text: "[[Ainsel River]]: sold by the [[Hermit Merchant]] in the Uhl Palace Ruins for 3,000 runes."
       - id: cookbooks-apostle
         title: "Ancient Dragon Apostle's Cookbooks"
         items:
           - name: "Ancient Dragon Apostle's Cookbook [1]"
             text: "[[Wyndham Catacombs]]: on a corpse in the room behind rusted bars in the sewer section, reached by going under the rising floor in the room with the spiked ceiling."
           - name: "Ancient Dragon Apostle's Cookbook [2]"
-            text: "[[Altus Plateau]]: sold by the [[Nomadic Merchant]] next to the Forest-Spanning Greatbridge grace."
+            text: "[[Altus Plateau]]: sold by the [[Nomadic Merchant]] next to the Forest-Spanning Greatbridge grace for 4,500 runes."
           - name: "Ancient Dragon Apostle's Cookbook [3]"
             text: "[[Cathedral of Dragon Communion]] ([[Caelid]]): on a corpse tucked under the dragon's chest."
           - name: "Ancient Dragon Apostle's Cookbook [4]"
-            text: "[[Crumbling Farum Azula]]: past the dragon on the upper rooftops, in a collapsing round building reached over floating ruins near the Dragon Temple Lift grace (close to [[Alexander, Warrior Jar]]'s spot)."
-            verify: "Fextralife and Roundtable Hold only say it is on a rooftop past a dragon; wiki.gg places it in a collapsing round building near the Dragon Temple Lift grace."
+            text: "[[Crumbling Farum Azula]]: from the Dragon Temple Lift grace do not take the lift; go out into the courtyard, keep right and cross the collapsed arches and floating tower pieces to the west. It lies inside the collapsing round building at the end, close to [[Alexander, Warrior Jar]]'s spot; two beastmen ambush you when you pick it up."
       - id: cookbooks-other-base
         title: "Fevor's and Frenzied's Cookbooks"
         items:
           - name: "Fevor's Cookbook [1]"
             text: "[[Limgrave]]: on a corpse in the graveyard on the plateau south of [[Summonwater Village]]; reachable over the fallen bridge-like structure north of [[Mistwood]] where [[Kenneth Haight]] calls for help."
           - name: "Fevor's Cookbook [2]"
-            text: "[[Liurnia of the Lakes]]: sold by the [[Isolated Merchant]] below the Main Academy Gate of [[Raya Lucaria Academy]]."
+            text: "[[Raya Lucaria Academy]]: sold by the [[Isolated Merchant]] near the end of the overgrown bridge that runs south-east from the Main Academy Gate grace (past a pack of wolves) for 3,500 runes."
           - name: "Fevor's Cookbook [3]"
-            text: "[[Roundtable Hold]]: reward from [[Gideon Ofnir]] when you tell him about [[Mohgwyn Palace]] after visiting it."
+            text: "[[Roundtable Hold]]: reward from [[Gideon Ofnir]] when you tell him about [[Mohgwyn Palace]]; first pick up the palace map or rest at the Dynasty Mausoleum Entrance grace (just entering the area is not enough). If you have not collected it before you defeat [[Maliketh, the Black Blade]], the [[Twin Maiden Husks]] sell it for 2,000 runes instead."
           - name: "Frenzied's Cookbook [1]"
             text: "[[Frenzied Flame Village]] ([[Liurnia of the Lakes]]): on a charred corpse in a house near the village entrance."
           - name: "Frenzied's Cookbook [2]"
@@ -455,29 +459,29 @@ sections:
       - id: cookbooks-forager
         title: "Forager Brood Cookbooks"
         dlc: true
-        note: "Given by the friendly [[Forager Brood]] members of [[Moore]]'s questline. If Moore dies, the ones you have not collected are lost."
+        note: "Given by the friendly [[Forager Brood]] members of [[Moore]]'s questline. Collect all seven before you answer Moore's question after Miquella's charm breaks: \"I don't know\" is safe, but \"Put it behind you\" or \"Remain sad forever\" can lock the ones you have not collected. They are also lost if Moore dies (he invades once you kill two Foragers)."
         items:
           - name: "Forager Brood Cookbook [1]"
             text: "[[Scadu Altus]]: talk to the forager by the cliffs north-west of the Ruined Forge of Starfall Past, near the walls of [[Castle Ensis]]."
-            missable: "Lost if Moore dies first."
+            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
           - name: "Forager Brood Cookbook [2]"
             text: "[[Gravesite Plain]]: talk to the forager on a small hill by the cliffs east of [[Prospect Town]] (east of the Cliffroad Terminus grace)."
-            missable: "Lost if Moore dies first."
+            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
           - name: "Forager Brood Cookbook [3]"
-            text: "[[Gravesite Plain]]: talk to the forager by the cliffs north of the small forest with the lightning sheep, north-east of the Cerulean Coast grace."
-            missable: "Lost if Moore dies first."
+            text: "[[Ellac River]] (downstream end, on the way to the [[Cerulean Coast]]): talk to the forager by the cliffs at the north-east corner of the small forest with the lightning sheep, near the river's [[Furnace Golem]] and north-east of the Cerulean Coast grace."
+            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
           - name: "Forager Brood Cookbook [4]"
             text: "[[Scadu Altus]]: the shivering forager on the cliffs north of the [[Church of the Crusade]]. Place a [[Warming Stone]] or [[Sunwarmth Stone]] next to it, reload the area (rest, travel or die), then talk to it."
-            missable: "Lost if Moore dies first."
+            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
           - name: "Forager Brood Cookbook [5]"
             text: "[[Scadu Altus]]: talk to the forager by the poison swamp above the Castle Watering Hole, reached through the cave north of [[Moorth Ruins]]."
-            missable: "Lost if Moore dies first."
+            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
           - name: "Forager Brood Cookbook [6]"
             text: "[[Scadu Altus]]: talk to the forager by the walls of the [[Shadow Keep, Church District]], north-west of the Church District Highroad grace (climb the slope south-west of the tunnel entrance)."
-            missable: "Lost if Moore dies first."
+            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
           - name: "Forager Brood Cookbook [7]"
             text: "Talk to [[Moore]] (Main Gate Cross grace) after warming the shivering forager north of the Church of the Crusade."
-            missable: "Lost if Moore dies first."
+            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
       - id: cookbooks-dlc
         title: Other Realm of Shadow cookbooks
         dlc: true
@@ -523,7 +527,7 @@ sections:
           - name: "Mad Craftsman's Cookbook [3]"
             text: "[[Midra's Manse]]: on a corpse in the dark rat-infested room on the second floor of the eastern half, reached over the rafters before the second grace."
           - name: "St. Trina Disciple's Cookbook [1]"
-            text: "[[Cerulean Coast]]: on a corpse under the wilted tree on the rocky hill north of the Cerulean Coast Cross grace, guarded by a [[Cemetery Shade]]; double-jump onto the hill with [[Torrent]]."
+            text: "[[Cerulean Coast]]: on a corpse under the wilted tree on the rocky hill north of the Cerulean Coast Cross grace, guarded by a [[Lesser Cemetery Shade]]; double-jump onto the hill with [[Torrent]]."
           - name: "St. Trina Disciple's Cookbook [2]"
             text: "[[Cerulean Coast]]: on a corpse sitting at the highest cliff above the rocky water east of [[The Fissure]]; follow the path south from the Cerulean Coast Cross grace to its end."
           - name: "St. Trina Disciple's Cookbook [3]"
@@ -556,7 +560,7 @@ sections:
         missable: "Gone once you defeat [[Maliketh, the Black Blade]] and Leyndell turns to ash."
       - name: Golden Order Principia
         text: "[[Leyndell, Royal Capital]]: hanging from a corpse in a chair high above the Erdtree Sanctuary grace. Leave by the east door, climb the root on the left back into the upper floor, step out and drop onto the roof, re-enter through the broken window and climb the root to the chair. Unlocks [[Radagon's Rings of Light]] and [[Law of Regression]]."
-        missable: "Gone once you defeat [[Maliketh, the Black Blade]] and Leyndell turns to ash."
+        note: "Still obtainable in [[Leyndell, Ashen Capital]]: the Erdtree Sanctuary building and the root climb stay as they are."
       - name: "Giant's Prayerbook"
         text: "[[Guardians' Garrison]] ([[Mountaintops of the Giants]]): in the chest at the top of the tower, behind [[Chief Guardian Arghanthy]] and up a ladder. Unlocks [[Giantsflame Take Thee]] and [[Flame, Fall Upon Them]]."
       - name: Ancient Dragon Prayerbook
@@ -573,18 +577,15 @@ sections:
           - name: Spectral Steed Whistle
             text: "[[Limgrave]]: [[Melina]] gives it once you have found three Sites of Grace outside the tutorial and rest at one of them. Summons [[Torrent]]."
           - name: Spirit Calling Bell
-            text: "[[Church of Elleh]]: after getting [[Torrent]], rest at the church at night and talk to [[Renna]] (she also gives the [[Lone Wolf Ashes]])."
-            verify: "Only wiki.gg says the [[Twin Maiden Husks]] sell it (100 runes) if you reach a Liurnia grace without having met Renna."
+            text: "[[Church of Elleh]]: after getting [[Torrent]], rest at the church at night and talk to [[Renna]] (she also gives the [[Lone Wolf Ashes]]). If you miss her, the [[Twin Maiden Husks]] sell the bell for 100 runes once you have activated a grace in [[Liurnia of the Lakes]]."
           - name: Crafting Kit
-            text: "[[Church of Elleh]]: bought from [[Merchant Kalé]] for 300 runes."
-            verify: "Only wiki.gg says it moves to the [[Twin Maiden Husks]] (500 runes) if you defeat two Shardbearers before buying it."
+            text: "[[Church of Elleh]]: bought from [[Merchant Kalé]] for 300 runes. The [[Twin Maiden Husks]] sell it instead (500 runes) once two Shardbearers are dead or after you hand them [[Kalé's Bell Bearing]]."
           - name: Telescope
-            text: "[[Church of Elleh]]: bought from [[Merchant Kalé]] for 500 runes."
+            text: "[[Church of Elleh]]: bought from [[Merchant Kalé]] for 500 runes, or from the [[Twin Maiden Husks]] after you hand them [[Kalé's Bell Bearing]]."
           - name: Lantern
             text: "Bought from the [[Isolated Merchant]] at his shack in the [[Weeping Peninsula]], or from the [[Nomadic Merchant]] at the Liurnia Lake Shore grace (one each, 1,800 runes per Roundtable Hold and Fextralife)."
           - name: Flask of Wondrous Physick
-            text: "[[Third Church of Marika]] ([[Limgrave]]): in the basin in the church, together with a [[Crimson Crystal Tear]]."
-            verify: "Only wiki.gg says the [[Twin Maiden Husks]] sell it (500 runes) if you have not picked it up by the time two Shardbearers are dead."
+            text: "[[Third Church of Marika]] ([[Limgrave]]): in the basin in the church, together with a [[Crimson Crystal Tear]]. If you have not picked it up by the time two Shardbearers are dead, the [[Twin Maiden Husks]] also sell it for 500 runes."
           - name: Tailoring Tools
             text: "[[Coastal Cave]] ([[Limgrave]]): dropped by the [[Demi-Human Chief]] boss duo. Lets you alter armor at Sites of Grace."
           - name: Sewing Needle
@@ -622,7 +623,7 @@ sections:
             dlc: true
             text: "[[Castle Ensis]]: in a chest in the armory room of the tower south-west of the Castle-Lord's Chamber grace (take the lower west opening and the lift down). Opens the Sending Gate on the islet just north of the castle, which leads to an isolated part of the [[Ancient Ruins of Rauh]]."
           - name: Discarded Palace Key
-            text: "[[Ainsel River]]: received from [[Miniature Ranni]] after you defeat the [[Baleful Shadow]] at the sluice gate before the [[Lake of Rot]]. Opens the chest with the [[Dark Moon Ring]]."
+            text: "[[Ainsel River]]: received from [[Miniature Ranni]] after you defeat the [[Baleful Shadow]] in the cave south of the Nokstella Waterfall Basin grace, on the way down to the [[Lake of Rot]]. Opens the chest with the [[Dark Moon Ring]]."
           - name: Carian Inverted Statue
             text: "[[Ranni's Rise]]: given by [[Ranni the Witch]] in exchange for the [[Fingerslayer Blade]]. Place it in the [[Carian Study Hall]] to turn the building upside down and reach the [[Divine Tower of Liurnia]]."
           - name: Drawing-Room Key
@@ -666,11 +667,13 @@ sections:
           - name: "Serpent's Amnion"
             text: "[[Volcano Manor]]: on the altar at the Temple of Eiglay after you defeat the [[Godskin Noble]]. Give it to [[Rya]]."
           - name: Tonic of Forgetfulness
-            text: "[[Volcano Manor]]: given by [[Tanith]] after you defeat Rileigh the Idle (the first assignment) and give [[Rya]] the [[Serpent's Amnion]] (if Rykard dies first, it lies on Tanith's chair after she moves to his arena)."
+            text: "[[Volcano Manor]]: given by [[Tanith]] after you defeat Rileigh the Idle (the second assignment) and give [[Rya]] the [[Serpent's Amnion]] (if Rykard dies first, it lies on Tanith's chair after she moves to his arena)."
           - name: Letter to Patches
             text: "[[Volcano Manor]]: given by [[Patches]] at the manor entrance after you complete the first manor request. Marks his assassination target."
+            missable: "Not available once you defeat [[Rykard, Lord of Blasphemy]] (Patches leaves the manor); the [[Bull-Goat Set]] from its hunt is then lost too."
           - name: Letter to Bernahl
             text: "[[Volcano Manor]]: given by [[Knight Bernahl]] after you complete the second manor request. Marks his two assassination targets."
+            missable: "Not available once you defeat [[Rykard, Lord of Blasphemy]]; the [[Raging Wolf Set]] from its hunt is then lost too."
           - name: "Dancer's Castanets"
             text: "[[The Shaded Castle]]: given by [[Patches]] in the hallway before the Castellan's hall after you defeat [[Rykard, Lord of Blasphemy]] and talk to him at Volcano Manor. Can be given to [[Tanith]]."
           - name: Unalloyed Gold Needle
@@ -681,37 +684,43 @@ sections:
             text: "[[The Shaded Castle]]: in a chest in the north-west corner of the castle, guarded by a [[Cleanrot Knight]]; follow the inner wall westward."
           - name: "Alexander's Innards"
             text: "[[Crumbling Farum Azula]]: dropped by [[Alexander, Warrior Jar]] when you duel him south-east of the Dragon Temple Lift grace at the end of his questline. Give it to [[Jar-Bairn]]."
+            missable: "Lost if you kill Alexander before the final duel (he then drops only the [[Warrior Jar Shard]])."
           - name: "Lord of Blood's Favor"
             text: "[[Rose Church]] ([[Liurnia of the Lakes]]): given by [[White Mask Varré]] after three invasions with his Festering Bloody Finger, or after you invade and defeat [[Magnus the Beast Claw]] at the Writheblood Ruins ([[Altus Plateau]]). Soak it in the blood of a Finger Maiden."
           - name: "Lord of Blood's Favor (Soaked)"
             wiki: "Lord of Blood's Favor"
             text: "Soak the [[Lord of Blood's Favor]] in a Finger Maiden's blood, for example by interacting with Vyke's dead maiden in the chair at the [[Church of Inhibition]] or with the maiden's body at the [[Chapel of Anticipation]] (reached through [[The Four Belfries]]), then return it to [[White Mask Varré]]."
           - name: Weathered Dagger
-            text: "[[Roundtable Hold]]: given by [[Fia]] after you talk with her in secret. Return it to [[D, Hunter of the Dead]]."
+            text: "[[Roundtable Hold]]: given by [[Fia]] when you let her hold you and talk to her once the Radahn Festival has started. Return it to [[D, Hunter of the Dead]]."
           - name: Black Knifeprint
             text: "[[Black Knife Catacombs]] ([[Liurnia of the Lakes]]): dropped by the hidden [[Black Knife Assassin]] mini-boss. Give it to [[Sorcerer Rogier]]."
           - name: Cursemark of Death
             text: "[[Divine Tower of Liurnia]]: on Ranni's discarded body at the top of the tower, reached from the inverted [[Carian Study Hall]] (requires the [[Carian Inverted Statue]]). Give it to [[Fia]]."
           - name: Fingerslayer Blade
-            text: "[[Night's Sacred Ground]] ([[Nokron, Eternal City]]): in the chest at the end of the path full of [[Silver Tear|Silver Tears]], under the giant skeleton statue. Give it to [[Ranni the Witch]]."
+            text: "[[Night's Sacred Ground]] ([[Nokron, Eternal City]]): in the chest at the end of the path full of [[Silver Tear|Silver Tears]], under the giant skeleton statue (it only opens once you have entered [[Ranni the Witch]]'s service at [[Ranni's Rise]]). Give it to Ranni."
+            note: "Handing it to Ranni kills [[Preceptor Seluvis]] and ends his and [[Pidia, Carian Servant]]'s questlines; get what you want from them first."
           - name: Miniature Ranni
             text: "[[Ainsel River]]: in an open stone coffin on the northernmost upper level of Ainsel River Main, after giving Ranni the [[Fingerslayer Blade]]."
           - name: Dark Moon Ring
             text: "[[Raya Lucaria Grand Library]]: in the locked chest beside [[Rennala, Queen of the Full Moon]], opened with the [[Discarded Palace Key]]. Give it to Ranni for the Age of the Stars ending."
           - name: "Sellen's Primal Glintstone"
-            text: "[[Witchbane Ruins]] ([[Weeping Peninsula]]): taken from [[Sorceress Sellen]]'s imprisoned body under the ruins after you defeat [[Starscourge Radahn]] and recover [[Stars of Ruin]]."
+            text: "[[Witchbane Ruins]] ([[Weeping Peninsula]]): taken from [[Sorceress Sellen]]'s imprisoned body under the ruins after you have shown her [[Comet Azur]], defeated [[Starscourge Radahn]] and talked to her again at the [[Waypoint Ruins]]."
           - name: "Seluvis's Potion"
             text: "[[Seluvis's Rise]]: given by [[Preceptor Seluvis]] when you accept his task. Give it to [[Nepheli Loux]] or the [[Dung Eater]], or let [[Gideon Ofnir]] dispose of it."
+            missable: "Seluvis dies once you give [[Ranni the Witch]] the [[Fingerslayer Blade]]; get it from him before that."
           - name: "Seluvis's Introduction"
             text: "[[Seluvis's Rise]]: given by [[Preceptor Seluvis]] when you ask about Nokron after [[Blaidd]] mentions it in [[Siofra River]]. Give it to [[Sorceress Sellen]]."
+            missable: "Seluvis dies once you give [[Ranni the Witch]] the [[Fingerslayer Blade]]; get it from him before that."
           - name: Amber Starlight
             text: "[[Altus Plateau]]: at the foot of the statue of Malenia and Miquella, reached through a cave north-east of the Altus Highway Junction grace. Give it to [[Preceptor Seluvis]]."
           - name: Amber Draught
             text: "[[Seluvis's Rise]]: given by [[Preceptor Seluvis]] after you hand him the [[Amber Starlight]]."
+            missable: "Seluvis dies once you give [[Ranni the Witch]] the [[Fingerslayer Blade]]; hand him the [[Amber Starlight]] and collect the draught before that."
           - name: Beast Eye
             text: "[[Bestial Sanctum]]: given by [[Gurranq, Beast Clergyman]] when you give him your first [[Deathroot]]. Trembles near Deathroot."
           - name: Mending Rune of Perfect Order
             text: "[[Leyndell, Ashen Capital]]: at the end of [[Goldmask]]'s and [[Brother Corhyn]]'s questline, Goldmask is found at the foot of the colosseum cliffs west of the Erdtree Sanctuary grace; take the rune from him."
+            missable: "Goldmask is only there if you solved his riddle in [[Leyndell, Royal Capital]] (cast [[Law of Regression]] at the statue's message and tell him the answer) before burning the Erdtree at the Forge of the Giants."
           - name: Mending Rune of the Death-Prince
             text: "Received at the end of [[Fia]]'s questline, after defeating [[Lichdragon Fortissax]] in the [[Deeproot Depths]]."
           - name: Mending Rune of the Fell Curse
@@ -724,10 +733,11 @@ sections:
             wiki: Seedbed Curse
             text: "[[Leyndell, Royal Capital]]: from the East Capital Rampart grace go south through the building, take the lift down, enter the next building, climb the ladder and stairs; on a seated corpse on the top floor."
             missable: "Gone once you defeat [[Maliketh, the Black Blade]]."
+            verify: "Neither wiki says outright that this curse is gone in the Ashen Capital; Fextralife only says in general that everything in Leyndell outside the Erdtree Sanctuary building is lost, and the East Capital Rampart grace itself stays reachable."
           - name: Seedbed Curse (Leyndell Roundtable Hold)
             wiki: Seedbed Curse
             text: "[[Leyndell, Royal Capital]]: in the ruined copy of the Roundtable Hold near the Fortified Manor (West Capital Rampart side), on a body strapped to a chair in the room that matches the Dung Eater's room."
-            note: "Fextralife: after the Erdtree burns, this one is under a wooden shack guarded by a gargoyle outside the ruined Roundtable Hold."
+            note: "Fextralife (Seedbed Curse page, \"Alternate Seedbed Curse\"): once the capital has turned to ash, this one lies on a corpse under a wooden shack guarded by a gargoyle outside the ruined Roundtable Hold."
           - name: Seedbed Curse (Blackguard Big Boggart)
             wiki: Seedbed Curse
             text: "[[Capital Outskirts]]: on [[Blackguard Big Boggart]]'s body in the outer moat by the Capital Rampart, after the [[Dung Eater]] kills him there."
@@ -749,7 +759,7 @@ sections:
           - name: "Mimic's Veil"
             text: "[[Stormveil Castle]]: in a chest in a room patrolled by a [[Banished Knight]], up the stairs from the [[Grafted Scion]] hall past the drop to the [[Chrysalids' Memento]]."
           - name: "Margit's Shackle"
-            text: "Bought from [[Patches]] (first in [[Murkwater Cave]]) for 5,000 runes. Briefly pins [[Margit, the Fell Omen]] and [[Morgott, the Omen King]] in their first phase."
+            text: "Bought from [[Patches]] (first in [[Murkwater Cave]]) for 5,000 runes, or from the [[Twin Maiden Husks]] after you hand them [[Patches' Bell Bearing]]. Briefly pins [[Margit, the Fell Omen]] and [[Morgott, the Omen King]] in their first phase."
           - name: "Mohg's Shackle"
             text: "[[Subterranean Shunning-Grounds]]: at the bottom of the big room full of pipes, guarded by two [[Giant Crayfish]]."
           - name: Omen Bairn
@@ -759,8 +769,9 @@ sections:
           - name: "Ancestral Infant's Head"
             text: "[[Nokron, Eternal City]]: in a chest in the half-submerged ruin in the north-west of the Ancestral Woods, guarded by an [[Ancestral Follower]]."
           - name: Blasphemous Claw
-            text: "[[Crumbling Farum Azula]]: dropped by [[Knight Bernahl]] when he invades there, if you completed his [[Volcano Manor]] questline and defeated Rykard. Deflects [[Maliketh, the Black Blade]]'s Black Blade attacks."
-            missable: "Only available if Bernahl's Volcano Manor questline was completed."
+            text: "[[Crumbling Farum Azula]]: dropped by [[Knight Bernahl]] when he invades on the path north of the Beside the Great Bridge grace, before the tower with the [[Old Lord's Talisman]] chest. He only invades once [[Rykard, Lord of Blasphemy]] is dead and you have exhausted his dialogue in the [[Volcano Manor]]; he still comes after Maliketh is defeated. Deflects [[Maliketh, the Black Blade]]'s Black Blade attacks."
+            missable: "Lost if you kill Bernahl before this invasion, or defeat Rykard before joining the Volcano Manor (Bernahl then never moves there; his other drops are left at the [[Warmaster's Shack]])."
+            verify: "wiki.gg's item page says his Volcano Manor questline (the [[Letter to Bernahl]] hunts) must be completed; Fextralife and wiki.gg's NPC page only require Rykard's death and his exhausted manor dialogue."
           - name: "Pureblood Knight's Medal"
             text: "[[Rose Church]] ([[Liurnia of the Lakes]]): given by [[White Mask Varré]] after you bring back the soaked [[Lord of Blood's Favor]] (talk again after receiving the [[Bloody Finger]]). Teleports you to [[Mohgwyn Palace]]."
           - name: "Prattling Pate \"Hello\""
@@ -825,24 +836,26 @@ sections:
           - name: Gaol Lower Level Key
             text: "[[Lamenter's Gaol]]: in a chest in the middle of the south-western part of the big lower area, reached after opening the upper-level gate and going down."
           - name: Prayer Room Key
-            text: "[[Church of the Crusade]]: dropped by the invader [[Fire Knight Queelign]] at his second appearance (the first is in Belurat). Opens the prayer room in the [[Shadow Keep, Church District]]."
+            text: "[[Church of the Crusade]] or [[Belurat, Tower Settlement]]: dropped by the invader [[Fire Knight Queelign]] when you defeat his second invasion, whichever of the two places that is (usually the church). Opens the prayer room in the [[Shadow Keep, Church District]]."
           - name: "Messmer's Kindling"
             text: "[[Shadow Keep]]: dropped by [[Messmer the Impaler]]. Burns the sealing tree."
           - name: Hole-Laden Necklace
             text: "[[Cathedral of Manus Metyr]]: given by [[Count Ymir]] when you first talk to him. Rings the bells in the Finger Ruins."
           - name: Black Syrup
             text: "[[Gravesite Plain]]: given by [[Moore]] (outside [[Belurat, Tower Settlement]]) after you have met [[Thiollier]] at the Pillar Path Cross. Deliver it to Thiollier."
+            missable: "Moore no longer gives it once [[Thiollier]] has left the Pillar Path Cross to look for St. Trina (triggered by defeating the [[Golden Hippopotamus]], entering the Shadow Keep's Church District, burning the sealing tree or telling him where she is), or once Moore has left his spot outside Belurat or died. Get it and hand it over before you approach the [[Shadow Keep]]."
           - name: "Thiollier's Concoction"
             text: "Given by [[Thiollier]] after you deliver the [[Black Syrup]]: ask him about the syrup, then tell him you are tired of life."
+            missable: "Lost if you have not given [[Thiollier]] the [[Black Syrup]] before he leaves the Pillar Path Cross."
           - name: Secret Rite Scroll
             text: "[[Shadow Keep]] ([[Specimen Storehouse]]): from the Storehouse, Fourth Floor grace go outside, take the stairs on the left past the [[Fire Knight]], then the stairs down on the left before the giant bats; on a table near the ledge. Give it to [[Sir Ansbach]]."
           - name: Letter for Freyja
-            text: "[[Shadow Keep]]: given by [[Sir Ansbach]] on the first floor of the [[Specimen Storehouse]] after you give him the [[Secret Rite Scroll]] and tell him about [[Redmane Freyja]]."
+            text: "[[Shadow Keep]]: given by [[Sir Ansbach]] on the first floor of the [[Specimen Storehouse]]: tell him about [[Redmane Freyja]]'s decision and exhaust his dialogue first, then give him the [[Secret Rite Scroll]], rest at a grace and talk to him again."
+            missable: "If he gets the scroll before you have told him about Freyja, he leaves without handing over the letter (he then only drops it if you side with Leda against him)."
           - name: "Igon's Furled Finger"
             text: "[[Jagged Peak]]: given by [[Igon]] when you talk to him after defeating the Jagged Peak Drakes near him. Lets you summon him against [[Bayle the Dread]]."
           - name: Bondstone
-            text: "[[Ancient Ruins of Rauh]] (east): behind an illusory wall close to the Rauh Ancient Ruins, East grace."
-            verify: "Fextralife and Roundtable Hold describe a drop-down spot west along the northern edge from the ruins' entrance instead of an illusory wall."
+            text: "[[Ancient Ruins of Rauh]] (east): behind a torch-lit illusory wall in the first tunnel room with Spider Scorpions (a shadow commoner prays in front of it), between the Viaduct Minor Tower and Rauh Ancient Ruins, East graces. The [[Antiquity Scholar's Cookbook [2]]] lies in the same alcove."
           - name: Horned Bairn
             text: "[[Gravesite Plain]]: dropped by the [[Ulcerated Tree Spirit]] near the Ellac River Cave grace."
           - name: Perfumed Oil of Ranah
@@ -861,7 +874,7 @@ sections:
     title: Imp Statue Seals
     wiki: Stonesword Key
     order: 55
-    note: "35 imp statue seals take 47 [[Stonesword Key|Stonesword Keys]] in total (23 one-key seals, 12 two-key seals). Shadow of the Erdtree adds no imp statue seals. **Merchants:** [[Twin Maiden Husks]] 3 x 4,000 runes; [[Patches]] 1 x 5,000; [[Isolated Merchant]] (Weeping Peninsula) 3 x 2,000; [[Nomadic Merchant]] (Castle Morne Rampart) 1 x 2,000; Isolated Merchant (below the Main Academy Gate) 3 x 3,000; Nomadic Merchant (southern Caelid) 1 x 4,000; Nomadic Merchant (Forest-Spanning Greatbridge, Altus) 3 x 4,000; Nomadic Merchant (Mt. Gelmir) 1 x 5,000; [[Hermit Merchant]] (Mountaintops of the Giants) 3 x 5,000; [[Abandoned Merchant]] (Siofra River) 3 x 2,000; [[Imprisoned Merchant]] (Mohgwyn Dynasty Mausoleum) 5 x 5,000; plus 2 from the Stonesword Key keepsake. Handing the Husks Patches' Bell Bearing, or the Abandoned Merchant's or Nomadic Merchant [4]'s Bell Bearing, adds more keys to their stock (Fextralife). **Fixed pickups (54):** Limgrave/Stormhill: Dragon-Burnt Ruins (small intact room with a rat), Stormhill Shack (on the wooden steps), [[Fringefolk Hero's Grave]] (ledge above the chariot), [[Stormveil Castle]] x3 (crumbling tower on the rooftops from Rampart Tower, platform above the Grafted Scion hall, pit with the Ulcerated Tree Spirit). Weeping Peninsula: Bridge of Sacrifice (behind the ballista), seated corpse on the high north-east ledge, Castle Morne (wooden platform below the Behind the Castle grace). Liurnia: Academy Crystal Cave (caged corpse), chest in a small tower on the island east of the South Raya Lucaria Gate grace, seated corpse at the north-east foot of Raya Lucaria (Wraith Callers), seated corpse in flowers north of the Ainsel River Well, west wall of Frenzied Flame Village, Caria Manor rampart (Giant Crab), behind the illusory bookshelf before the Debate Parlor, fountain in the courtyard after the Debate Parlor. Caelid: Gaol Cave (in a cell), ledge outside the Divine Tower of Caelid, archway at the south entrance of Sellia, white rock west of Fort Faroth, cliff south of the Deep Siofra Well. Altus Plateau: Misbegotten camp north-east of the Grand Lift of Dectus, Sage's Cave (chest behind an illusory wall), stone platform on the stormy central plateau, Shaded Castle (ledge reached along the rampart wall). Mt. Gelmir: Gelmir Hero's Grave (dead end past the second chariot), broken bridge west of the Corpse-Stench Shack, tree north of Fort Laiedd, Volcano Manor Prison Town (stairs below the Omenkiller square), Volcano Manor (cot through the window beyond Rya's later room). Capital Outskirts/Leyndell: Sealed Tunnel (dead-end platform), Auriza Hero's Grave (alcove between two chariots), East Capital Rampart rooftops (by two imps), West Capital Rampart (window reached from the petrified dragon foot), chest in the cell under the lightning-pot room by the Avenue Balcony, grave with two skeletons and a Putrid Corpse beyond it, path up from the Lower Capital Church, Subterranean Shunning-Grounds (room with three Wraith Callers). Mountaintops/Snowfield/Haligtree/Farum Azula: Castle Sol (slumped over a wall), behind the Fire Prelate outside Guardians' Garrison, hill with two lightning orbs west of the Inner Consecrated Snowfield grace, Yelough Anix Ruins (room with frenzied rats), Haligtree Canopy x2 (branch tip south of the grace; long branch east), back of the Dragon Temple in Farum Azula. Underground: Siofra River (end of the long wall in the south-west, via spiritspring), pillar beam south-west of the Below the Well grace, below the Aqueduct-Facing Cliffs grace, Ainsel River (water by the waterfall south-west of Uld Palace Ruins), Nokstella (cliff north of the lift to the Waterfall Basin), Nokron (top of the tall building south-east of Crucible Knight Siluria), Mohgwyn Palace (south end of the Giant Crow area), path up from the Dynasty Mausoleum Entrance (side path with praying Putrid Corpses)."
+    note: "35 imp statue seals take 47 [[Stonesword Key|Stonesword Keys]] in total (23 one-key seals, 12 two-key seals). Shadow of the Erdtree adds no imp statue seals. **Merchants:** [[Twin Maiden Husks]] 3 x 4,000 runes; [[Patches]] 1 x 5,000; [[Isolated Merchant]] (Weeping Peninsula) 3 x 2,000; [[Nomadic Merchant]] (Castle Morne Rampart) 1 x 2,000; Isolated Merchant (below the Main Academy Gate) 3 x 3,000; Nomadic Merchant (southern Caelid) 1 x 4,000; Nomadic Merchant (Forest-Spanning Greatbridge, Altus) 3 x 4,000; Nomadic Merchant (Mt. Gelmir) 1 x 5,000; [[Hermit Merchant]] (Mountaintops of the Giants) 3 x 5,000; [[Abandoned Merchant]] (Siofra River) 3 x 2,000; [[Imprisoned Merchant]] (Mohgwyn Dynasty Mausoleum) 5 x 5,000; plus 2 from the Stonesword Key keepsake. Handing the Husks Patches' Bell Bearing, or the Abandoned Merchant's or Nomadic Merchant [4]'s Bell Bearing, adds more keys to their stock (Fextralife). **Fixed pickups (54):** Limgrave/Stormhill: Dragon-Burnt Ruins (small intact room with a rat), Stormhill Shack (on the wooden steps), [[Fringefolk Hero's Grave]] (ledge above the chariot), [[Stormveil Castle]] x3 (crumbling tower on the rooftops from Rampart Tower, platform above the Grafted Scion hall, pit with the Ulcerated Tree Spirit). Weeping Peninsula: Bridge of Sacrifice (behind the ballista), seated corpse on the high north-east ledge, Castle Morne (wooden platform below the Behind the Castle grace). Liurnia: Academy Crystal Cave (caged corpse), chest in a small tower on the island east of the South Raya Lucaria Gate grace, seated corpse at the north-east foot of Raya Lucaria (Wraith Callers), seated corpse in flowers north of the Ainsel River Well, west wall of Frenzied Flame Village, Caria Manor rampart (Giant Crab), behind the illusory bookshelf before the Debate Parlor, fountain in the courtyard after the Debate Parlor. Caelid: Gaol Cave (in a cell), ledge outside the Divine Tower of Caelid, archway at the south entrance of Sellia, white rock west of Fort Faroth, cliff south of the Deep Siofra Well. Altus Plateau: Misbegotten camp north-east of the Grand Lift of Dectus, Sage's Cave (chest behind an illusory wall), stone platform on the stormy central plateau, Shaded Castle (ledge reached along the rampart wall). Mt. Gelmir: Gelmir Hero's Grave (dead end past the second chariot), broken bridge west of the Corpse-Stench Shack, tree north of Fort Laiedd, Volcano Manor Prison Town (stairs below the Omenkiller square), Volcano Manor (cot through the window beyond Rya's later room). Capital Outskirts/Leyndell: Sealed Tunnel (dead-end platform), Auriza Hero's Grave (alcove between two chariots), East Capital Rampart rooftops (by two imps), West Capital Rampart (window reached from the petrified dragon foot), chest in the cell under the lightning-pot room by the Avenue Balcony, grave with two skeletons and a Putrid Corpse beyond it, path up from the Lower Capital Church, Subterranean Shunning-Grounds (room with three Wraith Callers). Mountaintops/Snowfield/Haligtree/Farum Azula: Castle Sol (slumped over a wall), behind the Fire Prelate outside Guardians' Garrison, hill with two lightning orbs west of the Inner Consecrated Snowfield grace, Yelough Anix Ruins (room with frenzied rats), Haligtree Canopy x2 (branch tip south of the grace; long branch east), back of the Dragon Temple in Farum Azula. Underground: Siofra River (end of the long ruin beside the Hallowhorn Grounds, via the spiritspring at the cliff edge east of Blaidd's spot), pillar beam south-west of the Below the Well grace, below the Aqueduct-Facing Cliffs grace, Ainsel River (corpse beside the Giant Miranda Sprout in the northern Uhl Palace Ruins), Nokstella (cliff north of the lift to the Waterfall Basin), Deeproot Depths (top of the tall building by Crucible Knight Siluria, via the spiritspring behind it), Mohgwyn Palace (south end of the Giant Crow area), path up from the Dynasty Mausoleum Entrance (side path with praying Putrid Corpses)."
     groups:
       - id: imp-seals-limgrave
         title: "Limgrave, Weeping Peninsula & Roundtable Hold"
@@ -908,18 +921,19 @@ sections:
       - id: imp-seals-caelid
         title: "Caelid & Siofra River"
         items:
+          - name: "Imp Seal: Forsaken Ruins"
+            wiki: Sword of St. Trina
+            text: "[[Forsaken Ruins]] ([[Caelid]], below the Rotview Balcony grace): **1 key**. Cellar holding the [[Sword of St. Trina]]."
           - name: "Imp Seal: Gaol Cave"
             wiki: Gaol Cave
             text: "[[Gaol Cave]] (in the scarlet rot lake east of [[Fort Gael]]): **2 keys**. Opens the dungeon, which holds a Stonesword Key in one of its cells and the [[Frenzied Duelist]] boss."
+            verify: "Fextralife (Gaol Cave and Pillory Shield pages) says two Stonesword Keys; wiki.gg's Wakizashi page says the cave needs one."
           - name: "Imp Seal: Deep Siofra Well lift"
             wiki: Deep Siofra Well
             text: "[[Siofra River]]: **2 keys**. The lift platform at the north-eastern end of the river, past the torch-lined stairs to the [[Hallowhorn Grounds]]; it rides up to the [[Deep Siofra Well]] in [[Greyoll's Dragonbarrow]]."
       - id: imp-seals-altus
         title: "Altus Plateau, Mt. Gelmir & Capital Outskirts"
         items:
-          - name: "Imp Seal: Forsaken Ruins"
-            wiki: Sword of St. Trina
-            text: "[[Forsaken Ruins]] (by the Rotview Balcony grace): **1 key**. Cellar holding the [[Sword of St. Trina]]."
           - name: "Imp Seal: Golden Lineage Evergaol"
             wiki: Golden Lineage Evergaol
             text: "[[Golden Lineage Evergaol]] (below the cliffs south of the Grand Lift of Dectus): **1 key**. Unlocks the evergaol; boss [[Godefroy the Grafted]]."
@@ -937,7 +951,7 @@ sections:
             text: "[[Sainted Hero's Grave]]: **1 key**. The first sealed room near the start of the dungeon; holds the [[Crimson Seed Talisman]]."
           - name: "Imp Seal: Sainted Hero's Grave (second)"
             wiki: Dragoncrest Shield Talisman +1
-            text: "[[Sainted Hero's Grave]]: **1 key**. Further in: ride the first stomping axe and jump to the ledge on the left wall; the room holds the [[Dragoncrest Shield Talisman +1]] and a [[Ghost Glovewort [5]]]."
+            text: "[[Sainted Hero's Grave]]: **1 key**. Further in: ride the first stomping axe and jump to the ledge on the left wall; the room holds the [[Dragoncrest Shield Talisman +1]] and a [[Grave Glovewort [5]]]."
           - name: "Imp Seal: Old Altus Tunnel"
             wiki: Old Altus Tunnel
             text: "[[Old Altus Tunnel]] (valley north-east of the Erdtree-Gazing Hill grace): **2 keys**. Opens the tunnel (Gold Dragon Cult knights, [[Stonedigger Troll]] boss)."
@@ -1009,11 +1023,10 @@ sections:
         text: "[[Artist's Shack (Gravesite Plain)]]: on the cliffs south-east of [[Prospect Town]]. **Vista:** on the rocks west of the Greatbridge, North grace (south of the lake north of the greatbridge), looking at the bridge to [[Belurat, Tower Settlement]]. **Reward:** [[Serpent Crest Shield]]."
       - name: The Sacred Tower Painting
         dlc: true
-        text: "[[Gravesite Plain]]: in a small cave north-east of the [[Scorched Ruins]]. **Vista:** at a cliff edge south of the [[Northern Nameless Mausoleum]], above the Temple Town Ruins ([[Rauh Base]]); take the spiritspring on the north side of the Temple Town Ruins platform. **Reward:** [[Spiraltree Seal]]."
+        text: "[[Gravesite Plain]]: in a small cave north-east of the [[Scorched Ruins]]. **Vista:** at a cliff edge south of the [[Northern Nameless Mausoleum]], above the Temple Town Ruins ([[Rauh Base]]); take the spiritspring on the north side of the Temple Town Ruins platform (sealed at first: break the stones up the rock wall south-west of it). The painter only appears once the Sealing Tree has been burned, which needs [[Messmer the Impaler]] and [[Romina, Saint of the Bud]] defeated. **Reward:** [[Spiraltree Seal]]."
       - name: Domain of Dragons Painting
         dlc: true
-        text: "[[Shadow Keep]]: in a hidden room by the moat water near the Main Gate Plaza grace, reached down a concealed ladder (below the area with the burning boats and a [[Black Knight]]). **Vista:** at a north-facing cliff edge south-west of the Jagged Peak Mountainside grace: ride the spiritspring up, cross the natural stone bridge and drop down a short ledge. **Reward:** [[Rock Heart]]."
-        verify: "Only wiki.gg describes the route to the painting room, and its two pages disagree on whether it starts north-east or north-west of the Main Gate Plaza grace."
+        text: "[[Shadow Keep]]: in a hidden storeroom below the area with the burning boats near the Main Gate Plaza grace. At the gap in the railing beside the corpse holding a Silver-Pickled Fowl Foot, climb down the ladder to the moat, walk through the waterfall next to it and take the second ladder down to the painting. **Vista:** at a north-facing cliff edge south-west of the Jagged Peak Mountainside grace: ride the spiritspring up, cross the natural stone bridge and drop down a short ledge. **Reward:** [[Rock Heart]]."
   - id: pots-bottles
     title: Pots & Perfume Bottles
     wiki: Cracked Pot
@@ -1072,11 +1085,9 @@ sections:
           - name: Cracked Pot (Auriza Side Tomb 1)
             wiki: Cracked Pot
             text: "[[Auriza Side Tomb]]: at the split with two transporter chests (one behind an illusory wall), in the far left corner of the room, guarded by Living Jar warriors."
-            note: "One of the two Auriza pots removed by the Cracked Pot keepsake."
           - name: Cracked Pot (Auriza Side Tomb 2)
             wiki: Cracked Pot
             text: "[[Auriza Side Tomb]]: the far right corner of the same room as the first one."
-            note: "One of the two Auriza pots removed by the Cracked Pot keepsake."
           - name: Cracked Pot (Auriza Side Tomb 3)
             wiki: Cracked Pot
             text: "[[Auriza Side Tomb]]: take the chest behind the illusory wall at the split, drop off to the right and take the chest on the right; in the far left corner of that room (guarded by Living Jars)."
@@ -1104,7 +1115,7 @@ sections:
             text: "[[Jarburg]]: on top of a dormant large jar just north of the grace."
           - name: Ritual Pot (Pidia)
             wiki: Ritual Pot
-            text: "[[Caria Manor]]: bought from [[Pidia, Carian Servant]] for 1,500 runes."
+            text: "[[Caria Manor]]: bought from [[Pidia, Carian Servant]] for 1,500 runes. Once Pidia is dead (he dies as Ranni's questline progresses), the [[Twin Maiden Husks]] sell it after you hand them [[Pidia's Bell Bearing]]."
           - name: Ritual Pot (Dragonbarrow merchant)
             wiki: Ritual Pot
             text: "[[Greyoll's Dragonbarrow]]: bought from the [[Isolated Merchant]] at his shack for 3,000 runes."
@@ -1185,7 +1196,7 @@ sections:
             text: "[[Cerulean Coast]]: reward for killing the [[Troll]] that throws giant sleep pots, further south along the coast."
           - name: "Hefty Cracked Pot (Lamenter's Gaol)"
             wiki: Hefty Cracked Pot
-            text: "[[Lamenter's Gaol]]: on a corpse in the south-western corner of the big area with the piled-up remains, among small Living Jars."
+            text: "[[Lamenter's Gaol]]: on top of the pile of remains in the Living Jar pit, ringed by small Living Jars."
           - name: Hefty Cracked Pot (Shadow Keep)
             wiki: Hefty Cracked Pot
             text: "[[Shadow Keep]]: in the ward with the [[Jar Innards]] and small [[Living Jar|Living Jars]] beside the West Rampart grace, below the [[Specimen Storehouse]] (the room also holds an [[Iris of Grace]]); on a bed on the east side."
@@ -1203,3 +1214,4 @@ sections:
         text: "[[Ranni's Rise]] ([[Liurnia of the Lakes]]): in a chest tucked behind a table in the first-floor room with the Site of Grace. Reaching the tower means beating [[Royal Knight Loretta]] at [[Caria Manor]]."
       - name: "Spectral Steed Regalia: Funereal Night"
         text: "[[Capital Outskirts]]: a small sword stuck in the ground (not a chest) behind two birch trees by the Second Defense of Leyndell sword monument, north of the Outer Wall Battleground grace and south-east of the Hermit Merchant's Shack grace."
+        verify: "wiki.gg puts the monument north of the Outer Wall Battleground grace; Fextralife puts it a bit south-east of that grace, up the stairs on the cliffside, with the pickup in front of a solitary smaller sword."

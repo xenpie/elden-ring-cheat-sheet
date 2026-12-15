@@ -20,7 +20,7 @@ sections:
         text: "[[Forbidden Lands]]: ride the lift beside the Forbidden Lands grace and, right after it starts moving, jump off its south-west side into a doorway just above the bottom of the shaft. The dagger is on a table in the hidden room at the end of the corridor."
       - name: "Bloodstained Dagger"
         text: "Rare enemy drop (about 4%) from [[Demi-Human Chief]]s."
-        farm: "[[Weeping Peninsula]]: a Demi-Human Chief sleeps next to the wooden bridge west of the South of the Lookout Tower grace (path to the [[Minor Erdtree]]). [[Mt. Gelmir]]: two more stand close together in [[Hermit Village]], by the Primeval Sorcerer Azur grace. Drop chance about 4%."
+        farm: "[[Weeping Peninsula]]: a Demi-Human Chief sleeps next to the wooden bridge west of the South of the Lookout Tower grace (path to the [[Minor Erdtree (Weeping Peninsula)|Minor Erdtree]]). [[Mt. Gelmir]]: two more stand close together in [[Hermit Village]], by the Primeval Sorcerer Azur grace. Drop chance about 4%."
       - name: "Celebrant's Sickle"
         text: "[[Altus Plateau]]: very rare drop (0.5%) from the blue-robed [[Celebrant]]s in [[Dominula, Windmill Village]]."
         farm: "[[Dominula, Windmill Village]]: two blue-robed Celebrants dance in the crowd a little east of the Windmill Village grace (towards Windmill Heights). They stay passive until attacked. Only 0.5% per kill, so stack item discovery (e.g. [[Silver Scarab]])."
@@ -34,6 +34,7 @@ sections:
         farm: "[[Limgrave]]: the dagger-wielding [[Highwayman|Highwaymen]] at the start of [[Murkwater Cave]], right by the Murkwater Cave grace. Drop chance 4%."
       - name: "Erdsteel Dagger"
         text: "Two sources. 1) Reward from [[Kenneth Haight]] ([[Limgrave]]) after you clear [[Fort Haight]] and report back to him. 2) [[Leyndell, Royal Capital]]: from the Avenue Balcony grace go north-west along the avenue and drop into the pit on the far left; it is on a corpse in the sewer area under the wing of Gransax, near a fire-spitting gargoyle statue."
+        missable: "The Leyndell copy is unobtainable once [[Maliketh, the Black Blade]] is defeated and the city becomes [[Leyndell, Ashen Capital]]; Kenneth's reward is the other source."
       - name: "Glintstone Kris"
         tags: [somber]
         text: "Reward from [[Sorceress Sellen]]'s questline: at the end of her quest in the [[Academy of Raya Lucaria]], side with Sellen against [[Witch-Hunter Jerren]] and talk to her afterwards."
@@ -51,13 +52,15 @@ sections:
       - name: "Reduvia"
         tags: [somber]
         text: "[[Limgrave]]: dropped by the NPC invader [[Bloody Finger Nerijus]], who invades on the riverbed below the bridge near [[Murkwater Cave]] (north-east of Lake Agheel)."
-        note: "[[Bloody Finger Hunter Yura]] joins this fight; keep him alive if you want to continue his questline."
-        verify: "wiki.gg's Reduvia page says the invasion no longer happens once all major Limgrave bosses are dead; not stated by Fextralife or Roundtable Hold."
+        missable: "The invasion may stop appearing once all major Limgrave bosses ([[Tree Sentinel]], [[Flying Dragon Agheel]], [[Mad Pumpkin Head]], [[Tibia Mariner]] and [[Margit, the Fell Omen]]) are dead: trigger it before the last of them."
+        note: "[[Bloody Finger Hunter Yura]] joins this fight; afterwards talk to him under the next bridge further up the ravine to continue his questline."
+        verify: "Only wiki.gg's Reduvia page states this for Nerijus; Fextralife says the same of Recusant Henricus ('as with most invader NPCs') but not on its Nerijus page, and wiki.gg's Henricus page words it in the past tense, so it may have been patched out."
       - name: "Scorpion's Stinger"
         tags: [somber]
         text: "[[Lake of Rot]]: in a chest in the small shrine at the bottom of the [[Grand Cloister]], west of the Grand Cloister grace; a large group of [[Kindred of Rot]] guards it."
       - name: "Wakizashi"
         text: "[[Caelid]]: [[Gaol Cave]] (the entrance needs two [[Stonesword Key]]s). Pull the lever that unlocks the cells, then go right and left: it is on a corpse in the second cell on the left."
+        verify: "Fextralife (Gaol Cave and Pillory Shield pages) says two Stonesword Keys; wiki.gg's Wakizashi page says the cave needs one."
       - name: "Fire Knight's Shortsword"
         dlc: true
         text: "[[Shadow Keep]]: 4% drop from the dagger-wielding [[Fire Knight]]s."
@@ -113,7 +116,8 @@ sections:
         text: "Guaranteed drop from the [[Grafted Scion]] at the [[Chapel of Anticipation]]: either beat it in the opening fight of the game, or return later through the 'Precipice of Anticipation' waygate at [[The Four Belfries]] ([[Liurnia of the Lakes]]), which needs an [[Imbued Sword Key]]."
       - name: "Regalia of Eochaid"
         tags: [somber]
-        text: "[[Caelid]]: on a cliff ledge at the far end of [[Gaol Cave]] (the cave entrance needs two [[Stonesword Key]]s), above the beach on the Limgrave-Caelid border east of the [[Third Church of Marika]]. Keyless alternative: reach the top of that cliff with a series of tricky [[Torrent]] jumps up the reddish rock face south-east of the Third Church of Marika, then drop down to the ledge."
+        text: "[[Caelid]]: on a cliff ledge behind the boss room of [[Gaol Cave]] (the cave entrance needs two [[Stonesword Key]]s; defeat the [[Frenzied Duelist]], then leave through the tunnel on the south-west side of the arena instead of taking the shortcut back), above the beach on the Limgrave-Caelid border east of the [[Third Church of Marika]]. Keyless alternative: reach the top of that cliff with a series of tricky [[Torrent]] jumps up the reddish rock face south-east of the Third Church of Marika, then drop down to the ledge."
+        verify: "Fextralife (Gaol Cave and Pillory Shield pages) says two Stonesword Keys for the cave entrance; wiki.gg's Wakizashi page says the cave needs one."
       - name: "Rotten Crystal Sword"
         tags: [somber]
         text: "[[Elphael, Brace of the Haligtree]]: from the Elphael Inner Wall grace go down the steps and climb over the tree roots and rubble on the left; the sword is in a chest guarded by three [[Crystalian]]s (lure them one at a time into the hallway)."
@@ -133,6 +137,7 @@ sections:
       - name: "Weathered Straight Sword"
         text: "2% drop from [[Commoner]]s, e.g. in [[Stormveil Castle]]."
         farm: "[[Stormveil Castle]]: from the Secluded Cell grace head west up the ramp toward the [[Living Jar]]s, turn around and follow the wooden walkway along the wall, jump to the narrow golden ledge and go through the window; the path leads up to a storeroom with about ten sleeping Commoners. Clear them, warp back to the grace and repeat. Drop chance 2%. Earlier option: [[Ailing Village]] ([[Weeping Peninsula]])."
+        verify: "The wikis disagree on the drop rate: Fextralife gives 2%, wiki.gg 4%."
       - name: "Stone-Sheathed Sword"
         dlc: true
         tags: [somber]
@@ -143,11 +148,13 @@ sections:
         tags: [somber]
         text: "Bring the [[Stone-Sheathed Sword]] (or the [[Sword of Light]]) to the lower of the two remaining sword altars: [[Ruins of Unte]] if you took the sword at [[Fog Rift Catacombs]]; Fog Rift Catacombs if you took it at Ruins of Unte or [[Ancient Ruins of Rauh]]."
         note: "You can switch between Light and Darkness at their altars as often as you like, but only one of the three forms exists at a time."
+        verify: "Sword taken at Ancient Ruins of Rauh: Fextralife and wiki.gg's Stone-Sheathed Sword page give Darkness at Fog Rift Catacombs and Light at Ruins of Unte; wiki.gg's Sword of Light and Sword of Darkness pages say the reverse."
       - name: "Sword of Light"
         dlc: true
         tags: [somber]
         text: "Bring the [[Stone-Sheathed Sword]] (or the [[Sword of Darkness]]) to the higher of the two remaining sword altars: [[Ancient Ruins of Rauh]] if you took the sword at [[Fog Rift Catacombs]] or [[Ruins of Unte]]; Ruins of Unte if you took it at Ancient Ruins of Rauh."
         note: "You can switch between Light and Darkness at their altars as often as you like, but only one of the three forms exists at a time."
+        verify: "Sword taken at Ancient Ruins of Rauh: Fextralife and wiki.gg's Stone-Sheathed Sword page give Light at Ruins of Unte and Darkness at Fog Rift Catacombs; wiki.gg's Sword of Light and Sword of Darkness pages say the reverse."
       - name: "Velvet Sword of St. Trina"
         dlc: true
         wiki: "Velvet Sword of St Trina"
@@ -166,7 +173,7 @@ sections:
         text: "[[Enir-Ilim]]: loot it from [[Needle Knight Leda]] after the Leda and allies fight, which starts just past the Cleansing Chamber Anteroom grace near the top of Enir-Ilim."
       - name: "Milady"
         dlc: true
-        text: "[[Castle Ensis]]: in a chest at the top of a watchtower. From the Castle-Lord's Chamber grace go through the small arched doorway onto a stone balcony, jump over its edge and work your way down the rocks, then climb the watchtower's stairs and ladders."
+        text: "[[Castle Ensis]]: in a chest at the top of a watchtower on the outer ramparts, near the entrance. From the Castle Front grace cross the castle bridge, pass the [[Troll Knight]] and follow the stairs up into the castle; at the top take the stairs on the left (guarded by an Exile Soldier and a Rotten Stray) and climb the ladder."
       - name: "Rellana's Twin Blades"
         dlc: true
         tags: [somber, remembrance]
@@ -198,7 +205,7 @@ sections:
         tags: [somber]
         text: "[[Caelid]]: guaranteed drop from the [[Death Rite Bird]] that appears only at night south-east of the Southern Aeonia Swamp Bank grace."
       - name: "Flamberge"
-        text: "[[Caelid]]: [[Redmane Castle]]. From the Chamber Outside the Plaza grace exit south past the flamethrower soldiers; instead of the stairs down on the right (to the courtyard and waygate), take the stairs on the left and climb the ladder. The sword is on a corpse on top, guarded by a [[Mad Pumpkin Head|Pumpkin Head]]. The castle is locked during the Radahn Festival: get it before the festival or after defeating [[Starscourge Radahn]]."
+        text: "[[Caelid]]: [[Redmane Castle]]. From the Chamber Outside the Plaza grace exit south past the flamethrower soldiers; instead of the stairs down on the right (to the courtyard and waygate), take the stairs on the left and climb the ladder. The sword is on a corpse on top, guarded by a [[Mad Pumpkin Head|Pumpkin Head]]. The castle is locked during the Radahn Festival: get it before the festival, or after defeating [[Starscourge Radahn]], talking to [[Witch-Hunter Jerren|Jerren]] again and reloading the castle."
       - name: "Forked Greatsword"
         text: "2% drop from wolf-headed, greatsword-wielding [[Imp]]s in many catacombs, e.g. [[Road's End Catacombs]] and [[Minor Erdtree Catacombs]]."
         farm: "[[Liurnia of the Lakes]]: [[Road's End Catacombs]]. The first Imp, just down the stairs from the Road's End Catacombs grace, wields this sword. Drop chance 2%."
@@ -225,6 +232,7 @@ sections:
         farm: "[[Liurnia of the Lakes]]: a lone sword-wielding Mausoleum Knight stands with its back to the entrance of the [[Black Knife Catacombs]]. In [[Limgrave]], two sword-wielding Godrick Knights guard the camp between the Warmaster's Shack and Saintsbridge graces. Drop chance 4%."
       - name: "Leontiel's Greatsword"
         tp: true
+        tags: [somber]
         text: "[[Wailing Dunes]] ([[Caelid]]): once [[Starscourge Radahn]] is dead, [[Knight Leontiel]] invades when you ride north from the Starscourge Radahn grace toward the [[The War-Dead Catacombs|War-Dead Catacombs]]. Defeat her for the sword and [[Leontiel's Armor Set]]."
       - name: "Lordsworn's Greatsword"
         text: "[[Limgrave]]: [[Gatefront Ruins]]. In the chest on the back of the large parked carriage a short way east of the Gatefront grace."
@@ -240,7 +248,7 @@ sections:
         note: "Each remembrance buys only one reward; duplicate it at a [[Walking Mausoleum]] to get both in one playthrough."
       - name: "Sword of Milos"
         tags: [somber]
-        text: "Dropped by the [[Dung Eater]]. Talk to him at [[Roundtable Hold]] with a [[Seedbed Curse]] in your inventory to get the [[Sewer-Gaol Key]], then free his real body in the [[Subterranean Shunning-Grounds]] below [[Leyndell, Royal Capital]]. He later invades you in the outer moat of the [[Capital Outskirts]], where [[Blackguard Big Boggart]] has settled (Boggart's quest must have brought him there), and drops the sword when defeated. Killing his body in the sewer cell before that invasion also drops it; you get only one copy either way."
+        text: "Dropped by the [[Dung Eater]]. Talk to him at [[Roundtable Hold]] with a [[Seedbed Curse]] in your inventory to get the [[Sewer-Gaol Key]], then free his real body in the [[Subterranean Shunning-Grounds]] below [[Leyndell, Royal Capital]]. He then leaves the Hold (his message there points you to the outer moat) and invades you in the outer moat of the [[Capital Outskirts]], at the spot where [[Blackguard Big Boggart]] settles if his own quest brought him there; the invasion also happens without Boggart. He drops the sword when defeated. Killing his body in the sewer cell before that invasion also drops it; you get only one copy either way."
       - name: "Greatsword of Damnation"
         dlc: true
         tags: [somber, remembrance]
@@ -272,9 +280,9 @@ sections:
         note: "Each remembrance buys only one reward; duplicate it at a [[Walking Mausoleum]] to get both in one playthrough."
       - name: "Royal Greatsword"
         tags: [somber]
-        text: "[[Liurnia of the Lakes]]: late in [[Ranni the Witch]]'s questline (once you have the [[Dark Moon Ring]] and have defeated [[Astel, Naturalborn of the Void]]), [[Blaidd]] waits, hostile, at the entrance of [[Ranni's Rise]]. Defeat him for the sword and his armor (all but the helm)."
+        text: "[[Liurnia of the Lakes]]: [[Blaidd]] waits, hostile, at the entrance of [[Ranni's Rise]] at the end of [[Ranni the Witch]]'s questline: after you give her the [[Dark Moon Ring]] at the [[Cathedral of Manus Celes]] (he may already turn up once [[Astel, Naturalborn of the Void]] is dead and you hold the ring). Defeat him for the sword and his armor (all but the helm)."
         missable: "Blaidd has to survive until this fight: killing him earlier in his questline yields nothing."
-        verify: "Only wiki.gg states that killing Blaidd earlier forfeits his drops; Fextralife and Roundtable Hold only describe the late fight."
+        verify: "Only wiki.gg (the item page and the drop table on Blaidd's page, which lists the sword and set for the Ranni's Rise fight alone) states that killing Blaidd earlier forfeits his drops; Fextralife only describes the late fight."
       - name: "Ruins Greatsword"
         tags: [somber, legendary]
         text: "[[Caelid]]: guaranteed drop from the [[Misbegotten Warrior]] and [[Crucible Knight]] duo boss in the plaza of [[Redmane Castle]]. The fight is unavailable while the Radahn Festival is running: do it before the festival, or after defeating [[Starscourge Radahn]], talking to [[Witch-Hunter Jerren|Jerren]] again and reloading the castle."
@@ -295,7 +303,7 @@ sections:
       - name: "Ancient Meteoric Ore Greatsword"
         dlc: true
         tags: [somber]
-        text: "[[Scadu Altus]]: [[Ruined Forge Starfall Past]]. Examine the altar on the dungeon's second level: pull the lever to raise the iron door, then use the raised door as a platform to jump across to that level."
+        text: "[[Scadu Altus]]: [[Ruined Forge of Starfall Past]]. Examine the altar on the dungeon's second level: pull the lever to raise the iron door, then use the raised door as a platform to jump across to that level."
       - name: "Fire Knight's Greatsword"
         dlc: true
         text: "[[Shadow Keep]]: 4% drop from the greatsword-wielding [[Fire Knight]]s."
@@ -334,7 +342,7 @@ sections:
       - name: "Rapier"
         text: "Sold by the [[Twin Maiden Husks]] at [[Roundtable Hold]] for 1,000 runes."
       - name: "Rogier's Rapier"
-        text: "Gift from [[Sorcerer Rogier]]: after defeating [[Godrick the Grafted]], talk to him on the balcony overlooking the entrance hall of [[Roundtable Hold]]. He hands it over at +8 with [[Ash of War: Glintblade Phalanx]] applied."
+        text: "Gift from [[Sorcerer Rogier]]: after defeating [[Godrick the Grafted]], talk to him on the balcony overlooking the entrance hall of [[Roundtable Hold]]. He hands it over at +8 with [[Ash of War: Glintblade Phalanx]] applied. If you never took it from him, it is left at his spot on the balcony with [[Rogier's Bell Bearing]] and his armor when he dies at the end of his questline."
       - name: "Carian Sorcery Sword"
         dlc: true
         text: "[[Castle Ensis]]: in a chest on top of a freestanding castle section in the northern part of Castle Ensis, reached from above. From the Highroad Cross grace in [[Scadu Altus]] head south-west into the river and jump off the southern edge of its western bank (just west of the waterfall) to land on it."
@@ -356,7 +364,7 @@ sections:
         text: "[[Limgrave]]: due east of the Agheel Lake South grace, up the hill with gravestones, in a small camp by some ruins. The chest stands in front of the right-most yellow tent next to a green and yellow banner, guarded by two [[Kaiden Sellsword]]s and a watchful noble sorcerer."
       - name: "Queelign's Greatsword"
         dlc: true
-        text: "[[Shadow Keep]]: give the [[Iris of Occultation]] to [[Fire Knight Queelign (NPC)|Fire Knight Queelign]] in the Prayer Room of the Church District. The room opens with the [[Prayer Room Key]], dropped by Queelign when you defeat his invasion at the [[Church of the Crusade]]; the Iris drops from a [[Ulcerated Tree Spirit|Lesser Ulcerated Tree Spirit]] in the Shadow Keep once the water there has been drained."
+        text: "[[Shadow Keep]]: give an [[Iris of Occultation]] to [[Fire Knight Queelign (NPC)|Fire Knight Queelign]] in the Prayer Room of the Church District. The room opens with the [[Prayer Room Key]], which Queelign drops the second time you defeat him as an invader: he invades in [[Belurat, Tower Settlement]] (the plaza with graves north of the Small Private Altar grace) and at the [[Church of the Crusade]], in either order, and the first defeat only gives the [[Crusade Insignia]]. Two Irises exist: one drops from a [[Ulcerated Tree Spirit|Lesser Ulcerated Tree Spirit]] in the Church District of the Shadow Keep once the water there has been drained, the other from the [[Omenkiller]] ambush below the hole in the floor of the [[Fort of Reprimand]], so the [[Sword of Night]] is not locked out."
         missable: "Mutually exclusive with the [[Fire Knight Queelign]] spirit ash: giving him the [[Iris of Grace]] instead locks this sword out until the next playthrough."
       - name: "Sword Lance"
         dlc: true
@@ -368,7 +376,7 @@ sections:
     wiki: Curved Swords
     items:
       - name: "Bandit's Curved Sword"
-        text: "Drop from the armored [[Skeletal Bandit]]s that dual-wield it: 1.5% per roll, rolled twice per kill (so one kill can even give two). Known spots are next to the Church of Pilgrimage grace ([[Weeping Peninsula]]) and the Hermit Merchant's Shack grace ([[Capital Outskirts]])."
+        text: "Drop from the armored [[Skeletal Bandit]]s that dual-wield it, and from the dual-wielding beastman skeletons in [[Crumbling Farum Azula]]: 1.5% per roll, rolled twice per kill (so one kill can even give two). Known spots are next to the Church of Pilgrimage grace ([[Weeping Peninsula]]) and the Hermit Merchant's Shack grace ([[Capital Outskirts]])."
         farm: "[[Weeping Peninsula]]: the Skeletal Bandit in the small graveyard right next to the [[Church of Pilgrimage]] grace; rest to respawn it. Later, another one stands just east of the Hermit Merchant's Shack grace in the [[Capital Outskirts]]. 1.5% rolled twice. Hit the glowing remains so it can't reform, or kill it outright with holy damage such as [[Ash of War: Sacred Blade]]."
       - name: "Beastman's Curved Sword"
         text: "[[Crumbling Farum Azula]]: 2% drop from the [[Azula Beastman|Azula Beastmen]] carrying curved swords."
@@ -389,7 +397,7 @@ sections:
         text: "[[Volcano Manor]]: 1% drop from the [[Man-Serpent]]s wielding the glowing orange, flaming sword."
         farm: "[[Volcano Manor]]: from the Temple of Eiglay grace ride the wooden lift up into the manor. One Magma Blade Man-Serpent is down the hallway on the bridge leading out of the tower, the second a little further on, through the first archway on the right. Only 1% per kill, so stack item discovery (e.g. [[Silver Scarab]])."
       - name: "Mantis Blade"
-        text: "[[Gelmir Hero's Grave]] ([[Mt. Gelmir]]): dropped by a [[Cemetery Shade]] hiding in an alcove on the chariot path, at the spot where you drop down to ride the chariot just before the last lava stretch to the boss room. It only drops on the first kill; mind the chariot, which can run over you."
+        text: "[[Gelmir Hero's Grave]] ([[Mt. Gelmir]]): dropped by a [[Lesser Cemetery Shade]] hiding in an alcove on the chariot path, at the spot where you drop down to ride the chariot just before the last lava stretch to the boss room. It only drops on the first kill; mind the chariot, which can run over you."
       - name: "Nox Flowing Sword"
         tags: [somber]
         text: "[[Sellia, Town of Sorcery]] ([[Caelid]]): boss drop from the [[Nox Swordstress and Nox Monk|Nox Swordstress & Nox Monk]] duo in the north-west of the town. Their chamber is sealed until you light the brazier in north-west Sellia, reached by jumping across the rooftops."
@@ -418,9 +426,8 @@ sections:
       - name: "Horned Warrior's Sword"
         dlc: true
         tags: [somber]
-        text: "4% drop from the [[Horned Warrior]]s that dual-wield it, e.g. in [[Belurat, Tower Settlement]] and [[Rauh Base]]."
-        farm: "[[Belurat, Tower Settlement]]: one stands just up the stairs from the Small Private Altar grace, another in the settlement's swamp. [[Rauh Base]]: one is right by the Ravine North grace. Drop chance 4%."
-        verify: "Fextralife says the Horned Warrior in the Belurat swamp always drops the sword; wiki.gg lists that one under the normal 4% drop."
+        text: "[[Belurat, Tower Settlement]]: guaranteed drop from the dual-wielding [[Horned Warrior]] in the poison swamp of the Well Depths (the door at the bottom of the well needs the [[Well Depths Key]]). Otherwise a 4% drop from the other Horned Warriors that dual-wield it, e.g. in Belurat, [[Rauh Base]], [[Midra's Manse]] and the [[Ancient Ruins of Rauh]]."
+        farm: "[[Belurat, Tower Settlement]]: one stands just up the stairs from the Small Private Altar grace. [[Rauh Base]]: one is right by the Ravine North grace. Drop chance 4%."
       - name: "Spirit Sword"
         dlc: true
         tags: [somber]
@@ -511,6 +518,7 @@ sections:
         text: "[[Mountaintops of the Giants]]: dropped by the NPC invader [[Bloody Finger Okina]], who invades near the [[Church of Repose]] in the east of the region."
       - name: "Serpentbone Blade"
         text: "[[Volcano Manor]]: reward from [[Tanith]] for the second request. After finishing the first one, reload the area and take the new [[Letter from Volcano Manor]] from the table in [[Knight Bernahl]]'s room, invade and kill [[Rileigh the Idle]], then talk to Tanith."
+        missable: "Lost if you defeat [[Rykard, Lord of Blasphemy]] before picking up the second [[Letter from Volcano Manor]] (his death ends Tanith's requests). With the letter already in hand you can still kill [[Rileigh the Idle]] afterwards; the blade is then left in the manor (where Tanith sat or on the letter table)."
       - name: "Uchigatana"
         text: "Starting weapon of the [[Samurai]] class. Also in [[Deathtouched Catacombs]] ([[Limgrave]], Stormhill): pull the lever further in, return to the stairs where you met the first skeletons, drop down into the narrow corridor it opened and take the left exit to the raised platform the skeleton archers shot from; the sword is on a corpse hanging over its edge."
       - name: "Star-Lined Sword"
@@ -520,7 +528,7 @@ sections:
       - name: "Sword of Night"
         dlc: true
         tags: [somber]
-        text: "[[Cathedral of Manus Metyr]] ([[Scadu Altus]]): end of [[Count Ymir, High Priest]]'s questline. After defeating [[Metyr, Mother of Fingers]] and finishing Ymir's quest, reload the area and give [[Jolan|Jolán]] (slumped against her pillar) an [[Iris of Occultation]] to get the sword."
+        text: "[[Cathedral of Manus Metyr]] ([[Scadu Altus]]): end of [[Count Ymir, High Priest]]'s questline. After defeating [[Metyr, Mother of Fingers]] and finishing Ymir's quest, reload the area and give [[Jolan|Jolán]] (slumped against her pillar) an [[Iris of Occultation]] to get the sword. Two Irises of Occultation exist: one drops from a [[Ulcerated Tree Spirit|Lesser Ulcerated Tree Spirit]] in the drained Church District of the [[Shadow Keep]], the other from the [[Omenkiller]] ambush below the hole in the floor of the [[Fort of Reprimand]], so [[Queelign's Greatsword]] is not locked out."
         missable: "Giving [[Jolan|Jolán]] the [[Iris of Grace]] instead gets you her spirit ash ([[Swordhand of Night Jolan|Swordhand of Night Jolán]]), and the Sword of Night is then lost for this playthrough."
   - id: great-katanas
     title: Great Katanas
@@ -546,7 +554,7 @@ sections:
     items:
       - name: "Eleonora's Poleblade"
         tags: [somber]
-        text: "[[Altus Plateau]]: dropped by the NPC invader [[Eleonora, Violet Bloody Finger]] at the [[Second Church of Marika]] (north-west of the Altus Highway Junction grace). She invades whether or not you follow [[Bloody Finger Hunter Yura]]'s questline."
+        text: "[[Altus Plateau]]: dropped by the NPC invader [[Eleonora, Violet Bloody Finger]] at the [[Second Church of Marika]] (north-west of the Altus Highway Junction grace). She invades when you talk to the dying [[Bloody Finger Hunter Yura]] there (he only moves to the church after you help him at the Main Academy Gate of the [[Academy of Raya Lucaria]] and exhaust his dialogue). Without his questline, she invades at the church once you have killed Yura or gone through the [[Forbidden Lands]] to the [[Grand Lift of Rold]]."
       - name: "Gargoyle's Black Blades"
         tags: [somber]
         text: "[[Forbidden Lands]]: boss drop from the [[Black Blade Kindred]] guarding the [[Grand Lift of Rold]], together with the [[Gargoyle's Black Axe]]."
@@ -589,9 +597,9 @@ sections:
         farm: "[[Castle Morne]] ([[Weeping Peninsula]]): ride the lift up from the Castle Morne Lift grace into the courtyard, where the eight Misbegotten around the big pyre carry cleavers. Quieter option: from the Behind the Castle grace run west and drop down the rocks and off the castle; three Misbegotten sleep on that ledge and a fourth is in the room to the right, all easy backstabs. Drop chance 2%."
       - name: "Jawbone Axe"
         text: "2% drop from axe-wielding [[Ancestral Follower]]s in [[Siofra River]], [[Nokron, Eternal City]] and eastern [[Liurnia of the Lakes]] around the Minor Erdtree."
-        farm: "[[Liurnia of the Lakes]]: eight axe-wielders stand just north, then east, of the Mausoleum Compound grace on the way to the [[Minor Erdtree]]; about five more are just west of the Ruined Labyrinth grace. [[Siofra River]]: three are just north-west of the Worshippers' Woods grace. Drop chance 2%."
+        farm: "[[Liurnia of the Lakes]]: eight axe-wielders stand just north, then east, of the Mausoleum Compound grace on the way to the [[Minor Erdtree (Liurnia Northeast)|Minor Erdtree]]; about five more are just west of the Ruined Labyrinth grace. [[Siofra River]]: three are just north-west of the Worshippers' Woods grace. Drop chance 2%."
       - name: "Ripple Blade"
-        text: "[[Caria Manor]] ([[Liurnia of the Lakes]]): sold by [[Pidia, Carian Servant]] for 3,500 runes. He is on a balcony above the Manor Lower Level grace, reached after beating [[Royal Knight Loretta]] by dropping down the cliffs on the south-west side of the [[Three Sisters]]. If Pidia dies, give [[Pidia's Bell Bearing]] to the [[Twin Maiden Husks]] and buy it at [[Roundtable Hold]]."
+        text: "[[Caria Manor]] ([[Liurnia of the Lakes]]): sold by [[Pidia, Carian Servant]] for 3,500 runes. He is on a balcony above the Manor Lower Level grace, reached after beating [[Royal Knight Loretta]] by dropping down the cliffs on the south side of the [[Three Sisters]], below [[Seluvis's Rise]]. If Pidia dies, give [[Pidia's Bell Bearing]] to the [[Twin Maiden Husks]] and buy it at [[Roundtable Hold]]."
       - name: "Rosus' Axe"
         tags: [somber]
         text: "[[Black Knife Catacombs]] ([[Liurnia of the Lakes]]): in the small room behind the imp statue seal right after the entrance grace; opening it costs one [[Stonesword Key]]."
@@ -627,13 +635,13 @@ sections:
         text: "Trade the [[Remembrance of the Grafted]] (dropped by [[Godrick the Grafted]]) to [[Finger Reader Enia]] at [[Roundtable Hold]]; the alternative reward is [[Grafted Dragon]]."
         note: "Each remembrance buys only one reward; duplicate it at a [[Walking Mausoleum]] to get both in one playthrough."
       - name: "Butchering Knife"
-        text: "[[Mt. Gelmir]]: dropped by the NPC invader [[Anastasia, Tarnished-Eater]] when she invades at the [[Corpse-Stench Shack]], the dead end of the road west of the Bridge of Iniquity grace."
+        text: "[[Mt. Gelmir]]: dropped by the NPC invader [[Anastasia, Tarnished-Eater]] when she invades at the [[Corpse-Stench Shack]], at the far end of the ruined encampment north-west of the Bridge of Iniquity grace (ride past the wooden barricades and the [[Abductor Virgin]]s to the dead end)."
         note: "It comes with the Sacred affinity already applied."
       - name: "Crescent Moon Axe"
         text: "[[Stormveil Castle]]: 4% drop from the large axe-wielding [[Exile Soldier]]s; the spectral ones in [[Castle Sol]] can drop it too."
         farm: "[[Stormveil Castle]]: two stand in the cellar near the Rampart Tower grace (take the lift down, then turn left twice); its imp statue seal costs one [[Stonesword Key]]. Two more are a few seconds from the Limgrave Tower Bridge grace: head back into the courtyard, one is in the middle of a small group, the other by two soldiers in a doorway on the right. Drop chance 4%."
       - name: "Executioner's Greataxe"
-        text: "4% drop from the large greataxe-wielding skeletons ([[Skeletal Militiaman|Skeletal Militiamen]]) that rise in graveyards of [[Liurnia of the Lakes]] and [[Caelid]], and from the big beastman skeletons in [[Crumbling Farum Azula]] and the DLC's [[Dragon's Pit]]."
+        text: "4% drop from the large greataxe-wielding [[Skeletons|skeletons]] that rise in graveyards of [[Liurnia of the Lakes]] and [[Caelid]], and from the big beastman skeletons in [[Crumbling Farum Azula]] and the DLC's [[Dragon's Pit]]."
         farm: "[[Liurnia of the Lakes]]: from the Lake-Facing Cliffs grace head west past the [[Church of Irith]] and follow the cliff up to a small graveyard with two skeletons hanging from a tree; the greataxe skeleton rises in a grave patch right of the monument. Another spawns in the graveyard south-east of the Gate Town North grace (due east of the South Raya Lucaria Gate grace). DLC: below the Dragon's Pit grace drop off the first ledge to reach a big beastman skeleton, then run up the ramp on the right to reset. Drop chance 4%; destroy the remains so it can't reform."
       - name: "Gargoyle's Black Axe"
         tags: [somber]
@@ -740,6 +748,7 @@ sections:
         text: "[[Limgrave]]: in a chest in the back of the easternmost carriage at [[Gatefront Ruins]], guarded by soldiers. [[Brother Corhyn]] also drops one (with his robe and bell bearing) if killed, or leaves it where he last stood when his questline with [[Goldmask]] ends after [[Maliketh, the Black Blade]] is defeated."
       - name: "Golden Order Flail"
         tp: true
+        tags: [somber]
         text: "[[Leyndell, Royal Capital]]: cast [[Law of Regression]] at the Radagon statue (west lift down from the [[Erdtree Sanctuary]]): [[The Noble Broken Mask]] invades. Defeat him for the flail and the [[Golden Order Set]]."
         missable: "Fight him before you tell Goldmask what the statue revealed, and before Maliketh: he does not appear once Goldmask's quest has moved on or Leyndell has become the Ashen Capital."
       - name: "Nightrider Flail"
@@ -759,6 +768,7 @@ sections:
       - name: "Beastclaw Greathammer"
         tags: [somber]
         text: "[[Dragonbarrow|Greyoll's Dragonbarrow]]: reward from [[Gurranq, Beast Clergyman]] at the [[Bestial Sanctum]] when you hand him your 7th [[Deathroot]]."
+        missable: "Lost if you kill Gurranq before this reward."
       - name: "Brick Hammer"
         text: "[[Stormveil Castle]]: from the Stormveil Cliffside grace go through the wine-cellar tower, open the locked wooden door with the [[Rusty Key]] and climb the ladder behind it. At the top go right, hop across the wooden platforms to the doorway leading outside and follow the rafters around; the hammer is on a corpse in a small room just around the corner to the left."
       - name: "Celebrant's Skull"
@@ -772,6 +782,7 @@ sections:
       - name: "Devourer's Scepter"
         tags: [somber, legendary]
         text: "Dropped by [[Knight Bernahl]] if you kill him at the [[Warmaster's Shack]] ([[Limgrave]]). If you leave him alive and follow his [[Volcano Manor]] storyline, he invades as Recusant Bernahl in [[Crumbling Farum Azula]] once [[Rykard, Lord of Blasphemy]] is dead, by the tower with the [[Old Lord's Talisman]] chest (head there from the Beside the Great Bridge grace), and drops it when defeated."
+        note: "If he does not invade, talk to him in the [[Volcano Manor]] after Rykard's death until he has nothing more to say: only then does he leave the manor and invade."
       - name: "Envoy's Long Horn"
         tags: [somber]
         text: "4% drop from [[Large Oracle Envoy]]s: one just past the East Capital Rampart grace in [[Leyndell, Royal Capital]] (gone once [[Maliketh, the Black Blade]] is defeated) and several in [[Miquella's Haligtree]]."
@@ -834,7 +845,7 @@ sections:
         text: "[[Consecrated Snowfield]]: guaranteed drop (together with the [[Rotten Duelist Greaves]]) from a [[Rotten Duelist]] just north of [[Ordina, Liturgical Town]]."
       - name: "Rotten Staff"
         tags: [somber]
-        text: "[[Elphael, Brace of the Haligtree]]: guaranteed drop the first time you kill the [[Putrid Avatar]] patrolling the ring walkway on the outer wall, just past the Drainage Channel grace. After that, both Putrid Avatars in Elphael (this one and the one before the Elphael Inner Wall grace) have an 8% chance to drop another."
+        text: "[[Elphael, Brace of the Haligtree]]: guaranteed drop the first time you kill the [[Putrid Avatar]] patrolling the long walkway on the eastern outer wall, below the bell tower (reached from the Prayer Room grace, before the Elphael Inner Wall grace). Both Putrid Avatars in Elphael (this one and the one in the courtyard by the Elphael Inner Wall grace) also have an 8% chance to drop another, but neither respawns."
       - name: "Staff of the Avatar"
         tags: [somber]
         text: "[[Deeproot Depths]]: boss drop from the [[Erdtree Avatar]] near the Great Waterfall Crest grace."
@@ -912,7 +923,7 @@ sections:
         text: "Two sources. 1) A +7 Spear is dropped by [[Patches]] when you kill him, at [[Murkwater Cave]] or at any later spot of his questline (if [[Rykard, Lord of Blasphemy]] dies before Patches reaches [[Volcano Manor]], his gear lies at his last location instead). 2) 2% drop from spear-wielding [[Exile Soldier]]s in [[Stormveil Castle]] (and their spectral versions in [[Castle Sol]])."
         farm: "[[Stormveil Castle]]: a spear-wielding soldier stands up the wooden stairs just south of the Rampart Tower grace. Drop chance 2%."
       - name: "Spiked Spear"
-        text: "2% drop from spear-wielding [[Marionette Soldier]]s: one just outside [[Witchbane Ruins]] ([[Weeping Peninsula]]) and six around the [[Converted Tower]] ([[Liurnia of the Lakes]])."
+        text: "2% drop from spear-wielding [[Marionette Soldier]]s, e.g. at [[Witchbane Ruins]] ([[Weeping Peninsula]], the earliest spot) and the group around the [[Converted Tower]] ([[Liurnia of the Lakes]])."
         farm: "[[Liurnia of the Lakes]]: the six spear Marionettes around the [[Converted Tower]]: two patrol the woods south of the tower, one north-west of it, two on the slope to the north and one further down the slope to the north-east. Drop chance 2%."
       - name: "Torchpole"
         text: "[[Stormveil Castle]]: 2% drop from the torch-carrying [[Exile Soldier]]s."
@@ -986,14 +997,14 @@ sections:
         text: "[[Leyndell, Royal Capital]]: dropped by the [[Valiant Gargoyle]] near the West Capital Rampart grace; it does not respawn."
         missable: "Unobtainable once [[Maliketh, the Black Blade]] is defeated and Leyndell turns into the Ashen Capital (the gargoyle there drops nothing)."
       - name: "Glaive"
-        text: "4% drop from glaive-wielding [[Skeletons|skeletons]], e.g. the one just east of the Church of Vows grace ([[Liurnia of the Lakes]]) or the one on the road up from the Sellia Backstreets grace towards the [[Church of the Plague]] ([[Caelid]])."
+        text: "4% drop from glaive-wielding [[Skeletons|skeletons]], e.g. the one just east of the Church of Vows grace ([[Liurnia of the Lakes]]) or the one on the road up from the Sellia Backstreets grace towards the [[Church of the Plague]] ([[Caelid]]). The glaive-wielding beastman skeletons in [[Crumbling Farum Azula]] and, in the DLC, in the [[Dragon's Pit]] and the [[Foot of the Jagged Peak]] can drop it as well."
         farm: "[[Liurnia of the Lakes]]: the skeleton just east of the Church of Vows grace, across the path from the two that drop the [[Grave Scythe]]. Strike its glowing remains (or kill it with holy damage) so it stays dead instead of reforming. Drop chance 4%."
       - name: "Golden Halberd"
         tags: [somber]
         text: "[[Limgrave]]: boss drop from the [[Tree Sentinel]] riding near the [[Church of Elleh]]."
       - name: "Guardian's Swordspear"
         text: "2% drop from [[Guardian|Erdtree Guardians]], who guard the Minor Erdtrees (e.g. in the [[Weeping Peninsula]], [[Caelid]] and the [[Consecrated Snowfield]])."
-        farm: "Earliest spot: the Erdtree Guardians around the [[Minor Erdtree]] in the [[Weeping Peninsula]]. Drop chance 2%."
+        farm: "Earliest spot: the Erdtree Guardians around the [[Minor Erdtree (Weeping Peninsula)|Minor Erdtree]] in the [[Weeping Peninsula]]. Drop chance 2%."
       - name: "Halberd"
         text: "Starting weapon of the [[Vagabond]] class. Sold by the [[Nomadic Merchant North Limgrave|Nomadic Merchant]] at the campfire on the east side of the bridge between [[Stormhill]] and north-east [[Limgrave]] (Saintsbridge) for 1,200 runes."
       - name: "Loretta's War Sickle"
@@ -1007,7 +1018,7 @@ sections:
         text: "4% drop from [[Kindred of Rot]] (pests), e.g. at [[Caelid Waypoint Ruins]] and in front of the [[Church of the Plague]] in [[Caelid]], or in the [[Grand Cloister]]."
         farm: "[[Caelid]]: two pests guard the front of the [[Church of the Plague]] and are easy to farm; [[Caelid Waypoint Ruins]] has many more, and eleven sit inside the [[Grand Cloister]]. Drop chance 4%."
       - name: "Ripple Crescent Halberd"
-        text: "2% drop from the halberd-wielding [[Albinauric]]s in [[Liurnia of the Lakes]] (east of the Fallen Ruins of the Lake grace and in [[Academy Gate Town]]) and in [[Mohgwyn Palace]]."
+        text: "2% drop from the halberd-wielding [[Albinauric]]s in [[Liurnia of the Lakes]] (east of the Fallen Ruins of the Lake grace and in [[Academy Gate Town]]), in the [[Consecrated Snowfield]] and in [[Mohgwyn Palace]]."
         farm: "[[Liurnia of the Lakes]]: three halberd Albinaurics are at the first ruin east of the Fallen Ruins of the Lake grace (two sitting at its southern end, one on top). Later, about half a dozen gather at a tree just past the shoreline near the Palace Approach Ledge-Road grace in [[Mohgwyn Palace]]. Drop chance 2%."
       - name: "Vulgar Militia Saw"
         text: "Drop (2-4% depending on location) from saw-wielding [[Vulgar Militiamen]], e.g. on the road up to the [[Bestial Sanctum]] in [[Dragonbarrow|Greyoll's Dragonbarrow]]. [[Shadow Militiamen]] in the DLC can drop it as well (2%)."
@@ -1033,9 +1044,8 @@ sections:
         farm: "[[Liurnia of the Lakes]]: three scythe skeletons haunt the graveyard west of the Lake-Facing Cliffs grace. Finish them off while they are down (or use holy damage) so they do not reanimate. Drop chance 2%."
       - name: "Halo Scythe"
         tags: [somber]
-        text: "[[Caelid]]: 2% drop from the scythe-wielding [[Lesser Cleanrot Knight]]s around [[Commander O'Neil]]'s arena in the [[Swamp of Aeonia]] (the spear-wielding ones do not drop it)."
+        text: "2% drop from scythe-wielding [[Lesser Cleanrot Knight]]s (the spear-wielding ones do not drop it): those around [[Commander O'Neil]]'s arena in the [[Swamp of Aeonia]] ([[Caelid]]) and the scythe-wielder in [[Elphael, Brace of the Haligtree]]."
         farm: "[[Swamp of Aeonia]]: the scythe-wielding Cleanrot Knights just south of Commander O'Neil's arena. Drop chance 2%."
-        verify: "Only Fextralife gives the 2% drop chance; wiki.gg lists the drop without a rate."
       - name: "Scythe"
         text: "[[Liurnia of the Lakes]]: [[Cliffbottom Catacombs]], on a corpse in the room at the top of the stairs near the end of the catacombs, guarded by stone [[Imp]]s and a floor trap."
       - name: "Winged Scythe"
@@ -1044,8 +1054,8 @@ sections:
       - name: "Obsidian Lamina"
         dlc: true
         tags: [somber]
-        text: "[[Enir-Ilim]]: end of [[Sir Ansbach]]'s questline. In the [[Shadow Keep]] use his gold summon sign to help him against [[Needle Knight Leda]] and give him the [[Secret Rite Scroll]]; after defeating the final boss, [[Promised Consort Radahn]], loot his body, seated against a wall near the entrance of the boss arena."
-        missable: "Lost if you side with Leda against Ansbach, if the Leda-Ansbach fight never happens (helping [[Hornsent]] against Leda) or if you never give Ansbach the Secret Rite Scroll."
+        text: "[[Enir-Ilim]]: end of [[Sir Ansbach]]'s questline. Give him the [[Secret Rite Scroll]] in the [[Shadow Keep]] (Storehouse, First Floor) and do not side with [[Needle Knight Leda]] if she turns on him (help him with his gold summon sign, or leave both signs alone); after defeating the final boss, [[Promised Consort Radahn]], loot his body, seated against a wall near the entrance of the boss arena."
+        missable: "Lost if you side with Leda against Ansbach (her red sign in the Storehouse) or if you never give Ansbach the Secret Rite Scroll: without it he never leaves the Storehouse."
   - id: whips
     title: Whips
     wiki: Whips
@@ -1056,7 +1066,7 @@ sections:
         note: "Each remembrance buys only one reward; duplicate it at a [[Walking Mausoleum]] to get both in one playthrough."
       - name: "Hoslow's Petal Whip"
         text: "Two sources, so you can own two in one playthrough. 1) [[Mountaintops of the Giants]]: dropped by [[Juno Hoslow, Knight of Blood]] when you invade him for [[Tanith]]'s final [[Volcano Manor]] contract; his red summon sign is east of the [[Shack of the Lofty]]. 2) Dropped by [[Diallos]]: it lies with his remains in [[Jarburg]] after he dies at the end of his questline, or drops if you kill him earlier."
-        note: "Juno's contract is lost if you defeat [[Rykard, Lord of Blasphemy|Rykard]] before finishing the Volcano Manor letters; Diallos stays available either way."
+        note: "Juno's contract is lost if you defeat [[Rykard, Lord of Blasphemy|Rykard]] before picking up the Red Letter that names Juno (the third contract); once you hold that letter his invasion sign stays even after Rykard dies. Diallos stays available either way."
       - name: "Magma Whip Candlestick"
         tags: [somber]
         text: "[[Volcano Manor]]: reward from [[Patches]]. After you complete one of [[Tanith]]'s contracts he gives you the [[Letter to Patches]]: invade and kill [[Great Horned Tragoth]] (summon sign inside the [[Magma Wyrm Makar]] arena at the [[Ruin-Strewn Precipice]]), report to Patches, rest at a grace and talk to him again to receive the whip."
@@ -1119,7 +1129,7 @@ sections:
       - name: "Thiollier's Hidden Needle"
         dlc: true
         tags: [somber]
-        text: "[[Enir-Ilim]]: reward for completing [[Thiollier]]'s questline. Keep talking to him at the Pillar Path Cross grace until he leaves to look for St. Trina, defeat the [[Putrescent Knight]] in the [[Stone Coffin Fissure]], then beat Thiollier when he invades you at St. Trina's garden and talk to him again; after defeating the final boss, [[Promised Consort Radahn]], loot his body on the battlefield."
+        text: "[[Enir-Ilim]]: reward for completing [[Thiollier]]'s questline. After Miquella's charm breaks, talk to him at the Pillar Path Cross grace until he leaves to look for St. Trina, and defeat the [[Putrescent Knight]] in the [[Stone Coffin Fissure]]. In the cave behind the Garden of Deep Purple grace imbibe St. Trina's nectar (you die each time, four times in all) until you hear her voice, pass her words on to Thiollier twice, then rest at the grace: he invades. Beat him and exhaust his dialogue again; after defeating the final boss, [[Promised Consort Radahn]], loot his body near the arena entrance."
         missable: "Lost if Thiollier's questline ends early, e.g. if you fight the battle against [[Needle Knight Leda|Leda]] and her allies in Enir-Ilim before defeating his invasion at St. Trina."
   - id: hand-to-hand-arts
     title: Hand-to-Hand Arts
@@ -1131,7 +1141,8 @@ sections:
       - name: "Dryleaf Arts"
         dlc: true
         text: "[[Scadu Altus]]: dropped by [[Dryleaf Dane]] when you beat him in a duel at the Moorth Ruins grace. Pick up the May the Best Win gesture at the Highroad Cross grace, then perform it in front of Dane to start the fight."
-        missable: "Lost if you have not dueled Dane before the battle against Leda and her allies in [[Enir-Ilim]]: entering that fight makes him leave Moorth Ruins for good."
+        missable: "Duel Dane before you burn the Sealing Tree: he leaves Moorth Ruins for good at the latest when you enter the battle against Leda and her allies in [[Enir-Ilim]]."
+        verify: "wiki.gg gives two triggers for Dane leaving Moorth Ruins (Dryleaf Arts page: entering the Leda fight; Ash of War: Palm Blast page: burning the Sealing Tree); Fextralife gives none."
   - id: claws
     title: Claws
     wiki: Claws
@@ -1171,6 +1182,7 @@ sections:
         dlc: true
         tags: [somber]
         text: "[[Gravesite Plain]]: sold by [[Thiollier]] at the Pillar Path Cross grace for 6,000 runes. After he leaves for St. Trina, his stock passes to [[Moore]], and with [[Moore's Bell Bearing]] the [[Twin Maiden Husks]] sell it at [[Roundtable Hold]] for the same price."
+        note: "Buy it on your first visit to be safe."
         verify: "wiki.gg says it can be missed if Thiollier's questline ends early before you buy it and Moore is killed in his invasion; Fextralife only says the stock moves to Moore's bell bearing."
       - name: "Firespark Perfume Bottle"
         dlc: true
@@ -1189,12 +1201,12 @@ sections:
         text: "[[Liurnia of the Lakes]]: sold by the [[Nomadic Merchant North Liurnia of the Lakes|Nomadic Merchant]] just down the slope north of [[Bellum Church]] for 3,500 runes."
       - name: "Harp Bow"
         tags: [somber]
-        text: "[[Altus Plateau]]: reward of the [[Champion's Song Painting]]. Examine the painting in the wooden shack by the eastern outer wall of the [[Shaded Castle]] (near the Shaded Castle Ramparts grace), then go to the scene it shows: a cliff just south-east of the Rampartside Path grace, east of [[Sainted Hero's Grave]], where the painter's ghost sits. The bow appears there."
+        text: "[[Altus Plateau]]: reward of the [[Champion's Song Painting]]. Examine the painting in the wooden shack by the eastern outer wall of the [[Shaded Castle]] (near the Shaded Castle Ramparts grace), then go to the scene it shows: a cliff just south-west of the Rampartside Path grace (the hill where [[Ancient Dragon Lansseax]] lands), east of [[Sainted Hero's Grave]], where the painter's ghost sits. The bow appears there."
       - name: "Misbegotten Shortbow"
         text: "2% drop from [[Winged Misbegotten]] around [[Castle Morne]] ([[Weeping Peninsula]]), in [[Leyndell, Royal Capital]] and around [[Miquella's Haligtree]]."
         farm: "[[Weeping Peninsula]]: in [[Castle Morne]] two Winged Misbegotten perch on a small tower next to the Beside the Rampart Gaol grace; a group of three sits on the cliffs just south-east of the Ailing Village Outskirts grace. Drop chance 2%."
       - name: "Red Branch Shortbow"
-        text: "4% drop from [[Page]]s and [[High Page]]s (even though they shoot crossbows): two in the underground part of [[Tombsward Ruins]] ([[Weeping Peninsula]]), three on the stairs up to the Royal Moongazing Grounds grace in [[Caria Manor]], and one past the group of [[Oracle Envoy]]s near the East Capital Rampart grace in [[Leyndell, Royal Capital]] (not in the Ashen Capital)."
+        text: "4% drop from [[Page]]s and [[High Page]]s (even though they shoot crossbows): two in the underground part of [[Tombsward Ruins]] ([[Weeping Peninsula]]), three on the stairs up to the Royal Moongazing Grounds grace in [[Caria Manor]], and one [[High Page]] past the group of [[Oracle Envoy]]s, in the room down the stairs just south of the West Capital Rampart grace in [[Leyndell, Royal Capital]] (not in the Ashen Capital)."
         farm: "[[Caria Manor]]: the three Pages on the stairs up to the Royal Moongazing Grounds grace; rest there to respawn them. Early alternative: the two Pages in the underground hall of [[Tombsward Ruins]]. Drop chance 4%."
       - name: "Shortbow"
         text: "Starting weapon of the [[Bandit]] class. Also sold by the [[Nomadic Merchant West Limgrave|Nomadic Merchant]] under a collapsed structure just south-east of [[Coastal Cave]] ([[Limgrave]]) for 600 runes, and a 2% drop from bow-wielding [[Marionette Soldier]]s."
@@ -1221,7 +1233,6 @@ sections:
       - name: "Longbow"
         text: "Starting weapon of the [[Samurai]] class. Also sold by the [[Twin Maiden Husks]] at [[Roundtable Hold]] for 1,200 runes, and a rare (2%) drop from bow-wielding skeletons in catacombs and hero's graves."
         farm: "[[Limgrave]]: [[Deathtouched Catacombs]] has a few bow skeletons on high ledges behind an illusory wall to the right of the second set of stairs. [[Weeping Peninsula]]: two stand on the ground floor of the second room right of the boss door in [[Tombsward Catacombs]]. Drop chance 2%; buying it is far quicker."
-        verify: "Only wiki.gg gives the 2% drop chance; Fextralife lists the skeleton drop without a rate."
       - name: "Pulley Bow"
         tags: [somber]
         text: "[[Mt. Gelmir]]: on a seated corpse at the very top of a siege tower just west of the First Mt. Gelmir Campsite grace (north of the Gelmir Hero's Grave grace)."
@@ -1231,10 +1242,9 @@ sections:
       - name: "Ansbach's Longbow"
         dlc: true
         tags: [somber]
-        text: "[[Shadow Keep]]: after you help [[Needle Knight Leda]] against [[Hornsent]] or skip that fight, Leda goes after [[Sir Ansbach]]. Two summon signs then appear near the Storehouse, First Floor grace: the gold one to help Ansbach, the red one to invade him with Leda. Either choice rewards this bow."
-        missable: "Lost if you help Hornsent against Leda: the Leda-Ansbach confrontation then never happens."
+        text: "[[Shadow Keep]]: after you help [[Needle Knight Leda]] against [[Hornsent]] or skip that fight (enter [[Messmer the Impaler]]'s arena without answering either sign), talk to Leda at the Highroad Cross grace: she goes after [[Sir Ansbach]] next. Once you have also given Ansbach the [[Secret Rite Scroll]] in the Storehouse, two summon signs appear near the Storehouse, First Floor grace: the gold one to help Ansbach, the red one to invade him with Leda. Either choice rewards this bow."
+        missable: "Lost if you help Hornsent against Leda (the Leda-Ansbach confrontation then never happens), if you never give Ansbach the [[Secret Rite Scroll]], or if you burn the Sealing Tree before answering one of the two signs: Leda then moves on to [[Enir-Ilim]]."
         note: "Help Ansbach if you also want the [[Obsidian Lamina]]: siding with Leda ends his questline."
-        verify: "wiki.gg also requires giving Ansbach the [[Secret Rite Scroll]] first and finishing this before burning the Sealing Tree; Fextralife and Roundtable Hold do not mention either condition."
   - id: greatbows
     title: Greatbows
     wiki: Greatbows
@@ -1256,15 +1266,14 @@ sections:
         note: "Each remembrance buys only one reward; duplicate it at a [[Walking Mausoleum]] to get both in one playthrough."
       - name: "Igon's Greatbow"
         dlc: true
-        text: "[[Gravesite Plain]]: on [[Igon]]'s body. Either kill him at any of his locations (first met in eastern Gravesite Plain), or finish his questline by summoning him against [[Bayle the Dread]] on the [[Jagged Peak]]; his body with the bow and his armor then lies at his previous spot just south-east of the Foot of the Jagged Peak grace."
-        note: "Only the questline route gives the bow with [[Ash of War: Igon's Drake Hunt]] attached; killing Igon early locks you out of that Ash of War for the playthrough."
+        text: "[[Gravesite Plain]]: on [[Igon]]'s body. Either kill him at any of his locations (first met in eastern Gravesite Plain), or defeat [[Bayle the Dread]] on the [[Jagged Peak]] (the end of his questline); his body with the bow and his armor then lies at his previous spot just south-east of the Foot of the Jagged Peak grace, whether or not you summoned him."
+        note: "Summon Igon for the Bayle attempt you win: only then does his body also hold [[Ash of War: Igon's Drake Hunt]]. Beating Bayle without him or killing Igon yourself loses that Ash of War for the playthrough."
   - id: crossbows
     title: Crossbows
     wiki: Crossbows
     items:
       - name: "Arbalest"
-        text: "[[Stormveil Castle]]: on a corpse on the rampart above a gate, past the courtyard full of [[Exile Soldier]]s with ballistas; it lies behind an Exile Soldier. From beneath the gate run up the rocky outcrop on the left, jump the gap and follow the rampart to the right. The route from the Rampart Tower grace goes through the [[Stonesword Key]] cellar with the [[Godskin Prayerbook]], up two ladders past two [[Banished Knight]]s and across a wooden bridge to the same outcrop."
-        verify: "Fextralife's route from beneath the gate needs no key; Roundtable Hold and wiki.gg describe it via the Stonesword Key cellar. Unclear whether the key is actually required."
+        text: "[[Stormveil Castle]]: on a corpse on the rampart above a gate, past the courtyard full of [[Exile Soldier]]s with ballistas; it lies behind an Exile Soldier. From beneath the gate run up the rocky outcrop on the left, jump the gap and follow the rampart to the right. The route from the Rampart Tower grace passes the room with the imp-statue door of the [[Godskin Prayerbook]] cellar (you do not need to open it): leave that room, turn right and climb the ladder on the wall, then a second ladder past two [[Banished Knight]]s, and cross a wooden bridge to the same outcrop. No [[Stonesword Key]] is needed."
       - name: "Crepus's Black-Key Crossbow"
         tags: [somber]
         text: "[[Roundtable Hold]]: in the small room behind the first imp statue seal (one [[Stonesword Key]]), down the stairs in the east wing past [[Smithing Master Hewg]]. Comes with 20 [[Black-Key Bolt]]s."
@@ -1342,8 +1351,8 @@ sections:
         tags: [somber]
         text: "[[Caelid]]: [[Sellia, Town of Sorcery]]. Light the three braziers on the town's towers to unseal the building of the [[Nox Swordstress and Nox Monk|Nox Swordstress & Nox Priest]], defeat the duo, then open the chest at the back (north) of their chamber."
       - name: "Meteorite Staff"
-        tags: [somber]
         text: "[[Caelid]]: [[Street of Sages Ruins]] in the north-west corner of the [[Swamp of Aeonia]]. In the broken tower at the south-west of the ruins, the staff is on a corpse hanging over a ledge in a small room with [[Miranda Sprout]]s and poison flowers (not the room under the staircase)."
+        note: "Cannot be upgraded (takes neither Smithing Stones nor Somber Smithing Stones) and cannot be infused."
       - name: "Prince of Death's Staff"
         text: "[[Deeproot Depths]]: from The Nameless Eternal City grace head east and climb the giant roots (or the slanted rooftops beside them). At the first fork drop down to the left and keep climbing; the root bends left onto the top of a tower where the staff lies."
       - name: "Rotten Crystal Staff"
@@ -1369,6 +1378,7 @@ sections:
     items:
       - name: "Clawmark Seal"
         text: "[[Bestial Sanctum]] ([[Dragonbarrow]], [[Caelid]]): reward from [[Gurranq, Beast Clergyman]] when you give him your first [[Deathroot]]."
+        missable: "Lost if you kill Gurranq before this reward."
       - name: "Dragon Communion Seal"
         tags: [somber]
         text: "[[Fringefolk Hero's Grave]] ([[Limgrave]]): the entrance next to the Stranded Graveyard grace is sealed and costs two [[Stonesword Key]]s. Follow the tunnel with the chariot, take the upper path where it splits and kill the spectral [[Banished Knight]] in the small room at its end; he drops the seal."
@@ -1400,7 +1410,7 @@ sections:
         text: "[[Shadow Keep]]: Church District. Lower the water level with the lever first; the seal then lies on the floor behind the headless statue of Queen Marika in the district's largest church."
       - name: "Spiraltree Seal"
         dlc: true
-        text: "[[Gravesite Plain]]: reward for solving [[The Sacred Tower Painting]], found in a small cave north-east of the Scorched Ruins. The painter's ghost only appears after the Sealing Tree has been burned (access to [[Enir-Ilim]]): from the Temple Town Ruins use the spiritspring on the north side of the platform to reach the high ground, go past the Northern Nameless Mausoleum and down the western slope to the cliff edge."
+        text: "[[Gravesite Plain]]: reward for solving [[The Sacred Tower Painting]], found in a small cave north-east of the Scorched Ruins. The painter's ghost only appears after the Sealing Tree has been burned (access to [[Enir-Ilim]]): from the Temple Town Ruins use the spiritspring on the north side of the platform to reach the high ground (it is sealed at first: break the pile of stones up along the rock wall south-west of it), go past the Northern Nameless Mausoleum and down the western slope to the cliff edge."
   - id: torches
     title: Torches
     wiki: Torches
@@ -1436,7 +1446,7 @@ sections:
       - name: "Blue-White Wooden Shield"
         text: "[[Liurnia of the Lakes]]: [[Academy Gate Town]], behind the westernmost building, just before and to the left of the bridge that leads to the main gate of the [[Academy of Raya Lucaria]]."
       - name: "Buckler"
-        text: "Starting shield of the [[Bandit]] class. Sold by [[Gatekeeper Gostoc]] at [[Stormveil Castle]] for 1,500 runes once he becomes a merchant (after the main gate has been opened). If Gostoc is dead, give [[Gostoc's Bell Bearing]] to the [[Twin Maiden Husks]] and buy it at [[Roundtable Hold]]."
+        text: "Starting shield of the [[Bandit]] class. Sold by [[Gatekeeper Gostoc]] at [[Stormveil Castle]] for 1,500 runes once he opens his shop: after he has started stalking you inside the castle or you have taken the [[Rusty Key]] from the room he locks you in, or at the latest after [[Godrick the Grafted]] is defeated. If Gostoc is dead, give [[Gostoc's Bell Bearing]] to the [[Twin Maiden Husks]] and buy it at [[Roundtable Hold]]."
       - name: "Coil Shield"
         tags: [somber]
         text: "[[Volcano Cave]] ([[Mt. Gelmir]], north-east of the Ninth Mt. Gelmir Campsite grace): from the cave's grace enter the large room and take the right-most (north-west) tunnel to its end. Drop onto the small ledge below, turn around and go into the tunnel; the shield is on a corpse in the room ahead, where enemies ambush you."
@@ -1451,10 +1461,11 @@ sections:
         text: "[[Volcano Manor]]: drop from shield-carrying [[Man-Serpent]]s: 4% from the sword-and-shield ones, 3.03% from the ones wielding a [[Magma Blade]]."
         farm: "[[Volcano Manor]]: leave the building by the back door near the Guest Hall grace; a single sword-and-shield Man-Serpent patrols right outside (runs of about 10 seconds). Alternatively ride the lift just outside the Temple of Eiglay grace and kill the two Magma Blade Man-Serpents there. Drop chance 4% (3.03% for the Magma Blade ones)."
       - name: "Perfumer's Shield"
-        text: "2% drop from shield-carrying [[Perfumer]]s in the base game; the Perfumers in the Realm of Shadow drop it at 4%."
+        text: "2% drop from shield-carrying [[Perfumer]]s and [[Depraved Perfumer]]s in the base game (e.g. the three Depraved Perfumers on the inner wall of [[The Shaded Castle]]); the Perfumers in the Realm of Shadow drop it at 4%."
         farm: "[[Altus Plateau]]: [[Perfumer's Grotto]]. Go further down from the Perfumer's Grotto grace: one of the two Perfumers patrolling the lower area and the one sitting by the giant Miranda sprout carry the shield. With the DLC, the Perfumers around [[Moorth Ruins]] ([[Scadu Altus]]) have the higher 4% chance. Drop chance 2% (base game) / 4% (DLC)."
       - name: "Pillory Shield"
         text: "[[Gaol Cave]] ([[Caelid]]): the entrance needs two [[Stonesword Key]]s. Pull the lever that opens all the cells, drop down forwards from the lever platform and turn left; the shield is in an opened cell on the left, together with an [[Old Fang]]."
+        verify: "Fextralife (Gaol Cave and Pillory Shield pages) says two Stonesword Keys; wiki.gg's Wakizashi page says the cave needs one."
       - name: "Red Thorn Roundshield"
         text: "Starting shield of the [[Samurai]] class. Sold by the [[Nomadic Merchant Castle Morne Rampart|Nomadic Merchant]] at the Castle Morne Rampart grace ([[Weeping Peninsula]]) for 600 runes."
       - name: "Rickety Shield"
@@ -1476,7 +1487,8 @@ sections:
       - name: "Shield of Night"
         dlc: true
         tags: [somber]
-        text: "[[Bonny Gaol]] ([[Scadu Altus]]): from the hidden top floor of the gaol. Ride the moving jar lift near the bridge down to the stone bridge level, jump off and hit the switch, then ride the jar all the way back up. The shield is on the corpse lying on a guillotine table on that floor."
+        text: "[[Bonny Gaol]] ([[Scadu Altus]]): from the hidden top floor of the gaol. Ride the moving jar lift near the bridge down to the stone bridge level, jump off and hit the switch, then ride the jar all the way back up. The body on the guillotine table there holds the [[Night Set]]; the shield is on a second corpse slumped over a ledge up the stairs, behind a Jar Innards."
+        verify: "Fextralife: the shield is on the ledge corpse up the stairs, behind the table; wiki.gg: on the body on the guillotine table (the same sentence it uses for the Night Set pieces). Loot both corpses."
       - name: "Smithscript Shield"
         dlc: true
         text: "[[Taylew's Ruined Forge]]: after jumping across from the opening to the lever, turn left instead of going forward and defeat the two [[Golem Smith]]s (one uses fire). Keep right, climb the fallen column to the upper platform and follow the hallway to its end. Watch out for the molten blob that drops from the ceiling."
@@ -1493,10 +1505,10 @@ sections:
       - name: "Beast Crest Heater Shield"
         text: "[[Stormhill]] ([[Limgrave]]): in a chest at the soldier camp on the road west of the Saintsbridge grace, between the [[Warmaster's Shack]] and [[Deathtouched Catacombs]]. Godrick foot soldiers, soldiers and a [[Godrick Knight]] guard it."
       - name: "Beastman's Jar-Shield"
-        text: "[[Crumbling Farum Azula]]: 2% drop from the sword-and-shield [[Beastman of Farum Azula|Beastmen of Farum Azula]]."
+        text: "[[Crumbling Farum Azula]]: 2% drop from the sword-and-shield [[Azula Beastman|Azula Beastmen]]."
         farm: "[[Crumbling Farum Azula]]: one sword-and-shield Beastman waits with a dog in the room right next to the Crumbling Beast Grave Depths grace. Drop chance 2%."
       - name: "Black Leather Shield"
-        text: "Sold by [[Pidia, Carian Servant]] in [[Caria Manor]] ([[Liurnia of the Lakes]]) for 2,500 runes. He sits on a balcony of the manor's church, reached by dropping down from the south-east side of the [[Three Sisters]] area. If Pidia dies, give [[Pidia's Bell Bearing]] to the [[Twin Maiden Husks]] and buy it at [[Roundtable Hold]]."
+        text: "Sold by [[Pidia, Carian Servant]] in [[Caria Manor]] ([[Liurnia of the Lakes]]) for 2,500 runes. He sits on a balcony of the manor's church, reached by dropping down the cliffs on the south side of the [[Three Sisters]], below [[Seluvis's Rise]]. If Pidia dies, give [[Pidia's Bell Bearing]] to the [[Twin Maiden Husks]] and buy it at [[Roundtable Hold]]."
       - name: "Blue Crest Heater Shield"
         text: "Starting shield of the [[Confessor]] class. Sold by the [[Nomadic Merchant North Liurnia of the Lakes|Nomadic Merchant]] just north of [[Bellum Church]] ([[Liurnia of the Lakes]]) for 1,500 runes."
       - name: "Blue-Gold Kite Shield"
@@ -1540,7 +1552,7 @@ sections:
         text: "Sold by the [[Nomadic Merchant West Altus Plateau|Nomadic Merchant]] beside the Forest-Spanning Greatbridge grace ([[Altus Plateau]]) for 2,000 runes."
       - name: "Silver Grooved Shield"
         tp: true
-        text: "Sold by the [[Nomadic Merchant]] just north of [[Bellum Church]] in [[Liurnia of the Lakes]], 2,000 runes. The Idus Knight origin starts with it."
+        text: "Sold by the [[Nomadic Merchant North Liurnia of the Lakes|Nomadic Merchant]] just north of [[Bellum Church]] ([[Liurnia of the Lakes]]) for 2,000 runes. The Idus Knight origin starts with it."
         note: "Most sources give 2,000 runes; wiki.gg says 1,000."
       - name: "Silver Mirrorshield"
         tags: [somber]
@@ -1554,8 +1566,8 @@ sections:
         dlc: true
         tags: [somber]
         text: "[[Shadow Keep]]: reward from [[Redmane Freyja]]'s questline. After the [[Golden Hippopotamus]] is defeated she moves to the Storehouse, Seventh Floor grace. Talk to her, then tell [[Sir Ansbach]] (Storehouse, First Floor) about her, exhaust his dialogue and only then give him the [[Secret Rite Scroll]] from the Storehouse, Fourth Floor. Rest, collect the [[Letter for Freyja]] from Ansbach and hand it to Freyja for the shield."
-        note: "If you never deliver the letter, Freyja stays put and leaves the shield at her spot once the DLC's final boss is defeated."
-        verify: "One NPC-order guide says giving Ansbach the scroll before telling him about Freyja breaks her quest and costs an item; Fextralife says Ansbach then still drops the letter if you side with Leda against him, and the shield is left at Freyja's spot after the final boss."
+        missable: "Hand over the [[Letter for Freyja]] and take the shield before the fight against Leda's allies in [[Enir-Ilim]], and do not kill Freyja first: according to wiki.gg the shield is lost for the playthrough if she dies or leaves without having given it to you. Giving [[Sir Ansbach]] the scroll before telling him about Freyja can cost you the letter."
+        verify: "Fextralife says that without the letter Freyja leaves the shield at her spot (Storehouse, Seventh Floor) after the DLC's final boss, and that Ansbach drops the letter if you side with Leda against him; wiki.gg says the shield becomes unobtainable once Freyja dies or disappears without having handed it over (only her armor is left behind)."
       - name: "Messmer Soldier Shield"
         dlc: true
         text: "2% drop from shield-carrying [[Messmer Soldier]]s, found in camps across the [[Gravesite Plain]] and [[Scadu Altus]], in [[Castle Ensis]] and in [[Shadow Keep]]."
@@ -1592,7 +1604,8 @@ sections:
         text: "[[Capital Outskirts]]: guaranteed drop from the [[Draconic Tree Sentinel]] guarding the main gate into [[Leyndell, Royal Capital]], at the end of the path south-east of the Hermit Merchant's Shack (he also drops the [[Dragon Greatclaw]])."
       - name: "Eclipse Crest Greatshield"
         text: "4% drop from greatsword-wielding [[Mausoleum Knight]]s (the greatbow knights don't drop it), found in [[Liurnia of the Lakes]], [[Deeproot Depths]] and the [[Consecrated Snowfield]]."
-        missable: "Mausoleum Knights vanish once their [[Wandering Mausoleum]] has been brought down, and none are left after all mausoleums have fallen; get the shield before toppling every mausoleum."
+        missable: "The Mausoleum Knights guarding a [[Wandering Mausoleum]] vanish once that mausoleum has been brought down; farm the shield before toppling the mausoleums in [[Liurnia of the Lakes]], [[Deeproot Depths]] and the [[Consecrated Snowfield]]."
+        verify: "Fextralife says the knights around a mausoleum disappear once it is brought down (Deeproot Depths: 'may stop spawning'); no source says whether any are left after all mausoleums have fallen, or whether the lone knight outside Black Knife Catacombs is affected. Fextralife's drop table also names some spear (Partisan) knights as dropping the shield, wiki.gg only the greatsword knights."
         farm: "[[Liurnia of the Lakes]]: a lone greatsword Mausoleum Knight stands with its back turned just outside [[Black Knife Catacombs]]. Drop chance 4%."
       - name: "Erdtree Greatshield"
         tags: [somber]
@@ -1620,9 +1633,9 @@ sections:
         tags: [somber]
         text: "[[Liurnia of the Lakes]]: on a corpse by a broken wagon directly north of the Foot of the Four Belfries grace, surrounded by four spirit jellyfish."
       - name: "Lordsworn's Shield"
-        text: "Rare drop (1.5-2%) from the foot soldiers who carry it: [[Godrick Soldier]]s, as well as the Raya Lucaria, Radahn, Mausoleum, Leyndell and Haligtree soldiers."
-        farm: "[[Limgrave]]: [[Gatefront Ruins]], right by the Gatefront grace: one greatshield soldier stands just south of the grace, another at the ruins' western entrance and a third left of the southern entrance. More stand on the path towards the Castleward Tunnel grace. Drop chance 1.5-2%."
-        verify: "Drop chance: wiki.gg says 2% (spear-and-greatshield soldiers), Fextralife 1.5%."
+        text: "2% drop from the spear-and-greatshield foot soldiers: [[Godrick Soldier]]s, as well as the Raya Lucaria, Radahn, Mausoleum, Leyndell and Haligtree soldiers."
+        farm: "[[Limgrave]]: [[Gatefront Ruins]], right by the Gatefront grace: one greatshield soldier stands just south of the grace, another at the ruins' western entrance and a third left of the southern entrance. More stand on the path towards the Castleward Tunnel grace. Drop chance 2%."
+        verify: "Drop chance: wiki.gg says 2% throughout (item page, Godrick Soldier and Raya Lucaria Soldier tables); Fextralife's Godrick Soldier page lists 1.5%."
       - name: "Manor Towershield"
         text: "[[Stormveil Castle]]: from the Secluded Cell grace go back up the ramp past the [[Living Jar]]s onto the wooden scaffolding; at its end jump up to the ledge on the wall and follow it right through the archways. Enter the storeroom on the right, climb to the walkway above and head left into a larger storeroom full of [[Commoner]]s; the shield lies under the second set of stairs."
       - name: "One-Eyed Shield"

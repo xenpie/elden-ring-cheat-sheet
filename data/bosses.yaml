@@ -17,8 +17,9 @@ intro: >-
   **npc** is a named character fight; **required** must be beaten to finish the base game or the
   DLC (Starscourge Radahn and Mohg, Lord of Blood count because they unlock Shadow of the Erdtree);
   everything else is **optional**. To enter Leyndell you must have beaten two of the five
-  shardbearers reachable before it (Godrick, Rennala, Radahn, Rykard, Mohg). Items marked with a
-  verify note are listed by some guides as bosses and by others as regular enemies.
+  shardbearers reachable before it (Godrick, Rennala, Radahn, Rykard, Mohg). Entries whose note says
+  they have no boss health bar are unique enemies that do not respawn: some boss guides count them,
+  others do not. A verify mark means the sources disagree on whether the entry is a boss.
 sections:
   - id: limgrave
     title: "Limgrave"
@@ -57,17 +58,17 @@ sections:
         text: "[[Waypoint Ruins]]: in the cellar, down the stairs in the middle of the ruins (south of the Giant Miranda Sprout)."
         tags: [dungeon, optional]
       - name: "Bloodhound Knight Darriwil"
-        text: "[[Forlorn Hound Evergaol]] (east Limgrave); nearest Site of Grace: Agheel Lake South. [[Blaidd]] can be summoned for this fight once his quest has started. Drops [[Bloodhound's Fang]]."
+        text: "[[Forlorn Hound Evergaol]] (south Limgrave); nearest Site of Grace: Agheel Lake South. [[Blaidd]] can be summoned for this fight once his quest has started. Drops [[Bloodhound's Fang]]."
         tags: [evergaol, npc, optional]
         get: ["Bloodhound's Fang"]
       - name: "Crucible Knight"
         id: crucible-knight-stormhill-evergaol
-        text: "[[Stormhill Evergaol]]: the evergaol south-east of the Stormhill Shack Site of Grace. Drops [[Aspects of the Crucible: Tail]]."
+        text: "[[Stormhill Evergaol]]: the evergaol on the cliff south-west of the Stormhill Shack Site of Grace. Drops [[Aspects of the Crucible: Tail]]."
         tags: [evergaol, optional]
         get: ["Aspects of the Crucible: Tail"]
       - name: "Bell Bearing Hunter"
         id: bell-bearing-hunter-warmaster-s-shack
-        text: "[[Warmaster's Shack]] (Stormhill): night only. Rest at the Warmaster's Shack Site of Grace, pass time to night and walk up to the shack (reload the area if he does not show). Drops [[Bone Peddler's Bell Bearing]]."
+        text: "[[Warmaster's Shack]] (Stormhill): night only. Rest at the Warmaster's Shack Site of Grace, pass time to night and walk up to the shack (reload the area if he does not show). He takes the place of [[Knight Bernahl]]; if he still does not appear, exhaust Bernahl's dialogue at the shack first. Drops [[Bone Peddler's Bell Bearing]]."
         tags: [field, night, optional]
         get: ["Bone Peddler's Bell Bearing"]
       - name: "Deathbird"
@@ -77,7 +78,7 @@ sections:
         get: ["Blue-Feathered Branchsword"]
       - name: "Erdtree Burial Watchdog"
         id: erdtree-burial-watchdog-stormfoot
-        text: "[[Stormfoot Catacombs]] (Stormhill): end boss. Drops [[Noble Sorcerer Ashes]]."
+        text: "[[Stormfoot Catacombs]] (west Limgrave, north-west of the [[Church of Elleh]]): end boss. Drops [[Noble Sorcerer Ashes]]."
         tags: [dungeon, optional]
         get: ["Noble Sorcerer Ashes"]
       - name: "Grave Warden Duelist"
@@ -87,7 +88,7 @@ sections:
         get: ["Banished Knight Engvall"]
       - name: "Ulcerated Tree Spirit"
         id: ulcerated-tree-spirit-fringefolk
-        text: "[[Fringefolk Hero's Grave]] (Stranded Graveyard): end boss; nearest Site of Grace: Stranded Graveyard. Drops [[Banished Knight Oleg]] (spirit ashes) and a [[Golden Seed]]."
+        text: "[[Fringefolk Hero's Grave]] (Stranded Graveyard): end boss. The grave is behind the imp-statue fog gate next to the Stranded Graveyard Site of Grace and needs two [[Stonesword Key|Stonesword Keys]] to open. Drops [[Banished Knight Oleg]] (spirit ashes) and a [[Golden Seed]]."
         tags: [dungeon, optional]
         get: ["Banished Knight Oleg", "Golden Seed (Fringefolk Hero's Grave)"]
       - name: "Beastman of Farum Azula"
@@ -123,12 +124,12 @@ sections:
     items:
       - name: "Erdtree Avatar"
         id: erdtree-avatar-weeping-peninsula
-        text: "[[Weeping Peninsula]]: in front of the [[Minor Erdtree]] up the hill east, then south, of the [[Tombsward Catacombs]] entrance. Drops [[Opaline Bubbletear]] and [[Crimsonburst Crystal Tear]]."
+        text: "[[Weeping Peninsula]]: in front of the [[Minor Erdtree (Weeping Peninsula)|Minor Erdtree]] up the hill east, then south, of the [[Tombsward Catacombs]] entrance. Drops [[Opaline Bubbletear]] and [[Crimsonburst Crystal Tear]]."
         tags: [field, optional]
         get: ["Opaline Bubbletear", "Crimsonburst Crystal Tear"]
       - name: "Ancient Hero of Zamor"
         id: ancient-hero-of-zamor-weeping-evergaol
-        text: "[[Weeping Evergaol]] (west Weeping Peninsula); nearest Site of Grace: Fourth Church of Marika. Drops [[Radagon's Scarseal]]."
+        text: "[[Weeping Evergaol]] (west Weeping Peninsula); nearest Site of Grace: Fourth Church of Marika. The evergaol is sealed by an imp statue and needs a [[Stonesword Key]] to open. Drops [[Radagon's Scarseal]]."
         tags: [evergaol, optional]
         get: ["Radagon's Scarseal"]
       - name: "Night's Cavalry"
@@ -174,9 +175,10 @@ sections:
     items:
       - name: "Margit, the Fell Omen"
         id: margit-the-fell-omen-stormhill
-        text: "[[Stormhill]]: fog gate right behind the Castleward Tunnel Site of Grace, in front of [[Stormveil Castle]] (from the Stormhill Shack go north and keep left at the fork). Must be beaten to enter the castle. Drops a [[Talisman Pouch]] if [[Morgott, the Omen King]] is not yet defeated (first playthrough only). Achievement: Margit, the Fell Omen."
+        text: "[[Stormhill]]: fog gate right behind the Castleward Tunnel Site of Grace, in front of [[Stormveil Castle]] (from the Stormhill Shack go north and keep left at the fork). Must be beaten to enter the castle. Drops a [[Talisman Pouch]] (first playthrough only). Achievement: Margit, the Fell Omen."
         tags: [great-enemy, optional]
         get: ["Talisman Pouch (Margit)"]
+        missable: "Margit no longer appears here once [[Morgott, the Omen King]] is defeated (Leyndell can be reached without Stormveil), so fight him first. The Talisman Pouch then drops from Morgott instead."
         wiki: "Margit, The Fell Omen"
       - name: "Godrick the Grafted"
         text: "[[Stormveil Castle]]: the castle's final boss; nearest Site of Grace: Secluded Cell. Drops [[Remembrance of the Grafted]] and [[Godrick's Great Rune]]. Achievement: Shardbearer Godrick."
@@ -199,12 +201,12 @@ sections:
         get: ["Crucible Knot Talisman"]
       - name: "Erdtree Avatar"
         id: erdtree-avatar-liurnia-southwest
-        text: "[[Liurnia of the Lakes]] (south-west): in front of the [[Minor Erdtree]] north-west of the Converted Tower Site of Grace. Drops [[Cerulean Crystal Tear]] and [[Ruptured Crystal Tear]]."
+        text: "[[Liurnia of the Lakes]] (south-west): in front of the [[Minor Erdtree (Liurnia Southwest)|Minor Erdtree]] north-west of the Converted Tower Site of Grace. Drops [[Cerulean Crystal Tear]] and [[Ruptured Crystal Tear]]."
         tags: [field, optional]
         get: ["Cerulean Crystal Tear (Liurnia)", "Ruptured Crystal Tear (Liurnia)"]
       - name: "Erdtree Avatar"
         id: erdtree-avatar-liurnia-northeast
-        text: "[[Liurnia of the Lakes]] (north-east): in front of the [[Minor Erdtree]] north, then east, of the Mausoleum Compound Site of Grace. Drops [[Holy-Shrouding Cracked Tear]], [[Lightning-Shrouding Cracked Tear]] and [[Magic-Shrouding Cracked Tear]]."
+        text: "[[Liurnia of the Lakes]] (north-east): in front of the [[Minor Erdtree (Liurnia Northeast)|Minor Erdtree]] north, then east, of the Mausoleum Compound Site of Grace. Drops [[Holy-Shrouding Cracked Tear]], [[Lightning-Shrouding Cracked Tear]] and [[Magic-Shrouding Cracked Tear]]."
         tags: [field, optional]
         get: ["Holy-Shrouding Cracked Tear", "Lightning-Shrouding Cracked Tear", "Magic-Shrouding Cracked Tear"]
       - name: "Tibia Mariner"
@@ -224,7 +226,7 @@ sections:
         tags: [field, dragon, great-enemy, optional]
         get: ["Adula's Moonblade", "Dragon Heart (Glintstone Dragon Adula)"]
       - name: "Adan, Thief of Fire"
-        text: "[[Malefactor's Evergaol]] (south Liurnia): on the cliff top east of the Scenic Isle; nearest Site of Grace: Liurnia Lake Shore. Drops [[Flame of the Fell God]] (Legendary Sorceries and Incantations)."
+        text: "[[Malefactor's Evergaol]] (south Liurnia): on the cliff top of the southern landmass. From the Scenic Isle Site of Grace go south-west onto the land, then follow the path east up the cliff (or take the spirit spring a little west of the Liurnia Lake Shore Site of Grace). Drops [[Flame of the Fell God]] (Legendary Sorceries and Incantations)."
         tags: [evergaol, npc, optional]
         get: ["Flame of the Fell God"]
       - name: "Bols, Carian Knight"
@@ -258,7 +260,7 @@ sections:
         get: ["Ash of War: Giant Hunt", "Nightrider Glaive"]
       - name: "Bell Bearing Hunter"
         id: bell-bearing-hunter-church-of-vows
-        text: "[[Church of Vows]]: night only. Rest at the Church of Vows Site of Grace, pass time to night and approach the church (reload if he does not show). Drops [[Meat Peddler's Bell Bearing]]."
+        text: "[[Church of Vows]]: night only. Rest at the Church of Vows Site of Grace, pass time to night and approach the church (reload if he does not show). He takes the place of [[Miriel, Pastor of Vows]]; if he still does not appear, exhaust Miriel's dialogue first. Drops [[Meat Peddler's Bell Bearing]]."
         tags: [field, night, optional]
         get: ["Meat Peddler's Bell Bearing"]
       - name: "Death Rite Bird"
@@ -295,7 +297,7 @@ sections:
         get: ["Cerulean Amber Medallion"]
       - name: "Crystalians"
         id: crystalians-academy-crystal-cave
-        text: "[[Academy Crystal Cave]]: end boss pair (spear and staff). Drops [[Crystal Release]]."
+        text: "[[Academy Crystal Cave]]: end boss pair (spear and staff). The cave entrance in the cliff below the west side of the academy is sealed by an imp statue and needs two [[Stonesword Key|Stonesword Keys]] to open. Drops [[Crystal Release]]."
         tags: [dungeon, optional]
         get: ["Crystal Release"]
         wiki: "Crystalians"
@@ -309,6 +311,7 @@ sections:
         text: "[[Divine Tower of Liurnia]]: on the bridge from the inverted [[Carian Study Hall]] to the tower, reachable once Ranni's quest gives you the [[Carian Inverted Statue]]; nearest Site of Grace: Liurnia Tower Bridge. Drops the [[Godskin Noble Set]]."
         tags: [field, optional]
         get: ["Godskin Noble Set"]
+        note: "No boss health bar: a unique enemy that does not respawn (Spirit Ashes cannot be summoned on the bridge). Listed because some boss guides count it; it is not a boss fight."
       - name: "Magma Wyrm Makar"
         text: "[[Ruin-Strewn Precipice]] (north-east Liurnia): end boss at the top; the route past it is an alternative way up to the [[Altus Plateau]] instead of the [[Grand Lift of Dectus]]. Drops [[Magma Wyrm's Scalesword]] and a [[Dragon Heart]]. Achievement: Magma Wyrm Makar."
         tags: [dungeon, dragon, great-enemy, optional]
@@ -318,7 +321,7 @@ sections:
         text: "[[Liurnia of the Lakes]]: disguised as the patrolling Giant Crayfish around the gazebo between the [[Rose Church]] and the Boilprawn Shack; attack it to reveal the Scion. Nearest Site of Grace: Fallen Ruins of the Lake. Drops a [[Larval Tear]]."
         tags: [field, optional]
         get: ["Larval Tear (Fallen Ruins of the Lake)"]
-        verify: "Fextralife, RTH and scripterswar list it as a boss; wiki.gg files it as a regular enemy. Check for a boss health bar."
+        note: "No boss health bar: a unique enemy that does not respawn. Listed because some boss guides count it and it drops a Larval Tear; it is not a boss fight."
       - name: "Red Wolf of Radagon"
         text: "[[Raya Lucaria Academy]]: fog gate on the upper floor beyond the Schoolhouse Classroom Site of Grace; must be beaten to reach Rennala. Drops a [[Memory Stone]]. Achievement: Red Wolf of Radagon."
         tags: [great-enemy, optional]
@@ -334,7 +337,7 @@ sections:
     items:
       - name: "Putrid Avatar"
         id: putrid-avatar-caelid
-        text: "[[Caelid]]: at the [[Minor Erdtree]] outside the [[Minor Erdtree Catacombs]], down the hill east of the Smoldering Church Site of Grace. Drops [[Greenburst Crystal Tear]] and [[Flame-Shrouding Cracked Tear]]."
+        text: "[[Caelid]]: at the [[Minor Erdtree (Caelid)|Minor Erdtree]] outside the [[Minor Erdtree Catacombs]], down the hill east of the Smoldering Church Site of Grace. Drops [[Greenburst Crystal Tear]] and [[Flame-Shrouding Cracked Tear]]."
         tags: [field, optional]
         get: ["Greenburst Crystal Tear", "Flame-Shrouding Cracked Tear"]
       - name: "Decaying Ekzykes"
@@ -360,6 +363,10 @@ sections:
         text: "[[Caelid]]: night only, across the path south-east of the Southern Aeonia Swamp Bank Site of Grace. Drops [[Death's Poker]]."
         tags: [field, night, optional]
         get: ["Death's Poker"]
+      - name: "Mad Pumpkin Head Duo"
+        text: "[[Caelem Ruins]]: in the cellar, down the stairs in the south-east corner of the ruins (north of the large bonfire)."
+        tags: [dungeon, optional]
+        wiki: "Mad Pumpkin Head"
       - name: "Erdtree Burial Watchdog Duo"
         text: "[[Minor Erdtree Catacombs]] (Caelid): end boss pair (scepter and sword). Drops [[Mad Pumpkin Head Ashes]]."
         tags: [dungeon, optional]
@@ -402,14 +409,6 @@ sections:
         text: "[[Redmane Castle]]: during the [[Radahn Festival]] (it starts after enough of Ranni's quest or once you reach the [[Altus Plateau]]) take the waygate at the end of the castle to the Wailing Dunes; nearest Site of Grace: Chamber Outside the Plaza. Drops [[Remembrance of the Starscourge]] and [[Radahn's Great Rune]]. Must be dead (with [[Mohg, Lord of Blood]]) to enter Shadow of the Erdtree. Achievement: Shardbearer Radahn."
         tags: [remembrance, required]
         get: ["Remembrance of the Starscourge", "Radahn's Great Rune"]
-      - name: "Battlemage Hugues"
-        text: "[[Sellia Evergaol]]: in the crevasse north of Sellia; from the Dragonbarrow West Site of Grace follow the crevasse east, then south. Drops [[Battlemage Hugues]] (spirit ashes)."
-        tags: [evergaol, optional]
-        get: ["Battlemage Hugues"]
-      - name: "Mad Pumpkin Head Duo"
-        text: "[[Caelem Ruins]]: in the cellar, down the stairs in the south-east corner of the ruins (north of the large bonfire)."
-        tags: [dungeon, optional]
-        wiki: "Mad Pumpkin Head"
 
   - id: dragonbarrow
     title: "Dragonbarrow"
@@ -428,11 +427,16 @@ sections:
         text: "[[Greyoll's Dragonbarrow]]: lies outside [[Fort Faroth]] (Fort Faroth Site of Grace), surrounded by smaller dragons; each small dragon killed costs her a large part of her health. Drops [[Dragon Heart]]s and unlocks [[Greyoll's Roar]] at the [[Cathedral of Dragon Communion]] (Legendary Sorceries and Incantations)."
         tags: [field, dragon, great-enemy, optional]
         get: ["Dragon Heart (Elder Dragon Greyoll)"]
+        verify: "Sources disagree on whether she is a boss: Fextralife's page for her says Field Enemy and wiki.gg's boss list leaves her out, but wiki.gg's Dragon page gives her a boss entry and Fextralife's Dragonbarrow page lists her under bosses. She may have no boss health bar."
       - name: "Black Blade Kindred"
         id: black-blade-kindred-bestial-sanctum
         text: "[[Bestial Sanctum]]: stands just outside the entrance; nearest Site of Grace: Bestial Sanctum. Drops [[Gargoyle's Blackblade]] and [[Gargoyle's Black Halberd]]."
         tags: [field, optional]
         get: ["Gargoyle's Blackblade", "Gargoyle's Black Halberd"]
+      - name: "Battlemage Hugues"
+        text: "[[Sellia Evergaol]]: on the Dragonbarrow cliff edge west of Sellia, overlooking the Swamp of Aeonia; from the Dragonbarrow West Site of Grace follow the crevasse east, then south to the end of the cliffside. Drops the [[Battlemage Hugues Ashes]]."
+        tags: [evergaol, npc, optional]
+        get: ["Battlemage Hugues Ashes"]
       - name: "Bell Bearing Hunter"
         id: bell-bearing-hunter-isolated-merchant-s-shack
         text: "[[Isolated Merchant's Shack]] (Dragonbarrow): night only. Rest at the shack's Site of Grace, pass time to night and approach the shack (reload if he does not show). Drops [[Gravity Stone Peddler's Bell Bearing]]."
@@ -444,7 +448,7 @@ sections:
         tags: [field, night, optional]
         get: ["Ash of War: Bloodhound's Step"]
       - name: "Putrid Crystalians"
-        text: "[[Sellia Hideaway]]: end boss trio (spear, ringblade and staff). The cave is hidden behind an illusory wall in the crevasse north of the [[Church of the Plague]]. Drops [[Crystal Torrent]]."
+        text: "[[Sellia Hideaway]]: end boss trio (spear, ringblade and staff). The cave is hidden behind an illusory wall in the cliff behind the small graveyard north-east of the [[Church of the Plague]]. Drops [[Crystal Torrent]]."
         tags: [dungeon, optional]
         get: ["Crystal Torrent"]
       - name: "Beastman of Farum Azula Duo"
@@ -464,11 +468,11 @@ sections:
     items:
       - name: "Dragonkin Soldier"
         id: dragonkin-soldier-siofra-river
-        text: "[[Siofra River]]: on a ledge reached by the Siofra River East waygate at the base of the collapsed pillar south of the Worshippers' Woods Site of Grace (or drop down from the Ancestral Woods). Drops [[Dragon Halberd]]."
+        text: "[[Siofra River]]: on the plateau above the waterfall, reached by the Siofra River East waygate at the base of the collapsed pillar south of the Worshippers' Woods Site of Grace; it lies in the shallow water just north-west of where you arrive. Drops [[Dragon Halberd]]."
         tags: [field, optional]
         get: ["Dragon Halberd"]
       - name: "Ancestor Spirit"
-        text: "[[Siofra River]]: light the eight obelisks around the [[Hallowhorn Grounds]] east of the Siofra River Bank Site of Grace, then touch the glowing deer carcass in the temple to warp to the arena. Drops [[Ancestral Follower Ashes]]. Achievement: Ancestor Spirit."
+        text: "[[Siofra River]]: light the eight flame pillars scattered across the Siofra River area (each lights one obelisk by the stairs of the [[Hallowhorn Grounds]] east of the Siofra River Bank Site of Grace), then touch the glowing deer carcass in the temple to warp to the arena. Drops [[Ancestral Follower Ashes]]. Achievement: Ancestor Spirit."
         tags: [great-enemy, optional]
         get: ["Ancestral Follower Ashes"]
 
@@ -482,7 +486,7 @@ sections:
         tags: [great-enemy, optional]
         get: ["Silver Tear Mask", "Larval Tear (Mimic Tear)"]
       - name: "Regal Ancestor Spirit"
-        text: "[[Nokron, Eternal City]]: light the six obelisks around the northern [[Hallowhorn Grounds]] (north-east of the Ancestral Woods Site of Grace), then touch the glowing deer carcass. Drops [[Remembrance of the Regal Ancestor]]. Achievement: Regal Ancestor Spirit."
+        text: "[[Nokron, Eternal City]]: light the six flame pillars scattered through the Ancestral Woods (each lights one obelisk by the stairs of the northern [[Hallowhorn Grounds]], north-east of the Ancestral Woods Site of Grace), then touch the glowing deer carcass. Drops [[Remembrance of the Regal Ancestor]]. Achievement: Regal Ancestor Spirit."
         tags: [remembrance, optional]
         get: ["Remembrance of the Regal Ancestor"]
       - name: "Valiant Gargoyles"
@@ -494,6 +498,7 @@ sections:
   - id: ainsel-lake-of-rot
     title: "Ainsel River & Lake of Rot"
     order: 80
+    note: "The Dragonkin Soldier of Nokstella is in the southern Ainsel River (Ainsel River Well). The Lake of Rot lies beyond Nokstella in Ainsel River Main, reached by the waygate at the top of Renna's Rise once Ranni has the Fingerslayer Blade, or without her quest by the coffin on the southern lake shore of the Deeproot Depths."
     items:
       - name: "Dragonkin Soldier of Nokstella"
         text: "[[Ainsel River]]: from the Ainsel River Downstream Site of Grace drop into the river, follow it into the western ant cave and go north to the fog gate. Drops [[Frozen Lightning Spear]]. Achievement: Dragonkin Soldier of Nokstella."
@@ -528,7 +533,7 @@ sections:
         text: "[[Lux Ruins]]: in the cellar at the north-west end of the ruins, north of the Altus Plateau Site of Grace. A chest in the next room holds the [[Ritual Sword Talisman]]."
         tags: [dungeon, optional]
       - name: "Sanguine Noble"
-        text: "[[Writheblood Ruins]]: hidden beneath the ruins; nearest Site of Grace: Bridge of Iniquity."
+        text: "[[Writheblood Ruins]]: in the cellar beneath the ruins; nearest Site of Grace: Bridge of Iniquity. A chest in the room behind the boss holds the [[Bloody Helice]]."
         tags: [dungeon, optional]
       - name: "Tree Sentinel Duo"
         id: tree-sentinel-duo-altus
@@ -538,10 +543,10 @@ sections:
         wiki: "Tree Sentinel"
       - name: "Fallingstar Beast"
         id: fallingstar-beast-altus-plateau
-        text: "[[Altus Plateau]]: in the crater south of the western entrance to the [[Capital Outskirts]]; nearest Site of Grace: Outer Wall Phantom Tree. Drops Gravity Stone Fans, a Somber Smithing Stone [5] and Smithing Stones [6]."
+        text: "[[Altus Plateau]]: in the crater south of the stairs the Tree Sentinel Duo guards (the southern gate to the [[Capital Outskirts]]), south-east of the Altus Highway Junction Site of Grace; nearest Site of Grace: Outer Wall Phantom Tree. Drops Gravity Stone Fans, a Somber Smithing Stone [5] and Smithing Stones [6]."
         tags: [field, optional]
       - name: "Wormface"
-        text: "[[Altus Plateau]]: by the [[Minor Erdtree]] east of the Bower of Bounty Site of Grace (circle the tree clockwise). Drops [[Crimsonspill Crystal Tear]] and [[Speckled Hardtear]]."
+        text: "[[Altus Plateau]]: by the [[Minor Erdtree (Altus Plateau)|Minor Erdtree]] east of the Bower of Bounty Site of Grace (circle the tree clockwise). Drops [[Crimsonspill Crystal Tear]] and [[Speckled Hardtear]]."
         tags: [field, optional]
         get: ["Crimsonspill Crystal Tear", "Speckled Hardtear"]
       - name: "Godskin Apostle"
@@ -560,9 +565,14 @@ sections:
         tags: [dungeon, optional]
         get: ["Concealing Veil"]
       - name: "Godefroy the Grafted"
-        text: "[[Golden Lineage Evergaol]]: from the Altus Plateau Site of Grace go north-east into the valley and back south through the tunnel under the main road. Drops [[Godfrey Icon]] (Legendary Talismans)."
+        text: "[[Golden Lineage Evergaol]]: from the Altus Plateau Site of Grace go north-east into the valley and back south through the tunnel under the main road; the evergaol needs one [[Stonesword Key]] to activate. Drops [[Godfrey Icon]] (Legendary Talismans)."
         tags: [evergaol, optional]
         get: ["Godfrey Icon"]
+      - name: "Night's Cavalry"
+        id: night-s-cavalry-altus-plateau
+        text: "[[Altus Plateau]]: night only, on the road just south of the Altus Highway Junction Site of Grace. Drops [[Ash of War: Shared Order]]."
+        tags: [field, night, optional]
+        get: ["Ash of War: Shared Order"]
       - name: "Elemer of the Briar"
         text: "[[The Shaded Castle]]: at the very top. From the Shaded Castle Inner Gate Site of Grace work through the buildings and courtyards, then take the elevator behind the door a Cleanrot Knight comes out of. Drops [[Marais Executioner's Sword]] (Legendary Armaments) and [[Briar Greatshield]]. Achievement: Elemer of the Briar."
         tags: [great-enemy, optional]
@@ -583,7 +593,7 @@ sections:
         wiki: "Omenkiller and Miranda, the Blighted Bloom"
       - name: "Stonedigger Troll"
         id: stonedigger-troll-old-altus-tunnel
-        text: "[[Old Altus Tunnel]]: end boss. Drops [[Great Club]]."
+        text: "[[Old Altus Tunnel]] (two [[Stonesword Key]]s to enter): end boss. Drops [[Great Club]]."
         tags: [dungeon, optional]
         get: ["Great Club"]
       - name: "Crystalians"
@@ -592,20 +602,15 @@ sections:
         tags: [dungeon, optional]
         get: ["Somberstone Miner's Bell Bearing [2]"]
         wiki: "Crystalians"
-      - name: "Night's Cavalry"
-        id: night-s-cavalry-altus-plateau
-        text: "[[Altus Plateau]]: night only, on the road just south of the Altus Highway Junction Site of Grace. Drops [[Ash of War: Shared Order]]."
-        tags: [field, night, optional]
-        get: ["Ash of War: Shared Order"]
       - name: "Erdtree Burial Watchdog"
         id: erdtree-burial-watchdog-wyndham
         text: "[[Wyndham Catacombs]]: end boss. Drops [[Glovewort Picker's Bell Bearing [1]]]."
         tags: [dungeon, optional]
         get: ["Glovewort Picker's Bell Bearing [1]"]
       - name: "Perfumer Tricia & Misbegotten Warrior"
-        text: "[[Unsightly Catacombs]]: end boss pair behind the last door on the lowest level. The catacombs are in the cliff below the Perfumer's Ruins and need a [[Stonesword Key]] to enter. Drops [[Perfumer Tricia]] (spirit ashes)."
+        text: "[[Unsightly Catacombs]]: end boss pair behind the last door on the lowest level. The catacombs are in the cliff below the Perfumer's Ruins and need two [[Stonesword Key]]s to enter. Drops the [[Perfumer Tricia Ashes]]."
         tags: [dungeon, optional]
-        get: ["Perfumer Tricia"]
+        get: ["Perfumer Tricia Ashes"]
         wiki: "Perfumer Tricia"
 
   - id: mt-gelmir
@@ -636,7 +641,7 @@ sections:
         tags: [dungeon, optional]
         get: ["Bloodhound Knight Floh"]
       - name: "Kindred of Rot"
-        text: "[[Seethewater Cave]]: end boss pair. Drops [[Kindred of Rot's Exultation]]."
+        text: "[[Seethewater Cave]] (two [[Stonesword Key]]s to enter): end boss pair. Drops [[Kindred of Rot's Exultation]]."
         tags: [dungeon, optional]
         get: ["Kindred of Rot's Exultation"]
       - name: "Demi-Human Queen Margot"
@@ -652,16 +657,17 @@ sections:
         text: "[[Volcano Manor]]: wanders the lava islands below the manor; from the Temple of Eiglay Site of Grace go west down the stairs, take the elevator down and drop off the ledge to the east. Drops a [[Dragon Heart]]."
         tags: [field, dragon, optional]
         get: ["Dragon Heart (Magma Wyrm, Volcano Manor)"]
-        verify: "Fextralife and RTH list it as a boss; wiki.gg calls it the one non-boss Magma Wyrm. Check for a boss health bar."
+        note: "No boss health bar: a unique enemy that does not respawn. Listed because some boss guides count it; it is not a boss fight."
       - name: "Godskin Noble"
         id: godskin-noble-volcano-manor
-        text: "[[Volcano Manor]]: in the church at the top of the prison town. From the Guest Hall Site of Grace cross the lava and rooftops east, ride the cage elevator, lower the drawbridge to the Prison Town Church Site of Grace and climb into the church. Drops [[Godskin Stitcher]], [[Noble Presence]] and the [[Serpent's Amnion]]. Achievement: Godskin Noble."
+        text: "[[Volcano Manor]]: in the church at the top of the prison town. From the Guest Hall Site of Grace cross the lava and rooftops east, ride the cage elevator, lower the drawbridge to the Prison Town Church Site of Grace and climb into the church. Drops [[Godskin Stitcher]] and [[Noble Presence]]; afterwards pick up the [[Serpent's Amnion]] from the altar at the back of the church (needed for [[Rya]]'s quest). Achievement: Godskin Noble."
         tags: [great-enemy, optional]
         get: ["Godskin Stitcher", "Noble Presence", "Serpent's Amnion"]
       - name: "Rykard, Lord of Blasphemy"
         text: "[[Volcano Manor]]: through the gate south of the Audience Pathway Site of Grace (end of the manor, or Tanith's teleport after her three contracts). Pick up the [[Serpent-Hunter]] at the entrance; the first phase is the God-Devouring Serpent. Drops [[Remembrance of the Blasphemous]] and [[Rykard's Great Rune]]. Achievement: Shardbearer Rykard."
         tags: [remembrance, optional]
         get: ["Remembrance of the Blasphemous", "Rykard's Great Rune"]
+        note: "Point of no return for the Volcano Manor: beating Rykard ends [[Tanith]]'s questline and locks every assassination contract you have not finished (the last one, Juno Hoslow, only opens once you reach the Mountaintops of the Giants), along with parts of [[Rya]]'s, [[Knight Bernahl]]'s and [[Patches]]' quests. Finish them first if you want their rewards."
 
   - id: capital-outskirts
     title: "Capital Outskirts"
@@ -702,14 +708,14 @@ sections:
         text: "[[Capital Outskirts]]: a lone Commoner standing still among the pits on the battlefield just south-west of the Outer Wall Battleground Site of Grace turns into Margit when you come close. Drops [[Viridian Amber Medallion +1]]."
         tags: [field, optional]
         get: ["Viridian Amber Medallion +1"]
-        verify: "RTH and scripterswar list it as a boss; Fextralife calls it a non-boss variant and wiki.gg says it does not count as a boss fight. Check for a boss health bar."
+        note: "Not counted as a boss fight by Fextralife or wiki.gg (an ambush you can run from); listed because some boss guides include it."
         wiki: "Margit, The Fell Omen"
       - name: "Valiant Gargoyle"
         id: valiant-gargoyle-capital-outskirts
         text: "[[Capital Outskirts]]: drops down at the top of the long staircase north-east of the Outer Wall Phantom Tree Site of Grace. Drops [[Gargoyle's Great Axe]]."
         tags: [field, optional]
         get: ["Gargoyle's Great Axe"]
-        verify: "Fextralife, RTH and scripterswar list it; wiki.gg files it as a regular enemy. Check for a boss health bar."
+        note: "No boss health bar: a unique enemy that does not respawn. Listed because some boss guides count it; it is not a boss fight."
 
   - id: leyndell
     title: "Leyndell, Royal Capital"
@@ -738,14 +744,14 @@ sections:
         text: "[[Leyndell, Royal Capital]]: appears and patrols the main avenue just outside the gateway south-east of the Avenue Balcony Site of Grace. Drops a [[Lord's Rune]]."
         tags: [field, optional]
         missable: "Only in the Royal Capital: gone once Maliketh is defeated."
-        verify: "Fextralife and RTH list this as a boss; wiki.gg files it as a regular enemy (no boss fight). Check for a boss health bar."
+        note: "No boss health bar: a unique enemy that does not respawn. Listed because some boss guides count it; it is not a boss fight."
       - name: "Valiant Gargoyle"
         id: valiant-gargoyle-leyndell
         text: "[[Leyndell, Royal Capital]]: praying with Oracle Envoys in front of an Erdtree sapling, right outside the West Capital Rampart Site of Grace (south door). Drops [[Gargoyle's Halberd]]."
         tags: [field, optional]
         get: ["Gargoyle's Halberd"]
         missable: "Only in the Royal Capital: gone once Maliketh is defeated."
-        verify: "Fextralife, RTH and scripterswar list it; wiki.gg files it as a regular enemy. Check for a boss health bar."
+        note: "No boss health bar: a unique enemy that does not respawn. Listed because some boss guides count it; it is not a boss fight."
 
   - id: deeproot-depths
     title: "Deeproot Depths"
@@ -762,7 +768,7 @@ sections:
         wiki: "Fia's champions"
       - name: "Lichdragon Fortissax"
         text: "[[Deeproot Depths]]: part of [[Fia]]'s quest. At the Prince of Death's Throne Site of Grace give Fia the [[Cursemark of Death]], talk to her until she sleeps by Godwyn, reload the area and choose 'Enter the Deathbed Dream' on her. Drops [[Remembrance of the Lichdragon]]. Achievement: Lichdragon Fortissax."
-        tags: [remembrance, optional]
+        tags: [remembrance, dragon, optional]
         get: ["Remembrance of the Lichdragon"]
         missable: "Lost if you kill Fia before her quest ends."
       - name: "Erdtree Avatar"
@@ -770,14 +776,14 @@ sections:
         text: "[[Deeproot Depths]]: patrols the water south-west of the Great Waterfall Crest Site of Grace. Drops [[Staff of the Avatar]]."
         tags: [field, optional]
         get: ["Staff of the Avatar"]
-        verify: "Fextralife and RTH list this as a boss; wiki.gg files it as a regular enemy (no boss fight). Check for a boss health bar."
+        note: "No boss health bar: a unique enemy that does not respawn. Listed because some boss guides count it; it is not a boss fight."
 
   - id: mohgwyn-palace
     title: "Mohgwyn Palace"
     order: 130
     items:
       - name: "Mohg, Lord of Blood"
-        text: "[[Mohgwyn Palace]]: end boss; take the elevator on the right past the Dynasty Mausoleum Midpoint Site of Grace. Reach the palace through [[White Mask Varre]]'s quest or the waygate in the [[Consecrated Snowfield]]. Drops [[Remembrance of the Blood Lord]] and [[Mohg's Great Rune]]. Must be dead (with Radahn) to enter Shadow of the Erdtree. Achievement: Shardbearer Mohg."
+        text: "[[Mohgwyn Palace]]: end boss; take the elevator on the right past the Dynasty Mausoleum Midpoint Site of Grace. Reach the palace through [[White Mask Varré]]'s quest or the waygate in the [[Consecrated Snowfield]]. Drops [[Remembrance of the Blood Lord]] and [[Mohg's Great Rune]]. Must be dead (with Radahn) to enter Shadow of the Erdtree. Achievement: Shardbearer Mohg."
         tags: [remembrance, required]
         get: ["Remembrance of the Blood Lord", "Mohg's Great Rune"]
 
@@ -815,7 +821,7 @@ sections:
         get: ["Crimson Bubbletear", "Cerulean Crystal Tear (Mountaintops)"]
       - name: "Death Rite Bird"
         id: death-rite-bird-mountaintops
-        text: "[[Mountaintops of the Giants]]: on the middle ledge west of the Castle Sol Main Gate Site of Grace (or down from the Snow Valley Ruins Overlook); unlike the others it is there day and night. Drops [[Death Ritual Spear]]."
+        text: "[[Mountaintops of the Giants]]: on the middle ledge west of the Castle Sol Main Gate Site of Grace (or down from the Snow Valley Ruins Overlook); unlike the other base-game Death Rite Birds it is there day and night. Drops [[Death Ritual Spear]]."
         tags: [field, optional]
         get: ["Death Ritual Spear"]
       - name: "Roundtable Knight Vyke"
@@ -827,7 +833,7 @@ sections:
         tags: [great-enemy, optional]
         get: ["Veteran's Prosthesis"]
       - name: "Godskin Apostle & Godskin Noble"
-        text: "[[Spiritcaller Cave]] (Mountaintops): end boss; a Spirit-Caller Snail summons the Godskin Apostle and then the Godskin Noble, one after the other. Drops [[Godskin Swaddling Cloth]] and [[Black Flame Ritual]]."
+        text: "[[Spiritcaller Cave]] (Mountaintops; two [[Stonesword Key]]s to enter): end boss; a Spirit-Caller Snail summons the Godskin Apostle and then the Godskin Noble, one after the other. Drops [[Godskin Swaddling Cloth]] and [[Black Flame Ritual]]."
         tags: [dungeon, optional]
         get: ["Godskin Swaddling Cloth", "Black Flame Ritual"]
         wiki: "Godskin Apostle and Godskin Noble"
@@ -850,7 +856,7 @@ sections:
         text: "[[Mountaintops of the Giants]]: in a nook on the cliff north-west of the Snow Valley Ruins Overlook Site of Grace, overlooking [[Castle Sol]]. Drops [[Helphen's Steeple]] and a [[Deathroot]]."
         tags: [field, optional]
         get: ["Helphen's Steeple", "Deathroot (Castle Sol Graveyard)"]
-        verify: "Fextralife, RTH and scripterswar list it as a boss; wiki.gg says this Mariner has no boss health bar."
+        note: "No boss health bar: a unique enemy that does not respawn. Listed because some boss guides count it; it is not a boss fight."
 
   - id: consecrated-snowfield
     title: "Consecrated Snowfield"
@@ -881,7 +887,7 @@ sections:
         tags: [dungeon, optional]
         get: ["Rotten Gravekeeper Cloak"]
       - name: "Misbegotten Crusader"
-        text: "[[Cave of the Forlorn]] (Consecrated Snowfield): end boss. Drops [[Golden Order Greatsword]] (Legendary Armaments)."
+        text: "[[Cave of the Forlorn]] (Consecrated Snowfield; two [[Stonesword Key]]s to enter): end boss. Drops [[Golden Order Greatsword]] (Legendary Armaments)."
         tags: [dungeon, optional]
         get: ["Golden Order Greatsword"]
       - name: "Astel, Stars of Darkness"
@@ -919,6 +925,7 @@ sections:
         text: "[[Crumbling Farum Azula]]: up the stairs from the Beside the Great Bridge Site of Grace, just before Maliketh's fog gate. Drops the [[Malformed Dragon Set]]."
         tags: [field, optional]
         get: ["Malformed Dragon Set"]
+        note: "No boss health bar: a unique enemy that does not respawn. Listed because some boss guides count it; it is not a boss fight."
       - name: "Dragonlord Placidusax"
         text: "[[Crumbling Farum Azula]]: hidden arena. From the Beside the Great Bridge Site of Grace ride the elevator down into the church, leave it, drop to the platform below the edge by the trees, follow the path to a stone niche without bones and choose 'Lie down'. Drops [[Remembrance of the Dragonlord]]. Achievement: Dragonlord Placidusax."
         tags: [remembrance, dragon, optional]
@@ -1034,13 +1041,14 @@ sections:
         tags: [npc, optional]
         get: ["Ymir's Bell Bearing", "Maternal Staff", "High Priest Set"]
       - name: "Curseblade Labirith"
-        text: "[[Bonny Gaol]]: across the bridge south-west of [[Bonny Village]]; go down into the gaol to the level with the bridge of cracked pots. Turns invisible during the fight. Drops [[Curseblade Meera]] (spirit ashes)."
+        text: "[[Bonny Gaol]]: across the wooden bridge south of [[Bonny Village]]; go down into the gaol to the level with the bridge of cracked pots. Turns invisible during the fight. Drops [[Curseblade Meera]] (spirit ashes)."
         tags: [dungeon, optional]
         get: ["Curseblade Meera"]
       - name: "Dryleaf Dane"
         text: "[[Moorth Ruins]]: stands next to the Moorth Ruins Site of Grace; perform the 'May the Best Win' gesture (from the [[Monk's Missive]]) in front of him to start the duel. Drops [[Dane's Hat]] and [[Dryleaf Arts]]."
         tags: [npc, optional]
         get: ["Dane's Hat", "Dryleaf Arts"]
+        missable: "Duel him before you burn the Sealing Tree in the [[Ancient Ruins of Rauh]]: at the latest when you enter the fight against [[Needle Knight Leda]] and her allies in [[Enir-Ilim]] he leaves Moorth Ruins for good, and the duel rewards ([[Dryleaf Arts]] and [[Dane's Hat]]) are lost."
         wiki: "Dryleaf Dane (Boss)"
       - name: "Rakshasa"
         text: "[[Eastern Nameless Mausoleum]] (Scadu Altus): under the overhanging cliff at the far end of the eastern waterfall; from the Recluses' River Downstream Site of Grace circle the plateau clockwise. Drops [[Rakshasa's Great Katana]] and the [[Rakshasa Set]]."
@@ -1126,6 +1134,7 @@ sections:
         text: "[[Charo's Hidden Grave]]: from the Charo's Hidden Grave Site of Grace go east to a pool, then follow the water south. Drops [[Tibia's Cookbook]]."
         tags: [field, optional]
         get: ["Tibia's Cookbook"]
+        verify: "Fextralife lists it under bosses but says it has no boss health bar (it does not respawn); wiki.gg gives it a boss infobox yet leaves it out of its boss list by region. Check for a boss health bar."
 
   - id: stone-coffin
     title: "Stone Coffin Fissure"
@@ -1208,9 +1217,9 @@ sections:
     dlc: true
     items:
       - name: "Needle Knight Leda & Allies"
-        text: "[[Enir-Ilim]]: red summon sign east of the Cleansing Chamber Anteroom Site of Grace; gold signs there let you summon helpers. Which of Leda's companions fight with her depends on what you did in their quests. Drops [[Leda's Sword]]."
+        text: "[[Enir-Ilim]]: red summon sign east of the Cleansing Chamber Anteroom Site of Grace; gold signs there let you summon helpers. Which of Leda's companions fight with her depends on what you did in their quests. Drops [[Leda's Sword]]; afterwards pick up [[Leda's Armor]] from her body and [[Dane's Footwork]] from [[Dryleaf Dane]]'s body in the same hall."
         tags: [npc, required]
-        get: ["Leda's Sword"]
+        get: ["Leda's Sword", "Leda's Armor", "Dane's Footwork"]
         wiki: "Leda and Allies Boss"
       - name: "Promised Consort Radahn"
         text: "[[Enir-Ilim]]: up the stairs from the Divine Gatefront Staircase Site of Grace; the final boss of Shadow of the Erdtree. Drops [[Remembrance of a God and a Lord]]."

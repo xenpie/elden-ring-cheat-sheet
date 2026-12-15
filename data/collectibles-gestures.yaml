@@ -6,8 +6,8 @@ sections:
     wiki: Gestures
     order: 80
     note: >-
-      52 gestures (47 base game, 5 DLC), in the order of the in-game gesture menu. The first
-      twelve are known from the start. Fextralife has no page per gesture, so every entry
+      52 gestures (47 base game, 5 DLC), in the order of the in-game gesture menu. Twelve
+      of them are known from the start. Fextralife has no page per gesture, so every entry
       links to the Gestures page.
     items:
       - name: Point Forwards
@@ -51,7 +51,7 @@ sections:
         text: "Known from the start of the game."
       - name: Triumphant Delight
         wiki: Gestures
-        text: "[[Stormhill]]: strike [[Iron Fist Alexander]] where he is stuck in the ground to free him. If you missed him there, he is stuck again on the cliffs west of [[Jarburg]] in Liurnia."
+        text: "[[Stormhill]]: strike [[Iron Fist Alexander]] where he is stuck in the ground to free him. If you missed him there, he is stuck again on the cliffs above [[Jarburg]] in Liurnia (south of the Carian Study Hall); there you must throw an [[Oil Pot]] at him before hitting him."
         missable: "Lost if the Radahn Festival starts before you free him in Stormhill and you then reach Mt. Gelmir before finding him by Jarburg."
       - name: Fancy Spin
         wiki: Gestures
@@ -65,12 +65,14 @@ sections:
         wiki: Gestures
         text: "[[Church of Elleh]] (Limgrave): after hearing the strangely human howl at the [[Mistwood Ruins]], ask [[Merchant Kalé]] about it. You need it to recruit Blaidd against [[Bloodhound Knight Darriwil]]."
         missable: "Lost if Kalé dies first, or if you reach the Altus Plateau without having heard the howl."
+        verify: "wiki.gg says killing Kalé loses the gesture; Fextralife lists Finger Snap among his drops when he is killed."
       - name: Rallying Cry
         wiki: Gestures
         text: "Known from the start of the game."
       - name: Heartening Cry
         wiki: Gestures
-        text: "[[Redmane Castle]] (Caelid): talk to [[Witch-Hunter Jerren]] on the podium when the Radahn Festival begins, before the Radahn fight; speak to him again after his speech."
+        text: "[[Redmane Castle]] (Caelid): talk to [[Witch-Hunter Jerren]] on the podium when the Radahn Festival begins, before the Radahn fight, and stay until he has finished speaking after the cutscene."
+        verify: "Probably lost if you defeat Starscourge Radahn without hearing Jerren's festival speech, but neither wiki states it."
       - name: Bow
         wiki: Gestures
         text: "Known from the start of the game."
@@ -80,8 +82,8 @@ sections:
         missable: "Lost if you defeat [[Starscourge Radahn]] without speaking to her."
       - name: As You Wish
         wiki: Gestures
-        text: "[[Liurnia of the Lakes]]: give [[Hyetta|Lightseeker Hyetta]] her first [[Shabriri Grape]]; she waits near the Lake-Facing Cliffs grace by the [[Church of Irith]]."
-        missable: "Lost if you kill Hyetta before giving her a grape."
+        text: "[[Liurnia of the Lakes]]: give [[Hyetta|Lightseeker Hyetta]] her first [[Shabriri Grape]]; she waits near the Lake-Facing Cliffs grace by the [[Church of Irith]]. She only appears once you have taken [[Irina's Letter]] from [[Irina]] by the [[Bridge of Sacrifice]] (rest at the grace if she is not there yet)."
+        missable: "Lost if you kill Irina yourself (Hyetta then never appears) or kill Hyetta before giving her a grape."
       - name: My Thanks
         wiki: Gestures
         text: "[[Volcano Manor]]: after defeating [[Rykard, Lord of Blasphemy]], go to the end of the hallway where the manor's apparition stood."
@@ -110,7 +112,11 @@ sections:
         missable: "Lost if you interrupt the oath and kill him."
       - name: Fire Spur Me
         wiki: Gestures
-        text: "[[Liurnia of the Lakes]]: interact with the fire braziers in a Fire Monk camp, either the one southeast of the [[Church of Vows]] or the one in southern Liurnia below the Scenic Isle grace."
+        text: "[[Liurnia of the Lakes]]: interact with the fire braziers in a Fire Monk camp, either the one southeast of the [[Church of Vows]] or the one on the clifftop south of the Scenic Isle grace, above the [[Lakeside Crystal Cave]] (ride the spiritspring northwest of the Liurnia Lake Shore grace up and follow the plateau west)."
+      - name: The Ring
+        wiki: Gestures
+        text: "Pre-order bonus for the base game. Without it, defeat a boss in co-op together with a player who has it from the pre-order."
+        missable: "Without the pre-order it needs online play."
       - name: Erudition
         wiki: Gestures
         text: "[[Church of Irith]] (Liurnia): give [[Thops]] your spare [[Academy Glintstone Key]]. Worn with a glintstone crown it solves the [[Converted Fringe Tower]] puzzle."
@@ -157,7 +163,7 @@ sections:
       - name: Sitting Sideways
         wiki: Gestures
         text: "[[Stormhill Shack]]: talk to [[Roderika]] until she teaches it."
-        missable: "Lost if you reach the Roundtable Hold before talking to her at the shack."
+        missable: "Lost if you defeat [[Godrick the Grafted]] or rest at a grace in Liurnia before talking to her at the shack: she then moves to the Roundtable Hold on her own."
       - name: Dejection
         wiki: Gestures
         text: "Known from the start of the game."
@@ -172,10 +178,6 @@ sections:
         wiki: Gestures
         text: "[[Boilprawn Shack]] (Liurnia): buy a Boiled Prawn from [[Blackguard Big Boggart]], then walk away."
         missable: "Boggart sells prawns only after you buy [[Rya's Necklace]] from him, which needs [[Rya]] to have asked for it while she is in Liurnia. Lost if you join Volcano Manor before that, or if Boggart dies first."
-      - name: The Ring
-        wiki: Gestures
-        text: "Pre-order bonus for the base game. Without it, defeat a boss in co-op together with a player who has it from the pre-order."
-        missable: "Without the pre-order it needs online play."
       - name: Ring of Miquella
         wiki: Gestures
         dlc: true
@@ -184,7 +186,7 @@ sections:
       - name: May the Best Win
         wiki: Gestures
         dlc: true
-        text: "[[Scadu Altus]]: on the ground near the Highroad Cross grace. Perform it next to [[Dryleaf Dane]] at the Moorth Ruins grace to challenge him."
+        text: "[[Scadu Altus]]: pick up the [[Monk's Missive]] on the ground next to the Highroad Cross grace; the gesture comes with it. Perform it next to [[Dryleaf Dane]] at the Moorth Ruins grace to challenge him."
       - name: The Two Fingers
         wiki: Gestures
         dlc: true
