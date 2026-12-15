@@ -1507,7 +1507,7 @@ sections:
     order: 70
     dlc: true
     level: "RL 145-165, +24-25 / +10, Scadutree Blessing 12-14, Revered Spirit Ash Blessing 7-8"
-    note: "Rauh Base: through the cave and poison swamp north of Moorth Ruins (Scadu Altus). Ancient Ruins of Rauh: only over the bridge from the Shadow Keep's West Rampart grace (the Imbued Sword Key sending gate west of Highroad Cross drops you at an isolated pool in the southern ruins, good only for an early Verdigris Discus; the rest of the ruins cannot be reached from there). **Before burning the Sealing Tree behind Romina, finish every questline step listed in this tab.**"
+    note: "Rauh Base: through the cave and poison swamp north of Moorth Ruins (Scadu Altus). Ancient Ruins of Rauh: only over the bridge from the Shadow Keep's West Rampart grace (the Imbued Sword Key sending gate west of Highroad Cross drops you at an isolated pool in the southern ruins, good only for an early Verdigris Discus; the rest of the ruins cannot be reached from there). **The Sealing Tree behind Romina leads to Enir-Ilim, where the questlines end: finish every questline step listed in this tab before you walk up to Leda there.**"
     groups:
       - id: rauh-base-entry
         title: Rauh Base and the map
