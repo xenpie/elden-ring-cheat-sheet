@@ -47,9 +47,8 @@ sections:
             missable: "Lost if Sellen, Miriel and Seluvis all die before any of them receives the Conspectus Scroll."
             verify: "wiki.gg says Count Ymir (DLC) also accepts scrolls, which would keep this obtainable after Sellen, Miriel and Seluvis are dead; Fextralife does not confirm."
           - name: Comet
-            text: "[[Academy of Raya Lucaria]]: in the passage leading to the Debate Parlor, strike the empty bookcase; it is an illusory wall hiding the spell."
+            text: "[[Academy of Raya Lucaria]]: in the passage leading to the Debate Parlor, strike the empty bookcase; it is an illusory wall hiding a chest with the spell."
             note: "INT 52, 1 slot"
-            verify: "Fextralife's Academy walkthrough puts Comet in a chest in this hidden room; wiki.gg's Comet page says it is on a corpse."
           - name: Shard Spiral
             text: "[[Academy of Raya Lucaria]]: sold by [[Sorceress Sellen]] for 8,000 runes once you take her side against [[Witch-Hunter Jerren]] in the Grand Library, late in her quest."
             note: "INT 27, 1 slot"
@@ -445,9 +444,8 @@ sections:
             text: "[[Church of Vows]] (Liurnia): sold by [[Miriel, Pastor of Vows]] for 4,000 runes."
             note: "FAI 24, 1 slot"
           - name: Blessing of the Erdtree
-            text: "[[Leyndell, Royal Capital]]: near the Queen's Bedchamber grace."
+            text: "[[Leyndell, Royal Capital]]: near the Queen's Bedchamber grace. If you never took it, the same spot in the Ashen Capital gives it together with [[Erdtree Heal]]."
             note: "FAI 38, 1 slot"
-            missable: "Lost once [[Maliketh, the Black Blade]] is defeated and Leyndell turns to ash."
           - name: "Aspects of the Crucible: Breath"
             text: "[[Volcano Manor]]: at the end of [[Tanith]]'s quest she sits devouring Rykard's corpse in his arena; kill her and her Crucible Knight invades. Defeat him for the spell."
             note: "FAI 27, 1 slot"
@@ -628,7 +626,6 @@ sections:
             text: "[[Roundtable Hold]] / [[Church of Vows]]: give the [[Ancient Dragon Prayerbook]] to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]], then buy it for 10,000 runes."
             note: "FAI 26, 1 slot"
             missable: "Lost if Corhyn and Miriel both die before either receives the prayerbook."
-            verify: "Price: wiki.gg lists 10,500 runes (item page and prayerbook table); Fextralife and other guides list 10,000."
           - name: Lansseax's Glaive
             text: "[[Altus Plateau]]: dropped by [[Ancient Dragon Lansseax]] at her final spot, south of the Rampartside Path grace outside the wall of the Capital Outskirts."
             note: "FAI 40, 1 slot"

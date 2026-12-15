@@ -149,7 +149,6 @@ sections:
             tags: [armor, weapon]
             get: ["Godrick Soldier Set", "Lordsworn's Straight Sword", "Warpick", "Heavy Crossbow", "Brass Shield", "Lordsworn's Shield", "Partisan", "Gilded Greatshield", "Godrick Knight Set", "Godrick Foot Soldier Set"]
             farm: "Gatefront Ruins, rest at the Gatefront grace to respawn the camp. Weapons are 2% drops from soldiers wielding them (Lordsworn's Shield 1.5-2%; four soldiers around the campfires south of the grace carry the Brass Shield; one greatshield soldier stands just south of the grace, others at the western and southern entrances); the Partisan and the Gilded Greatshield are 4% each from the knight; armor pieces are low-chance drops."
-            verify: "Lordsworn's Shield drop chance: wiki.gg says 2%, Fextralife 1.5%."
       - id: limgrave-agheel-lake-north
         title: Agheel Lake North
         wiki: Limgrave
@@ -1464,7 +1463,6 @@ sections:
             tags: [weapon]
             get: ["Weathered Straight Sword", "Torchpole"]
             farm: "Both about 2%. Commoners: from the Secluded Cell grace climb the ramp west toward the Living Jars, turn back along the wooden walkway on the wall, hop onto the thin golden ledge and go in through the window; a storeroom further on holds about ten sleeping Commoners. Torchpole: one torch soldier waits up the wooden stairs by the Stormveil Cliffside grace (fight him away from the edge), three more in the courtyard east of the Liftside Chamber grace."
-            verify: "The wikis disagree on the Weathered Straight Sword drop rate: Fextralife gives 2%, wiki.gg 4%."
       - id: stormveil-later
         title: "Stormveil Castle: later visits"
         wiki: Stormveil Castle

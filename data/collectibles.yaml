@@ -747,7 +747,6 @@ sections:
             wiki: Seedbed Curse
             text: "[[Leyndell, Royal Capital]]: from the East Capital Rampart grace go south through the building, take the lift down, enter the next building, climb the ladder and stairs; on a seated corpse on the top floor."
             missable: "Gone once you defeat [[Maliketh, the Black Blade]]."
-            verify: "Neither wiki says outright that this curse is gone in the Ashen Capital; Fextralife only says in general that everything in Leyndell outside the Erdtree Sanctuary building is lost, and the East Capital Rampart grace itself stays reachable."
           - name: Seedbed Curse (Leyndell Roundtable Hold)
             wiki: Seedbed Curse
             text: "[[Leyndell, Royal Capital]]: in the ruined copy of the Roundtable Hold near the Fortified Manor (West Capital Rampart side), on a body strapped to a chair in the room that matches the Dung Eater's room."
@@ -1010,7 +1009,6 @@ sections:
           - name: "Imp Seal: Gaol Cave"
             wiki: Gaol Cave
             text: "[[Gaol Cave]] (in the scarlet rot lake east of [[Fort Gael]]): **2 keys**. Opens the dungeon, which holds a Stonesword Key in one of its cells and the [[Frenzied Duelist]] boss."
-            verify: "Fextralife (Gaol Cave and Pillory Shield pages) says two Stonesword Keys; wiki.gg's Wakizashi page says the cave needs one."
           - name: "Imp Seal: Deep Siofra Well lift"
             wiki: Deep Siofra Well
             text: "[[Siofra River]]: **2 keys**. The lift platform at the north-eastern end of the river, past the torch-lined stairs to the [[Hallowhorn Grounds]]; it rides up to the [[Deep Siofra Well]] in [[Greyoll's Dragonbarrow]]."

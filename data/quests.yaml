@@ -1166,7 +1166,6 @@ sections:
         text: "Get a Seedbed Curse. The earliest is in [[Leyndell, Royal Capital]]: from the East Capital Rampart grace go south past the Oracle Envoys, take the lift down, enter the next building to the west and climb to the top floor (corpse in a chair). Others: the alternate Roundtable Hold in Leyndell (in the Dung Eater's room), Boggart at the end of his quest, behind the imp statue seal (2 Stonesword Keys) in the [[Volcano Manor]], and two in [[Elphael, Brace of the Haligtree]]."
         tags: [key, missable]
         missable: "Take both Leyndell curses before you defeat Maliketh: in the Ashen Capital the East Capital Rampart one is gone and the one in the ruined Roundtable Hold moves (under a wooden shack guarded by a gargoyle outside that building). Only six exist and he needs five."
-        verify: "No wiki states outright that the East Capital Rampart curse disappears in the Ashen Capital; Fextralife only confirms that the Roundtable-copy curse moves once the Erdtree burns."
       - id: 2
         text: "Roundtable Hold: walk up to the [[Dung Eater]] with a Seedbed Curse in your inventory. He gives you the [[Sewer-Gaol Key]]."
         tags: [npc, key]

@@ -1131,8 +1131,7 @@ sections:
         text: "[[Siofra River]]: enemy drop from the singing [[Ancestral Follower Shaman]]s in the Ancestral Woods (the area is reached through [[Nokron, Eternal City]])."
         parts:
           - name: Shining Horned Headband
-            text: "Reported as a guaranteed drop from one particular shaman: the one singing in the small ruins north-east of the [[Ancestral Woods]] Site of Grace, west of the Hallowhorn Grounds."
-            verify: "wiki.gg instead lists a 1.5% random drop from any shaman; Fextralife says this one shaman always drops it."
+            text: "A guaranteed one-time drop from one particular shaman: the one singing in the small ruins north-east of the [[Ancestral Woods]] Site of Grace, west of the Hallowhorn Grounds."
           - name: Shaman Furs
           - name: Shaman Leggings
         farm: "Shamans near the [[Ancestral Woods]] Site of Grace; low drop chance, use Discovery."

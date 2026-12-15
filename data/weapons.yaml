@@ -60,7 +60,6 @@ sections:
         text: "[[Lake of Rot]]: in a chest in the small shrine at the bottom of the [[Grand Cloister]], west of the Grand Cloister grace; a large group of [[Kindred of Rot]] guards it."
       - name: "Wakizashi"
         text: "[[Caelid]]: [[Gaol Cave]] (the entrance needs two [[Stonesword Key]]s). Pull the lever that unlocks the cells, then go right and left: it is on a corpse in the second cell on the left."
-        verify: "Fextralife (Gaol Cave and Pillory Shield pages) says two Stonesword Keys; wiki.gg's Wakizashi page says the cave needs one."
       - name: "Fire Knight's Shortsword"
         dlc: true
         text: "[[Shadow Keep]]: 4% drop from the dagger-wielding [[Fire Knight]]s."
@@ -117,7 +116,6 @@ sections:
       - name: "Regalia of Eochaid"
         tags: [somber]
         text: "[[Caelid]]: on a cliff ledge behind the boss room of [[Gaol Cave]] (the cave entrance needs two [[Stonesword Key]]s; defeat the [[Frenzied Duelist]], then leave through the tunnel on the south-west side of the arena instead of taking the shortcut back), above the beach on the Limgrave-Caelid border east of the [[Third Church of Marika]]. Keyless alternative: reach the top of that cliff with a series of tricky [[Torrent]] jumps up the reddish rock face south-east of the Third Church of Marika, then drop down to the ledge."
-        verify: "Fextralife (Gaol Cave and Pillory Shield pages) says two Stonesword Keys for the cave entrance; wiki.gg's Wakizashi page says the cave needs one."
       - name: "Rotten Crystal Sword"
         tags: [somber]
         text: "[[Elphael, Brace of the Haligtree]]: from the Elphael Inner Wall grace go down the steps and climb over the tree roots and rubble on the left; the sword is in a chest guarded by three [[Crystalian]]s (lure them one at a time into the hallway)."
@@ -137,7 +135,6 @@ sections:
       - name: "Weathered Straight Sword"
         text: "2% drop from [[Commoner]]s, e.g. in [[Stormveil Castle]]."
         farm: "[[Stormveil Castle]]: from the Secluded Cell grace head west up the ramp toward the [[Living Jar]]s, turn around and follow the wooden walkway along the wall, jump to the narrow golden ledge and go through the window; the path leads up to a storeroom with about ten sleeping Commoners. Clear them, warp back to the grace and repeat. Drop chance 2%. Earlier option: [[Ailing Village]] ([[Weeping Peninsula]])."
-        verify: "The wikis disagree on the drop rate: Fextralife gives 2%, wiki.gg 4%."
       - name: "Stone-Sheathed Sword"
         dlc: true
         tags: [somber]
@@ -148,13 +145,11 @@ sections:
         tags: [somber]
         text: "Bring the [[Stone-Sheathed Sword]] (or the [[Sword of Light]]) to the lower of the two remaining sword altars: [[Ruins of Unte]] if you took the sword at [[Fog Rift Catacombs]]; Fog Rift Catacombs if you took it at Ruins of Unte or [[Ancient Ruins of Rauh]]."
         note: "You can switch between Light and Darkness at their altars as often as you like, but only one of the three forms exists at a time."
-        verify: "Sword taken at Ancient Ruins of Rauh: Fextralife and wiki.gg's Stone-Sheathed Sword page give Darkness at Fog Rift Catacombs and Light at Ruins of Unte; wiki.gg's Sword of Light and Sword of Darkness pages say the reverse."
       - name: "Sword of Light"
         dlc: true
         tags: [somber]
         text: "Bring the [[Stone-Sheathed Sword]] (or the [[Sword of Darkness]]) to the higher of the two remaining sword altars: [[Ancient Ruins of Rauh]] if you took the sword at [[Fog Rift Catacombs]] or [[Ruins of Unte]]; Ruins of Unte if you took it at Ancient Ruins of Rauh."
         note: "You can switch between Light and Darkness at their altars as often as you like, but only one of the three forms exists at a time."
-        verify: "Sword taken at Ancient Ruins of Rauh: Fextralife and wiki.gg's Stone-Sheathed Sword page give Light at Ruins of Unte and Darkness at Fog Rift Catacombs; wiki.gg's Sword of Light and Sword of Darkness pages say the reverse."
       - name: "Velvet Sword of St. Trina"
         dlc: true
         wiki: "Velvet Sword of St Trina"
@@ -1465,7 +1460,6 @@ sections:
         farm: "[[Altus Plateau]]: [[Perfumer's Grotto]]. Go further down from the Perfumer's Grotto grace: one of the two Perfumers patrolling the lower area and the one sitting by the giant Miranda sprout carry the shield. With the DLC, the Perfumers around [[Moorth Ruins]] ([[Scadu Altus]]) have the higher 4% chance. Drop chance 2% (base game) / 4% (DLC)."
       - name: "Pillory Shield"
         text: "[[Gaol Cave]] ([[Caelid]]): the entrance needs two [[Stonesword Key]]s. Pull the lever that opens all the cells, drop down forwards from the lever platform and turn left; the shield is in an opened cell on the left, together with an [[Old Fang]]."
-        verify: "Fextralife (Gaol Cave and Pillory Shield pages) says two Stonesword Keys; wiki.gg's Wakizashi page says the cave needs one."
       - name: "Red Thorn Roundshield"
         text: "Starting shield of the [[Samurai]] class. Sold by the [[Nomadic Merchant Castle Morne Rampart|Nomadic Merchant]] at the Castle Morne Rampart grace ([[Weeping Peninsula]]) for 600 runes."
       - name: "Rickety Shield"
@@ -1635,7 +1629,6 @@ sections:
       - name: "Lordsworn's Shield"
         text: "2% drop from the spear-and-greatshield foot soldiers: [[Godrick Soldier]]s, as well as the Raya Lucaria, Radahn, Mausoleum, Leyndell and Haligtree soldiers."
         farm: "[[Limgrave]]: [[Gatefront Ruins]], right by the Gatefront grace: one greatshield soldier stands just south of the grace, another at the ruins' western entrance and a third left of the southern entrance. More stand on the path towards the Castleward Tunnel grace. Drop chance 2%."
-        verify: "Drop chance: wiki.gg says 2% throughout (item page, Godrick Soldier and Raya Lucaria Soldier tables); Fextralife's Godrick Soldier page lists 1.5%."
       - name: "Manor Towershield"
         text: "[[Stormveil Castle]]: from the Secluded Cell grace go back up the ramp past the [[Living Jar]]s onto the wooden scaffolding; at its end jump up to the ledge on the wall and follow it right through the archways. Enter the storeroom on the right, climb to the walkway above and head left into a larger storeroom full of [[Commoner]]s; the shield lies under the second set of stairs."
       - name: "One-Eyed Shield"

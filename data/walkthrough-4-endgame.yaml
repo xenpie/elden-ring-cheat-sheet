@@ -356,7 +356,6 @@ sections:
           - id: 6
             text: "At the south end of the area with many Giant Crows, a corpse lying in the open holds a [[Stonesword Key]]."
             tags: [key]
-            verify: "Both wikis list only one Stonesword Key in Mohgwyn (the praying corpses); a third-party walkthrough places this second one in the southern blood lake, east of the Haligdrake Talisman +2 graves, on a corpse a Giant Crow drops down next to. Confirm in game."
       - id: mohgwyn-mausoleum
         title: "Mohgwyn Dynasty Mausoleum"
         note: "Graces: Dynasty Mausoleum Entrance, Dynasty Mausoleum Midpoint, Cocoon of the Empyrean (after Mohg)."
@@ -1039,7 +1038,6 @@ sections:
             text: "Right after the Prayer Room grace drop down twice to a sealed room below it; open the imp statue with a [[Stonesword Key]] for [[Triple Rings of Light]]."
             tags: [incantation, key]
             get: [Triple Rings of Light, "Imp Seal: Elphael (Triple Rings of Light)"]
-            verify: "Fextralife's Stonesword Key list says this statue takes two keys; its Elphael walkthrough says one."
           - id: 3
             text: "Further down the stairs, jump from the broken banister onto the stone buttress and down to the gazebo platform; the room beside it (Lesser Cleanrot Knight) has a chest with the [[Cleanrot Knight Finlay]] ashes."
             tags: [spirit]
@@ -1072,7 +1070,6 @@ sections:
             text: "Drop from the southern end of the walkway to the lowest level (Revenants rise from the ground); right to the south an imp statue seals a room with [[Marika's Soreseal]]: open it with a [[Stonesword Key]]."
             tags: [talisman, key]
             get: [Marika's Soreseal, "Imp Seal: Elphael (Marika's Soreseal)"]
-            verify: "Fextralife's Stonesword Key list says this statue takes two keys; wiki.gg's Marika's Soreseal page says one."
       - id: haligtree-drainage
         title: "Inner Elphael, Millicent & Malenia"
         note: "Graces: Elphael Inner Wall, Drainage Channel, Haligtree Roots."
@@ -1163,7 +1160,6 @@ sections:
             text: "Hand the [[Ancient Dragon Prayerbook]] to [[Miriel, Pastor of Vows]] or [[Brother Corhyn]] and buy [[Ancient Dragons' Lightning Spear]] (8,500) and [[Ancient Dragons' Lightning Strike]] (10,000)."
             tags: [incantation]
             get: ["Ancient Dragons' Lightning Spear", "Ancient Dragons' Lightning Strike"]
-            verify: "Price of Ancient Dragons' Lightning Strike: wiki.gg lists 10,500 runes (item page and prayerbook table); Fextralife and other guides list 10,000."
           - id: 7
             text: "[[Azula Beastman|Azula Beastmen]] carrying curved swords can drop the [[Beastman's Curved Sword]]; the sword-and-shield ones (and knife throwers) the [[Beastman's Jar-Shield]]."
             tags: [weapon]
@@ -1345,7 +1341,7 @@ sections:
             tags: [boss, armor, weapon]
             get: [All-Knowing Set, Scepter of the All-Knowing]
           - id: 2
-            text: "Climb the root east of the Erdtree Sanctuary grace and go north to the Queen's Bedchamber: [[Erdtree Heal]] lies where Blessing of the Erdtree was in the Royal Capital."
+            text: "Climb the root east of the Erdtree Sanctuary grace and go north to the Queen's Bedchamber: [[Erdtree Heal]] lies where Blessing of the Erdtree was in the Royal Capital (you get that one too if you never picked it up)."
             tags: [incantation]
             get: [Erdtree Heal]
           - id: 3

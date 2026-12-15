@@ -190,18 +190,45 @@ last commit on this branch (4,972 checkboxes, 0 errors, 0 warnings, 0 coverage g
 - Fire Prelate Armor (Altered) did not get its own checkbox: the wikis disagree on whether it can be
   altered.
 
-**Parked for a check against the game files**
+## Checked against the game files
 
-- "Ancient Dragon Smithing Stone (Fort of Reprimand)": 9 or 8 stones in the DLC.
-- A possible second Golden Seed at Mohgwyn Palace.
-- Greyoll: boss health bar, and west or south of Fort Faroth.
-- Achievement name "Valiant Gargoyle" or "Valiant Gargoyles".
-- Single-wiki cut-offs: Ensha (Fire Giant), killing Blaidd early, Latenna and the left medallion
-  half, Kenneth Haight's throne-room meeting, the Red Letter after Rykard, Blaidd's Mistwood message,
-  the Grand Altar's base-game incantations, Freyja's letter, Moore's seventh cookbook, Gostoc and
-  Nepheli, Rogier's letter.
-- New in this round: where exactly the Nokron and Ainsel River Celestial Dews lie (the wikis
-  describe them differently), and whether the Fort of Reprimand Iris is a drop or a pickup.
+The installed game (build 25827938) was read with a small extractor; text, item lots, shops, map
+placements and event scripts were exported to the ignored `gamedata/` folder (never committed, the
+data is copyrighted). Objects of the "dummy" kind in the map files are never loaded by the game and
+were left out; several apparent extra items turned out to be such leftovers.
+
+**Settled**
+
+- Names: every entry on the weapons, armor, talismans, spells, ashes, spirits and upgrades tabs
+  matches the game text. Corrected: the ten paintings carry their title in quotes, the two Prattling
+  Pates are lowercase ("You're beautiful", "My beloved"), the gesture is "Grovel For Mercy".
+- Counts match for every counted item: Golden Seeds (43 in the world plus the keepsake), Sacred
+  Tears 12, Scadutree Fragments 50, Revered Spirit Ashes 25, Ancient Dragon Smithing Stones 13 + 9,
+  Somber Ancient Dragon Smithing Stones 15, Celestial Dew 8 + 2, Larval Tears, Memory Stones,
+  Dragon Hearts, Deathroot, Seedbed Curses, pots, Perfume Bottles, Lost Ashes of War, crystal tears.
+- "Ancient Dragon Smithing Stone (Fort of Reprimand)" exists: a chest 40 m east of the grace.
+- Mohgwyn Palace has one Golden Seed; its two pickup spots share one item and one flag.
+- Greyoll has no boss health bar and no boss name text; she lies west-north-west of the Fort Faroth
+  grace.
+- Imp statues: 35 seals, key counts as listed (both Elphael statues take one key, Gaol Cave two).
+- The Fort of Reprimand Iris of Occultation is a guaranteed drop of the Omenkiller there.
+- Celestial Dew: Nokron has three (the third in the ruin with the Clarifying Horn Charm +1), the
+  Ainsel River one; the Night's Sacred Ground one lies north-east of the grace.
+- Fire Prelate Armor: no alteration recipe exists; the altered piece is a drop only.
+- Sword of Light and Sword of Darkness: Rauh only gives Light, Fog Rift Catacombs only Darkness,
+  the Ruins of Unte either.
+- Ashen Capital: Blessing of the Erdtree is not lost (the same spot then gives it together with
+  Erdtree Heal), the Ritual Shield Talisman corpse stays, the Flamedrake Talisman +1 lies outside
+  the capital map; the East Capital Rampart Seedbed Curse is gone and the Roundtable-copy one moves.
+- Drop rates and prices: Lordsworn's Shield 2%, Weathered Straight Sword 2%, Shining Horned
+  Headband guaranteed from the one shaman, Ancient Dragons' Lightning Strike 10,000, Silver Grooved
+  Shield 2,000; Comet is in a chest; the second Mohgwyn Stonesword Key exists.
+
+**Not answerable from tables and placements alone**
+
+- Achievement names (they are not in the game files).
+- Quest cut-offs that depend on dialogue scripts (Ensha, Blaidd, Latenna, Kenneth Haight, the Red
+  Letter, Gostoc and Nepheli, Rogier, Freyja, Moore, Dane): these need the talk scripts decoded.
 
 ## Re-running the checks
 

@@ -107,7 +107,6 @@ sections:
           - name: "Golden Seed (Windmill Village)"
             wiki: Golden Seed
             text: "[[Altus Plateau]]: under a golden tree south-east of [[Dominula, Windmill Village]], beside the road toward the capital near the village entrance."
-            verify: "Exact spot unconfirmed: wiki.gg only says near the entrance to Dominula; Fextralife says south-east of the village on the road to the capital (Golden Seed page) but south-west of the Windmill Village grace along the road (Dominula page)."
           - name: "Golden Seed (Seethewater Ravine)"
             wiki: Golden Seed
             text: "[[Altus Plateau]]: under a golden tree in the ravine north of the Seethewater River on the way to [[Mt. Gelmir]], south of [[Seethewater Cave]]."
@@ -963,7 +962,6 @@ sections:
           - name: "Ancient Dragon Smithing Stone (Fort of Reprimand)"
             wiki: Ancient Dragon Smithing Stone
             text: "[[Fort of Reprimand]] ([[Scadu Altus]]): in a chest at the top of a ladder on a tower, reached from the Behind the Fort of Reprimand grace; the ladder is to the right of the [[Lesser Omenkiller|Omenkiller]]."
-            verify: "Probably not a stone: only Fextralife's Ancient Dragon Smithing Stone page puts one in this chest, while its Fort of Reprimand page says the ladder leads to a Smithing Stone [8]. wiki.gg counts 9 DLC stones with a third one in Taylew's Ruined Forge, but Fextralife lists only 2 there and Roundtable Hold counts 8 DLC stones. Check this chest in game."
 
       - id: sadss-base
         title: Somber Ancient Dragon Smithing Stones (base game, 8)

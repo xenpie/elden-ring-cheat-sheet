@@ -700,7 +700,6 @@ sections:
             text: "The same merchant also sells the [[Silver Grooved Shield]] (2,000) and the [[Silver Grooved Set]]: helm, gauntlets and greaves (1,000 each) and armor (1,500)."
             tags: [weapon, armor]
             get: ["Silver Grooved Shield", "Silver Grooved Set"]
-            verify: "Silver Grooved Shield price: Fextralife says 2,000 runes, wiki.gg's item page says 1,000."
           - id: 4
             text: "Optional, end of playthrough only: kill this merchant for [[Nomadic Merchant's Bell Bearing [6]]], which moves his stock to the [[Twin Maiden Husks]]."
             tags: [bell, npc]
@@ -1024,7 +1023,6 @@ sections:
             text: "At the top of the stairs before the boss door, the first empty bookshelf on the left is illusory: chest with [[Comet]] and a [[Stonesword Key]] on the corpse behind the altar. Climb the ladder, follow the terrace and drop through the hole into the Living Jar room: [[Graven-School Talisman]]."
             tags: [sorcery, talisman, key]
             get: ["Comet", "Graven-School Talisman"]
-            verify: "Fextralife's Academy walkthrough puts Comet in a chest in this hidden room; wiki.gg's Comet page says it is on a corpse."
           - id: 5
             text: "Defeat the [[Red Wolf of Radagon]] in the Debate Parlor: [[Memory Stone]]."
             tags: [boss, upgrade]

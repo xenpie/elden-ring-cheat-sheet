@@ -152,7 +152,6 @@ sections:
             text: "[[Gaol Cave]]: break the entrance seal with two [[Stonesword Key|Stonesword Keys]], touch the grace and work through the cells of [[Vulgar Militia]] until you reach the lever that opens every cell in the cave. Pull it."
             tags: [key]
             get: ["Imp Seal: Gaol Cave"]
-            verify: "Fextralife (Gaol Cave and Pillory Shield pages) says two Stonesword Keys; wiki.gg's Wakizashi page says the cave needs one."
           - id: 2
             text: "From the lever, go right then left: the second opened cell on the left holds the [[Wakizashi]]. Drop forward from the lever platform and turn left: an opened cell holds the [[Pillory Shield]]. Search the other cells for a [[Stonesword Key]] (on a body in a cell)."
             tags: [weapon, key]
@@ -848,7 +847,6 @@ sections:
             tags: [armor]
             get: ["Shaman Set"]
             farm: "Rest at Ancestral Woods to respawn them; about 1.5% per piece. Use Discovery."
-            verify: "wiki.gg gives the Shining Horned Headband as a 1.5% random drop from any shaman; Fextralife says the shaman in the deer-carcass ruin always drops it."
           - id: 3
             text: "Near the fifth brazier, by a rock on the northern shore cliff, a [[Teardrop Scarab]] drops the [[Ash of War: Enchanted Shot]]."
             tags: [aow]
@@ -979,7 +977,6 @@ sections:
           - id: 2
             text: "In the soldier camp north-east of the Grand Lift, a corpse holds a [[Stonesword Key]]."
             tags: [key]
-            verify: "Only Fextralife lists this Stonesword Key (camp north-east of the Grand Lift); not cross-checked."
           - id: 3
             text: "Behind the lift, follow the cliff edge to its far east side and climb down to the [[Golden Lineage Evergaol]]; use a [[Stonesword Key]] on the imp statue. Boss: [[Godefroy the Grafted]]. Drops the [[Godfrey Icon]]."
             tags: [boss, talisman, key]
@@ -1227,7 +1224,6 @@ sections:
             text: "South-east of the village, beside the road toward the capital near the village entrance, a [[Golden Seed]] lies under a golden sapling."
             tags: [upgrade]
             get: ["Golden Seed (Windmill Village)"]
-            verify: "Exact spot unconfirmed: wiki.gg only says near the entrance to Dominula; Fextralife says south-east of the village on the road to the capital (Golden Seed page) but south-west of the Windmill Village grace along the road (Dominula page)."
           - id: 8
             text: "[[Highway Lookout Tower (Altus Plateau)|Highway Lookout Tower]] (east of the road to the outskirts; watch the catapults): climb to the top level for a chest with the [[Greatbow]]."
             tags: [weapon]
@@ -1252,7 +1248,6 @@ sections:
           - id: 3
             text: "On the eastern side of the lightning-struck plateau, a body slumped on a stone platform holds a [[Stonesword Key]]."
             tags: [key]
-            verify: "Only Roundtable Hold describes this Stonesword Key; not cross-checked."
           - id: 4
             text: "Boss: [[Ancient Dragon Lansseax]] returns here: from the Rampartside Path grace take the path up the hill west, then double back to the eastern edge of the ridge. Drops [[Lansseax's Glaive]]."
             tags: [boss, incantation]
@@ -1848,7 +1843,7 @@ sections:
     wiki: Leyndell, Royal Capital
     order: 170
     level: "RL 90-110, +15-20 / +6-8"
-    note: "**Missable warning:** after you defeat Maliketh at the end of Crumbling Farum Azula, Leyndell turns into the Ashen Capital for the rest of the playthrough. Almost everything in this section is then gone (Bolt of Gransax, Black Bow, Sanctified Whetblade, Hammer, Coded Sword, Blessing of the Erdtree, Barrier of Gold, Ash of War: Thunderbolt, Gravel Stone Seal, Gargoyle's Halberd, Lionel's Set, the Fortified Manor loot with the Two Fingers' Prayerbook and By My Sword, the Duelist and Full Bloom Guardian drops, both Perfume Bottles, Bernahl's request); Corhyn and Goldmask's statue riddle must even be solved before you burn the Erdtree. Still reachable afterwards: the Subterranean Shunning-Grounds below, the Erdtree Sanctuary building (Erdtree Bow, Golden Order Principia, Celestial Dew), the Cane Sword and Star Fist, the Golden Seed south of the West Capital Rampart, the Divine Bridge (only through the trapped chest on top of the Tower of Return), and Boc at the East Capital Rampart. Clear the city completely before you burn the Erdtree. You need two Great Runes to pass the main gate."
+    note: "**Missable warning:** after you defeat Maliketh at the end of Crumbling Farum Azula, Leyndell turns into the Ashen Capital for the rest of the playthrough. Almost everything in this section is then gone (Bolt of Gransax, Black Bow, Sanctified Whetblade, Hammer, Coded Sword, Barrier of Gold, Ash of War: Thunderbolt, Gravel Stone Seal, Gargoyle's Halberd, Lionel's Set, the Fortified Manor loot with the Two Fingers' Prayerbook and By My Sword, the Duelist and Full Bloom Guardian drops, both Perfume Bottles, Bernahl's request); Corhyn and Goldmask's statue riddle must even be solved before you burn the Erdtree. Still reachable afterwards: the Subterranean Shunning-Grounds below, the Erdtree Sanctuary building (Erdtree Bow, Golden Order Principia, Celestial Dew), the Cane Sword, Star Fist and Ritual Shield Talisman, Blessing of the Erdtree (handed out with Erdtree Heal), the Golden Seed south of the West Capital Rampart, the Divine Bridge (only through the trapped chest on top of the Tower of Return), and Boc at the East Capital Rampart. Clear the city completely before you burn the Erdtree. You need two Great Runes to pass the main gate."
     groups:
       - id: leyndell-east-rampart
         title: East Capital Rampart
@@ -1893,7 +1888,6 @@ sections:
             tags: [key, weapon]
             get: ["Black Bow"]
             missable: "Lost after Maliketh."
-            verify: "Only Fextralife lists the graveyard Stonesword Key separately from the wine cellar one."
           - id: 5
             text: "At the south-west end of the graveyard, the wine cellar's soldiers throw lightning pots: open the small cell for a chest with a [[Stonesword Key]]; the ladder unlocks a door back to the Avenue Balcony."
             tags: [key]
@@ -1983,7 +1977,6 @@ sections:
             tags: [upgrade, weapon, key]
             get: ["Sanctified Whetblade", "Hammer", "Coded Sword", "Seedbed Curse (Leyndell Roundtable Hold)"]
             missable: "The Sanctified Whetblade, Hammer and Coded Sword are lost after Maliketh; take the Seedbed Curse now as well (the Dung Eater needs five of the six)."
-            verify: "Fextralife says that once the Erdtree burns this Seedbed Curse moves to a corpse under a wooden shack guarded by a gargoyle outside the manor; wiki.gg does not mention it, so do not rely on it."
           - id: 7
             text: "Later, after Malenia (Haligtree section): from the Divine Bridge take the waygate to the [[Isolated Divine Tower]] and restore [[Malenia's Great Rune]]."
             tags: [upgrade]
@@ -2035,7 +2028,7 @@ sections:
             text: "From the sanctuary cross the bridge of dead Finger Readers: a [[Black Knife Assassin]] waits at the door. Touch the [[Queen's Bedchamber]] grace and pick up [[Blessing of the Erdtree]]."
             tags: [elite, incantation]
             get: ["Blessing of the Erdtree"]
-            missable: "Lost after Maliketh."
+            note: "Not lost after Maliketh: the same spot in the Ashen Capital then gives it together with Erdtree Heal."
           - id: 2
             text: "Boss: [[Morgott, the Omen King]] (Melina and the Dung Eater can be summoned). Drops [[Morgott's Great Rune]] and the [[Remembrance of the Omen King]] (trade at [[Finger Reader Enia]])."
             tags: [boss, upgrade]
