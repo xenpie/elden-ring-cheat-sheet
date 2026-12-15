@@ -1087,7 +1087,7 @@ sections:
       - name: "Clinging Bone"
         tags: [somber]
         text: "[[Roundtable Hold]]: dropped by [[Ensha of the Royal Remains]], who invades you the next time you visit the Hold after picking up either half of the Haligtree Secret Medallion ([[Haligtree Secret Medallion (Right)|right half]] from [[Albus]] in the [[Village of the Albinaurics]], [[Haligtree Secret Medallion (Left)|left half]] at [[Castle Sol]])."
-        missable: "Ensha leaves the Roundtable Hold for good if you have picked up neither medallion half by the time you defeat the [[Fire Giant]] and rest at the Forge of the Giants grace."
+        missable: "Ensha leaves the Roundtable Hold for good if you have picked up neither medallion half by the time you burn the Erdtree at the Forge of the Giants."
       - name: "Grafted Dragon"
         tags: [somber, remembrance]
         text: "Trade the [[Remembrance of the Grafted]] (dropped by [[Godrick the Grafted]]) to [[Finger Reader Enia]] at [[Roundtable Hold]]; the alternative reward is the [[Axe of Godrick]]."

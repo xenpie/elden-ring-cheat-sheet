@@ -1084,7 +1084,7 @@ sections:
           - name: Royal Remains Armor
           - name: Royal Remains Gauntlets
           - name: Royal Remains Greaves
-        missable: "Pick up one half of the [[Haligtree Secret Medallion]] before you defeat the [[Fire Giant]] and rest at the Forge of the Giants grace; otherwise Ensha leaves the Roundtable Hold without invading."
+        missable: "Pick up one half of the [[Haligtree Secret Medallion]] before you burn the Erdtree at the Forge of the Giants; otherwise Ensha leaves the Roundtable Hold without invading."
 
       - name: Ruler's Set
         text: "[[Altus Plateau]]: on a corpse lying face-down on a wrecked carriage north-east of the [[Abandoned Coffin]] Site of Grace."

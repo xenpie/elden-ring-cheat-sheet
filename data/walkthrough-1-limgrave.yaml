@@ -15,9 +15,8 @@ intro: >-
   through it before that; several questlines already end or fail once you burn the Erdtree at the
   Forge of the Giants (after the Fire Giant) and arrive in Crumbling Farum Azula;
   killing an NPC or merchant ends their questline (their shop can return through a Bell Bearing
-  given to the Twin Maiden Husks, their quest rewards cannot); the Limgrave invaders Bloody Finger
-  Nerijus and Recusant Henricus can stop appearing once the main Limgrave bosses and Margit are
-  dead; let Mad Tongue Alberich finish his bow in the Roundtable Hold for Reverential Bow; collect
+  given to the Twin Maiden Husks, their quest rewards cannot); the Limgrave invader Recusant Henricus
+  no longer appears once you have joined the Volcano Manor; let Mad Tongue Alberich finish his bow in the Roundtable Hold for Reverential Bow; collect
   Bravo! from Varré's message at The First Step before meeting him at the Rose Church; never give
   Seluvis's potion to Nepheli; and the Shadow of the Erdtree DLC only opens after Starscourge Radahn
   and Mohg, Lord of Blood are dead.
@@ -729,7 +728,7 @@ sections:
             text: "Ride toward the [[Limgrave Colosseum]]: [[Recusant Henricus]] invades. Kill him for the [[Hammer Talisman]] and a [[Furlcalling Finger Remedy]]."
             tags: [invader, talisman]
             get: ["Hammer Talisman"]
-            missable: "He does not invade once you have joined Volcano Manor, and may also stop appearing once the main Limgrave bosses and Margit are dead; do it early."
+            missable: "He does not invade once you have joined Volcano Manor; do it before that."
           - id: 2
             text: "At the northern tip of Limgrave, at the foot of the ruined round structure next to a ghost, loot the [[Duelist's Furled Finger]] and the [[Small Red Effigy]] from the same corpse."
             tags: [misc]
@@ -1621,4 +1620,4 @@ sections:
             text: "Later (after picking up either half of the Haligtree Secret Medallion): [[Ensha]] attacks you in the Hold. Defeat him for the [[Clinging Bone]], then loot the spot where he used to stand outside Gideon's study for the [[Royal Remains Set]]."
             tags: [invader, weapon, armor, missable]
             get: ["Clinging Bone", "Royal Remains Set"]
-            missable: "Ensha leaves the Hold for good if you hold neither medallion half when you rest at the Forge of the Giants grace after the Fire Giant: without his invasion both rewards are lost."
+            missable: "Ensha leaves the Hold for good if you have picked up neither medallion half by the time you burn the Erdtree at the Forge of the Giants: without his invasion both rewards are lost."
