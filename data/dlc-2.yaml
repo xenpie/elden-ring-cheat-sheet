@@ -50,7 +50,7 @@ sections:
         wiki: Cerulean Coast
         items:
           - id: 1
-            text: "Northwest of the withered tree, in a lower area past some trees, activate the Cerulean Coast West grace. Southeast of the grace, a corpse surrounded by floating blue lightning orbs holds a [[Lost Ashes of War]]."
+            text: "About 160 m northwest of the withered tree, in a lower area past some trees, activate the Cerulean Coast West grace. About 170 m east-southeast of the grace (about 60 m east-northeast of the withered tree), a corpse surrounded by floating blue lightning orbs holds a [[Lost Ashes of War]]."
             tags: [misc]
             get: ["Lost Ashes of War (Cerulean Coast)"]
           - id: 2
@@ -91,7 +91,7 @@ sections:
             text: "On the way down from the grace, a side path on the right climbs to a Remembrance Duplication Coffin: it duplicates one Remembrance like a Walking Mausoleum, so you can take both rewards from [[Enia]]."
             tags: [misc]
           - id: 3
-            text: "Follow the trail to the bottom of the hill and ride past the [[Lamprey]]s to the bell hanging from one of the downward-pointing fingers: ring it for the [[Crimson Seed Talisman +1]]."
+            text: "Follow the trail to the bottom of the hill and ride north past the [[Lamprey]]s to the bell hanging from one of the downward-pointing fingers, about 450 m north of the grace and about 90 m lower: ring it for the [[Crimson Seed Talisman +1]]."
             tags: [talisman, npc]
             get: ["Crimson Seed Talisman +1"]
           - id: 4
@@ -221,7 +221,7 @@ sections:
             tags: [boss, cookbook]
             get: ["Tibia's Cookbook"]
           - id: 3
-            text: "Ride northwest and activate the Charo's Hidden Grave grace before a small archway at the cliff edge. East of the grace a rock path climbs to a large Gravebird statue: clear the [[Gravebird]]s and loot [[Rings of Spectral Light]] by the statue."
+            text: "Ride northwest and activate the Charo's Hidden Grave grace before a small archway at the cliff edge. About 60 m north-northeast of the grace a rock path climbs about 30 m to a large Gravebird statue: clear the [[Gravebird]]s and loot [[Rings of Spectral Light]] by the statue."
             tags: [sorcery]
             get: ["Rings of Spectral Light"]
           - id: 4
@@ -229,11 +229,11 @@ sections:
             tags: [boss, aow]
             get: ["Ash of War: Ghostflame Call"]
           - id: 5
-            text: "Southwest of the Death Rite Bird's lake (hug the water on your left from the northwest arch), a [[Giant Miranda Sprout]] guards a corpse with [[Greater Potentate's Cookbook [14]]]."
+            text: "About 160 m southwest of the Death Rite Bird's lake and about 210 m west of the Charo's Hidden Grave grace (hug the water on your left from the northwest arch), a [[Giant Miranda Sprout]] guards a corpse with [[Greater Potentate's Cookbook [14]]]."
             tags: [cookbook]
             get: ["Greater Potentate's Cookbook [14]"]
           - id: 6
-            text: "In the pond directly above the cookbook, kill the lone [[Hippopotamus]]: it drops a [[Scadutree Fragment]]."
+            text: "In the pond about 70 m west of the cookbook and about 15 m higher, kill the lone [[Hippopotamus]]: it drops a [[Scadutree Fragment]]."
             tags: [elite, upgrade]
             get: ["Scadutree Fragment (Charo's Hidden Grave)"]
           - id: 7
@@ -241,17 +241,17 @@ sections:
             tags: [weapon]
             get: ["Spirit Glaive"]
           - id: 8
-            text: "On the western cliffs past the Death Rite Bird's lake stands a [[Furnace Golem]] with armored legs that ordinary attacks barely hurt: take the spiritspring to the high ground above it and throw [[Hefty Fire Pot]]s or [[Hefty Furnace Pot]]s into its basket. Drops the [[Glovewort Crystal Tear]] and a [[Furnace Visage]]."
+            text: "On the western cliffs about 380 m west of the Death Rite Bird's lake (about 500 m west of the Charo's Hidden Grave grace and about 40 m higher) stands a [[Furnace Golem]] with armored legs that ordinary attacks barely hurt: take the spiritspring to the high ground above it and throw [[Hefty Fire Pot]]s or [[Hefty Furnace Pot]]s into its basket. Drops the [[Glovewort Crystal Tear]] and a [[Furnace Visage]]."
             tags: [elite, crystal]
             get: ["Glovewort Crystal Tear"]
           - id: 9
-            text: "On the high ground above the golem (same spiritspring), the [[Gravebird Ashes]] lie among the gravestones."
+            text: "On the high ground above the golem (same spiritspring), the [[Gravebird Ashes]] lie among the gravestones, about 110 m west-southwest of the golem."
             tags: [spirit]
             get: ["Gravebird Ashes"]
       - id: cerulean-lamenters-gaol
         title: "Lamenter's Gaol"
         wiki: "Lamenter's Gaol"
-        note: "Entrance in the northwest of Charo's Hidden Grave: follow the water west past metal barricades and broken cages, keeping to the right wall, to the red-flowered path up to the gaol."
+        note: "Entrance in the northwest of Charo's Hidden Grave: from the Charo's Hidden Grave grace go through the northwest arch to the Death Rite Bird's lake (about 150 m northwest), then follow the water west past metal barricades and broken cages, keeping to the right wall, to the red-flowered path up to the gaol."
         items:
           - id: 1
             text: "[[Lamenter's Gaol]]: activate the grace and follow the path southeast to a locked gate. Take the opening on the left before it; in the second side room along that path a chest holds the [[Gaol Upper Level Key]]."
@@ -266,10 +266,10 @@ sections:
             tags: [weapon]
             get: ["Chilling Perfume Bottle"]
           - id: 4
-            text: "Go through the cell block east of the raised third room; in its second room the floor collapses. Follow the path up the stairs: the room off the first landing holds [[Call of Tibia]] on a corpse."
+            text: "Go through the cell block east of the raised third room of the frozen floor; in its second room the floor collapses. Follow the path up the stairs: the room off the first landing, about 80 m east-northeast of the Chilling Perfume Bottle and at about the same height, holds [[Call of Tibia]] on a corpse."
             tags: [misc]
           - id: 5
-            text: "Continue up to the room overlooking the Living Jar pit and go down into it. Clear the jars: a [[Hefty Cracked Pot]] lies on top of the pile of remains (ringed by small Living Jars), 6 [[Living Jar Shard]]s are on a body in the southwest corner, and a chest in the southwest section holds the [[Gaol Lower Level Key]]."
+            text: "Continue up to the room overlooking the Living Jar pit and go down into it. The pit lies about 130 m west-northwest of the Call of Tibia room and about 20 m lower, about 50 m north-northeast of the entrance grace and about 55 m below it. Clear the jars: a [[Hefty Cracked Pot]] lies on top of the pile of remains (ringed by small Living Jars), 6 [[Living Jar Shard]]s are on a body in the southwest corner, and a chest in the southwest section holds the [[Gaol Lower Level Key]]."
             tags: [key]
             get: ["Gaol Lower Level Key", "Hefty Cracked Pot (Lamenter's Gaol)"]
           - id: 6
@@ -277,7 +277,7 @@ sections:
             tags: [weapon]
             get: ["Lamenting Visage"]
           - id: 7
-            text: "Drop through the hole near the entrance of the frozen area and follow the dark rat tunnel west (bring a torch); in the room next to the blocked-off path a corpse holds the [[Clarifying Horn Charm +2]]. A ladder on the right-hand path leads back up."
+            text: "Drop through the hole near the entrance of the frozen area and follow the dark rat tunnel west (bring a torch); in the room next to the blocked-off path, about 100 m northwest of the Chilling Perfume Bottle and about 15 m lower, a corpse holds the [[Clarifying Horn Charm +2]]. A ladder on the right-hand path leads back up."
             tags: [talisman]
             get: ["Clarifying Horn Charm +2"]
           - id: 8
@@ -289,7 +289,7 @@ sections:
         wiki: Foot of the Jagged Peak
         items:
           - id: 1
-            text: "From the Dragon's Pit Terminus ride southeast past the lone drake's spot, then north through the pillars to the cliff. A corpse on the cliff edge north of the spiritspring holds [[Greater Potentate's Cookbook [6]]]. Use the spiritspring, cross the bridge and activate the Foot of the Jagged Peak grace."
+            text: "From the Dragon's Pit Terminus ride southeast past the lone drake's spot, then north through the pillars to the cliff, about 410 m east-northeast of the drake's spot. A corpse on the cliff edge north of the spiritspring holds [[Greater Potentate's Cookbook [6]]]. Use the spiritspring, cross the bridge and activate the Foot of the Jagged Peak grace, about 230 m south-southeast of the corpse and about 120 m higher."
             tags: [cookbook]
             get: ["Greater Potentate's Cookbook [6]"]
           - id: 2
@@ -385,7 +385,7 @@ sections:
             tags: [invader, weapon]
             get: ["Madding Hand"]
           - id: 2
-            text: "Follow the dirt path south, then east toward the church-like building: the stele with [[Map: Abyss]] stands by the road outside the front of the Abandoned Church."
+            text: "Follow the dirt path south, then east toward the church-like building, about 400 m southeast of the Woodland Trail grace: the stele with [[Map: Abyss]] stands by the road outside the front of the Abandoned Church."
             tags: [map]
             get: ["Map: Abyss"]
           - id: 3
@@ -393,19 +393,19 @@ sections:
             tags: [upgrade, weapon]
             get: ["Frenzyflame Perfume Bottle", "Scadutree Fragment (Abandoned Church)"]
           - id: 4
-            text: "The [[Aging Untouchable]] nearest to the Abandoned Church drops [[Aged One's Exultation]]: parry its grab attack, then punish it while it is vulnerable."
+            text: "The [[Aging Untouchable]] nearest to the Abandoned Church, about 360 m west-northwest of the Church Ruins grace (about 240 m south-southwest of the Woodland Trail grace), drops [[Aged One's Exultation]]. A second one stands about 100 m west of it. Parry its grab attack, then punish it while it is vulnerable."
             tags: [talisman]
             get: ["Aged One's Exultation"]
           - id: 5
-            text: "From the Woodland Trail grace go west, drop down and follow the river to the Abyssal Woods grace. Head north, then west: a corpse sitting against a tree holds a [[Scadutree Fragment]]."
+            text: "From the Woodland Trail grace go west, drop down and follow the river to the Abyssal Woods grace. Head north, then west: about 180 m north-northwest of the grace a corpse sitting against a tree holds a [[Scadutree Fragment]]."
             tags: [upgrade]
             get: ["Scadutree Fragment (Abyssal Woods)"]
           - id: 6
-            text: "Go north through the tall archway, then west to the waterfall and the Divided Falls grace. West of the grace, climb the rocks toward the waterfall for [[Mad Craftsman's Cookbook [1]]]."
+            text: "Go north through the tall archway, then west to the waterfall and the Divided Falls grace. About 100 m southwest of the grace, climb the rocks toward the waterfall (about 20 m up) for [[Mad Craftsman's Cookbook [1]]]."
             tags: [cookbook]
             get: ["Mad Craftsman's Cookbook [1]"]
           - id: 7
-            text: "[[Mad Craftsman's Cookbook [2]]]: on a corpse among the large roots of a giant tree in the upper middle part of the woods. From Midra's Manse head northeast and follow the rock shelf north until you can climb on top of it."
+            text: "[[Mad Craftsman's Cookbook [2]]]: on a corpse among the large roots of a giant tree in the upper middle part of the woods, about 330 m southwest of the Abyssal Woods grace and about 40 m higher (about 440 m southeast of the Divided Falls grace). From Midra's Manse head northeast and follow the rock shelf north until you can climb on top of it."
             tags: [cookbook]
             get: ["Mad Craftsman's Cookbook [2]"]
       - id: abyssal-midras-manse
@@ -425,7 +425,7 @@ sections:
             tags: [cookbook]
             get: ["Mad Craftsman's Cookbook [3]"]
           - id: 4
-            text: "In the library, open the door to the east (shortcut to the Manse Hall), hit the painting on the south wall next to it and climb the ladder behind it: pull the lever to move a bookshelf. Back on top of the shelves, jump to the ledge north and on to a balcony: [[Nanaya's Torch]]."
+            text: "In the library, open the door to the east (shortcut to the Manse Hall), hit the painting on the south wall next to it and climb the ladder behind it: pull the lever to move a bookshelf. Back on top of the shelves, jump to the ledge north and on to a balcony, about 70 m west-southwest of the Midra's Library grace at the same height: [[Nanaya's Torch]]."
             tags: [weapon]
             get: ["Nanaya's Torch"]
           - id: 5
@@ -437,7 +437,7 @@ sections:
             tags: [upgrade]
             get: ["Revered Spirit Ash (Midra's Manse Chandelier)"]
           - id: 7
-            text: "From the grace go east through the archway to the wailing man and attack him: defeat [[Midra, Lord of Frenzied Flame]] for the [[Remembrance of the Lord of Frenzied Flame]] (trade at [[Enia]] for the [[Greatsword of Damnation]] or [[Midra's Flame of Frenzy]]); the Discussion Chamber grace appears."
+            text: "From the grace go through the archway to the wailing man, about 40 m south-southeast of the grace, and attack him: defeat [[Midra, Lord of Frenzied Flame]] for the [[Remembrance of the Lord of Frenzied Flame]] (trade at [[Enia]] for the [[Greatsword of Damnation]] or [[Midra's Flame of Frenzy]]); the Discussion Chamber grace appears."
             tags: [boss, upgrade]
             get: ["Remembrance of the Lord of Frenzied Flame"]
           - id: 8
@@ -471,7 +471,7 @@ sections:
         wiki: Scadutree Chalice
         items:
           - id: 1
-            text: "North of the Scaduview grace, a wolf-riding [[Albinauric Archer]] guards the [[Albinauric's Shack]] beside the road: it drops [[Gaius's Greaves]]. The [[Sharpshot Talisman]] lies inside the shack."
+            text: "About 170 m northwest of the Scaduview grace, a wolf-riding [[Albinauric Archer]] guards the [[Albinauric's Shack]] beside the road: it drops [[Gaius's Greaves]]. The [[Sharpshot Talisman]] lies inside the shack."
             tags: [armor, talisman]
             get: ["Gaius's Greaves", "Sharpshot Talisman"]
           - id: 2
@@ -494,7 +494,7 @@ sections:
             tags: [incantation]
             get: ["Minor Erdtree"]
           - id: 4
-            text: "Up the hill to the left, the only dead tree has a hollow trunk: inside, in front of a statue, a corpse holds the [[Golden Braid]]."
+            text: "About 90 m south-southeast of the Minor Erdtree, up the hill (about 25 m higher), the only dead tree has a hollow trunk: inside, in front of a statue, a corpse holds the [[Golden Braid]]."
             tags: [talisman]
             get: ["Golden Braid"]
           - id: 5
@@ -516,7 +516,7 @@ sections:
             tags: [spirit]
             get: ["Fingercreeper Ashes"]
           - id: 4
-            text: "[[Finger Ruins of Dheo]]: [[The Two Fingers]] gesture lies on the ground on the north side of the ruins."
+            text: "[[Finger Ruins of Dheo]]: the ruins lie south of the Fingercreeper hole, and their bell is about 450 m south of it (about 650 m south-southeast of the Fingerstone Hill grace and about 130 m lower). [[The Two Fingers]] gesture lies on the ground on the north side of the ruins."
             tags: [gesture]
             get: ["The Two Fingers"]
           - id: 5
@@ -569,7 +569,7 @@ sections:
         wiki: "Rabbath's Rise"
         items:
           - id: 1
-            text: "From the back of the Shaman Village go southeast and carefully drop down the cliff ledges onto the balcony at the top of [[Rabbath's Rise]]. With [[Swordhand of Night Jolán]] in your inventory, examine Anna's puppet and combine them into [[Jolán and Anna]]."
+            text: "[[Rabbath's Rise]] is the tower in front of the Church District Highroad grace, whose top you reached for [[Rabbath's Cannon]]. From the back of the Shaman Village go southeast (about 150 m from the dead tree with the Golden Braid) and carefully drop down the cliff ledges onto the balcony at the top of the tower. With [[Swordhand of Night Jolán]] in your inventory, examine Anna's puppet and combine them into [[Jolán and Anna]]."
             tags: [npc, spirit]
             get: ["Jolán and Anna"]
           - id: 2
@@ -611,7 +611,7 @@ sections:
             tags: [incantation]
             get: ["Spira"]
           - id: 4
-            text: "Just before the Spiral Rise grace, a set of steps on the left leads down: the room on the right holds the [[Inquisitor Ashes]]."
+            text: "Head on toward the Spiral Rise grace, about 160 m west-northwest of the Spira altar and about 30 m higher. Just before it, a set of steps on the left leads down: the room on the right holds the [[Inquisitor Ashes]], about 70 m east-southeast of the grace and about 20 m below it."
             tags: [spirit]
             get: ["Inquisitor Ashes"]
           - id: 5

@@ -38,6 +38,7 @@ sections:
       - id: liurnia-church-of-irith
         title: Church of Irith
         wiki: Church of Irith
+        note: "About 100 m south-south-west of the Lake-Facing Cliffs grace, just below it."
         items:
           - id: 1
             text: "[[Church of Irith]]: by the statue inside the ruined church, pick up a [[Sacred Tear]]."
@@ -58,7 +59,7 @@ sections:
             tags: [weapon, armor, cookbook, misc]
             get: ["Lantern", "Estoc", "Astrologer's Staff", "Kite Shield", "Astrologer Set", "Nomadic Warrior's Cookbook [11]"]
           - id: 2
-            text: "In the small outpost just south of the grace, on a corpse: [[Glintstone Craftsman's Cookbook [1]]]."
+            text: "In the small outpost about 110 m south-south-east of the grace, about 20 m up the slope, on a corpse: [[Glintstone Craftsman's Cookbook [1]]]."
             tags: [cookbook]
             get: ["Glintstone Craftsman's Cookbook [1]"]
           - id: 3
@@ -82,15 +83,15 @@ sections:
         note: "North-west of the Liurnia Lake Shore grace. The waygate in the central gazebo takes you to the South Raya Lucaria Gate (Academy entrance)."
         items:
           - id: 1
-            text: "[[Laskyar Ruins]]: by the pillars on the north side, on a corpse: [[Ritual Pot]]."
+            text: "Rest at the [[Laskyar Ruins]] grace. About 110 m north-north-west of it, by the pillars on the north side, on a corpse: [[Ritual Pot]]."
             tags: [misc]
             get: ["Ritual Pot (Laskyar Ruins)"]
           - id: 2
-            text: "Underground hall in the north-west of the ruins: chest with the [[Wraith Calling Bell]]."
+            text: "Underground hall in the north-west of the ruins, about 130 m west-north-west of the Laskyar Ruins grace and about 10 m below it: chest with the [[Wraith Calling Bell]]."
             tags: [misc]
             get: ["Wraith Calling Bell"]
           - id: 3
-            text: "In the southern part of the ruins, on a corpse: [[Glintstone Craftsman's Cookbook [2]]]."
+            text: "In the southern part of the ruins, a few metres from the Laskyar Ruins grace, on a corpse: [[Glintstone Craftsman's Cookbook [2]]]."
             tags: [cookbook]
             get: ["Glintstone Craftsman's Cookbook [2]"]
 
@@ -108,7 +109,7 @@ sections:
             tags: [talisman]
             get: ["Sacrificial Twig"]
           - id: 3
-            text: "Follow the same plateau west to the Fire Monk camp on the cliff above the [[Lakeside Crystal Cave]] (southern edge of Liurnia): the [[Fire Spur Me]] gesture by interacting with the fire cauldrons in the centre of the camp, and the [[Fire Monks' Prayerbook]] on a corpse in the same camp."
+            text: "Follow the same plateau about 490 m west-north-west to the Fire Monk camp on the cliff above the [[Lakeside Crystal Cave]] (southern edge of Liurnia, about 250 m south-south-west of the Scenic Isle grace): the [[Fire Spur Me]] gesture by interacting with the fire cauldrons in the centre of the camp, and the [[Fire Monks' Prayerbook]] on a corpse in the same camp."
             tags: [gesture, key]
             get: ["Fire Spur Me", "Fire Monks' Prayerbook"]
           - id: 4
@@ -132,7 +133,7 @@ sections:
 
       - id: liurnia-scenic-isle
         title: Scenic Isle and Rya
-        note: "Island in the south-eastern part of the lake."
+        note: "Island in the south-eastern part of the lake, about 340 m north-west of the Laskyar Ruins grace."
         items:
           - id: 1
             text: "Rest at the [[Scenic Isle]] grace. If you spared [[Patches]] in Murkwater Cave, he now sits here with his shop: exhaust his dialogue (he mentions an iron maiden deep inside Raya Lucaria)."
@@ -143,14 +144,14 @@ sections:
             tags: [boss, talisman]
             get: ["Red-Feathered Branchsword"]
           - id: 3
-            text: "In the pavilion next to the Birdseye Telescope north-east of the Scenic Isle grace, talk to [[Rya]]: her necklace was stolen and she sends you to the Boilprawn Shack."
+            text: "In the pavilion next to the Birdseye Telescope about 150 m east of the Scenic Isle grace, talk to [[Rya]]: her necklace was stolen and she sends you to the Boilprawn Shack."
             tags: [npc]
             missable: "Talk to Rya here (and buy the necklace and a Boiled Prawn from Boggart) before you join Volcano Manor: otherwise Boggart never opens his shop, and the [[Spread Out]] gesture and his questline are lost for this playthrough."
 
       - id: liurnia-boilprawn-shack
         title: Boilprawn Shack
         wiki: Boilprawn Shack
-        note: "West of the Scenic Isle area, on the southern lake."
+        note: "About 190 m north-north-west of the Scenic Isle grace, on the southern lake."
         items:
           - id: 1
             text: "Talk to [[Blackguard Big Boggart]] at the [[Boilprawn Shack]] and buy [[Rya's Necklace]] from him for 1,000 runes."
@@ -173,13 +174,13 @@ sections:
       - id: liurnia-village-of-the-albinaurics
         title: Village of the Albinaurics
         wiki: Village of the Albinaurics
-        note: "On the slope south-west of the Folly on the Lake grace, in the southern part of the lake."
+        note: "On the slope about 330 m south-west of the Folly on the Lake grace, in the southern part of the lake. Folly on the Lake lies about 320 m west of the Boilprawn Shack grace."
         items:
           - id: 1
-            text: "Rest at the [[Folly on the Lake]] grace. Under the stone bridge leading to the village, talk to [[Nepheli Loux]] (after her Stormveil and Roundtable steps): her summon sign is available for the Omenkiller."
+            text: "Rest at the [[Folly on the Lake]] grace. About 280 m south-west of it, under the stone bridge leading to the village, talk to [[Nepheli Loux]] (after her Stormveil and Roundtable steps): her summon sign is available for the Omenkiller."
             tags: [npc]
           - id: 2
-            text: "In the poisonous swamp under the south-western plateau (south-south-east of Folly on the Lake, west-south-west of Scenic Isle), a Teardrop Scarab drops [[Ash of War: Vow of the Indomitable]]."
+            text: "In the poisonous swamp under the south-western plateau (about 200 m south-south-east of Folly on the Lake, about 340 m west-south-west of Scenic Isle), a Teardrop Scarab drops [[Ash of War: Vow of the Indomitable]]."
             tags: [aow]
             get: ["Ash of War: Vow of the Indomitable"]
           - id: 3
@@ -196,18 +197,18 @@ sections:
             tags: [weapon]
             get: ["Ivory Sickle"]
           - id: 6
-            text: "Cross the wooden bridge next to the house: an [[Albinauric Bloodclot]] on the body by a tree trunk and the [[Crystal Sword]] on the body near the ledge."
+            text: "About 100 m north of the Village of the Albinaurics grace, cross the wooden bridge next to the house: an [[Albinauric Bloodclot]] on the body by a tree trunk and, about 40 m north-east of it, the [[Crystal Sword]] on the body near the ledge."
             tags: [weapon]
             get: ["Crystal Sword"]
           - id: 7
-            text: "Cross the stone bridge to the bonfire under the willow, kill the Rotten Strays first and defeat the [[Omenkiller]] (Nepheli can help): [[Crucible Knot Talisman]]. A body at the end of the path on the right of the arena holds a Rune Arc. Nepheli then returns to the Roundtable Hold (talk to her and Gideon there)."
+            text: "About 190 m east-north-east of the Village of the Albinaurics grace (about 170 m south-south-west of Folly on the Lake), cross the stone bridge to the bonfire under the willow, kill the Rotten Strays first and defeat the [[Omenkiller]] (Nepheli can help): [[Crucible Knot Talisman]]. A body at the end of the path on the right of the arena holds a Rune Arc. Nepheli then returns to the Roundtable Hold (talk to her and Gideon there)."
             tags: [boss, talisman, npc]
             get: ["Crucible Knot Talisman"]
 
       - id: liurnia-lakeside-crystal-cave
         title: Lakeside Crystal Cave
         wiki: Lakeside Crystal Cave
-        note: "Entrance south of the Scenic Isle grace."
+        note: "Entrance south of the Scenic Isle grace: the cave's grace lies about 290 m south of it, below the Fire Monk camp (Malefactor's Evergaol step 3)."
         items:
           - id: 3
             text: "[[Lakeside Crystal Cave]]: the knife-wielding Demi-Human hiding in a bush at the start of the cave can drop the [[Great Knife]]."
@@ -235,14 +236,14 @@ sections:
 
       - id: liurnia-fallen-ruins
         title: Fallen Ruins of the Lake
-        note: "Central southern lake, on the way north to the Academy Gate Town."
+        note: "Central southern lake, about 280 m north-north-east of the Folly on the Lake grace, on the way north to the Academy Gate Town."
         items:
           - id: 1
             text: "Rest at the [[Fallen Ruins of the Lake]] grace. South of it a lone [[Giant Crayfish]] sits apart from the three around the small building: it is a disguised [[Grafted Scion]]. Kill it for a [[Larval Tear]]."
             tags: [boss, upgrade]
             get: ["Larval Tear (Fallen Ruins of the Lake)"]
           - id: 2
-            text: "North-east of the grace, west-north-west of the Academy Gate Town grace, a Teardrop Scarab hangs from the ceiling of an archway above poison-spitting Land Squirts. Shoot it down for [[Ash of War: Charge Forth]]."
+            text: "About 130 m north-north-east of the grace (about 330 m west-north-west of the Academy Gate Town grace), a Teardrop Scarab hangs from the ceiling of an archway above poison-spitting Land Squirts. Shoot it down for [[Ash of War: Charge Forth]]."
             tags: [aow]
             get: ["Ash of War: Charge Forth"]
           - id: 3
@@ -254,7 +255,7 @@ sections:
       - id: liurnia-rose-church
         title: Rose Church
         wiki: Rose Church
-        note: "West shore of the lake, south-west of the Academy."
+        note: "West shore of the lake, about 210 m west of the Fallen Ruins of the Lake grace, south-west of the Academy."
         items:
           - id: 1
             text: "Talk to [[White Mask Varré]] at the [[Rose Church]] (he moves here from The First Step once you hold a Great Rune and have spoken to [[Enia]] about the Two Fingers at the Roundtable Hold). Answer 'They didn't seem right' and exhaust his dialogue: he gives you 5 [[Festering Bloody Finger]]s and asks for three invasions."
@@ -276,6 +277,7 @@ sections:
       - id: liurnia-temple-quarter
         title: Temple Quarter
         wiki: Temple Quarter
+        note: "About 320 m north-west of the Rose Church, on the western shore."
         items:
           - id: 1
             text: "[[Temple Quarter]]: in the ruined bell tower south-east of the grace, chest with the [[Icerind Hatchet]]."
@@ -290,7 +292,7 @@ sections:
       - id: liurnia-converted-tower
         title: Converted Tower
         wiki: Converted Tower
-        note: "In the south-western marshes. The top is sealed by an Erudition puzzle."
+        note: "In the south-western marshes, about 480 m south of the Temple Quarter grace (about 290 m north-north-west of the Village of the Albinaurics grace). The top is sealed by an Erudition puzzle."
         items:
           - id: 1
             text: "[[Converted Tower]]: perform the [[Erudition]] gesture (from Thops, Academy chapter) in front of the statue just inside the entrance and keep it going for a few seconds until the ladder appears (no glintstone crown needed here), or climb the broken wall at the back and double-jump with Torrent onto the balcony. Chest at the top: [[Memory Stone]]."
@@ -300,6 +302,7 @@ sections:
       - id: liurnia-minor-erdtree-southwest
         title: Minor Erdtree (Liurnia Southwest)
         wiki: Minor Erdtree (Liurnia Southwest)
+        note: "About 180 m north-west of the Converted Tower grace, on the plateau about 30 m above it."
         items:
           - id: 1
             text: "Defeat the [[Erdtree Avatar]] at the foot of the south-western Minor Erdtree: [[Cerulean Crystal Tear]] and [[Ruptured Crystal Tear]]."
@@ -336,7 +339,7 @@ sections:
       - id: liurnia-revengers-shack
         title: Revenger's Shack
         wiki: Revenger's Shack
-        note: "North of the south-western Minor Erdtree."
+        note: "About 250 m north of the south-western Minor Erdtree."
         items:
           - id: 1
             text: "Touch the [[Revenger's Shack]] grace: [[Edgar the Revenger]] invades (only once you have either spoken to Edgar at Irina's body in Weeping Peninsula or given Hyetta her first Shabriri Grape). Defeat him: [[Banished Knight's Halberd]] +8, a [[Shabriri Grape]] for Hyetta, a Furlcalling Finger Remedy and Raw Meat Dumplings. The halberd comes with [[Ash of War: Spinning Strikes]] on it."
@@ -347,7 +350,7 @@ sections:
       - id: liurnia-cuckoos-evergaol
         title: Cuckoo's Evergaol
         wiki: Cuckoo's Evergaol
-        note: "On the main western road north of the south-western Minor Erdtree. No Stonesword Key needed."
+        note: "On the main western road north of the south-western Minor Erdtree, about 220 m north-north-west of the Revenger's Shack grace. No Stonesword Key needed."
         items:
           - id: 1
             text: "Enter [[Cuckoo's Evergaol]] and defeat [[Bols, Carian Knight]]: [[Greatblade Phalanx]]."
@@ -357,7 +360,7 @@ sections:
       - id: liurnia-purified-ruins
         title: Purified Ruins
         wiki: Purified Ruins
-        note: "On the eastern shore north of the Lake-Facing Cliffs. A waygate in the north-east of the ruins leads to the South Raya Lucaria Gate."
+        note: "On the eastern shore about 270 m east of the Laskyar Ruins grace (about 420 m north of the Lake-Facing Cliffs grace, at the foot of the cliffs). A waygate in the north-east of the ruins leads to the South Raya Lucaria Gate."
         items:
           - id: 1
             text: "Hyetta now stands on the shore by the [[Purified Ruins]] and wants another grape. In the middle of the ruins, roll onto the wooden boards to reveal stairs: in the cellar a corpse with a [[Shabriri Grape]] and a chest with the [[Two Fingers Heirloom]]."
@@ -370,7 +373,7 @@ sections:
       - id: liurnia-cliffbottom-catacombs
         title: Cliffbottom Catacombs
         wiki: Cliffbottom Catacombs
-        note: "Follow the eastern cliffs south from the Liurnia Highway; the entrance is at the foot of the cliff. Stonesword Key x1 for one side room. Omens and pot-throwing imps; floor buttons fire traps."
+        note: "Follow the eastern cliffs south from the Liurnia Highway; the entrance is at the foot of the cliff, about 140 m east of the Purified Ruins (the catacombs' grace is about 170 m south-south-east of the Liurnia Highway North grace). Stonesword Key x1 for one side room. Omens and pot-throwing imps; floor buttons fire traps."
         items:
           - id: 1
             text: "[[Cliffbottom Catacombs]]: up the stairs past the patrolling Omen, use a Stonesword Key on the imp statue: [[Nox Mirrorhelm]] in the sealed room."
@@ -395,14 +398,14 @@ sections:
 
       - id: liurnia-liurnia-highway
         title: Liurnia Highway
-        note: "The road up the eastern cliffs from the south-east corner of the lake."
+        note: "The road up the eastern cliffs from the south-east corner of the lake. Liurnia Highway South is about 200 m north of the Lake-Facing Cliffs grace (about 200 m south of the Cliffbottom Catacombs)."
         items:
           - id: 1
-            text: "Rest at [[Liurnia Highway South]]. South-east of it, at the edge of the collapsed bridge, the abandoned hearse holds the [[Treespear]]."
+            text: "Rest at [[Liurnia Highway South]]. About 280 m south-east of it (about 210 m east of the Lake-Facing Cliffs grace), at the edge of the collapsed bridge, the abandoned hearse holds the [[Treespear]]."
             tags: [weapon]
             get: ["Treespear"]
           - id: 2
-            text: "Rest at [[Liurnia Highway North]]; just north of it, under some carts: [[Lucerne]]."
+            text: "Rest at [[Liurnia Highway North]]; about 120 m north-north-west of it, under some carts: [[Lucerne]]."
             tags: [weapon]
             get: ["Lucerne"]
 
@@ -422,7 +425,7 @@ sections:
 
       - id: liurnia-gate-town-bridge
         title: Gate Town Bridge
-        note: "Eastern shore, north of the Purified Ruins."
+        note: "Eastern shore, north of the Purified Ruins: about 180 m north-north-west of the Highway Lookout Tower and about 50 m below it."
         items:
           - id: 1
             text: "Rest at the [[Gate Town Bridge]] grace: Hyetta asks for a third grape. Give her the one Edgar dropped at the Revenger's Shack and, when she asks what the grapes are, tell her they are human eyes (the quest does not continue otherwise). Reload the area, talk to her again and exhaust her dialogue. She moves on to Bellum Church."
@@ -432,11 +435,11 @@ sections:
             tags: [boss, aow]
             get: ["Ash of War: Ice Spear"]
           - id: 3
-            text: "On the eastern shore north of the grace, at a grave surrounded by Land Squirts: [[Land Squirt Ashes]]."
+            text: "On the eastern shore about 250 m north-north-west of the grace, at a grave surrounded by Land Squirts: [[Land Squirt Ashes]]."
             tags: [spirit]
             get: ["Land Squirt Ashes"]
           - id: 4
-            text: "South-west of the Carian Study Hall, the [[Tibia Mariner]] sails the shallows. Defeat it: [[Deathroot]] and [[Skeletal Bandit Ashes]]."
+            text: "About 220 m north-north-east of the Gate Town Bridge grace (south-west of the Carian Study Hall), the [[Tibia Mariner]] sails the shallows. Defeat it: [[Deathroot]] and [[Skeletal Bandit Ashes]]."
             tags: [boss, spirit, key]
             get: ["Skeletal Bandit Ashes", "Deathroot (Liurnia Tibia Mariner)"]
             note: "Deathroot goes to Gurranq at the Bestial Sanctum."
@@ -444,7 +447,7 @@ sections:
       - id: liurnia-artists-shack
         title: Artist's Shack
         wiki: Artist's Shack
-        note: "On the eastern plateau south-east of the Eastern Liurnia Lake Shore grace, north of Gate Town Bridge."
+        note: "On the eastern plateau south-east of the Eastern Liurnia Lake Shore grace, about 370 m north of the Gate Town Bridge grace and about 60 m above it."
         items:
           - id: 1
             text: "Rest at the [[Artist's Shack]] grace and look at the painting inside: [[\"Resurrection\" Painting]]. Its reward waits on the cliffs behind Caria Manor (Caria Manor chapter)."
@@ -460,7 +463,7 @@ sections:
             tags: [incantation]
             get: ["Lightning Spear", "Honed Bolt", "Electrify Armament"]
           - id: 3
-            text: "North-west of the shack (east of Academy Gate Town), outside a fire camp, a lone [[Thorn-Fire Sorcerer]] stands among fire slugs. Defeat him: [[Briars of Sin]]."
+            text: "About 210 m north-west of the shack (east of Academy Gate Town), outside a fire camp, a lone [[Thorn-Fire Sorcerer]] stands among fire slugs. Defeat him: [[Briars of Sin]]."
             tags: [incantation]
             get: ["Briars of Sin"]
           - id: 5
@@ -504,10 +507,10 @@ sections:
       - id: liurnia-church-of-vows
         title: Church of Vows
         wiki: Church of Vows
-        note: "On the eastern plateau north-west of the Artist's Shack (a waygate from Raya Lucaria also leads here). Rennala's statue lets you atone with a Celestial Dew, restoring NPCs you angered (dead NPCs stay dead)."
+        note: "On the eastern plateau about 530 m north-west of the Artist's Shack, about 330 m west-north-west of the Eastern Tableland grace and about 100 m above it (a waygate from Raya Lucaria also leads here). Rennala's statue lets you atone with a Celestial Dew, restoring NPCs you angered (dead NPCs stay dead)."
         items:
           - id: 1
-            text: "Rest at the [[Eastern Tableland]] grace. In the Fire Monk camp to its left (south-east of the Church of Vows), on a corpse: [[Flame, Cleanse Me]]. The [[Fire Monk]]s of this camp can drop the [[Monk's Flamemace]]."
+            text: "Rest at the [[Eastern Tableland]] grace, about 320 m north of the Artist's Shack grace. In the Fire Monk camp to its left (about 120 m south-west of it, about 300 m south-east of the Church of Vows), on a corpse: [[Flame, Cleanse Me]]. The [[Fire Monk]]s of this camp can drop the [[Monk's Flamemace]]."
             tags: [incantation, weapon]
             get: ["Flame, Cleanse Me", "Monk's Flamemace"]
             farm: "Monk's Flamemace: 4% from the mace-wielding Fire Monk east/south-east of the Eastern Tableland grace; rest there to respawn him. Later, another stands left of the Giant-Conquering Hero's Grave entrance (Mountaintops of the Giants)."
@@ -547,14 +550,14 @@ sections:
 
       - id: liurnia-ruined-labyrinth
         title: Ruined Labyrinth and Mausoleum Compound
-        note: "Eastern shore north of the Church of Vows."
+        note: "Eastern shore about 280 m north-east of the Church of Vows grace (Ruined Labyrinth). The Mausoleum Compound grace is about 170 m north-west of the Ruined Labyrinth grace."
         items:
           - id: 1
-            text: "Rest at the [[Ruined Labyrinth]] and [[Mausoleum Compound]] graces. Uphill along the lakeshore at the Mausoleum Compound: [[Spiralhorn Shield]]."
+            text: "Rest at the [[Ruined Labyrinth]] and [[Mausoleum Compound]] graces. Uphill along the lakeshore at the Mausoleum Compound, about 70 m west-north-west of the Ruined Labyrinth grace: [[Spiralhorn Shield]]."
             tags: [weapon]
             get: ["Spiralhorn Shield"]
           - id: 2
-            text: "On the cliffs west of the Mausoleum Compound grace, on a corpse: [[Stalwart Horn Charm]]."
+            text: "On the cliffs about 90 m south-west of the Mausoleum Compound grace, on a corpse: [[Stalwart Horn Charm]]."
             tags: [talisman]
             get: ["Stalwart Horn Charm"]
           - id: 3
@@ -564,7 +567,7 @@ sections:
       - id: liurnia-minor-erdtree-northeast
         title: Minor Erdtree (Liurnia Northeast)
         wiki: Minor Erdtree (Liurnia Northeast)
-        note: "On the plateau north of the Church of Vows, south of the Frenzied Flame Village Outskirts. With Torrent you can jump up the rocks north of the tree towards the Frenzied Flame Village."
+        note: "On the plateau about 180 m north-north-east of the Ruined Labyrinth grace, north of the Church of Vows, south of the Frenzied Flame Village Outskirts. With Torrent you can jump up the rocks north of the tree towards the Frenzied Flame Village."
         items:
           - id: 1
             text: "Defeat the [[Erdtree Avatar]] and its Ancestral Followers: [[Magic-Shrouding Cracked Tear]], [[Lightning-Shrouding Cracked Tear]] and [[Holy-Shrouding Cracked Tear]]."
@@ -574,7 +577,7 @@ sections:
       - id: liurnia-black-knife-catacombs
         title: Black Knife Catacombs
         wiki: Black Knife Catacombs
-        note: "North-east of the Ruined Labyrinth grace past the Minor Erdtree; a Mausoleum Knight guards the entrance. Stonesword Key x1 for one side room. Kill the Necromancers to stop their skeletons from reviving."
+        note: "About 470 m north-east of the Ruined Labyrinth grace and about 50 m higher, about 300 m past the Minor Erdtree; a Mausoleum Knight guards the entrance. Stonesword Key x1 for one side room. Kill the Necromancers to stop their skeletons from reviving."
         items:
           - id: 1
             text: "[[Black Knife Catacombs]]: first left after the stairs from the grace, imp statue room (Stonesword Key): [[Rosus' Axe]] on the body against the tombstone."
@@ -598,7 +601,7 @@ sections:
       - id: liurnia-raya-lucaria-crystal-tunnel
         title: Raya Lucaria Crystal Tunnel
         wiki: Raya Lucaria Crystal Tunnel
-        note: "Entrance in the north-eastern cliffs, directly east of the Walking Mausoleum standing in the water north-east of the Academy. The grace is at the bottom of the first lift. Diggers only fight back if you attack them or take their stones."
+        note: "Entrance in the north-eastern cliffs, directly east of the Walking Mausoleum standing in the water north-east of the Academy. The grace is at the bottom of the first lift, about 270 m west of the Ruined Labyrinth grace and about 130 m below it. Diggers only fight back if you attack them or take their stones."
         items:
           - id: 1
             text: "[[Raya Lucaria Crystal Tunnel]]: after the first lift and the wooden beam, a side room holds two dagger-wielding Marionette Soldiers (archers hang above and drop when you attack). They guard a chest with the [[Crystal Knife]]."
@@ -618,7 +621,7 @@ sections:
             tags: [boss, smithing, bell]
             get: ["Smithing-Stone Miner's Bell Bearing [1]"]
           - id: 4
-            text: "Rest at the [[East Gate Bridge Trestle]] grace (under the bridge east of the Academy). About twenty [[Mausoleum Soldier]]s escort the Walking Mausoleum standing in the water east of it: they drop the [[Mausoleum Soldier Set]]. On the strip of land under the tall broken bridge just north-east of the grace, a Teardrop Scarab drops [[Ash of War: Shield Bash]]."
+            text: "Rest at the [[East Gate Bridge Trestle]] grace (under the bridge east of the Academy, about 380 m west-south-west of the Crystal Tunnel grace). About twenty [[Mausoleum Soldier]]s escort the Walking Mausoleum standing in the water east of it: they drop the [[Mausoleum Soldier Set]]. On the strip of land under the tall broken bridge just north-east of the grace, a Teardrop Scarab drops [[Ash of War: Shield Bash]]."
             tags: [armor, aow]
             get: ["Mausoleum Soldier Set", "Ash of War: Shield Bash"]
             farm: "Mausoleum Soldiers: about 1.5% per piece; rest at East Gate Bridge Trestle to respawn them. Use Discovery."
@@ -626,7 +629,7 @@ sections:
       - id: liurnia-academy-crystal-cave
         title: Academy Crystal Cave
         wiki: Academy Crystal Cave
-        note: "In the western cliff below the Academy, reached through the shallows west of Raya Lucaria. The entrance is sealed by an imp statue: Stonesword Key x2. Very dark: bring a Torch."
+        note: "In the western cliff below the Academy, reached through the shallows west of Raya Lucaria: its grace lies about 370 m south-west of the East Gate Bridge Trestle grace (about 280 m north-north-east of the Temple Quarter grace). The entrance is sealed by an imp statue: Stonesword Key x2. Very dark: bring a Torch."
         items:
           - id: 1
             text: "[[Academy Crystal Cave]]: after the Twinsage Sorcerers in the big crystal cavern, a small room with a cage in the north-west: [[Stonesword Key]] on the caged corpse."
@@ -649,7 +652,7 @@ sections:
       - id: liurnia-testus-rise
         title: Testu's Rise
         wiki: Testu's Rise
-        note: "Small isle in the northern lake, north of the Academy."
+        note: "Small isle in the northern lake, north of the Academy, about 210 m north-west of the East Gate Bridge Trestle grace."
         items:
           - id: 1
             text: "[[Testu's Rise]]: read the book at the imp statue, then find and hit the three ghostly tortoises while skeletons spawn: one by the cliffs north-west of the tower, one high in a tree east of it (shoot it down), one on a ledge halfway down the cliff to the south-east. Climb the ladder: chest at the top with a [[Memory Stone]]."
@@ -659,13 +662,13 @@ sections:
       - id: liurnia-bellum-highway
         title: Bellum Highway and East Raya Lucaria Gate
         wiki: Bellum Highway
-        note: "The highway climbs north-east Liurnia from the Ruined Labyrinth towards the Grand Lift of Dectus."
+        note: "The highway climbs north-east Liurnia from the Ruined Labyrinth towards the Grand Lift of Dectus. Its western end, the East Raya Lucaria Gate grace, is about 270 m east-north-east of Testu's Rise and about 520 m west-north-west of the Ruined Labyrinth grace."
         items:
           - id: 1
             text: "Rest at the [[East Raya Lucaria Gate]] grace: [[Boc the Seamster]] sits here next; exhaust his dialogue. He accepts the [[Gold Sewing Needle]] once you own an alterable demigod armor piece bought from [[Enia]]; otherwise hand it over later at the Altus Highway Junction or East Capital Rampart grace."
             tags: [npc]
           - id: 2
-            text: "Outside the Academy at the foot of its north-eastern corner, up an incline full of Wraith Callers: [[Stonesword Key]] on a body sitting in a chair."
+            text: "About 540 m south-south-west of the East Raya Lucaria Gate grace and about 60 m lower, outside the Academy at the foot of its north-eastern corner, up an incline full of Wraith Callers: [[Stonesword Key]] on a body sitting in a chair."
             tags: [key]
           - id: 3
             text: "At night the [[Night's Cavalry]] patrols the road between Bellum Church and the East Raya Lucaria Gate. Defeat it: [[Ash of War: Giant Hunt]] and the [[Nightrider Glaive]]."
@@ -680,6 +683,7 @@ sections:
       - id: liurnia-bellum-church
         title: Bellum Church
         wiki: Bellum Church
+        note: "About 280 m north-north-east of the East Raya Lucaria Gate grace, along the highway."
         items:
           - id: 1
             text: "[[Bellum Church]]: among the flowers in front of the statue: [[Sacred Tear]]."
@@ -706,10 +710,10 @@ sections:
       - id: liurnia-grand-lift-of-dectus
         title: Grand Lift of Dectus
         wiki: Grand Lift of Dectus
-        note: "Northern tip of the eastern landmass, where the highway from Bellum Church ends. The lift needs both halves of the Dectus Medallion (Left: Fort Haight in Limgrave; Right: Fort Faroth in Caelid) and leads to the Altus Plateau."
+        note: "Northern tip of the eastern landmass, where the highway from Bellum Church ends, about 560 m east-north-east of the Bellum Church grace. The lift needs both halves of the Dectus Medallion (Left: Fort Haight in Limgrave; Right: Fort Faroth in Caelid) and leads to the Altus Plateau."
         items:
           - id: 1
-            text: "Rest at the [[Grand Lift of Dectus]] grace. In the soldier camp with trebuchets south-west of it, chest with the [[Great Mace]]."
+            text: "Rest at the [[Grand Lift of Dectus]] grace. In the soldier camp with trebuchets about 260 m south-west of it, chest with the [[Great Mace]]."
             tags: [weapon]
             get: ["Great Mace"]
           - id: 2
@@ -752,7 +756,7 @@ sections:
             tags: [armor, upgrade]
             get: ["Finger Maiden Set", "Sacred Tear (Church of Inhibition)"]
           - id: 3
-            text: "South of the church, near the frenzied rats, a Teardrop Scarab drops [[Frenzied Burst]]."
+            text: "About 140 m south-south-east of the church and about 30 m lower, near the frenzied rats, a Teardrop Scarab drops [[Frenzied Burst]]."
             tags: [incantation]
             get: ["Frenzied Burst"]
           - id: 4
@@ -766,7 +770,7 @@ sections:
       - id: liurnia-converted-fringe-tower
         title: Converted Fringe Tower
         wiki: Converted Fringe Tower
-        note: "At the cliff edge in the far north-east, east of the Frenzied Flame Village Outskirts grace. Needs the Erudition gesture and a crown from the Academy chapter."
+        note: "At the cliff edge in the far north-east, east of the Frenzied Flame Village Outskirts grace (the chest at the top is about 180 m east of that grace and about 55 m above it). That grace lies about 380 m south of the Grand Lift of Dectus grace. Needs the Erudition gesture and a crown from the Academy chapter."
         items:
           - id: 1
             text: "[[Converted Fringe Tower]]: perform [[Erudition]] at the statue while wearing a crown that lights up ([[Karolos Glintstone Crown]], [[Lazuli Glintstone Crown]], [[Olivinus Glintstone Crown]], [[Twinsage Glintstone Crown]] or [[Witch's Glintstone Crown]]; Azur's, Lusat's, Haima's and Hierodas's do not work). Run past the School of Graven Mages and take the lift: chest with [[Cannon of Haima]] and [[Gavel of Haima]]."
@@ -776,10 +780,10 @@ sections:
       - id: liurnia-ruin-strewn-precipice
         title: Ravine-Veiled Village and Ruin-Strewn Precipice
         wiki: Ruin-Strewn Precipice
-        note: "At the north end of the lake: the alternative way up to the Altus Plateau, through miners' caves full of Giant Bats and Land Octopi."
+        note: "At the north end of the lake, around the Ravine-Veiled Village grace (about 190 m north-west of the Grand Lift of Dectus grace and about 130 m below it): the alternative way up to the Altus Plateau, through miners' caves full of Giant Bats and Land Octopi."
         items:
           - id: 1
-            text: "Where the river ends at the northern tip of the lake, under a golden sapling: [[Golden Seed]]."
+            text: "Where the river ends at the northern tip of the lake, about 90 m west-south-west of the Ravine-Veiled Village grace (step 2), under a golden sapling: [[Golden Seed]]."
             tags: [upgrade]
             get: ["Golden Seed (Ruin-Strewn Precipice)"]
           - id: 2
@@ -807,7 +811,7 @@ sections:
       - id: liurnia-four-belfries
         title: The Four Belfries
         wiki: The Four Belfries
-        note: "On the hill by the Foot of the Four Belfries grace in western Liurnia. Each waygate needs one Imbued Sword Key: one is in the top belfry, another on the Raya Lucaria rooftops (Academy chapter). The second belfry ('Precipice of Anticipation') returns you to the Chapel of Anticipation; its rewards are listed in the Stranded Graveyard chapter."
+        note: "On the hill by the Foot of the Four Belfries grace in western Liurnia, about 220 m north of Cuckoo's Evergaol (about 430 m north of the Revenger's Shack grace). Each waygate needs one Imbued Sword Key: one is in the top belfry, another on the Raya Lucaria rooftops (Academy chapter). The second belfry ('Precipice of Anticipation') returns you to the Chapel of Anticipation; its rewards are listed in the Stranded Graveyard chapter."
         items:
           - id: 1
             text: "[[The Four Belfries]]: the belfry at the top of the hill has no waygate but a chest with an [[Imbued Sword Key]]."
@@ -834,7 +838,7 @@ sections:
       - id: liurnia-kingsrealm-ruins
         title: Northern Lake Shore and Kingsrealm Ruins
         wiki: Kingsrealm Ruins
-        note: "North-west lake shore on the road to Caria Manor. A fake brick wall at the north side of the ruins blocks the road; hit it to continue to the Road to the Manor grace."
+        note: "North-west lake shore on the road to Caria Manor: the Northern Liurnia Lake Shore grace is about 650 m north-north-east of the Foot of the Four Belfries grace. A fake brick wall at the north side of the ruins blocks the road; hit it to continue to the Road to the Manor grace."
         items:
           - id: 1
             text: "Rest at the [[Northern Liurnia Lake Shore]] grace; at the monolith just north-east of it: [[Map (Liurnia, West)|Map: Liurnia, West]]."
@@ -855,7 +859,7 @@ sections:
             get: ["Carian Filigreed Crest"]
             missable: "Do not kill Iji: his Bell Bearing and Mirrorhelm come at the end of Blaidd's questline."
           - id: 2
-            text: "In a stone basin at the bottom of the tall cliff south of Caria Manor, below and east of the Road to the Manor grace (drop off the low cliff east of Kingsrealm Ruins and follow the cliff wall north, or ride north along the shore from the Sorcerer's Isle grace): [[Intelligence-knot Crystal Tear]]. Small Fingercreepers guard it and a large one is buried right next to the basin."
+            text: "In a stone basin at the bottom of the tall cliff south of Caria Manor, about 150 m north-east of the Road to the Manor grace and about 20 m below it (drop off the low cliff east of Kingsrealm Ruins and follow the cliff wall north, or ride north along the shore from the Sorcerer's Isle grace): [[Intelligence-knot Crystal Tear]]. Small Fingercreepers guard it and a large one is buried right next to the basin."
             tags: [crystal]
             get: ["Intelligence-knot Crystal Tear"]
 
@@ -870,7 +874,7 @@ sections:
       - id: raya-lucaria-academy-key
         title: Glintstone Dragon Smarag and the Academy Key
         wiki: Glintstone Dragon Smarag
-        note: "In the lake due south of the Crystalline Woods grace, north of the Temple Quarter."
+        note: "In the lake about 200 m north of the Temple Quarter grace, about 140 m south-south-west of the Crystalline Woods grace."
         items:
           - id: 1
             text: "[[Glintstone Dragon Smarag]] sleeps next to a dead sorcerer: the corpse holds the [[Academy Glintstone Key]] (Dragonwound Grease and Kukri lie close by). You can ride in and grab the key without a fight."
@@ -884,14 +888,14 @@ sections:
       - id: raya-lucaria-academy-gate-town
         title: Academy Gate Town
         wiki: Academy Gate Town
-        note: "The half-sunken town south-east of the Academy."
+        note: "The half-sunken town south-east of the Academy. Its grace is about 350 m east of the Fallen Ruins of the Lake grace."
         items:
           - id: 1
             text: "Rest at the [[Academy Gate Town]] grace; at the stele just south-east of it: [[Map (Liurnia, North)|Map: Liurnia, North]]."
             tags: [map]
             get: ["Map: Liurnia, North"]
           - id: 2
-            text: "At the golden sapling in the town: [[Golden Seed]]."
+            text: "At the golden sapling in the town, about 240 m west-north-west of the grace: [[Golden Seed]]."
             tags: [upgrade]
             get: ["Golden Seed (Academy Gate Town)"]
           - id: 3
@@ -899,7 +903,7 @@ sections:
             tags: [cookbook]
             get: ["Glintstone Craftsman's Cookbook [4]"]
           - id: 4
-            text: "On rooftop rubble north of the grace, [[Diallos]] mourns over Lanya. Exhaust his dialogue; he returns to the Roundtable Hold and later heads to Volcano Manor."
+            text: "On rooftop rubble about 160 m north-north-west of the grace, [[Diallos]] mourns over Lanya. Exhaust his dialogue; he returns to the Roundtable Hold and later heads to Volcano Manor."
             tags: [npc]
           - id: 5
             text: "The town's [[Albinauric]]s carry their own gear: the club-wielding pair on the broken bridge east of the grace can drop the [[Curved Club]], and the shield-carrying trio on the sunken church north-west of it the [[Albinauric Shield]]. The Albinaurics north-west of the grace that visibly wear the [[Dirty Chainmail]] can drop that too."
@@ -909,21 +913,22 @@ sections:
 
       - id: raya-lucaria-gate-town-north
         title: Gate Town North
-        note: "North-east part of the town, east of the Academy."
+        note: "North-east part of the town, east of the Academy: about 550 m north-north-west of the Academy Gate Town grace."
         items:
           - id: 1
             text: "At night a [[Death Rite Bird]] appears just south of the [[Gate Town North]] grace. Defeat it: [[Ancient Death Rancor]]."
             tags: [boss, sorcery]
             get: ["Ancient Death Rancor"]
           - id: 2
-            text: "From Gate Town North, use Torrent's double jump to reach the small tower sticking out of the water on the island east of the South Raya Lucaria Gate grace: chest with a [[Stonesword Key]]."
+            text: "From Gate Town North ride about 170 m south and use Torrent's double jump to reach the small tower sticking out of the water on the island east of the South Raya Lucaria Gate grace: chest with a [[Stonesword Key]]."
             tags: [key]
 
       - id: raya-lucaria-south-gate
         title: South Raya Lucaria Gate
+        note: "About 190 m south-south-west of the Gate Town North grace and about 30 m above it (or take the waygate in the Laskyar Ruins or the Purified Ruins)."
         items:
           - id: 1
-            text: "While circling around the buildings on the way up to the gate: [[Blue-White Wooden Shield]]."
+            text: "While circling around the buildings on the way up to the gate, about 100 m south-south-west of the South Raya Lucaria Gate grace and about 10 m below it: [[Blue-White Wooden Shield]]."
             tags: [weapon]
             get: ["Blue-White Wooden Shield"]
           - id: 2
@@ -993,6 +998,7 @@ sections:
 
       - id: raya-lucaria-schoolhouse-classroom
         title: Schoolhouse Classroom and Red Wolf of Radagon
+        note: "The Schoolhouse Classroom grace lies about 170 m east-south-east of the Church of the Cuckoo grace and about 30 m above it."
         items:
           - id: 1
             text: "Rest at [[Schoolhouse Classroom]]. In the room on the left of the hallway: [[Conspectus Scroll]] on a corpse and a chest with [[Glintstone Craftsman's Cookbook [5]]]."
@@ -1111,6 +1117,7 @@ sections:
 
       - id: raya-lucaria-rennala
         title: Moongrum, Rennala and the Grand Library
+        note: "The Raya Lucaria Grand Library grace lies about 240 m north-north-west of the Debate Parlor grace and about 45 m above it."
         items:
           - id: 2
             text: "At the top of the iron-ball stairs the right doorway leads to a waygate to the Church of Vows; straight ahead [[Moongrum, Carian Knight]] guards the garden. Defeat him: [[Carian Knight's Shield]]."
@@ -1145,15 +1152,15 @@ sections:
         title: Caria Manor Gardens and Chapel
         items:
           - id: 1
-            text: "Rest at the [[Main Caria Manor Gate]] grace. Near the entrance on the east side of the gardens, a Teardrop Scarab drops [[Carian Piercer]]."
+            text: "Rest at the [[Main Caria Manor Gate]] grace. About 120 m north-east of it, near the entrance on the east side of the gardens, a Teardrop Scarab drops [[Carian Piercer]]."
             tags: [sorcery]
             get: ["Carian Piercer"]
           - id: 2
-            text: "In the ruin against the rightmost (east) wall of the gardens: [[Glintstone Craftsman's Cookbook [6]]] in a room, and further in, behind a stone pillar, the [[Ice Crest Shield]]."
+            text: "In the ruin against the rightmost (east) wall of the gardens, about 90 m east of the grace: [[Glintstone Craftsman's Cookbook [6]]] in a room, and further in, about 110 m north of the cookbook, behind a stone pillar, the [[Ice Crest Shield]]."
             tags: [cookbook, weapon]
             get: ["Glintstone Craftsman's Cookbook [6]", "Ice Crest Shield"]
           - id: 3
-            text: "Rest at [[Manor Lower Level]] (upper floor of the chapel). Take the northern walkway to its end (Rune Arc), drop north-west onto the walls twice and climb down the ladder: chest with the [[Sword of Night and Flame]]."
+            text: "Rest at [[Manor Lower Level]] (upper floor of the chapel, about 110 m north-north-west of the Main Caria Manor Gate grace and about 35 m above it). Take the northern walkway to its end (Rune Arc), drop north-west onto the walls twice and climb down the ladder: chest with the [[Sword of Night and Flame]]."
             tags: [weapon]
             get: ["Sword of Night and Flame"]
           - id: 5
@@ -1193,25 +1200,25 @@ sections:
 
       - id: caria-manor-behind-the-manor
         title: Behind Caria Manor
-        note: "The high graveyards east of the manor, reached from Loretta's arena."
+        note: "The high graveyards east of the manor, reached from Loretta's arena: the Behind Caria Manor grace is about 200 m east of the Royal Moongazing Grounds grace and about 30 m lower."
         items:
           - id: 1
-            text: "Rest at the [[Behind Caria Manor]] grace. In the graveyard east of the manor, on a corpse: [[Albinauric Ashes]]."
+            text: "Rest at the [[Behind Caria Manor]] grace. In the graveyard east of the manor, about 150 m south-south-east of the grace, on a corpse: [[Albinauric Ashes]]."
             tags: [spirit]
             get: ["Albinauric Ashes"]
           - id: 2
-            text: "With the [[\"Resurrection\" Painting]] from the Artist's Shack, go south-south-east of the grace to the graveyard on the eastern cliffs: the painter's spirit (invisible until you get close) waits by a toppled rock pillar behind a big rock. Reward: the [[Juvenile Scholar Set]] and a [[Larval Tear]]."
+            text: "With the [[\"Resurrection\" Painting]] from the Artist's Shack, go about 150 m south-south-east of the grace to the graveyard on the eastern cliffs (the same one as the Albinauric Ashes): the painter's spirit (invisible until you get close) waits by a toppled rock pillar behind a big rock. Reward: the [[Juvenile Scholar Set]] and a [[Larval Tear]]."
             tags: [armor, upgrade]
             get: ["Juvenile Scholar Set", "Larval Tear (Resurrection Painting)"]
           - id: 3
-            text: "By the graveyard east of the manor, the [[Royal Grave Evergaol]] (no key needed): defeat the [[Onyx Lord]]: [[Meteorite]]."
+            text: "By the graveyard east of the manor, about 210 m east-south-east of the Behind Caria Manor grace, the [[Royal Grave Evergaol]] (no key needed): defeat the [[Onyx Lord]]: [[Meteorite]]."
             tags: [boss, sorcery]
             get: ["Meteorite"]
           - id: 4
             text: "In the small graveyard east of the manor a [[Lesser Red Wolf of Radagon|Red Wolf]] sits upright among the graves: a strong one-time enemy, not a boss (about 1,400 runes, no item)."
             tags: [elite, misc]
           - id: 5
-            text: "In the pond above the ravine south-east of Caria Manor, an invisible Teardrop Scarab drops [[Ash of War: Hoarfrost Stomp]]."
+            text: "In the pond above the ravine south-east of Caria Manor, about 160 m north-west of the Bellum Church grace, an invisible Teardrop Scarab drops [[Ash of War: Hoarfrost Stomp]]."
             tags: [aow]
             get: ["Ash of War: Hoarfrost Stomp"]
           - id: 6
@@ -1222,6 +1229,7 @@ sections:
       - id: caria-manor-three-sisters
         title: Three Sisters and Ranni's Rise
         wiki: Three Sisters
+        note: "The Ranni's Rise grace lies about 320 m west-south-west of the Royal Moongazing Grounds grace (Loretta's arena) and about 45 m above it."
         items:
           - id: 1
             text: "In the [[Three Sisters]], [[Glintstone Dragon Adula]] attacks. She flies off at around half health and is only killed for good later at the Cathedral of Manus Celes (Moonlight Altar chapter); fighting her now is optional."
@@ -1243,18 +1251,18 @@ sections:
             text: "Talk to Iji again at the Road to the Manor for new dialogue."
             tags: [npc]
           - id: 5
-            text: "In the ruins south-east of Renna's Rise, a Teardrop Scarab drops [[Ash of War: Chilling Mist]]."
+            text: "In the ruins south-east of Renna's Rise, about 230 m east-north-east of the Ranni's Rise grace (about 110 m west-north-west of the Royal Moongazing Grounds grace), a Teardrop Scarab drops [[Ash of War: Chilling Mist]]."
             tags: [aow]
             get: ["Ash of War: Chilling Mist"]
           - id: 6
-            text: "On the broken walls near Seluvis's Rise, on a corpse: [[Black Wolf Mask]]."
+            text: "About 200 m south-east of the Ranni's Rise grace and about 50 m lower, on the broken walls near Seluvis's Rise, on a corpse: [[Black Wolf Mask]]."
             tags: [armor]
             get: ["Black Wolf Mask"]
 
       - id: caria-manor-seluviss-rise
         title: Seluvis's Rise
         wiki: Seluvis's Rise
-        note: "South of Ranni's Rise; its seal lifts after you join Ranni."
+        note: "About 190 m south-east of Ranni's Rise and about 60 m lower; its seal lifts after you join Ranni."
         items:
           - id: 1
             text: "Talk to Seluvis in [[Seluvis's Rise]] and accept his task: [[Seluvis's Potion]], meant for Nepheli."
@@ -1321,15 +1329,15 @@ sections:
             tags: [cookbook]
             get: ["Armorer's Cookbook [6]"]
           - id: 2
-            text: "Scale the hill beside the grace: [[Inverted Hawk Heater Shield]] on a corpse at the top."
+            text: "Scale the hill beside the grace, about 70 m south-west of it and about 20 m up: [[Inverted Hawk Heater Shield]] on a corpse at the top."
             tags: [weapon]
             get: ["Inverted Hawk Heater Shield"]
           - id: 3
-            text: "At the foot of the stairs up to the [[Hallowhorn Grounds]]: [[Map (Siofra River)|Map: Siofra River]]; on the supporting structure under the stairs: [[Horn Bow]]."
+            text: "About 90 m east-south-east of the Siofra River Bank grace, at the foot of the stairs up to the [[Hallowhorn Grounds]]: [[Map (Siofra River)|Map: Siofra River]]; on the supporting structure under the stairs, about 50 m further south-east: [[Horn Bow]]."
             tags: [map, weapon]
             get: ["Map: Siofra River", "Horn Bow"]
           - id: 4
-            text: "On the cliff edge east of the Hallowhorn Grounds, talk to [[Blaidd]] (after meeting his spirit at Ranni's Rise)."
+            text: "On the cliff edge east of the Hallowhorn Grounds, about 240 m east of the Siofra River Bank grace, talk to [[Blaidd]] (after meeting his spirit at Ranni's Rise)."
             tags: [npc]
           - id: 6
             text: "East of Blaidd's spot, a spiritspring at the cliff edge lifts Torrent onto the long ruin beside the Hallowhorn Grounds: follow it to its end for a [[Stonesword Key]] (and a Ghost Glovewort [3])."
@@ -1343,11 +1351,11 @@ sections:
         title: Worshippers' Woods
         items:
           - id: 1
-            text: "Follow the cliffs north-east from Blaidd's spot to the ruins just before the Worshippers' Woods grace: their waygate takes you to a cliff above the waterfall in the north-west of the river. Defeat the [[Dragonkin Soldier]] just north of it: [[Dragon Halberd]]. Under the waterfall next to him: [[Marika's Scarseal]]. In the small ruin south of him, among Claymen, a Teardrop Scarab drops [[Great Oracular Bubble]] (and a Somber Smithing Stone [5] lies there)."
+            text: "Follow the cliffs north-east from Blaidd's spot to the ruins just before the Worshippers' Woods grace: their waygate takes you to a cliff above the waterfall in the north-west of the river. Defeat the [[Dragonkin Soldier]] just north of it: [[Dragon Halberd]]. Under the waterfall next to him: [[Marika's Scarseal]]. In the small ruin south of him, about 210 m west of the Worshippers' Woods grace and about 70 m higher, among Claymen, a Teardrop Scarab drops [[Great Oracular Bubble]] (and a Somber Smithing Stone [5] lies there)."
             tags: [boss, weapon, talisman, sorcery]
             get: ["Dragon Halberd", "Marika's Scarseal", "Great Oracular Bubble"]
           - id: 2
-            text: "Rest at [[Worshippers' Woods]]. North-north-west of the grace, near a cliff edge, a Teardrop Scarab drops [[Ash of War: Square Off]]."
+            text: "Rest at [[Worshippers' Woods]]. About 170 m north-north-west of the grace and about 20 m higher, near a cliff edge, a Teardrop Scarab drops [[Ash of War: Square Off]]."
             tags: [aow]
             get: ["Ash of War: Square Off"]
           - id: 3
@@ -1360,7 +1368,7 @@ sections:
             get: ["Abandoned Merchant's Bell Bearing"]
             missable: "Closes his shop here for good; buy what you need first."
           - id: 4
-            text: "On the way north, detour west: a [[Golden Seed]] under a golden tree, and nearby a ruined wall whose support beams and pillars you can climb across to a corpse with a [[Stonesword Key]]."
+            text: "On the way north, detour west, about 250 m north-north-west of the Worshippers' Woods grace: a [[Golden Seed]] under a golden tree, and about 40 m from it a ruined wall whose support beams and pillars you can climb across to a corpse with a [[Stonesword Key]]."
             tags: [upgrade, key]
             get: ["Golden Seed (Siofra River)"]
           - id: 5
@@ -1371,6 +1379,7 @@ sections:
 
       - id: siofra-below-the-well
         title: Below the Well
+        note: "About 360 m north-north-east of the Worshippers' Woods grace and about 45 m higher."
         items:
           - id: 1
             text: "Rest at [[Below the Well]]. On the stairs up to the lift by the grace, a corpse holds the [[Clarifying Horn Charm]]. The lift at the top is sealed by an imp statue (Stonesword Key x2) and rises to the Deep Siofra Well in Caelid."

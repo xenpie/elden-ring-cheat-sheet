@@ -120,6 +120,7 @@ sections:
       - id: limgrave-gatefront-ruins
         title: Gatefront Ruins
         wiki: Gatefront Ruins
+        note: "About 290 m north of the Church of Elleh, up the road."
         items:
           - id: 1
             text: "After you have rested at three overworld graces (usually the third is Gatefront), [[Melina]] appears when you rest. Accept her accord to unlock levelling up and receive the [[Spectral Steed Whistle]] (Torrent)."
@@ -149,12 +150,13 @@ sections:
       - id: limgrave-agheel-lake-north
         title: Agheel Lake North
         wiki: Limgrave
+        note: "About 170 m east-south-east of the Gatefront grace, down the road toward the lake."
         items:
           - id: 1
             text: "By the road just south-east of the Agheel Lake North grace, a talking bush hides someone: hit or roll into it to free [[Boc the Seamster]]. Talk to him until he says he will head for the Coastal Cave."
             tags: [npc]
           - id: 2
-            text: "Kill the [[Scarab]] on the stone bridge north of Agheel Lake for [[Ash of War: Determination]]."
+            text: "About 200 m south-east of the Agheel Lake North grace, kill the [[Scarab]] on the stone bridge north of Agheel Lake for [[Ash of War: Determination]]."
             tags: [aow]
             get: ["Ash of War: Determination"]
           - id: 3
@@ -169,7 +171,7 @@ sections:
       - id: limgrave-groveside-cave
         title: Groveside Cave
         wiki: Groveside Cave
-        note: "North of the Church of Elleh, in the cliffs."
+        note: "About 170 m north of the Church of Elleh (about 140 m south-south-west of the Gatefront grace), in the cliffs."
         items:
           - id: 1
             text: "Near the entrance, a corpse holds a [[Cracked Pot]]."
@@ -182,14 +184,14 @@ sections:
       - id: limgrave-stormfoot-catacombs
         title: Stormfoot Catacombs
         wiki: Stormfoot Catacombs
-        note: "West and north of the Church of Elleh, by the coast."
+        note: "About 240 m north-west of the Church of Elleh, on the cliffs above the west coast (about 50 m higher than the church)."
         items:
           - id: 1
             text: "Behind the first flame-spewing pillar, pick up [[Prattling Pate \"Hello\"]]."
             tags: [misc]
             get: ["Prattling Pate \"Hello\""]
           - id: 2
-            text: "Up the ladder in a dead-end room guarded by imps, a corpse leaning on a coffin holds the [[Wandering Noble Ashes]]."
+            text: "About 80 m north-north-west of the Stormfoot Catacombs grace and about 40 m lower, up the ladder in a dead-end room guarded by imps, a corpse leaning on a coffin holds the [[Wandering Noble Ashes]]."
             tags: [spirit]
             get: ["Wandering Noble Ashes"]
           - id: 3
@@ -215,17 +217,17 @@ sections:
             tags: [aow]
             get: ["Ash of War: Stamp (Sweep)"]
           - id: 2
-            text: "From the [[Seaside Ruins]] grace, work down the cliffs to the beach toward the Stranded Graveyard and kill the gravity-casting [[Alabaster Lord]] there for [[Ash of War: Gravitas]]."
+            text: "Ride to the [[Seaside Ruins]] grace, about 290 m east-south-east of The First Step. From there, work down the cliffs about 80 m west-north-west to the beach toward the Stranded Graveyard (about 60 m lower) and kill the gravity-casting [[Alabaster Lord]] there for [[Ash of War: Gravitas]]."
             tags: [elite, aow]
             get: ["Ash of War: Gravitas"]
           - id: 3
-            text: "On the same beach a cave leads back into the [[Stranded Graveyard]]: the corpse on the ledge behind the spot where you first woke holds the [[Haligdrake Talisman]]."
+            text: "On the same beach, about 100 m north-north-west of the Alabaster Lord, a cave leads back into the [[Stranded Graveyard]]: the corpse on the ledge behind the spot where you first woke holds the [[Haligdrake Talisman]]."
             tags: [talisman]
             get: ["Haligdrake Talisman"]
       - id: limgrave-coastal-cave
         title: Coastal Cave
         wiki: Coastal Cave
-        note: "On the south part of the western beach. The far exit leads to the Church of Dragon Communion."
+        note: "About 210 m south-west of the Church of Elleh, down on the south part of the western beach (about 90 m lower). The far exit leads to the Church of Dragon Communion."
         items:
           - id: 1
             text: "Talk to [[Boc the Seamster]] inside the cave."
@@ -268,7 +270,7 @@ sections:
       - id: limgrave-waypoint-ruins
         title: Waypoint Ruins
         wiki: Waypoint Ruins
-        note: "East of Agheel Lake."
+        note: "About 420 m south-east of the Agheel Lake North grace, east of Agheel Lake."
         items:
           - id: 1
             text: "On the road west of the ruins, catch the carriage pulled by [[Troll]]s and open the chest on it for the [[Greataxe]]."
@@ -293,6 +295,7 @@ sections:
       - id: limgrave-agheel-lake-south
         title: Agheel Lake South
         wiki: Limgrave
+        note: "About 250 m south-south-west of the Waypoint Ruins Cellar grace, at the south-east corner of Agheel Lake."
         items:
           - id: 1
             text: "In the camp by the fallen ruins east of the Agheel Lake South grace, open the chest for the [[Great Epee|Great Épée]]."
@@ -357,7 +360,7 @@ sections:
         note: "The stream that runs north from Agheel Lake toward Murkwater Cave."
         items:
           - id: 1
-            text: "Walk up the stream north of the lake: [[Bloody Finger Nerijus]] invades. Survive until Yura arrives to help, then kill Nerijus: drops [[Reduvia]] and a [[Furlcalling Finger Remedy]]."
+            text: "From the Determination scarab's stone bridge, walk about 150 m north up the stream toward Murkwater Cave: [[Bloody Finger Nerijus]] invades. Survive until Yura arrives to help, then kill Nerijus: drops [[Reduvia]] and a [[Furlcalling Finger Remedy]]."
             tags: [npc, invader, weapon]
             get: ["Reduvia"]
           - id: 2
@@ -395,7 +398,7 @@ sections:
       - id: limgrave-murkwater-catacombs
         title: Murkwater Catacombs
         wiki: Murkwater Catacombs
-        note: "On the north-east side of Agheel Lake."
+        note: "About 100 m north of the Murkwater Coast grace, up the Murkwater river past Yura's overpass."
         items:
           - id: 1
             text: "Defeat the [[Grave Warden Duelist]] at the end: drops the [[Banished Knight Engvall]] spirit ashes."
@@ -404,7 +407,7 @@ sections:
       - id: limgrave-artists-shack
         title: "Artist's Shack"
         wiki: Artist's Shack (Limgrave)
-        note: "South-west of Summonwater Village and north-east of the Murkwater Coast grace; reach it with the nearby spiritspring."
+        note: "About 140 m east of the Murkwater Coast grace (south-west of Summonwater Village); reach it with the nearby spiritspring."
         items:
           - id: 1
             text: "Examine the painting in the shack for the [[\"Homing Instinct\" Painting]]."
@@ -417,6 +420,7 @@ sections:
       - id: limgrave-mistwood-outskirts
         title: "Mistwood Outskirts (Kenneth Haight)"
         wiki: Mistwood
+        note: "About 190 m south-east of the Artist's Shack grace and about 70 m lower, at the north-west edge of the Mistwood."
         items:
           - id: 1
             text: "On top of the ruin north of the Mistwood Outskirts grace, [[Kenneth Haight]] calls for help. He asks you to free [[Fort Haight]] from the knight at its top."
@@ -437,7 +441,7 @@ sections:
         note: "The Siofra River Well lift in the eastern Mistwood leads underground (Liurnia part). After Radahn is defeated a meteor crater opens in the south-east of the forest (later sections)."
         items:
           - id: 1
-            text: "Read the map stele north-east of the Mistwood Ruins for [[Map: Limgrave, East]]."
+            text: "About 200 m east-south-east of the Mistwood Outskirts grace (about 170 m north-east of the Mistwood Ruins), read the map stele for [[Map: Limgrave, East]]."
             tags: [map]
             get: ["Map: Limgrave, East"]
           - id: 2
@@ -445,7 +449,7 @@ sections:
             tags: [cookbook]
             get: ["Nomadic Warrior's Cookbook [4]"]
           - id: 3
-            text: "Mistwood Ruins: open the chest in the cellar (a Runebear roams nearby) for the [[Axe Talisman]]."
+            text: "Mistwood Ruins, about 230 m south-south-east of the Mistwood Outskirts grace (about 190 m south-west of the map stele): open the chest in the cellar (a Runebear roams nearby) for the [[Axe Talisman]]."
             tags: [talisman]
             get: ["Axe Talisman"]
           - id: 4
@@ -461,7 +465,7 @@ sections:
             tags: [talisman]
             get: ["Sacrificial Twig"]
           - id: 7
-            text: "Kill the [[Scarab]] south-west of the Minor Erdtree for [[Ash of War: Ground Slam]]."
+            text: "Kill the [[Scarab]] about 60 m west of the Minor Erdtree altar for [[Ash of War: Ground Slam]]."
             tags: [aow]
             get: ["Ash of War: Ground Slam"]
           - id: 8
@@ -469,7 +473,7 @@ sections:
             tags: [crystal]
             get: ["Spiked Cracked Tear", "Greenspill Crystal Tear"]
           - id: 9
-            text: "[[Nomadic Merchant East Limgrave|Nomadic Merchant (East Limgrave)]], on the south edge of the forest north-west of Fort Haight: buy [[Nomadic Warrior's Cookbook [5]]] (1,500), [[Armorer's Cookbook [3]]] (2,000), the [[Hand Axe]] (600), [[Riveted Wooden Shield]] (600) and [[Blue-Gold Kite Shield]] (1,000)."
+            text: "[[Nomadic Merchant East Limgrave|Nomadic Merchant (East Limgrave)]], about 90 m south of the Minor Erdtree on the south edge of the forest (north-west of Fort Haight): buy [[Nomadic Warrior's Cookbook [5]]] (1,500), [[Armorer's Cookbook [3]]] (2,000), the [[Hand Axe]] (600), [[Riveted Wooden Shield]] (600) and [[Blue-Gold Kite Shield]] (1,000)."
             tags: [cookbook, weapon]
             get: ["Nomadic Warrior's Cookbook [5]", "Armorer's Cookbook [3]", "Hand Axe", "Riveted Wooden Shield", "Blue-Gold Kite Shield"]
           - id: 11
@@ -485,7 +489,7 @@ sections:
       - id: limgrave-fort-haight
         title: Fort Haight
         wiki: Fort Haight
-        note: "On the cliffs in south-east Limgrave."
+        note: "On the cliffs in south-east Limgrave, about 200 m south-east of the East Limgrave merchant. The Fort Haight West grace is about 160 m south-south-east of him, at the foot of the fort."
         items:
           - id: 1
             text: "Pick up the [[Golden Seed]] under the golden sapling by the fort entrance."
@@ -518,7 +522,7 @@ sections:
       - id: limgrave-forlorn-hound-evergaol
         title: Forlorn Hound Evergaol
         wiki: Forlorn Hound Evergaol
-        note: "At the very south of Limgrave. A hidden Torrent jump on the cliffs near the evergaol crosses into the Weeping Peninsula."
+        note: "About 160 m south of the Agheel Lake South grace, at the very south of Limgrave. A hidden Torrent jump on the cliffs near the evergaol crosses into the Weeping Peninsula."
         items:
           - id: 1
             text: "Use Blaidd's summon sign at the evergaol (after meeting him in the Mistwood) and defeat [[Bloodhound Knight Darriwil]]: drops [[Bloodhound's Fang]]."
@@ -534,7 +538,7 @@ sections:
       - id: limgrave-third-church-of-marika
         title: Third Church of Marika
         wiki: Third Church of Marika
-        note: "In the north-east of the Mistwood."
+        note: "About 360 m north-east of the Mistwood Outskirts grace, in the north-east of the Mistwood."
         items:
           - id: 1
             text: "In the stone bowl in the church, pick up the [[Flask of Wondrous Physick]] and the [[Crimson Crystal Tear]]."
@@ -548,7 +552,7 @@ sections:
             text: "Rest here and talk to [[Melina]] for extra dialogue (optional)."
             tags: [npc]
           - id: 4
-            text: "On the hill past the pond north-west of the church, kill the [[Scarab]] for [[Ash of War: Sacred Blade]]."
+            text: "On the hill past the pond about 100 m north of the church, kill the [[Scarab]] for [[Ash of War: Sacred Blade]]."
             tags: [aow]
             get: ["Ash of War: Sacred Blade"]
           - id: 5
@@ -557,7 +561,7 @@ sections:
       - id: limgrave-saintsbridge
         title: Saintsbridge
         wiki: Limgrave
-        note: "North-east Limgrave, where the road crosses into Stormhill."
+        note: "North-east Limgrave, where the road crosses into Stormhill: about 310 m north-north-west of the Murkwater Coast grace and about 70 m higher."
         items:
           - id: 1
             text: "On the cliffs above the Saintsbridge grace, [[Iron Fist Alexander]] is stuck in the ground. Hit him until he pops free: [[Triumphant Delight]] gesture and an [[Exalted Flesh]]. He next appears at the Gael Tunnel (Caelid part)."
@@ -565,7 +569,7 @@ sections:
             get: ["Triumphant Delight"]
             missable: "Triumphant Delight is lost if the Radahn Festival starts before you free him here and you then reach Mt. Gelmir before finding him stuck again west of Jarburg in Liurnia."
           - id: 2
-            text: "At the graves east of the Saintsbridge grace, talk to [[D, Hunter of the Dead]]: he warns you about the dead in Summonwater Village."
+            text: "At the graves about 240 m east of the Saintsbridge grace (past the merchant on the road), talk to [[D, Hunter of the Dead]]: he warns you about the dead in Summonwater Village."
             tags: [npc]
           - id: 3
             text: "[[Nomadic Merchant North Limgrave|Nomadic Merchant (North Limgrave)]], beside the road east of Saintsbridge: buy [[Nomadic Warrior's Cookbook [3]]] (500), the [[Short Sword]] (600), [[Halberd]] (1,200), [[Bandit Mask]] (1,500) and a [[Cracked Pot]] (600)."
@@ -589,6 +593,7 @@ sections:
       - id: limgrave-summonwater-village
         title: Summonwater Village
         wiki: Summonwater Village
+        note: "About 470 m east of the Saintsbridge grace along the road. The Summonwater Village Outskirts grace is on the way, about 360 m east."
         items:
           - id: 1
             text: "Defeat the [[Tibia Mariner]] in the flooded village: drops a [[Deathroot]] and the [[Skeletal Militiaman Ashes]]."
@@ -598,13 +603,13 @@ sections:
             text: "Talk to D in the village: he marks the waygate to the Bestial Sanctum (north of the Third Church of Marika) on your map."
             tags: [npc]
           - id: 3
-            text: "Near the village, open the imp-statue seal of the cellar with 1 [[Stonesword Key]]: the chest holds the [[Green Turtle Talisman]]."
+            text: "Near the village, about 180 m north-east of the Summonwater Village Outskirts grace, open the imp-statue seal of the cellar with 1 [[Stonesword Key]]: the chest holds the [[Green Turtle Talisman]]."
             tags: [talisman, key]
             get: ["Green Turtle Talisman", "Imp Seal: Summonwater Village"]
       - id: limgrave-highroad-cave
         title: Highroad Cave
         wiki: Highroad Cave
-        note: "At the far north of Stormhill."
+        note: "At the far north of Stormhill. The cave's grace lies about 100 m north-north-east of the Saintsbridge grace, about 60 m lower."
         items:
           - id: 1
             text: "In the flooded chamber, a corpse on the biggest pillar (guarded by giant bats) holds the [[Shamshir]]."
@@ -617,7 +622,7 @@ sections:
       - id: limgrave-stormhill-shack
         title: Stormhill Shack
         wiki: Stormhill Shack
-        note: "On the road from the Stormgate to Stormveil Castle. The Stormgate itself, the Castleward Tunnel and Margit are covered at the start of the Stormveil section."
+        note: "About 300 m west-north-west of the Gatefront grace, on the road from the Stormgate (about 60 m west-north-west of Gatefront) to Stormveil Castle. The Stormgate itself, the Castleward Tunnel and Margit are covered at the start of the Stormveil section."
         items:
           - id: 1
             text: "On the road between the Stormgate and the shack, pick up the [[Golden Seed]] under the golden sapling."
@@ -636,7 +641,7 @@ sections:
             tags: [gesture]
             get: ["Crossed Legs"]
           - id: 5
-            text: "On the broken bridge north of the shack, talk to the [[Finger Reader Crone]]; a corpse at the very end of the bridge holds [[Nomadic Warrior's Cookbook [7]]]."
+            text: "On the broken bridge about 290 m north-north-west of the shack, talk to the [[Finger Reader Crone]]; a corpse at the very end of the bridge, about 70 m further north-west, holds [[Nomadic Warrior's Cookbook [7]]]."
             tags: [cookbook, npc]
             get: ["Nomadic Warrior's Cookbook [7]"]
           - id: 6
@@ -649,11 +654,11 @@ sections:
         wiki: Stormhill
         items:
           - id: 1
-            text: "In the cemetery full of [[Spirit Jellyfish]] at the west end of Stormhill, loot the [[Godrick Soldier Ashes]]."
+            text: "In the cemetery full of [[Spirit Jellyfish]] about 150 m south-south-west of the Stormhill Shack (about 20 m lower), loot the [[Godrick Soldier Ashes]]."
             tags: [spirit]
             get: ["Godrick Soldier Ashes"]
           - id: 2
-            text: "Stormhill Evergaol: defeat the [[Crucible Knight]] inside: drops [[Aspects of the Crucible: Tail]]."
+            text: "Stormhill Evergaol, about 100 m south-west of the Gatefront grace on the cliff top (about 50 m higher): defeat the [[Crucible Knight]] inside: drops [[Aspects of the Crucible: Tail]]."
             tags: [boss, incantation]
             get: ["Aspects of the Crucible: Tail"]
             note: "A hard duel for this stage; it can wait until you are stronger."
@@ -676,7 +681,7 @@ sections:
             tags: [boss, talisman]
             get: ["Blue-Feathered Branchsword"]
           - id: 4
-            text: "On the clifftop north-east of the Stormhill Shack (west of the Warmaster's Shack), a stone bowl guarded by a [[Troll]] holds the [[Strength-knot Crystal Tear]]."
+            text: "On the clifftop about 120 m north-west of the Warmaster's Shack (about 40 m higher, north-east of the Stormhill Shack), a stone bowl guarded by a [[Troll]] holds the [[Strength-knot Crystal Tear]]."
             tags: [crystal]
             get: ["Strength-knot Crystal Tear"]
           - id: 5
@@ -702,7 +707,7 @@ sections:
         note: "West of Saintsbridge, below the Golden Vow knight's hill."
         items:
           - id: 1
-            text: "On the raised platform with a skeleton archer near the lever, a corpse holds the [[Uchigatana]]."
+            text: "About 110 m west-south-west of the Deathtouched Catacombs grace and about 20 m lower, on the raised platform with a skeleton archer near the lever, a corpse holds the [[Uchigatana]]."
             tags: [weapon]
             get: ["Uchigatana"]
           - id: 2
@@ -724,16 +729,16 @@ sections:
         note: "The Limgrave Colosseum north of the Stormhill Shack has no items; it only opens for PvP. Do this group before killing Margit and the big Limgrave field bosses."
         items:
           - id: 1
-            text: "Ride toward the [[Limgrave Colosseum]]: [[Recusant Henricus]] invades. Kill him for the [[Hammer Talisman]] and a [[Furlcalling Finger Remedy]]."
+            text: "Ride about 300 m north from the Warmaster's Shack toward the [[Limgrave Colosseum]]: [[Recusant Henricus]] invades. Kill him for the [[Hammer Talisman]] and a [[Furlcalling Finger Remedy]]."
             tags: [invader, talisman]
             get: ["Hammer Talisman"]
             missable: "He does not invade once you have joined Volcano Manor; do it before that."
           - id: 2
-            text: "At the northern tip of Limgrave, at the foot of the ruined round structure next to a ghost, loot the [[Duelist's Furled Finger]] and the [[Small Red Effigy]] from the same corpse."
+            text: "At the northern tip of Limgrave, about 30 m south-south-west of the Limgrave Colosseum, at the foot of the ruined round structure next to a ghost, loot the [[Duelist's Furled Finger]] and the [[Small Red Effigy]] from the same corpse."
             tags: [misc]
             get: ["Duelist's Furled Finger", "Small Red Effigy"]
           - id: 3
-            text: "On the north-easternmost tip of Stormhill, directly west of the Divine Tower of Limgrave, a corpse holds the [[Lance Talisman]]."
+            text: "About 240 m north of the Saintsbridge grace (about 40 m higher), on the north-easternmost tip of Stormhill directly west of the Divine Tower of Limgrave, a corpse holds the [[Lance Talisman]]."
             tags: [talisman]
             get: ["Lance Talisman"]
       - id: limgrave-fringefolk-heros-grave
@@ -814,6 +819,7 @@ sections:
       - id: weeping-bridge-of-sacrifice
         title: Bridge of Sacrifice
         wiki: Bridge of Sacrifice
+        note: "About 330 m south-south-east of the Agheel Lake South grace (about 180 m south-east of the Forlorn Hound Evergaol)."
         items:
           - id: 1
             text: "On the [[Bridge of Sacrifice]], a corpse behind the ballista (next to a wooden barricade) holds a [[Stonesword Key]]."
@@ -850,7 +856,7 @@ sections:
             tags: [map]
             get: ["Map: Weeping Peninsula"]
           - id: 3
-            text: "Kill the [[Scarab]] at the crossroads north-west of the Castle Morne Rampart grace for [[Ash of War: Mighty Shot]]."
+            text: "Kill the [[Scarab]] at the crossroads about 90 m north of the Castle Morne Rampart grace for [[Ash of War: Mighty Shot]]."
             tags: [aow]
             get: ["Ash of War: Mighty Shot"]
           - id: 4
@@ -863,7 +869,7 @@ sections:
             get: ["Nomadic Merchant's Bell Bearing [4]"]
             missable: "Closes his shop here for good; buy what you need first."
           - id: 5
-            text: "Pick up the [[Golden Seed]] under the golden sapling south of the Castle Morne Rampart grace."
+            text: "Pick up the [[Golden Seed]] under the golden sapling about 230 m south-west of the Castle Morne Rampart grace."
             tags: [upgrade]
             get: ["Golden Seed (Weeping Peninsula)"]
           - id: 6
@@ -875,7 +881,7 @@ sections:
             tags: [weapon]
             get: ["Great Turtle Shell"]
           - id: 8
-            text: "South of the rampart grace (north-east of the Castle Morne Lift grace), kill the [[Scarab]] north of the small poisonous pond for the [[Poison Mist]] incantation."
+            text: "About 210 m south of the rampart grace (north-east of the Castle Morne Lift grace), kill the [[Scarab]] north of the small poisonous pond for the [[Poison Mist]] incantation."
             tags: [incantation]
             get: ["Poison Mist"]
           - id: 9
@@ -897,7 +903,7 @@ sections:
       - id: weeping-ailing-village
         title: "Ailing Village & Callu Baptismal Church"
         wiki: Ailing Village
-        note: "In the woods north of the Castle Morne Rampart grace, on the eastern half of the peninsula (grace: Ailing Village Outskirts, just north of the village)."
+        note: "In the woods about 200 m west-north-west of the Castle Morne Rampart grace, on the eastern half of the peninsula (grace: Ailing Village Outskirts, just north of the village)."
         items:
           - id: 1
             text: "In the northern hut of [[Ailing Village]], a corpse holds the [[Flame Crest Wooden Shield]]."
@@ -914,7 +920,7 @@ sections:
       - id: weeping-impalers-catacombs
         title: "Impaler's Catacombs"
         wiki: Impaler's Catacombs
-        note: "A door in the tall cliff wall on the north-east side of the peninsula."
+        note: "About 80 m south-east of the Bridge of Sacrifice grace, a door in the tall cliff wall on the north-east side of the peninsula, just past where Irina sits."
         items:
           - id: 1
             text: "In the room with the spiked ceiling, let the floor rise and step back off, then drop through the gap underneath to go deeper: pick up [[Prattling Pate \"Please help\"]] on the way."
@@ -927,6 +933,7 @@ sections:
       - id: weeping-crater-pocked-glade
         title: "Beside the Crater-Pocked Glade"
         wiki: Weeping Peninsula
+        note: "About 220 m south-south-east of the Bridge of Sacrifice grace and about 30 m higher (about 150 m south of the Impaler's Catacombs entrance)."
         items:
           - id: 1
             text: "From the Beside the Crater-Pocked Glade grace, head north to the tip of the high ledge overlooking the Mistwood: a corpse sitting in a chair holds a [[Stonesword Key]]."
@@ -943,7 +950,7 @@ sections:
       - id: weeping-demi-human-forest-ruins
         title: Demi-Human Forest Ruins
         wiki: Demi-Human Forest Ruins
-        note: "In the middle of the northern forest."
+        note: "About 130 m west of the Earthbore Cave entrance, in the middle of the northern forest."
         items:
           - id: 1
             text: "Defeat the [[Demi-Human Queen]] in the middle of the ruins: drops the [[Demi-Human Queen's Staff]] and [[Crystal Burst]]."
@@ -954,13 +961,13 @@ sections:
             tags: [weapon]
             get: ["Shield of the Guilty"]
           - id: 3
-            text: "North of the ruins, under a tree surrounded by poisonous flowers, take the [[Faith-knot Crystal Tear]] from the stone basin."
+            text: "About 140 m north of the ruins, under a tree surrounded by poisonous flowers, take the [[Faith-knot Crystal Tear]] from the stone basin."
             tags: [crystal]
             get: ["Faith-knot Crystal Tear"]
       - id: weeping-morne-tunnel
         title: "Morne Tunnel & the ravine"
         wiki: Morne Tunnel
-        note: "The ravine splits the peninsula down the middle; Morne Tunnel opens on its side, reached past poisonous flowers."
+        note: "About 260 m south of the Demi-Human Forest Ruins (about 210 m south-west of the Ailing Village Outskirts grace), the ravine splits the peninsula down the middle; Morne Tunnel opens on its side, reached past poisonous flowers."
         items:
           - id: 1
             text: "Climb down the stone platforms to the bottom of the ravine (bats and constant lightning strikes) and kill the [[Scarab]] there for the [[Lightning Strike]] incantation."
@@ -978,7 +985,7 @@ sections:
       - id: weeping-church-of-pilgrimage
         title: Church of Pilgrimage
         wiki: Church of Pilgrimage
-        note: "On the northern peak of the western half, up the slope after the rope bridge."
+        note: "About 460 m north-north-west of the Morne Tunnel entrance (about 220 m north-west of the Demi-Human Forest Ruins), on the northern peak of the western half, up the slope after the rope bridge."
         items:
           - id: 1
             text: "Collect the [[Sacred Tear]] in the church."
@@ -1000,7 +1007,7 @@ sections:
       - id: weeping-tombsward-catacombs
         title: Tombsward Catacombs
         wiki: Tombsward Catacombs
-        note: "Directly south of the Church of Pilgrimage, toward the Minor Erdtree."
+        note: "About 260 m south of the Church of Pilgrimage, toward the Minor Erdtree."
         items:
           - id: 2
             text: "Right after the grace, open the imp-statue seal with 1 [[Stonesword Key]]: the room behind it holds [[Nomadic Warrior's Cookbook [9]]]."
@@ -1044,14 +1051,14 @@ sections:
       - id: weeping-tombsward-ruins
         title: Tombsward Ruins
         wiki: Tombsward Ruins
-        note: "In an open field in the north of the western landmass."
+        note: "In an open field in the north of the western landmass, about 280 m north-west of the Minor Erdtree."
         items:
           - id: 1
             text: "Go down into the underground room of the ruins and open the chest for the [[Winged Scythe]]."
             tags: [weapon]
             get: ["Winged Scythe"]
           - id: 2
-            text: "Kill the [[Scarab]] on top of a collapsed, moss-covered ruin near the Tombsward Ruins for the [[Divine Fortification]] incantation."
+            text: "Kill the [[Scarab]] on top of a collapsed, moss-covered ruin about 50 m south-west of the Tombsward Ruins for the [[Divine Fortification]] incantation."
             tags: [incantation]
             get: ["Divine Fortification"]
           - id: 3
@@ -1062,6 +1069,7 @@ sections:
       - id: weeping-fourth-church
         title: "Fourth Church of Marika & Weeping Evergaol"
         wiki: Fourth Church of Marika
+        note: "About 180 m west-south-west of the Tombsward Ruins."
         items:
           - id: 1
             text: "Collect the [[Sacred Tear]] in front of the altar of the [[Fourth Church of Marika]]."
@@ -1077,7 +1085,7 @@ sections:
         note: "Just south of the Weeping Evergaol, hidden in a forested cliff face. Poison swamp inside."
         items:
           - id: 1
-            text: "Find [[Nomadic Warrior's Cookbook [8]]] in the cave."
+            text: "About 120 m west-north-west of the Tombsward Cave grace and about 30 m lower, next to a few rats, find [[Nomadic Warrior's Cookbook [8]]] in the cave."
             tags: [cookbook]
             get: ["Nomadic Warrior's Cookbook [8]"]
           - id: 2
@@ -1105,7 +1113,7 @@ sections:
       - id: weeping-isolated-merchant
         title: "Isolated Merchant's Shack"
         wiki: Isolated Merchant's Shack (Weeping Peninsula)
-        note: "On the far western beach. The peninsula's Walking Mausoleum roams just east of the shack."
+        note: "On the far western beach, about 160 m south-south-west of the Witchbane Ruins. The peninsula's Walking Mausoleum roams just east of the shack."
         items:
           - id: 1
             text: "[[Isolated Merchant Weeping Peninsula|Isolated Merchant]]: buy the [[Lantern]] (1,800), [[Zweihander]] (3,500) and [[Note: Walking Mausoleum]]; he also stocks three [[Stonesword Key|Stonesword Keys]] (2,000 each), [[Sacrificial Twig|Sacrificial Twigs]] (3,000) and [[Lost Ashes of War]] (3,000)."
@@ -1135,7 +1143,7 @@ sections:
       - id: weeping-castle-morne
         title: Castle Morne
         wiki: Castle Morne
-        note: "At the southern tip. Enter from the Castle Morne Lift grace; Edgar waits on a non-hostile rampart inside."
+        note: "At the southern tip. From the Castle Morne Rampart grace, follow the main road about 480 m south-south-west to the Castle Morne Lift grace and enter from there; Edgar waits on a non-hostile rampart inside."
         items:
           - id: 1
             text: "From the main courtyard, hug the right wall past the burning corpses and harpies to a building to the north: the chest to the left inside holds the [[Claymore]]."
@@ -1146,11 +1154,11 @@ sections:
             tags: [npc, talisman]
             get: ["Sacrificial Twig"]
           - id: 3
-            text: "On the upper ramparts, a corpse guarded by two [[Misbegotten]] holds the [[Steel-Wire Torch]]."
+            text: "On the upper ramparts about 50 m west of the Castle Morne Lift grace and about 100 m higher, a corpse guarded by two [[Misbegotten]] holds the [[Steel-Wire Torch]]."
             tags: [weapon]
             get: ["Steel-Wire Torch"]
           - id: 5
-            text: "From the Behind the Castle grace, descend a couple of ledges to the first rooftop and drop onto the wooden platform halfway down: a corpse there holds a [[Stonesword Key]]."
+            text: "The Behind the Castle grace is about 110 m south of the Steel-Wire Torch corpse, at about the same height. From the Behind the Castle grace, descend a couple of ledges to the first rooftop and drop onto the wooden platform halfway down: a corpse there holds a [[Stonesword Key]]."
             tags: [key]
           - id: 6
             text: "Drop down to the west of the Behind the Castle grace to the top of a tower: the chest there holds the [[Twinblade Talisman]]."
@@ -1240,7 +1248,7 @@ sections:
             tags: [weapon]
             get: ["Marred Leather Shield"]
           - id: 2
-            text: "In the wine cellar, break the barrels under the stairs: a corpse in the far left corner holds the [[Hookclaws]]."
+            text: "In the wine cellar, about 120 m north-north-west of the Stormveil Cliffside grace and about 20 m higher (below the Rampart Tower), break the barrels under the stairs: a corpse in the far left corner holds the [[Hookclaws]]."
             tags: [weapon]
             get: ["Hookclaws"]
           - id: 3
@@ -1388,7 +1396,7 @@ sections:
             tags: [misc]
             get: ["Cracked Pot (Stormveil Castle 1)", "Cracked Pot (Stormveil Castle 2)"]
           - id: 3
-            text: "In a small side room on the way toward the main gate, talk to [[Nepheli Loux]] until her dialogue runs out: her summon sign appears at Godrick's fog."
+            text: "In a small side room on the way toward the main gate, about 100 m south of the Secluded Cell grace (about 90 m east-south-east of the Liftside Chamber grace, same height), talk to [[Nepheli Loux]] until her dialogue runs out: her summon sign appears at Godrick's fog."
             tags: [npc, missable]
             missable: "Talk to her before you defeat Godrick, and do not talk to her at the Roundtable Hold until Godrick is dead (she can be there early): otherwise she does not give you the [[Arsenal Charm]]."
           - id: 4
@@ -1398,7 +1406,7 @@ sections:
       - id: stormveil-main-grounds
         title: "Main grounds, Lion Guardian & Gateside"
         wiki: Stormveil Castle
-        note: "South-east of the courtyard, the main grounds lead down to the castle gate under ballista fire."
+        note: "South-east of the courtyard, the main grounds lead down to the castle gate under ballista fire. The Gateside Chamber grace by the main gate lies about 270 m south-south-east of the Liftside Chamber grace and about 40 m lower."
         items:
           - id: 1
             text: "Run past the [[Lion Guardian]] into the room of kneeling knight statues to reach the Limgrave Tower Bridge grace first, then come back and defeat it (it cannot follow you through the archway)."

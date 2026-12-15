@@ -13,7 +13,7 @@ sections:
         wiki: Smoldering Church
         items:
           - id: 1
-            text: "[[Smoldering Church]]: approaching the church, [[Anastasia, Tarnished-Eater]] invades. Kill her for the [[Sacred Scorpion Charm]] (and a [[Furlcalling Finger Remedy]]). She invades again later at the [[Corpse-Stench Shack]] on Mt. Gelmir."
+            text: "[[Smoldering Church]] (on the road east, about 450 m north-east of the Summonwater Village Outskirts grace): approaching the church, [[Anastasia, Tarnished-Eater]] invades. Kill her for the [[Sacred Scorpion Charm]] (and a [[Furlcalling Finger Remedy]]). She invades again later at the [[Corpse-Stench Shack]] on Mt. Gelmir."
             tags: [invader, talisman]
             get: ["Sacred Scorpion Charm"]
           - id: 2
@@ -21,7 +21,7 @@ sections:
             tags: [cookbook]
             get: ["Missionary's Cookbook [3]", "Nomadic Warrior's Cookbook [14]"]
           - id: 3
-            text: "Follow the road east to the [[Rotview Balcony]] grace (telescope spot over the canyon). Grab the [[Shack of the Rotting]] grace to the south-west as well; the shack itself only holds [[Preserving Boluses]]."
+            text: "Follow the road about 200 m east-south-east to the [[Rotview Balcony]] grace (telescope spot over the canyon). The [[Shack of the Rotting]] about 30 m south-west of the grace only holds [[Preserving Boluses]]. It has no grace of its own."
             tags: [misc]
       - id: caelid-gael-tunnel
         title: Gael Tunnel
@@ -45,7 +45,7 @@ sections:
       - id: caelid-minor-erdtree
         title: Minor Erdtree (Caelid)
         wiki: Minor Erdtree (Caelid)
-        note: "North of the main road, just east of the Limgrave border."
+        note: "North of the main road, just east of the Limgrave border: about 180 m north-north-east of the Rotview Balcony grace, down the slope."
         items:
           - id: 1
             text: "Boss: [[Putrid Avatar]] on the west side of the [[Minor Erdtree (Caelid)|Minor Erdtree]]. Drops the [[Greenburst Crystal Tear]] and [[Flame-Shrouding Cracked Tear]]."
@@ -73,7 +73,7 @@ sections:
         wiki: Caelem Ruins
         items:
           - id: 1
-            text: "On the road between the [[Rotview Balcony]] and [[Caelem Ruins]] graces, a black carriage stands by the roadside: open the chest on its back for the [[Greatsword]]."
+            text: "On the road between the [[Rotview Balcony]] and [[Caelem Ruins]] graces, about 210 m east-north-east of the Rotview Balcony grace (the Caelem Ruins grace is about 90 m further south-east), a black carriage stands by the roadside: open the chest on its back for the [[Greatsword]]."
             tags: [weapon]
             get: ["Greatsword"]
           - id: 2
@@ -96,7 +96,7 @@ sections:
       - id: caelid-abandoned-cave
         title: Smoldering Wall and Abandoned Cave
         wiki: Abandoned Cave
-        note: "From the Smoldering Wall grace (south of the telescope icon) ride east to the canyon and cross it on the giant dead root; keep to the left side where it bends. The cave mouth is in the east wall of the canyon."
+        note: "From the Smoldering Wall grace (about 370 m east-south-east of the Rotview Balcony grace, about 310 m east-north-east of Fort Gael North) ride east to the canyon and cross it on the giant dead root; keep to the left side where it bends. The cave mouth is in the east wall of the canyon."
         items:
           - id: 1
             text: "Touch the [[Smoldering Wall]] grace, then cross the root to the [[Abandoned Cave]]. In the second rot pool room the [[Serpent Bow]] lies in the rot below the entrance."
@@ -167,7 +167,7 @@ sections:
       - id: caelid-waypoint-ruins
         title: Caelid Waypoint Ruins
         wiki: Caelid Waypoint Ruins
-        note: "On the Caelid Highway heading south, just before the bend."
+        note: "On the Caelid Highway heading south, just before the bend: about 320 m south-south-east of the Fort Gael North grace (about 150 m north-west of the Caelid Highway South grace)."
         items:
           - id: 1
             text: "[[Caelid Waypoint Ruins]]: take the steps in the north-west part of the ruins down into the sarcophagus hall full of [[Kindred of Rot|Pests]] and prawn miners. The chest in the small room at the back holds the [[Meteoric Ore Blade]]."
@@ -183,11 +183,11 @@ sections:
         wiki: Caelid
         items:
           - id: 1
-            text: "Touch the [[Caelid Highway South]] grace. At night a [[Night's Cavalry]] patrols the road between this grace and the Southern Aeonia Swamp Bank: drops the [[Ash of War: Poison Moth Flight]]."
+            text: "From the Caelid Waypoint Ruins follow the highway about 150 m south-east to the [[Caelid Highway South]] grace and touch it. At night a [[Night's Cavalry]] patrols the road between this grace and the Southern Aeonia Swamp Bank: drops the [[Ash of War: Poison Moth Flight]]."
             tags: [boss, aow]
             get: ["Ash of War: Poison Moth Flight"]
           - id: 2
-            text: "Boss: [[Decaying Ekzykes]], the rot dragon just south of the grace (north-west of the Cathedral of Dragon Communion). Drops a [[Dragon Heart]] and unlocks [[Ekzykes's Decay]] at the Dragon Communion altars."
+            text: "Boss: [[Decaying Ekzykes]], the rot dragon about 110 m south-east of the grace (north-west of the Cathedral of Dragon Communion). Drops a [[Dragon Heart]] and unlocks [[Ekzykes's Decay]] at the Dragon Communion altars."
             tags: [boss, upgrade]
             get: ["Dragon Heart (Decaying Ekzykes)"]
           - id: 3
@@ -226,7 +226,7 @@ sections:
       - id: caelid-cathedral-of-dragon-communion
         title: Cathedral of Dragon Communion
         wiki: Cathedral of Dragon Communion
-        note: "South of the highway, west of the road to Redmane Castle."
+        note: "South of the highway, west of the road to Redmane Castle: about 310 m south-west of the Southern Aeonia Swamp Bank grace (about 250 m south-east of the Caelid Highway South grace)."
         items:
           - id: 1
             text: "[[Cathedral of Dragon Communion]]: touch the grace and loot the [[Ancient Dragon Apostle's Cookbook [3]]] inside the ruined cathedral."
@@ -276,7 +276,7 @@ sections:
       - id: caelid-swamp-of-aeonia
         title: Swamp of Aeonia
         wiki: Swamp of Aeonia
-        note: "The rot swamp in central Caelid. Graces: Aeonia Swamp Shore, Astray from Caelid Highway North, Inner Aeonia, Heart of Aeonia."
+        note: "The rot swamp in central Caelid. Graces: Aeonia Swamp Shore, Astray from Caelid Highway North, Inner Aeonia, Heart of Aeonia. From the Caelid Highway South grace ride about 240 m north to the Astray from Caelid Highway North grace. The Aeonia Swamp Shore grace is about 120 m east-south-east of it, at the swamp's edge. Inner Aeonia (about 320 m) and Heart of Aeonia (about 240 m) lie north of the Southern Aeonia Swamp Bank grace."
         items:
           - id: 1
             text: "North-west of the [[Astray from Caelid Highway North]] grace, on the road, a [[Teardrop Scarab]] drops the [[Ash of War: Lifesteal Fist]]."
@@ -287,18 +287,18 @@ sections:
             tags: [bell]
             get: ["Nomadic Merchant's Bell Bearing [9]"]
           - id: 4
-            text: "On a small island south-east of the [[Aeonia Swamp Shore]] grace, a teleporting [[Teardrop Scarab]] drops the [[Ash of War: Poisonous Mist]]."
+            text: "On a small island about 110 m east-south-east of the [[Aeonia Swamp Shore]] grace (that grace is about 120 m east-south-east of the Astray from Caelid Highway North grace, down at the swamp), a teleporting [[Teardrop Scarab]] drops the [[Ash of War: Poisonous Mist]]."
             tags: [aow]
             get: ["Ash of War: Poisonous Mist"]
           - id: 5
-            text: "In the north-east part of the swamp, west of the Sellia Under-Stair grace, an invisible [[Teardrop Scarab]] roams: kill it for the incantation [[Poison Armament]]."
+            text: "In the north-east part of the swamp, about 120 m west-north-west of the Sellia Under-Stair grace (that grace is about 430 m north-north-east of the Southern Aeonia Swamp Bank grace, at the foot of Sellia), an invisible [[Teardrop Scarab]] roams: kill it for the incantation [[Poison Armament]]."
             tags: [incantation]
             get: ["Poison Armament"]
           - id: 3
             text: "In the south-east of the swamp, near the rot geysers on the way to Commander O'Neil's arena, [[Millicent]] invades as a red phantom. Killing this invader is safe and does not affect her questline."
             tags: [invader]
           - id: 6
-            text: "Optional summon: [[Polyanna, Adopted Daughter]] (sign near the Inner Aeonia grace). Boss: [[Commander O'Neil]] in the circle of trees at the Heart of Aeonia (south-west of Sellia). Drops the [[Commander's Standard]] and the [[Unalloyed Gold Needle]] for Gowry and Millicent."
+            text: "Optional summon: [[Polyanna, Adopted Daughter]] (sign near the Inner Aeonia grace, about 320 m north of the Southern Aeonia Swamp Bank grace). Boss: [[Commander O'Neil]] in the circle of trees at the Heart of Aeonia, about 240 m north of the Southern Aeonia Swamp Bank grace (about 220 m south-west of Sellia Under-Stair). Drops the [[Commander's Standard]] and the [[Unalloyed Gold Needle]] for Gowry and Millicent."
             tags: [boss, weapon, key, npc]
             get: ["Commander's Standard", "Unalloyed Gold Needle"]
           - id: 7
@@ -313,7 +313,7 @@ sections:
       - id: caelid-street-of-sages-ruins
         title: Street of Sages Ruins
         wiki: Street of Sages Ruins
-        note: "North-west corner of the Swamp of Aeonia."
+        note: "North-west corner of the Swamp of Aeonia: the first ruin (step 1) is about 130 m north-north-east of the Aeonia Swamp Shore grace."
         items:
           - id: 1
             text: "[[Street of Sages Ruins]]: in the corner of a ruined building guarded by poison [[Miranda Sprout|Miranda flowers]] and a [[Servant of Rot]], a corpse holds the [[Perfumer Traveler's Set]] and a [[Perfume Bottle]]."
@@ -348,7 +348,7 @@ sections:
       - id: caelid-gowry-millicent
         title: Gowry's Shack and Church of the Plague (Gowry and Millicent)
         wiki: Gowry's Shack
-        note: "Gowry's Shack is below the hills just south of Sellia's main gate. Kill the Giant Dog on the approach first: if it chases you into the shack it can kill Gowry."
+        note: "Gowry's Shack is below the hills just south of Sellia's main gate, about 190 m south-south-east of the Sellia Under-Stair grace. Kill the Giant Dog on the approach first: if it chases you into the shack it can kill Gowry."
         items:
           - id: 1
             text: "[[Gowry's Shack]]: talk to [[Gowry]] until his dialogue is exhausted. He asks you to fetch a needle from the swamp for a girl at the Church of the Plague."
@@ -358,7 +358,7 @@ sections:
             text: "After killing [[Commander O'Neil]] (Swamp of Aeonia), give Gowry the [[Unalloyed Gold Needle]]: he hands over [[Sellia's Secret]]. Reload the area (quit to menu) and talk again: he hands back the repaired needle."
             tags: [npc, key]
           - id: 4
-            text: "Reach the [[Church of the Plague]] (through the unsealed Sellia Backstreets, or down the spiritspring south-west of Fort Faroth). Pick up the [[Sacred Tear]] in front of the Marika statue."
+            text: "Reach the [[Church of the Plague]] (through the unsealed Sellia Backstreets, about 240 m south-east of the Sellia Backstreets grace and 60 m higher, or down the spiritspring south-west of Fort Faroth, about 300 m south-south-west of that grace). Pick up the [[Sacred Tear]] in front of the Marika statue."
             tags: [upgrade]
             get: ["Sacred Tear (Church of the Plague)"]
           - id: 5
@@ -542,7 +542,7 @@ sections:
             tags: [map]
             get: ["Map: Dragonbarrow"]
           - id: 2
-            text: "[[Isolated Merchant's Shack (Dragonbarrow)]] (north of the road on the western plateau): the Isolated Merchant sells the [[Spiked Caestus]] (4,000), [[Beast-Repellent Torch]] (1,200), the [[Land of Reeds Set]], a [[Ritual Pot]] (3,000), three [[Sacrificial Twig|Sacrificial Twigs]], two [[Lost Ashes of War]] (5,000 each) and the notes [[Note: Hidden Cave]] and [[Note: Gateway]]."
+            text: "[[Isolated Merchant's Shack (Dragonbarrow)]] (north of the road on the western plateau, about 220 m west-north-west of the Dragonbarrow West grace, back past it): the Isolated Merchant sells the [[Spiked Caestus]] (4,000), [[Beast-Repellent Torch]] (1,200), the [[Land of Reeds Set]], a [[Ritual Pot]] (3,000), three [[Sacrificial Twig|Sacrificial Twigs]], two [[Lost Ashes of War]] (5,000 each) and the notes [[Note: Hidden Cave]] and [[Note: Gateway]]."
             tags: [weapon, armor]
             get: ["Spiked Caestus", "Beast-Repellent Torch", "Land of Reeds Set", "Ritual Pot (Dragonbarrow merchant)", "Lost Ashes of War (Dragonbarrow Merchant)"]
           - id: 3
@@ -632,7 +632,7 @@ sections:
       - id: dragonbarrow-fort-faroth
         title: Fort Faroth and Elder Dragon Greyoll
         wiki: Fort Faroth
-        note: "On the eastern side of Dragonbarrow. Elder Dragon Greyoll lies in the field beside the Fort Faroth grace, just west of the fort."
+        note: "On the eastern side of Dragonbarrow: from Dragonbarrow West ride the road about 480 m east to the Dragonbarrow Fork grace, then about 280 m south-south-east and uphill to the Fort Faroth grace. Elder Dragon Greyoll lies in the field beside the Fort Faroth grace (about 120 m north-west of it), just west of the fort."
         items:
           - id: 1
             text: "Boss: [[Elder Dragon Greyoll]] lies motionless west of [[Fort Faroth]]. Attack her from the tail end (bleed works well) while her smaller dragons try to interfere. Drops five [[Dragon Heart|Dragon Hearts]] and unlocks [[Greyoll's Roar]] at the Cathedral of Dragon Communion."
@@ -660,7 +660,7 @@ sections:
       - id: dragonbarrow-minor-erdtree
         title: Minor Erdtree (Dragonbarrow) and Dragonbarrow Cave
         wiki: Minor Erdtree (Dragonbarrow)
-        note: "East of the Dragonbarrow Fork grace, on the cliffs north-west of Fort Faroth."
+        note: "About 220 m east-south-east of the Dragonbarrow Fork grace, on the cliffs about 230 m north-north-east of the Fort Faroth grace."
         items:
           - id: 1
             text: "Boss: [[Putrid Avatar]] at the [[Minor Erdtree (Dragonbarrow)|Dragonbarrow Minor Erdtree]]. Drops the [[Opaline Hardtear]] and [[Stonebarb Cracked Tear]]."
@@ -671,7 +671,7 @@ sections:
             tags: [aow]
             get: ["Ash of War: Rain of Arrows"]
           - id: 3
-            text: "On the cliffs north-east of the Minor Erdtree, toward the southern end of the bridges west of Lenne's Rise, a [[Teardrop Scarab]] drops the incantation [[Bestial Constitution]]."
+            text: "On the cliffs north-east of the Minor Erdtree, toward the southern end of the bridges west of Lenne's Rise (about 310 m east-north-east of the Dragonbarrow Fork grace), a [[Teardrop Scarab]] drops the incantation [[Bestial Constitution]]."
             tags: [incantation]
             get: ["Bestial Constitution"]
           - id: 4
@@ -742,7 +742,7 @@ sections:
             text: "South of the [[Deep Siofra Well]] grace, past the large bear, a corpse sitting on the cliff holds a [[Stonesword Key]]."
             tags: [key]
           - id: 2
-            text: "Ride north to the [[Caelid Colosseum]]. Talk to the [[Great Jar|Great-Jar]] at the front: three red summon signs appear down the hill. Invade and beat all three [[Knight of the Great Jar|Knights of the Great Jar]] in a row without dying, then talk to the Great-Jar again for the [[Great-Jar's Arsenal]]."
+            text: "Ride about 560 m north-west to the [[Caelid Colosseum]]. Talk to the [[Great Jar|Great-Jar]] at the front: three red summon signs appear down the hill. Invade and beat all three [[Knight of the Great Jar|Knights of the Great Jar]] in a row without dying, then talk to the Great-Jar again for the [[Great-Jar's Arsenal]]."
             tags: [npc, invader, talisman]
             get: ["Great-Jar's Arsenal"]
           - id: 5
@@ -836,7 +836,7 @@ sections:
         note: "The open hills north of the Ancestral Woods. Light all six Hallowhorn braziers to wake the boss."
         items:
           - id: 1
-            text: "From the cliff edge, drop onto the lower level of the long bridge and follow it north-east to its end; drop through the broken floors to the bottom of the ruin: [[Clarifying Horn Charm +1]] (plus a [[Celestial Dew]])."
+            text: "From the cliff edge, drop onto the lower level of the long bridge and follow it north-east to its end; drop through the broken floors to the bottom of the ruin (about 240 m east-north-east of the Ancestral Woods grace and about 90 m below it): [[Clarifying Horn Charm +1]] (plus a [[Celestial Dew]])."
             tags: [talisman, key]
             get: ["Clarifying Horn Charm +1", "Celestial Dew (Nokron ruin)"]
           - id: 2
@@ -852,7 +852,7 @@ sections:
             tags: [aow]
             get: ["Ash of War: Enchanted Shot"]
           - id: 4
-            text: "Wade into the submerged ruins below the fifth brazier: the chest at the far end holds the [[Ancestral Infant's Head]]."
+            text: "Wade into the submerged ruins below the fifth brazier, about 360 m north-north-west of the Ancestral Woods grace: the chest at the far end holds the [[Ancestral Infant's Head]]."
             tags: [armor]
             get: ["Ancestral Infant's Head"]
           - id: 5
@@ -919,10 +919,10 @@ sections:
             tags: [aow]
             get: ["Ash of War: Sacred Order"]
           - id: 3
-            text: "North-west of the Abandoned Coffin, [[Ancient Dragon Lansseax]] attacks; she flies off at low health and waits for you later near the Rampartside Path grace (see below)."
+            text: "About 190 m north-east of the Abandoned Coffin grace, [[Ancient Dragon Lansseax]] attacks; she flies off at low health and waits for you later near the Rampartside Path grace (see below)."
             tags: [boss]
           - id: 4
-            text: "[[Perfumer's Ruins]] (north-west of the Abandoned Coffin): kill the [[Omenkiller]] at the central table: it drops the [[Omenkiller Robe]], [[Omenkiller Long Gloves]] and [[Omenkiller Boots]] (the mask of the [[Omenkiller Set]] comes from another Omenkiller in Leyndell). Open the chest beside the table for the [[Perfumer's Cookbook [1]]] and take the [[Perfume Bottle]] on the table."
+            text: "[[Perfumer's Ruins]] (about 300 m north-west of the Abandoned Coffin grace): kill the [[Omenkiller]] at the central table: it drops the [[Omenkiller Robe]], [[Omenkiller Long Gloves]] and [[Omenkiller Boots]] (the mask of the [[Omenkiller Set]] comes from another Omenkiller in Leyndell). Open the chest beside the table for the [[Perfumer's Cookbook [1]]] and take the [[Perfume Bottle]] on the table."
             tags: [cookbook, armor]
             get: ["Perfumer's Cookbook [1]", "Omenkiller Robe", "Omenkiller Long Gloves", "Omenkiller Boots", "Perfume Bottle (Perfumer's Ruins 1)"]
           - id: 5
@@ -969,7 +969,7 @@ sections:
       - id: altus-grand-lift
         title: Grand Lift of Dectus and Golden Lineage Evergaol
         wiki: Grand Lift of Dectus
-        note: "Raise the Grand Lift at the end of the Bellum Highway with both Dectus Medallion halves."
+        note: "If you came up the Ruin-Strewn Precipice, the Altus Plateau grace is about 380 m east-south-east of the Abandoned Coffin grace and about 110 m higher, with the top of the lift about 100 m south of it. From Liurnia, raise the Grand Lift at the end of the Bellum Highway with both Dectus Medallion halves."
         items:
           - id: 1
             text: "Ride the [[Grand Lift of Dectus]] and touch the Altus Plateau grace. [[Rya]] waits beside the lift (or outside the Lux Ruins): talk to her and accept her invitation to be taken to the [[Volcano Manor]] (see that section; if you only want the Mt. Gelmir map first, go outside before talking to anyone)."
@@ -1007,7 +1007,7 @@ sections:
             text: "Talk to [[Millicent]] north of the Erdtree-Gazing Hill grace (after her Caelid steps). She wants something from the Shaded Castle; come back with the [[Valkyrie's Prosthesis]]."
             tags: [npc]
           - id: 5
-            text: "East of the Erdtree-Gazing Hill grace (straight north of the Grand Lift), a black carriage holds a chest with the [[Greatshield Talisman]]."
+            text: "About 140 m east-south-east of the Erdtree-Gazing Hill grace (straight north of the Grand Lift), a black carriage holds a chest with the [[Greatshield Talisman]]."
             tags: [talisman]
             get: ["Greatshield Talisman"]
           - id: 6
@@ -1015,13 +1015,13 @@ sections:
             tags: [aow]
             get: ["Ash of War: Blood Blade"]
           - id: 7
-            text: "In the [[Leyndell Soldier]] camp between Erdtree-Gazing Hill and the Altus Highway Junction, the chest on the back of the carriage holds the [[Troll's Golden Sword]]."
+            text: "In the [[Leyndell Soldier]] camp between Erdtree-Gazing Hill and the Altus Highway Junction, about 170 m east-south-east of the Erdtree-Gazing Hill grace, the chest on the back of the carriage holds the [[Troll's Golden Sword]]."
             tags: [weapon]
             get: ["Troll's Golden Sword"]
       - id: altus-old-altus-tunnel
         title: Old Altus Tunnel
         wiki: Old Altus Tunnel
-        note: "Central-west Altus, among the jagged hills south-west of the Bridge of Iniquity. Two Stonesword Keys for the entrance seal."
+        note: "Central-west Altus, among the jagged hills south-west of the Bridge of Iniquity: about 360 m north-north-east of the Erdtree-Gazing Hill grace (about 570 m north of the Altus Plateau grace). Two Stonesword Keys for the entrance seal."
         items:
           - id: 1
             text: "[[Old Altus Tunnel]]: in the first corridor, the storage shed on the left holds the [[Troll's Hammer]] (beware the explosive barrels)."
@@ -1038,7 +1038,7 @@ sections:
       - id: altus-highway-junction
         title: Altus Highway Junction
         wiki: Altus Plateau
-        note: "The crossroads in the middle of the plateau where the main road splits toward the capital and the north."
+        note: "The crossroads in the middle of the plateau where the main road splits toward the capital and the north: about 370 m east of the Erdtree-Gazing Hill grace (about 340 m east-north-east of the Altus Plateau grace)."
         items:
           - id: 1
             text: "Touch the [[Altus Highway Junction]] grace. Reload and talk to [[Boc the Seamster]] here (story only; give him the [[Gold Sewing Needle]] here or later at the East Capital Rampart once you own a demigod armor piece from Enia). Rest and talk to [[Melina]]."
@@ -1131,7 +1131,7 @@ sections:
       - id: altus-minor-erdtree
         title: Minor Erdtree, Woodfolk Ruins, Altus Tunnel and Mirage Rise
         wiki: Minor Erdtree (Altus Plateau)
-        note: "North-central Altus Plateau, north of the Altus Highway Junction."
+        note: "North-central Altus Plateau, north of the Altus Highway Junction: about 160 m north-north-east of the Forest-Spanning Greatbridge grace and about 40 m below it, in the woods."
         items:
           - id: 1
             text: "Boss: [[Wormface]] guarding the [[Minor Erdtree (Altus Plateau)|Altus Minor Erdtree]]. Drops the [[Speckled Hardtear]] and the [[Crimsonspill Crystal Tear]]."
@@ -1142,11 +1142,11 @@ sections:
             tags: [upgrade]
             get: ["Golden Seed (Altus Minor Erdtree)"]
           - id: 3
-            text: "[[Woodfolk Ruins]] (east of the tree): kill the [[Lesser Wormface|Wormfaces]] at the stairway down; the door below leads to a chest with [[Wrath of Gold]]."
+            text: "[[Woodfolk Ruins]] (east and south of the tree): about 190 m south-south-east of the tree, kill the [[Lesser Wormface|Wormfaces]] at the stairway down; the door below leads to a chest with [[Wrath of Gold]]."
             tags: [incantation]
             get: ["Wrath of Gold"]
           - id: 4
-            text: "In a smaller ruined building of the Woodfolk Ruins, the [[Nomadic Warrior's Cookbook [19]]] lies by a wall. In the ruined building north-east of the tree (closer to it than the rest), a [[Teardrop Scarab]] drops the [[Ash of War: Golden Slam]]."
+            text: "In a smaller ruined building of the Woodfolk Ruins, about 50 m north of the tree, the [[Nomadic Warrior's Cookbook [19]]] lies by a wall. In the ruined building north-east of the tree (closer to it than the rest), a [[Teardrop Scarab]] drops the [[Ash of War: Golden Slam]]."
             tags: [cookbook, aow]
             get: ["Nomadic Warrior's Cookbook [19]", "Ash of War: Golden Slam"]
           - id: 5
@@ -1173,7 +1173,7 @@ sections:
       - id: altus-road-of-iniquity-side-path
         title: Road of Iniquity Side Path
         wiki: Altus Plateau
-        note: "Northern Altus, beyond the north half of the broken bridge, on the road toward Mt. Gelmir and the Shaded Castle."
+        note: "Northern Altus, about 490 m north of the Forest-Spanning Greatbridge grace, beyond the north half of the broken bridge, on the road toward Mt. Gelmir and the Shaded Castle."
         items:
           - id: 1
             text: "Touch the [[Road of Iniquity Side Path]] grace. On a square stone platform on the hill south-east of the grace, a [[Teardrop Scarab]] drops the incantation [[Protection of the Erdtree]]."
@@ -1190,14 +1190,14 @@ sections:
       - id: altus-windmill-village
         title: Dominula, Windmill Village and the pastures
         wiki: Dominula, Windmill Village
-        note: "North-eastern Altus Plateau, on the hills west of the road to the capital."
+        note: "North-eastern Altus Plateau, on the hills west of the road to the capital. The Windmill Village grace is about 270 m east-south-east of the Road of Iniquity Side Path grace."
         items:
           - id: 1
-            text: "[[West Windmill Pasture]]: in the rat-filled stable next to the windmill, a corpse holds the [[Giant Rat Ashes]]."
+            text: "[[West Windmill Pasture]] (about 150 m west-north-west of the Road of Iniquity Side Path grace, up the hill): in the rat-filled stable next to the windmill, a corpse holds the [[Giant Rat Ashes]]."
             tags: [spirit]
             get: ["Giant Rat Ashes"]
           - id: 2
-            text: "[[East Windmill Pasture]]: kill the burning corpses and [[Celebrant|Celebrants]] by the shack and loot the bodies they surrounded: [[Navy Hood]], [[Noble's Traveling Garb]], [[Noble's Gloves]] and [[Noble's Trousers]] (the Crimson Hood of the [[Noble's Set]] is in Stormveil Castle). Just north-west, a corpse holds the [[Twinned Knight Swords]]."
+            text: "[[East Windmill Pasture]] (about 200 m north-north-east of the Road of Iniquity Side Path grace): kill the burning corpses and [[Celebrant|Celebrants]] by the shack and loot the bodies they surrounded: [[Navy Hood]], [[Noble's Traveling Garb]], [[Noble's Gloves]] and [[Noble's Trousers]] (the Crimson Hood of the [[Noble's Set]] is in Stormveil Castle). Just north-west, a corpse holds the [[Twinned Knight Swords]]."
             tags: [armor, weapon]
             get: ["Navy Hood", "Noble's Traveling Garb", "Noble's Gloves", "Noble's Trousers", "Twinned Knight Swords"]
           - id: 3
@@ -1214,7 +1214,7 @@ sections:
             tags: [boss, weapon, incantation]
             get: ["Godskin Peeler", "Scouring Black Flame"]
           - id: 5
-            text: "Rest at the [[Windmill Heights]] grace: [[Millicent]] appears nearby once the Godskin Apostle is dead and you gave her the Valkyrie's Prosthesis. Exhaust her dialogue; she next waits in the Mountaintops of the Giants."
+            text: "Rest at the [[Windmill Heights]] grace at the top of the village, about 210 m north-east of the Windmill Village grace: [[Millicent]] appears nearby once the Godskin Apostle is dead and you gave her the Valkyrie's Prosthesis. Exhaust her dialogue; she next waits in the Mountaintops of the Giants."
             tags: [npc]
           - id: 6
             text: "In the clifftop ruins south of the village (north of the Rampartside Path grace), a [[Wandering Noble]] cowering in a corner is a disguised [[Lion Guardian]]: it drops a [[Larval Tear]]."
@@ -1225,7 +1225,7 @@ sections:
             tags: [upgrade]
             get: ["Golden Seed (Windmill Village)"]
           - id: 8
-            text: "[[Highway Lookout Tower (Altus Plateau)|Highway Lookout Tower]] (east of the road to the outskirts; watch the catapults): climb to the top level for a chest with the [[Greatbow]]."
+            text: "[[Highway Lookout Tower (Altus Plateau)|Highway Lookout Tower]] (about 220 m east-south-east of the Windmill Village grace, east of the road to the outskirts; watch the catapults): climb to the top level for a chest with the [[Greatbow]]."
             tags: [weapon]
             get: ["Greatbow"]
           - id: 9
@@ -1235,7 +1235,7 @@ sections:
       - id: altus-stormcaller
         title: Stormcaller Church, Sainted Hero's Grave and Rampartside
         wiki: Sainted Hero's Grave
-        note: "The stormy hills west of the Rampartside Path grace, on the eastern edge of the plateau."
+        note: "The stormy hills west of the Rampartside Path grace, on the eastern edge of the plateau. The Rampartside Path grace is about 270 m east-south-east of the Forest-Spanning Greatbridge grace. The Stormcaller Church lies about 370 m west-south-west of it, only about 210 m east-north-east of the Altus Highway Junction."
         items:
           - id: 1
             text: "[[Stormcaller Church]] (follow the road west from the Rampartside Path grace toward the lightning): take the [[Sacred Tear]] below the statue; facing the entrance from the statue, the chest on the left wall holds [[Dragonbolt Blessing]]."
@@ -1246,7 +1246,7 @@ sections:
             tags: [aow]
             get: ["Ash of War: Lightning Ram"]
           - id: 3
-            text: "On the eastern side of the lightning-struck plateau, a body slumped on a stone platform holds a [[Stonesword Key]]."
+            text: "On the eastern side of the lightning-struck plateau, about 170 m south-west of the Rampartside Path grace, a body slumped on a stone platform holds a [[Stonesword Key]]."
             tags: [key]
           - id: 4
             text: "Boss: [[Ancient Dragon Lansseax]] returns here: from the Rampartside Path grace take the path up the hill west, then double back to the eastern edge of the ridge. Drops [[Lansseax's Glaive]]."
@@ -1279,7 +1279,7 @@ sections:
       - id: altus-shaded-castle
         title: The Shaded Castle
         wiki: The Shaded Castle
-        note: "Northern Altus, between the plateau and Mt. Gelmir; visible from the rope bridge by the Bridge of Iniquity. Jump over the low outer wall on the north-east or north-west side. The castle floor is poison swamp."
+        note: "Northern Altus, between the plateau and Mt. Gelmir: the Shaded Castle Ramparts grace is about 340 m west-south-west of the Road of Iniquity Side Path grace and about 100 m lower. Visible from the rope bridge by the Bridge of Iniquity. Jump over the low outer wall on the north-east or north-west side. The castle floor is poison swamp."
         items:
           - id: 1
             text: "In the rocky fields just west of [[The Shaded Castle]], [[Maleigh Marais, Shaded Castle Castellan]] attacks. Drops the [[Antspur Rapier]], [[Marais Mask]] and [[Marais Robe]]."
@@ -1297,7 +1297,7 @@ sections:
             tags: [key, npc]
             get: ["Valkyrie's Prosthesis"]
           - id: 5
-            text: "On the inner east wall (ladder from the courtyard's east side), loot the [[Perfume Bottle]]. Search the castle rooftops for the [[Perfumer's Cookbook [2]]]."
+            text: "On the inner east wall (ladder from the courtyard's east side), loot the [[Perfume Bottle]]. Search the castle rooftops for the [[Perfumer's Cookbook [2]]]: it lies about 150 m north-north-west of the Shaded Castle Ramparts grace (about 40 m north of the Shaded Castle Inner Gate grace, about 20 m above it)."
             tags: [cookbook]
             get: ["Perfumer's Cookbook [2]", "Perfume Bottle (Shaded Castle)"]
           - id: 10
@@ -1350,7 +1350,7 @@ sections:
             tags: [aow]
             get: ["Ash of War: Barrage"]
           - id: 2
-            text: "In the ravine south of the Seethewater Cave entrance, a [[Golden Seed]] lies under a golden sapling."
+            text: "In the ravine about 190 m north of the Seethewater River grace (south of the Seethewater Cave entrance), a [[Golden Seed]] lies under a golden sapling."
             tags: [upgrade]
             get: ["Golden Seed (Seethewater Ravine)"]
           - id: 3
@@ -1475,7 +1475,7 @@ sections:
         note: "The northern slopes: First Mt. Gelmir Campsite, Ninth Mt. Gelmir Campsite and the Volcano Cave."
         items:
           - id: 1
-            text: "Between the Gelmir Hero's Grave and the [[First Mt. Gelmir Campsite]], [[Patches]] crouches in a bush near a message at the cliff edge. Follow his rainbow stones to the edge and let him kick you down; fast travel back and talk to him (he gives the [[Calm Down!]] gesture if you did not get it in Murkwater Cave or at the Scenic Isle). He then joins the Volcano Manor."
+            text: "Between the Gelmir Hero's Grave and the [[First Mt. Gelmir Campsite]], about 250 m north-north-east of the Primeval Sorcerer Azur grace (the First Mt. Gelmir Campsite grace is about 190 m further east-south-east), [[Patches]] crouches in a bush near a message at the cliff edge. Follow his rainbow stones to the edge and let him kick you down; fast travel back and talk to him (he gives the [[Calm Down!]] gesture if you did not get it in Murkwater Cave or at the Scenic Isle). He then joins the Volcano Manor."
             tags: [npc, gesture]
             get: ["Calm Down!"]
             missable: "Patches only waits here until you join the Volcano Manor (he then moves there). Skipping this costs nothing if you already have the Calm Down! gesture (Murkwater Cave chest trap or Scenic Isle); if not, this is the last chance to get it."
@@ -1514,7 +1514,7 @@ sections:
       - id: gelmir-road-of-iniquity
         title: Road of Iniquity, Minor Erdtree and Corpse-Stench Shack
         wiki: Mt. Gelmir
-        note: "The road east of the Volcano Manor, toward the Bridge of Iniquity and the Altus Plateau."
+        note: "The road east of the Volcano Manor, toward the Bridge of Iniquity and the Altus Plateau. The Road of Iniquity grace is about 180 m south-west of the Ninth Mt. Gelmir Campsite grace (and about 140 m north-east of Seethewater Terminus, about 140 m higher)."
         items:
           - id: 1
             text: "Touch the [[Road of Iniquity]] grace: the [[Map: Mt. Gelmir]] stands on its pillar in front of it."
@@ -1533,7 +1533,7 @@ sections:
             tags: [boss, crystal]
             get: ["Leaden Hardtear", "Cerulean Hidden Tear"]
           - id: 5
-            text: "On the broken stone bridge just west of the [[Corpse-Stench Shack]], a corpse holds a [[Stonesword Key]]."
+            text: "Continue east past the burnt Minor Erdtree: about 440 m east-north-east of the Road of Iniquity grace stands the [[Corpse-Stench Shack]]. On the broken stone bridge just west of it, a corpse holds a [[Stonesword Key]]."
             tags: [key]
           - id: 6
             text: "Approaching the [[Corpse-Stench Shack]], [[Anastasia, Tarnished-Eater]] invades a second time: she drops the [[Butchering Knife]]. The corpse inside the shack holds [[Golden Vow]]."
@@ -1726,7 +1726,7 @@ sections:
       - id: outskirts-minor-erdtree-church
         title: Minor Erdtree Church, Sealed Tunnel and the Divine Tower of West Altus
         wiki: Sealed Tunnel
-        note: "South-west of the capital, outside its closed western gate."
+        note: "South-west of the capital, outside its closed western gate: about 330 m south-east of the Outer Wall Phantom Tree grace."
         items:
           - id: 1
             text: "[[Minor Erdtree Church]]: the [[Missionary's Cookbook [4]]] lies just inside in front of the jar; the corpse under the tree holds the [[Golden Order Seal]]. Rest at the grace and talk to [[Melina]] for the [[Outer Order]] gesture."
@@ -1750,7 +1750,7 @@ sections:
       - id: outskirts-battleground
         title: Outer Wall Battleground, Hermit Merchant and the Minor Erdtree
         wiki: Hermit Merchant's Shack
-        note: "The northern part of the Outskirts. Touch the Outer Wall Battleground grace first."
+        note: "The northern part of the Outskirts: the Outer Wall Battleground grace is about 540 m north-north-east of the Outer Wall Phantom Tree grace and about 100 m higher. Touch it first."
         items:
           - id: 1
             text: "South of the [[Outer Wall Battleground]] grace, a cowering commoner is [[Margit, the Fell Omen]] in disguise. Defeat him for the [[Viridian Amber Medallion +1]] (Margit's Shackle still works)."
@@ -1778,7 +1778,7 @@ sections:
             tags: [bell]
             get: ["Hermit Merchant's Bell Bearing [1]"]
           - id: 6
-            text: "On the clifftop east of the shack (west of the Minor Erdtree), the sap basin among the [[Skeletal Snail|Skeletal Snails]] holds the [[Winged Crystal Tear]]. At night a [[Deathbird]] appears there: it drops the [[Twinbird Kite Shield]]."
+            text: "On the clifftop about 260 m east-north-east of the Hermit Merchant's Shack grace (west of the Minor Erdtree), the sap basin among the [[Skeletal Snail|Skeletal Snails]] holds the [[Winged Crystal Tear]]. At night a [[Deathbird]] appears there: it drops the [[Twinbird Kite Shield]]."
             tags: [crystal, boss, weapon]
             get: ["Winged Crystal Tear", "Twinbird Kite Shield"]
           - id: 7
@@ -1824,6 +1824,7 @@ sections:
       - id: outskirts-gate
         title: Boggart's moat and the Draconic Tree Sentinel
         wiki: Draconic Tree Sentinel
+        note: "The Capital Rampart grace by the capital's main gate is about 580 m east-south-east of the Outer Wall Battleground grace and about 80 m higher. The Draconic Tree Sentinel stands about 120 m north-north-east of that grace."
         items:
           - id: 1
             text: "If you bought prawns from [[Blackguard Big Boggart]] in Liurnia, he now sits in the northern outer moat below the capital's walls: talk to him and buy his boiled crab. His story ends here later, during the Dung Eater's questline (Subterranean Shunning-Grounds section)."
@@ -1868,6 +1869,7 @@ sections:
       - id: leyndell-avenue
         title: Avenue Balcony and the main avenue
         wiki: Avenue Balcony
+        note: "From the East Capital Rampart, the main avenue with the Avenue Balcony grace lies about 180 m south-west and about 60 m lower."
         items:
           - id: 1
             text: "Boss: [[Erdtree Avatar]] on the main avenue. Drops a [[Lord's Rune]]. Touch the [[Avenue Balcony]] grace through the golden doorway behind it."
@@ -1898,7 +1900,7 @@ sections:
         wiki: Lower Capital Church
         items:
           - id: 1
-            text: "In the gazebo guarded by a Perfumer, climb down the ladder into the small sewer and kick down the ladder on the far side. The [[Omenkiller]] outside the church drops the [[Omensmirk Mask]]; next to the [[Lower Capital Church]] grace a corpse holds [[Lionel's Set]] and the [[Deathbed Dress]]."
+            text: "The Lower Capital Church grace is about 50 m south-west of the Avenue Balcony grace and about 15 m below it. In the gazebo guarded by a Perfumer, climb down the ladder into the small sewer and kick down the ladder on the far side. The [[Omenkiller]] outside the church drops the [[Omensmirk Mask]]; next to the [[Lower Capital Church]] grace a corpse holds [[Lionel's Set]] and the [[Deathbed Dress]]."
             tags: [armor]
             get: ["Omensmirk Mask", "Lionel's Set", "Deathbed Dress"]
             missable: "Lost after Maliketh."
@@ -1908,7 +1910,7 @@ sections:
             get: ["Cracked Pot (Leyndell)", "Golden Seed (Avenue Balcony)"]
             missable: "Lost after Maliketh; the Golden Seed cannot be made up for in the Ashen Capital, where the Tree Spirits drop nothing."
           - id: 3
-            text: "Down in the open sewer canals: on the right-hand side a corpse holds the [[Guilty Hood]]; a dead end guarded by a [[Fingercreeper]] holds [[Lost Ashes of War]]; in the pit behind the [[Broken Statue]] a corpse holds an [[Erdsteel Dagger]]."
+            text: "Down in the open sewer canals: on the right-hand side a corpse holds the [[Guilty Hood]]; a dead end guarded by a [[Fingercreeper]], about 55 m south-east of the Lower Capital Church grace and about 10 m below it, holds [[Lost Ashes of War]]; in the pit behind the [[Broken Statue]] a corpse holds an [[Erdsteel Dagger]]."
             tags: [armor, weapon, misc]
             get: ["Guilty Hood", "Erdsteel Dagger", "Lost Ashes of War (Leyndell Sewers)"]
             missable: "Lost after Maliketh."
