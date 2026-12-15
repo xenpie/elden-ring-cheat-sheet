@@ -337,7 +337,6 @@ sections:
             text: "Fight [[Flying Dragon Agheel]] over the lake once without killing it, then talk to Yura again for extra dialogue. Defeat it next (after talking to Yura you can summon him for this fight): drops a [[Dragon Heart]]. Talk to Yura afterwards."
             tags: [boss, npc, upgrade]
             get: ["Dragon Heart (Flying Dragon Agheel)"]
-            missable: "Killing Agheel is one of the kills that can stop the Nerijus invasion; do the Murkwater river steps first if you have not."
       - id: limgrave-limgrave-tunnels
         title: Limgrave Tunnels
         wiki: Limgrave Tunnels
@@ -453,7 +452,7 @@ sections:
             text: "In the Mistwood Ruins you hear a strange, almost human howl. Ride back to [[Merchant Kalé]] at the Church of Elleh and ask him about it: he teaches you [[Finger Snap]]."
             tags: [npc, gesture]
             get: ["Finger Snap"]
-            missable: "Lost if you reach the Altus Plateau without having heard the howl in the Mistwood; keep Kalé alive until he has taught it."
+            missable: "Hear the howl before Blaidd leaves the Mistwood (after the Radahn festival is announced and you have been to Redmane Castle, or once Radahn is dead). Finger Snap itself cannot be lost: if Kalé dies it is given automatically."
           - id: 5
             text: "Return to the north part of the Mistwood Ruins (do not wake the bear) and use Finger Snap: [[Blaidd]] appears. Talk to him; he sends you to the Forlorn Hound Evergaol. Then talk to Kalé once more."
             tags: [npc]
@@ -628,7 +627,7 @@ sections:
             text: "Talk to [[Roderika]] in the shack until her dialogue runs out: you get the [[Spirit Jellyfish Ashes]] and the [[Sitting Sideways]] gesture."
             tags: [npc, spirit, gesture]
             get: ["Spirit Jellyfish Ashes", "Sitting Sideways"]
-            missable: "Talk to her here before you defeat Godrick or rest at a grace in Liurnia: she then moves to the Roundtable Hold on her own and the Sitting Sideways gesture is lost (she still offers the Spirit Jellyfish Ashes at the Hold)."
+            missable: "Talk to her here before you defeat Godrick or rest at a grace in Liurnia, or she moves to the Roundtable Hold on her own. Nothing is lost by that: at the Hold she still offers the Spirit Jellyfish Ashes, and she gives Sitting Sideways the first time you speak to her as spirit tuner."
           - id: 3
             text: "On the front of the shack, a corpse at the top of the little wooden stairs holds a [[Stonesword Key]]."
             tags: [key]
@@ -1468,13 +1467,13 @@ sections:
             text: "Later (The Stormhawk King given to Nepheli at the Roundtable Hold before Maliketh, and Morgott, the Omen King defeated): Nepheli and Gostoc gather in Godrick's throne room; Kenneth Haight joins them if you did his Fort Haight steps, but he is not required. Talk to Nepheli for an [[Ancient Dragon Smithing Stone]] and buy a second one from Gostoc (20,000)."
             tags: [npc, smithing, missable]
             get: ["Ancient Dragon Smithing Stone (Nepheli Loux)", "Ancient Dragon Smithing Stone (Gatekeeper Gostoc)"]
-            missable: "Lost if Nepheli is given Seluvis's potion or dies, or if she did not get The Stormhawk King before Maliketh was defeated. If Gostoc is dead, the second stone is lost for certain: his Bell Bearing does not add it to the Twin Maiden Husks."
+            missable: "Lost if Nepheli is given Seluvis's potion or dies, or if she did not get The Stormhawk King before Maliketh was defeated. If Gostoc is dead before you speak to him here, the second stone is lost; once you have spoken to him in the throne room, his Bell Bearing also sells it at the Twin Maiden Husks."
             note: "They only show up after you have rested or reloaded in Stormveil about three times once all conditions are met; Nepheli's quest does not need Gostoc alive."
           - id: 3
             text: "Optional, end of playthrough only: kill [[Gatekeeper Gostoc]] for [[Gostoc's Bell Bearing]], which adds his wares to the [[Twin Maiden Husks]]."
             tags: [bell, npc]
             get: ["Gostoc's Bell Bearing"]
-            missable: "Ends his shop and his part in Nepheli's questline: wait until you have bought the Ancient Dragon Smithing Stone from him in the throne room (step 2)."
+            missable: "Ends his shop and his part in Nepheli's questline: wait until you have at least spoken to him in the throne room (step 2); better, buy the Ancient Dragon Smithing Stone first."
 
   - id: roundtable
     title: Roundtable Hold
@@ -1513,7 +1512,7 @@ sections:
             text: "Try to talk to the silent [[Ensha]] by Gideon's door: you learn the [[What Do You Want?]] gesture."
             tags: [npc, gesture, missable]
             get: ["What Do You Want?"]
-            missable: "Lost once you pick up either half of the Haligtree Secret Medallion: Ensha then turns hostile."
+            missable: "Lost once Ensha has invaded and been defeated (that follows picking up either half of the Haligtree Secret Medallion), or once you burn the Erdtree at the Forge of the Giants."
           - id: 8
             text: "Let [[Fia]] hold you: you receive [[Baldachin's Blessing]]. Being held also lowers your maximum HP until you use the blessing."
             tags: [npc, misc]
@@ -1590,7 +1589,7 @@ sections:
             text: "Ride to The First Step: Varré has left a glowing message where he stood. Read it to learn [[Bravo!]]."
             tags: [npc, gesture]
             get: ["Bravo!"]
-            missable: "Read the message before you meet Varré at the Rose Church in Liurnia."
+            missable: "Read the message before Varré gives you the Pureblood Knight's Medal at the Rose Church in Liurnia (it is gone after that, and if Varré is killed)."
       - id: roundtable-later
         title: "Roundtable Hold: later visits"
         wiki: Roundtable Hold
@@ -1607,7 +1606,7 @@ sections:
           - id: 6
             text: "Later (after the Omenkiller in the Village of the Albinaurics is dead, with [[The Stormhawk King]] from the return visit to the Chapel of Anticipation, and Roderika already the Spirit Tuner): [[Nepheli Loux]] now sits at the bottom of the stairs past Hewg. Talk to her, ask Gideon about \"Nepheli's despair\", talk to her again, then give her The Stormhawk King and exhaust her dialogue. Once Morgott is dead she moves to Godrick's throne room (Stormveil Castle: later visits)."
             tags: [npc, missable]
-            missable: "Never give her Seluvis's Potion. Finish the Omenkiller and her dialogue here before you rest at the Forge of the Giants, and hand over The Stormhawk King before Maliketh is defeated: otherwise she leaves for good and both Ancient Dragon Smithing Stones of her questline are lost."
+            missable: "Never give her Seluvis's Potion. Kill the Omenkiller and talk to her in the Village of the Albinaurics before you rest at the Forge of the Giants, and hand over The Stormhawk King before Maliketh is defeated: otherwise she leaves for good and both Ancient Dragon Smithing Stones of her questline are lost."
           - id: 3
             text: "Later (once the Radahn Festival at Redmane Castle has started): let [[Fia]] hold you again; she asks a favor and gives you the [[Weathered Dagger]]. Give it to [[D, Hunter of the Dead]] (buy his incantations first) and reload: in the newly opened room behind Hewg, exhaust Fia's dialogue and loot D's body for the [[Twinned Set]] and [[D's Bell Bearing]]. Take the set to D's twin at the Siofra Aqueduct (Nokron)."
             tags: [npc, key, armor, bell]

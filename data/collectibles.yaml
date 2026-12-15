@@ -653,8 +653,8 @@ sections:
             text: "[[Purified Ruins]] ([[Liurnia of the Lakes]]): in the underground room behind a breakable wooden plank, next to the [[Two Fingers Heirloom]]."
           - name: Shabriri Grape (Edgar the Revenger)
             wiki: Shabriri Grape
-            text: "[[Liurnia of the Lakes]]: dropped by [[Edgar the Revenger]] when he invades near the Revenger's Shack, after he received [[Irina's Letter]] and saw her death."
-            missable: "Only appears if Irina's and Edgar's questline reaches this point."
+            text: "[[Liurnia of the Lakes]]: dropped by [[Edgar the Revenger]] when he invades near the Revenger's Shack. He invades once you have met him at Irina's body or given [[Hyetta]] her first grape."
+            missable: "If Edgar dies earlier, the grape appears where he died (Castle Morne or beside Irina's body) after a reload."
           - name: Fingerprint Grape
             text: "[[Liurnia of the Lakes]]: dropped by the invader [[Festering Fingerprint Vyke]] on the way to the [[Church of Inhibition]] (Frenzied Flame Village outskirts). Give it to [[Hyetta]]."
           - name: "Rya's Necklace"

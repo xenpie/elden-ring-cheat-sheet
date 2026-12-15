@@ -376,7 +376,7 @@ sections:
             text: "Later, after you have given Millicent the [[Valkyrie's Prosthesis]] (Altus Plateau), return to Gowry: buy [[Pest Threads]] (7,500) and exhaust his dialogue for the [[Desperate Prayer]] gesture. The quest ends in Miquella's Haligtree."
             tags: [npc, incantation, gesture]
             get: ["Pest Threads", "Desperate Prayer"]
-            missable: "Desperate Prayer is lost if Millicent dies or her questline ends (Haligtree) before you have bought Pest Threads and exhausted Gowry's dialogue."
+            missable: "Desperate Prayer is lost if Millicent or Gowry dies, or once Millicent's last stage in Elphael begins (you have spoken to her there and killed the Ulcerated Tree Spirit), before you have bought Pest Threads and exhausted Gowry's dialogue."
           - id: 8
             text: "Much later, once Millicent's questline has ended in Elphael, return to [[Gowry's Shack]]. If you helped her, Gowry laments her choice and can now be killed for good; if you killed her, he already lies dead. Either way take the [[Flock's Canvas Talisman]] and [[Gowry's Bell Bearing]]."
             tags: [npc, talisman, bell]
@@ -1997,7 +1997,7 @@ sections:
             tags: [weapon, key]
             get: ["Erdtree Bow", "Golden Order Principia", "Celestial Dew (Erdtree Sanctuary)"]
           - id: 3
-            text: "Give the Principia to Corhyn or Miriel and learn [[Law of Regression]] (37 Int, no Faith needed); it also unlocks [[Radagon's Rings of Light]] (7,500). From the sanctuary take the west lift down and cast it on the message \"Regression alone reveals secrets\" in front of the statue. Tell Goldmask what you saw: [[Golden Order Totality]]; Corhyn now sells [[Immutable Shield]]."
+            text: "Give the Principia to Corhyn or Miriel and learn [[Law of Regression]] (37 Int, no Faith needed); it also unlocks [[Radagon's Rings of Light]] (7,500). From the sanctuary take the west lift down and cast it on the message \"Regression alone reveals secrets\" in front of the statue. Tell Goldmask what you saw: [[Golden Order Totality]]. Then talk to Corhyn beside him once more: only that talk adds [[Immutable Shield]] to his stock."
             tags: [npc, incantation, gesture]
             get: ["Law of Regression", "Radagon's Rings of Light", "Golden Order Totality", "Immutable Shield"]
             missable: "Solve the riddle and tell Goldmask before you burn the Erdtree at the [[Forge of the Giants]]: afterwards Corhyn and Goldmask are gone, and with them Golden Order Totality, Immutable Shield and the Mending Rune of Perfect Order."
@@ -2006,7 +2006,7 @@ sections:
             text: "Casting Law of Regression at the Radagon statue makes [[The Noble Broken Mask]] invade. Defeat him: [[Golden Order Flail]] and the [[Golden Order Set]]."
             tags: [npc, invader, weapon, armor]
             get: ["Golden Order Flail", "Golden Order Set"]
-            missable: "Fight him before you tell Goldmask what the statue revealed, and before Maliketh: he does not appear once Goldmask's quest has moved on or Leyndell has become the Ashen Capital."
+            missable: "Fight him before Maliketh: he does not appear once Leyndell has become the Ashen Capital."
           - id: 4
             text: "On the path north of the sanctuary past the lift, patrolled by a [[Crucible Knight|Crucible Tree Knight]], an invisible scarab drops [[Barrier of Gold]]."
             tags: [incantation]

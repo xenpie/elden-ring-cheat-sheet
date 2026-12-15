@@ -17,7 +17,7 @@ sections:
             text: "Rest at the [[Lake-Facing Cliffs]] grace. If you freed [[Boc the Seamster]] in Limgrave and helped him in the Coastal Cave, he kneels by the grace (rest once if he is not there yet). Exhaust his dialogue: from now on he alters armor wherever he sits."
             tags: [npc]
           - id: 2
-            text: "Once Irina's questline in the Weeping Peninsula has ended with her death (you took her letter; ideally you also delivered it to Edgar in Castle Morne and met him at her body), [[Hyetta]] waits near the grace (rest at it once if she is missing). Give her the [[Shabriri Grape]] from below Godrick's throne room in Stormveil Castle and exhaust her dialogue: [[As You Wish]] gesture. She moves on to the shore of the Purified Ruins."
+            text: "Once you have taken [[Irina's Letter]] in the Weeping Peninsula (ideally you also delivered it to Edgar in Castle Morne and met him at her body), [[Hyetta]] waits near the grace (rest at it once if she is missing). Give her the [[Shabriri Grape]] from below Godrick's throne room in Stormveil Castle and exhaust her dialogue: [[As You Wish]] gesture. She moves on to the shore of the Purified Ruins."
             tags: [npc, gesture]
             get: ["As You Wish"]
             missable: "Hyetta needs three Shabriri Grapes and the Fingerprint Grape, handed over in order. The third grape comes from Edgar: he drops it when he invades at the Revenger's Shack, or it appears after a reload where you killed him earlier (Castle Morne or beside Irina's body). Hyetta never appears if you killed Irina yourself."
@@ -342,7 +342,7 @@ sections:
             text: "Touch the [[Revenger's Shack]] grace: [[Edgar the Revenger]] invades (only once you have either spoken to Edgar at Irina's body in Weeping Peninsula or given Hyetta her first Shabriri Grape). Defeat him: [[Banished Knight's Halberd]] +8, a [[Shabriri Grape]] for Hyetta, a Furlcalling Finger Remedy and Raw Meat Dumplings. The halberd comes with [[Ash of War: Spinning Strikes]] on it."
             tags: [npc, invader, weapon, aow]
             get: ["Banished Knight's Halberd", "Ash of War: Spinning Strikes", "Shabriri Grape (Edgar the Revenger)"]
-            missable: "Edgar does not invade if you already killed him in the Weeping Peninsula (his halberd and grape then drop there, the grape after a reload). Killing Irina yourself removes Hyetta, who needs this grape."
+            missable: "If you already killed Edgar in the Weeping Peninsula, his halberd and grape lie where he died (the grape after a reload) and there is no second grape here. Killing Irina yourself removes Hyetta, who needs this grape."
 
       - id: liurnia-cuckoos-evergaol
         title: Cuckoo's Evergaol

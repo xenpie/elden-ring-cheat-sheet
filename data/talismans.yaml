@@ -173,7 +173,7 @@ sections:
         text: "[[Elphael, Brace of the Haligtree]]: on an altar in a sealed room on the lower south-east level ([[Stonesword Key]]). From the [[Prayer Room]] grace go north to the walkway with the [[Erdtree Avatar]], then drop off its west side twice to reach the door."
         tags: [legendary]
       - name: "Millicent's Prosthesis"
-        text: "Drop from [[Millicent]] when you kill her at any point after she has received the [[Valkyrie's Prosthesis]]. The earliest is at the [[Windmill Heights]] grace in [[Dominula, Windmill Village]] (after the [[Godskin Apostle]] there); the latest is choosing to fight her at the end of her questline in [[Elphael, Brace of the Haligtree]]."
+        text: "Drop from [[Millicent]] when you kill her once she has moved on to Windmill Village; killing her before that gives nothing. The earliest is at the [[Windmill Heights]] grace in [[Dominula, Windmill Village]] (after the [[Godskin Apostle]] there); the latest is choosing to fight her at the end of her questline in [[Elphael, Brace of the Haligtree]]."
         missable: "Mutually exclusive with the Rotten Winged Sword Insignia: helping Millicent at the end gives that instead."
       - name: "Moon of Nokstella"
         text: "[[Nokstella, Eternal City]]: chest under the huge throne in the highest room of the city (north-west), guarded by two [[Silver Tear]]s and a Nox warrior."
@@ -201,7 +201,7 @@ sections:
         text: "[[Stormveil Castle]]: corpse at the bottom of the crypt pit under the castle, next to the giant face made of roots, guarded by an [[Ulcerated Tree Spirit]]."
       - name: "Prosthesis-Wearer Heirloom"
         text: "[[Caelid]]: questline reward from [[Millicent]] at the [[Church of the Plague]]. Get the [[Unalloyed Gold Needle]] through [[Gowry]]'s quest, give it to her, then leave and come back once she has recovered."
-        missable: "Part of Millicent's questline: lost if Millicent dies before you give her the needle."
+        missable: "Part of Millicent's questline: lost if Millicent dies before you give her the needle, or if Gowry dies before he has repaired the needle for you."
       - name: "Radagon Icon"
         text: "[[Academy of Raya Lucaria]]: chest on the upper floor next to the [[Debate Parlor]]. From the grace go out to the courtyard, turn right twice along the wall, jump the fence, climb the ladder and enter through the broken window."
         tags: [legendary]
@@ -220,7 +220,7 @@ sections:
         text: "[[Limgrave]]: boss drop from the [[Stonedigger Troll]] at the end of the [[Limgrave Tunnels]]."
       - name: "Rotten Winged Sword Insignia"
         text: "[[Elphael, Brace of the Haligtree]]: reward from [[Millicent]] at the end of her questline if you choose to help her and beat her sisters."
-        missable: "Mutually exclusive with Millicent's Prosthesis: fighting Millicent instead (or killing her earlier) gives the Prosthesis."
+        missable: "Mutually exclusive with Millicent's Prosthesis: fighting Millicent instead (or killing her from Windmill Village on) gives the Prosthesis."
       - name: "Sacred Scorpion Charm"
         text: "[[Caelid]]: drop from [[Anastasia, Tarnished-Eater]], who invades in front of the [[Smoldering Church]]."
       - name: "Sacrificial Twig"

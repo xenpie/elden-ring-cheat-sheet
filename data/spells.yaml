@@ -508,7 +508,7 @@ sections:
           - name: Immutable Shield
             text: "[[Leyndell, Royal Capital]]: sold by [[Brother Corhyn]] for 13,000 runes after you solve Goldmask's riddle: past the lift west of the Erdtree Sanctuary grace, stand on the message facing the statue, cast [[Law of Regression]], then tell [[Goldmask]] the secret."
             note: "INT 19, FAI 19, 1 slot"
-            missable: "Lost if Corhyn dies, or you light the [[Forge of the Giants]], before it appears in his stock."
+            missable: "It only enters his stock when you talk to Corhyn in Leyndell again after telling Goldmask. Lost if Corhyn dies before that, if you burn the Erdtree at the [[Forge of the Giants]] before solving the riddle, or if the pair has moved on (to the Mountaintops bridge, or after Maliketh) before that talk."
           - name: Law of Causality
             text: "[[Roundtable Hold]]: after defeating [[Mohg, Lord of Blood]], ask [[Sir Gideon Ofnir, the All-Knowing|Gideon]] about the Lord of Blood's cocoon. If you never ask, the [[Twin Maiden Husks]] sell it for 5,000 runes after [[Maliketh, the Black Blade]] falls."
             note: "INT 29, 1 slot"

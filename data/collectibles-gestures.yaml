@@ -41,8 +41,8 @@ sections:
         text: "Known from the start of the game."
       - name: Bravo!
         wiki: Gestures
-        text: "[[Limgrave]]: after your first Great Rune, read the glowing message left where [[White Mask Varré]] stood by The First Step grace."
-        missable: "Lost if you progress Varré's quest at [[Rose Church]] before reading the message."
+        text: "[[Limgrave]]: after your first Great Rune, talk to Enia at the Roundtable Hold; [[White Mask Varré]] then leaves The First Step and a glowing message appears where he stood. Read it."
+        missable: "The message is gone once Varré has given you the Pureblood Knight's Medal at the [[Rose Church]], or if he is hostile or dead."
       - name: Strength!
         wiki: Gestures
         text: "[[Stranded Graveyard]]: corpse on a ledge just past the [[Soldier of Godrick]] at the end of the Cave of Knowledge tutorial."
@@ -78,7 +78,7 @@ sections:
       - name: Polite Bow
         wiki: Gestures
         text: "[[Redmane Castle]] (Caelid): talk to [[Finger Maiden Therolina]] inside the castle before you fight Radahn."
-        missable: "Lost if you defeat [[Starscourge Radahn]] without speaking to her."
+        missable: "She is only there during the Radahn festival and leaves soon after [[Starscourge Radahn]] dies (at the latest once Jerren has moved on), so speak to her before the fight."
       - name: As You Wish
         wiki: Gestures
         text: "[[Liurnia of the Lakes]]: give [[Hyetta|Lightseeker Hyetta]] her first [[Shabriri Grape]]; she waits near the Lake-Facing Cliffs grace by the [[Church of Irith]]. She only appears once you have taken [[Irina's Letter]] from [[Irina]] by the [[Bridge of Sacrifice]] (rest at the grace if she is not there yet)."
@@ -100,7 +100,7 @@ sections:
       - name: What Do You Want?
         wiki: Gestures
         text: "[[Roundtable Hold]]: try to talk to [[Ensha]], who stands beside Gideon's study."
-        missable: "Lost once you pick up either half of the Haligtree Secret Medallion; Ensha then turns hostile."
+        missable: "Lost once Ensha has invaded and been defeated (that follows picking up either half of the Haligtree Secret Medallion), or once you burn the Erdtree at the Forge of the Giants."
       - name: By My Sword
         wiki: Gestures
         text: "[[Leyndell, Royal Capital]]: in a bedroom of the Fortified Manor, near the Fortified Manor, First Floor grace."
@@ -127,7 +127,7 @@ sections:
       - name: Desperate Prayer
         wiki: Gestures
         text: "[[Gowry's Shack]] (Caelid): after [[Millicent]] receives the [[Valkyrie's Prosthesis]], buy [[Pest Threads]] from [[Gowry]] and exhaust his dialogue."
-        missable: "Lost if Millicent dies or her quest ends before you get it."
+        missable: "Lost if Millicent or Gowry dies, or once Millicent's last stage in Elphael begins (you have spoken to her there and killed the Ulcerated Tree Spirit). Do it as soon as she has the prosthesis."
       - name: Rapture
         wiki: Gestures
         text: "[[Roundtable Hold]]: interact with the [[Two Fingers]] beside [[Finger Reader Enia]]."
@@ -162,7 +162,7 @@ sections:
       - name: Sitting Sideways
         wiki: Gestures
         text: "[[Stormhill Shack]]: talk to [[Roderika]] until she teaches it."
-        missable: "Lost if you defeat [[Godrick the Grafted]] or rest at a grace in Liurnia before talking to her at the shack: she then moves to the Roundtable Hold on her own."
+        note: "Not missable: if she has already moved to the Roundtable Hold, she teaches it the first time you speak to her there as spirit tuner."
       - name: Dejection
         wiki: Gestures
         text: "Known from the start of the game."

@@ -270,7 +270,7 @@ sections:
             text: "Before you deactivate the Walking Mausoleum, farm the Mausoleum Knights and Soldiers around it if you want their armor (the [[Mausoleum Knight Set]] and [[Mausoleum Soldier Set]]; easier farms are in Liurnia)."
             tags: [armor, missable]
             get: [Mausoleum Knight Set, Mausoleum Soldier Set]
-            missable: "Their armor only drops from these enemies, and most of them stop spawning once the mausoleum is brought down."
+            note: "Not missable: the same armor drops from the mausoleum escorts in Liurnia and the Consecrated Snowfield, which stay."
             farm: "Mausoleum Knights (Mausoleum Knight Armor, Gauntlets, Greaves: about 3% each) and Mausoleum Soldiers (Mausoleum Surcoat, Gauntlets, Greaves: about 1.5% each) around the Walking Mausoleum; nearest grace The Nameless Eternal City. Rest to respawn them."
           - id: 2
             text: "Climb onto the [[Walking Mausoleum|Walking Mausoleum]] from the roots to the north-east and break the skulls on top to stop it."
@@ -762,7 +762,7 @@ sections:
           - id: 8
             text: "**Point of no return for Melina:** rest at the [[Forge of the Giants]] grace and answer Melina; she burns the Erdtree and you wake up in Crumbling Farum Azula. If you met the Three Fingers, choose 'Listen to the sounds of flame' instead."
             tags: [npc, missable]
-            missable: "Melina's questline ends here. Two questlines fail if they are not far enough along: Corhyn/Goldmask (the Law of Regression riddle in Leyndell must be solved; they then stand on the Mountaintops bridge) and [[Nepheli Loux]] (the Omenkiller in the Village of the Albinaurics must be dead and her dialogue there and afterwards in the Roundtable Hold exhausted, otherwise she vanishes and leaves her Stormhawk Axes). Also pick up one half of the Haligtree Secret Medallion first (the left half is at Castle Sol): otherwise [[Ensha of the Royal Remains|Ensha]] leaves the Roundtable Hold without invading, and the [[Clinging Bone]] and [[Royal Remains Set]] are lost. Leyndell, Royal Capital is still accessible until Maliketh dies, but the Roundtable Hold now shows the fire."
+            missable: "Melina's questline ends here. Two questlines fail if they are not far enough along: Corhyn/Goldmask (the Law of Regression riddle in Leyndell must be solved; they then stand on the Mountaintops bridge) and [[Nepheli Loux]] (the Omenkiller in the Village of the Albinaurics must be dead and you must have talked to her there, otherwise she vanishes and leaves her Stormhawk Axes). Also pick up one half of the Haligtree Secret Medallion first (the left half is at Castle Sol): otherwise [[Ensha of the Royal Remains|Ensha]] leaves the Roundtable Hold without invading, and the [[Clinging Bone]] and [[Royal Remains Set]] are lost. Leyndell, Royal Capital is still accessible until Maliketh dies, but the Roundtable Hold now shows the fire."
             note: "Let the cutscene play out; quitting during it can interrupt the teleport (rest at the grace again if that happens)."
 
   - id: snowfield
@@ -1286,7 +1286,7 @@ sections:
             text: "**Point of no return for Leyndell:** at the top of the Great Bridge fight the [[Beast Clergyman]], who becomes [[Maliketh, the Black Blade]] (the Blasphemous Claw parries his glowing attacks). Reward: 220,000 runes, [[Remembrance of the Black Blade]] (trade at Enia for [[Maliketh's Black Blade]] or [[Black Blade]])."
             tags: [boss, upgrade, missable]
             get: [Remembrance of the Black Blade]
-            missable: "Afterwards Leyndell, Royal Capital becomes the Ashen Capital: everything still unclaimed there is lost for this playthrough, and Gideon leaves the Roundtable Hold (his rewards move to the Twin Maiden Husks). Nepheli must already have [[The Stormhawk King]]: otherwise she leaves the Roundtable Hold and her questline is lost."
+            missable: "Afterwards Leyndell, Royal Capital becomes the Ashen Capital: most items still unclaimed there are lost for this playthrough (see the Leyndell steps), and Gideon leaves the Roundtable Hold (his rewards move to the Twin Maiden Husks). Nepheli must already have [[The Stormhawk King]]: otherwise she leaves the Roundtable Hold and her questline is lost."
             note: "Unlocks the Maliketh, the Black Blade achievement. You are teleported to the Leyndell, Capital of Ash grace. A [[Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum), so both rewards are possible."
           - id: 4
             text: "With Maliketh dead, [[Finger Reader Enia]] sells [[Maliketh's Set]]."

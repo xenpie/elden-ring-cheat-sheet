@@ -892,7 +892,7 @@ sections:
           - name: "Ancient Dragon Smithing Stone (Gatekeeper Gostoc)"
             wiki: Ancient Dragon Smithing Stone
             text: "[[Stormveil Castle]]: [[Gatekeeper Gostoc]] sells one for 20,000 runes after Nepheli's questline is complete."
-            missable: "Lost if [[Gatekeeper Gostoc]] is killed (his bell bearing does not add the stone to the [[Twin Maiden Husks]]) or if Nepheli's questline fails."
+            missable: "Lost if Nepheli's questline fails, or if [[Gatekeeper Gostoc]] dies before you have spoken to him in Godrick's throne room. After that talk his Bell Bearing lets the [[Twin Maiden Husks]] sell it."
           - name: "Ancient Dragon Smithing Stone (Witch-Hunter Jerren)"
             wiki: Ancient Dragon Smithing Stone
             text: "[[Academy of Raya Lucaria]]: at the end of [[Sellen]]'s questline, side with [[Witch-Hunter Jerren]] against her and he rewards you with the stone."

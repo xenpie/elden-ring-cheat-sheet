@@ -216,7 +216,7 @@ sections:
       - name: "Inseparable Sword"
         tags: [somber]
         text: "End of the [[D, Hunter of the Dead]] and [[Fia]] questlines. Take D's Twinned armor set (left behind at [[Roundtable Hold]] when D dies in Fia's questline) to his twin, [[D, Beholder of Death]], who lies on the balcony outside the [[Valiant Gargoyle]] arena in [[Siofra Aqueduct]] (east of the Great Waterfall Basin grace in [[Nokron, Eternal City]]). Then finish Fia's quest in [[Deeproot Depths]] (defeat [[Lichdragon Fortissax]], take the [[Mending Rune of the Death-Prince]]); after a reload the twin stands over Fia's body at the Prince of Death's Throne, and after talking to him and reloading again he leaves the sword and the Twinned set behind. Shortcut: kill D at his first spot in [[Limgrave]], give his set to the twin and reload; the twin turns hostile and drops the sword when killed."
-        missable: "Only the unaltered Twinned set works: altering it (or selling it) before handing it to D's twin loses the sword."
+        missable: "You must still own all four Twinned pieces when you reach D's twin (the armor may be altered); selling or discarding a piece loses the sword."
       - name: "Iron Greatsword"
         text: "4% drop from the red-maned [[Misbegotten Warrior]]s in [[Leyndell, Royal Capital]] and [[Miquella's Haligtree]]."
         farm: "[[Miquella's Haligtree]]: a Misbegotten Warrior prays at a statue on the route north of the Haligtree Town Plaza grace; pull it to you with a ranged attack. Earlier option: two Warriors on the ash-covered path toward the [[Forbidden Lands]] lift in Leyndell (they are gone once the capital turns to ash). Drop chance 4%."
@@ -742,7 +742,7 @@ sections:
         tp: true
         tags: [somber]
         text: "[[Leyndell, Royal Capital]]: cast [[Law of Regression]] at the Radagon statue (west lift down from the [[Erdtree Sanctuary]]): [[The Noble Broken Mask]] invades. Defeat him for the flail and the [[Golden Order Set]]."
-        missable: "Fight him before you tell Goldmask what the statue revealed, and before Maliketh: he does not appear once Goldmask's quest has moved on or Leyndell has become the Ashen Capital."
+        missable: "Fight him before Maliketh: he does not appear once Leyndell has become the Ashen Capital."
       - name: "Nightrider Flail"
         text: "[[Weeping Peninsula]]: dropped by the [[Night's Cavalry]] riding near the Castle Morne Rampart grace; it only appears at night."
       - name: "Serpent Flail"

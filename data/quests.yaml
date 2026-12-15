@@ -86,7 +86,7 @@ sections:
       - id: 1
         text: "[[Limgrave]], [[Mistwood Ruins]]: go to the ruins in the Mistwood and listen for a howl that sounds human."
         tags: [npc, missable]
-        missable: "Hear the howl before you reach the Altus Plateau: afterwards it is gone, and with it the Finger Snap gesture."
+        missable: "Hear the howl while Blaidd is still in the Mistwood: he leaves once Radahn's festival has been announced (reaching the Altus Plateau does that) and you have been to Redmane Castle, or once Radahn is dead. Finger Snap itself cannot be lost: if Kalé dies it is given automatically."
       - id: 2
         text: "[[Church of Elleh]]: ask [[Merchant Kalé]] about the howling in the Mistwood to get the Finger Snap gesture. Next step: the Blaidd section."
         tags: [npc, gesture, missable]
@@ -138,7 +138,7 @@ sections:
         tags: [key]
         get: ["Prattling Pate \"You're beautiful\""]
       - id: 7
-        text: "Option A (keeps Boc alive): at the East Capital Rampart, after [[Rennala, Queen of the Full Moon]] is dead, use the Prattling Pate \"You're beautiful\" in front of Boc. He stays at the Rampart for the rest of the game and keeps altering for you."
+        text: "Option A (keeps Boc alive): use the Prattling Pate \"You're beautiful\" next to Boc at any of his spots once you have returned his Sewing Needle (the East Capital Rampart works too). He stays alive for the rest of the game and keeps altering for you."
         tags: [npc, missable]
         missable: "Only works before options B or C."
       - id: 8
@@ -318,7 +318,7 @@ sections:
         tags: [npc, gesture]
         get: ["Inner Order"]
       - id: 8
-        text: "Give the twin the full, unaltered Twinned Set (undo any alteration first). After a reload he can be summoned against the Valiant Gargoyles. You get the set back at the end of the quest (step 14)."
+        text: "Give the twin the full Twinned Set (the armor may be altered). After a reload he can be summoned against the Valiant Gargoyles. You get the set back at the end of the quest (step 14)."
         tags: [npc, missable]
         missable: "If the set came from killing D yourself, the twin turns hostile after the next reload; killing him then gives the Twinned Set and Inseparable Sword but ends this part of the quest."
       - id: 9
@@ -395,7 +395,7 @@ sections:
         text: "[[Stormhill Shack]]: exhaust [[Roderika]]'s dialogue to get the Sitting Sideways gesture and the [[Spirit Jellyfish Ashes]]."
         tags: [npc, gesture, spirit, missable]
         get: ["Sitting Sideways", "Spirit Jellyfish Ashes"]
-        missable: "The Sitting Sideways gesture is lost if you defeat Godrick or rest at a Liurnia grace before talking to her here: she then moves to the Roundtable Hold on her own. The Spirit Jellyfish Ashes are not lost: she still offers them at the Roundtable Hold (take them early; wiki.gg notes the offer may stop late in the game)."
+        missable: "If you defeat Godrick or rest at a Liurnia grace first, she moves to the Roundtable Hold on her own. The gesture is not lost (she teaches it the first time you speak to her as spirit tuner) and she still offers the Spirit Jellyfish Ashes there, but only until the Erdtree is burned."
       - id: 2
         text: "[[Stormveil Castle]]: in a side room off the hall with the [[Grafted Scion]], pick up the [[Chrysalids' Memento]] from the pile of corpses. Give it to Roderika in the shack. She moves to the Roundtable Hold and gives you a [[Golden Seed]] when you talk to her there."
         tags: [npc, key, upgrade]

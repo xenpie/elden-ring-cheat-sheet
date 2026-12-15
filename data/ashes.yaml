@@ -188,7 +188,7 @@ sections:
         note: "Standard affinity; all bows"
       - name: "Ash of War: Raptor of the Mists"
         text: "[[Liurnia of the Lakes]]: reward for helping [[Bloody Finger Hunter Yura]] beat the [[Bloody Finger Ravenmount Assassin]] by the [[Main Academy Gate]]. Once you have spoken to Yura anywhere in Limgrave (Nerijus need not be dead), use the red sign at the edge of the broken bridge north of the grace."
-        missable: "Part of Yura's questline: lost if Yura dies before this step, or if you enter the [[Mountaintops of the Giants]] first (his quest ends there and [[Shabriri]] takes over his body)."
+        missable: "Part of Yura's questline: lost if Yura dies before this step, or if you reach the [[Zamor Ruins]] at the start of the [[Mountaintops of the Giants]] first (his quest ends there and [[Shabriri]] takes over his body)."
         note: "Keen affinity; all melee weapons"
       - name: "Ash of War: Repeating Thrust"
         text: "[[Limgrave]]: drop from the [[Night's Cavalry]] that patrols the bridge north of [[Agheel Lake]] at night (south-east of [[Gatefront Ruins]])."
