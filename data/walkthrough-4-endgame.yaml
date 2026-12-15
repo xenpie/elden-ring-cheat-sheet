@@ -93,7 +93,7 @@ sections:
             tags: [spirit, key]
             get: [Nightmaiden & Swordstress Puppets, "Imp Seal: Nokstella, Eternal City"]
           - id: 7
-            text: "All three lie about 90 to 160 m north of the imp-statue room and 40 to 60 m higher. Kill the three Giant Silver Tears for a [[Larval Tear]] each: the ball that rolls at you on the first bridge, the one hanging from the ceiling in the building on the right after the bridge, and the one in the building at the top of the stairs it rolled down."
+            text: "All three lie about 90 to 160 m north to north-north-west of the imp-statue room and 10 to 30 m higher. Kill the three Giant Silver Tears for a [[Larval Tear]] each: the ball that rolls at you on the first bridge, the one hanging from the ceiling in the building on the right after the bridge, and the one in the building at the top of the stairs it rolled down."
             tags: [upgrade]
             get: ["Larval Tear (Nokstella Bridge)", "Larval Tear (Nokstella Building)", "Larval Tear (Nokstella Stairs)"]
             note: "The hanging one can also be shot from the doorway before it drops; its tear lands on the floor."
@@ -176,7 +176,7 @@ sections:
             text: "Lie in the coffin at the very tip of the waterfall to reach [[Astel, Naturalborn of the Void]]. Reward: [[Remembrance of the Naturalborn]] (trade it at [[Finger Reader Enia]] for [[Bastard's Stars]] or [[Ash of War: Waves of Darkness]])."
             tags: [boss, upgrade]
             get: [Remembrance of the Naturalborn]
-            note: "Unlocks the Astel, Naturalborn of the Void achievement. A [[Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum), so both rewards are possible."
+            note: "Unlocks the Astel, Naturalborn of the Void achievement. A [[Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum), so both rewards are possible. With Astel dead and the Dark Moon Ring in hand, Blaidd now turns hostile at Ranni's Rise (Liurnia: Return Visits, End of Ranni's Questline)."
           - id: 4
             text: "Rest at the Astel grace and take the lift north of the arena. Its seal only opens if you have the Dark Moon Ring; it leads up through [[Deep Ainsel Well]] to the [[Moonlight Altar]]."
             tags: [npc]
@@ -200,7 +200,7 @@ sections:
             text: "Inside the cathedral, drop through the hole in the floor at the back, next to the Cathedral of Manus Celes grace, and follow the tunnel to the chamber with Ranni's body. Place the [[Dark Moon Ring]] on her hand and, after the cutscene, take the [[Dark Moon Greatsword]]."
             tags: [npc, weapon]
             get: [Dark Moon Greatsword]
-            note: "Ranni's questline is then complete for the Age of the Stars ending. Afterwards Blaidd turns hostile at Ranni's Rise (see the Liurnia section)."
+            note: "Ranni's questline is then complete for the Age of the Stars ending. Blaidd has already turned hostile at Ranni's Rise since Astel's death (see the Liurnia section)."
       - id: moonlight-altar-field
         title: "Lunar Estate, Ringleader's Evergaol & Chelona's Rise"
         note: "The [[Moonfolk Ruins]] just north of the Deep Ainsel Well (glintstone ground traps, sorcerers) hold nothing unique: a Somber Smithing Stone in a cellar under an illusory floor, plus consumables."
@@ -579,7 +579,7 @@ sections:
             tags: [gesture]
             get: ["My Thanks"]
           - id: 4
-            text: "Talk to Tanith, Patches and Bernahl about the Manor's end; after a reload they leave. Bernahl leaves his sword behind: his Ashes of War stay purchasable from it."
+            text: "Talk to Tanith, Patches and Bernahl about the Manor's end; after a reload they leave. Bernahl leaves his sword behind: his Ashes of War stay purchasable from it. Diallos has left for Jarburg by now: now also do Liurnia: Return Visits, After Radahn and the Altus Plateau, step 6, until he dies there. Jar-Bairn needs his death before he takes Alexander's Innards (Crumbling Farum Azula section)."
             tags: [npc]
           - id: 5
             text: "Return to Rya: talk, reload, and pick up [[Daedicar's Woe]] (and her letter if you left her alone)."
@@ -962,7 +962,7 @@ sections:
             get: [Black Flame's Protection]
             note: "Gideon leaves the Roundtable Hold once Maliketh is dead; after that the Twin Maiden Husks sell it for 2,500 runes."
           - id: 3
-            text: "On the wide branch patrolled by [[Giant Ant]]s, follow the first offshoot on the left (south) and circle round to a corpse hanging off the branch tip: second [[Stonesword Key]]."
+            text: "On the wide branch patrolled by [[Giant Ant]]s, follow the first offshoot off its east side and circle round to a corpse hanging off the branch tip (about 100 m east of the Haligtree Canopy grace, 30 m lower): second [[Stonesword Key]]."
             tags: [key]
           - id: 4
             text: "About 80 m south-east of the Haligtree Canopy grace (10 m lower), behind the Giant [[Oracle Envoy]], a corpse holds the [[Envoy Crown]]."
@@ -1044,7 +1044,7 @@ sections:
             tags: [smithing, key]
             get: ["Somber Ancient Dragon Smithing Stone (Elphael Gazebo)", "Seedbed Curse (Elphael balcony)"]
           - id: 5
-            text: "Just before the room with two Lesser Cleanrot Knights, jump over the banister to the platform below and follow it to the second [[Seedbed Curse]] (you cannot climb back up)."
+            text: "Just before the room with two Lesser Cleanrot Knights, jump over the banister to the platform below and follow it to the second [[Seedbed Curse]] (you cannot climb back up). You now hold the fifth curse: now also do Subterranean Shunning-Grounds, The Dung Eater's cell and the lower sewers, step 7 ([[Mending Rune of the Fell Curse]], [[Omen Set]])."
             tags: [key]
             get: ["Seedbed Curse (Elphael lower room)"]
           - id: 6
@@ -1064,7 +1064,7 @@ sections:
             tags: [elite, weapon, smithing]
             get: [Rotten Staff, "Somber Ancient Dragon Smithing Stone (Elphael Walkway)"]
           - id: 10
-            text: "Drop from the southern end of the walkway to the lowest level (Revenants rise from the ground); right to the south an imp statue seals a room with [[Marika's Soreseal]]: open it with a [[Stonesword Key]]."
+            text: "Drop from the southern end of the walkway to the lowest level (Revenants rise from the ground); almost directly below that end (about 10 m north-north-west of it) an imp statue seals a room with [[Marika's Soreseal]]: open it with a [[Stonesword Key]]."
             tags: [talisman, key]
             get: [Marika's Soreseal, "Imp Seal: Elphael (Marika's Soreseal)"]
       - id: haligtree-drainage
@@ -1098,7 +1098,7 @@ sections:
             tags: [bell]
             get: ["Ghost-Glovewort Picker's Bell Bearing [3]"]
           - id: 11
-            text: "Only one [[Haligtree Knight]] drops the [[Haligtree Crest Greatshield]]: the one sitting under a flying buttress in the graveyard on the north side of the church."
+            text: "Only one [[Haligtree Knight]] drops the [[Haligtree Crest Greatshield]]: the one sitting under a flying buttress on the east side of the church, about 70 m east-north-east of the Haligtree Roots grace and 60 m above it."
             tags: [weapon]
             get: ["Haligtree Crest Greatshield"]
             farm: "4% per kill. From the Haligtree Roots grace ride the lift up, run straight out of the church and turn right twice around the corner of the building; warp back and repeat. Use Discovery."
@@ -1210,7 +1210,7 @@ sections:
             tags: [upgrade]
             get: ["Golden Seed (Dragon Temple)"]
           - id: 3
-            text: "In the large open area to the west, [[Iron Fist Alexander]] waits for his final duel (after his Mt. Gelmir step). Reward: [[Shard of Alexander]], [[Alexander's Innards]]. Once [[Jar-Bairn]]'s own questline in Jarburg is finished (he talks about setting out to become a warrior jar), give him the Innards, exhaust his dialogue and reload: the [[Companion Jar]] lies where he sat."
+            text: "In the large open area to the west, [[Iron Fist Alexander]] waits for his final duel (after his Mt. Gelmir step). Reward: [[Shard of Alexander]], [[Alexander's Innards]]. Once Diallos has died in Jarburg (Liurnia: Return Visits, After Radahn and the Altus Plateau, step 6) and [[Jar-Bairn]]'s own questline there is finished (he talks about setting out to become a warrior jar), give him the Innards, exhaust his dialogue and reload: the [[Companion Jar]] lies where he sat."
             tags: [npc, invader, talisman]
             get: [Shard of Alexander, Alexander's Innards, Companion Jar]
             missable: "Only if Alexander's questline was followed; otherwise a dragon sits here. Killing Alexander before this duel ends his questline: he then drops the [[Warrior Jar Shard]] instead of the Shard of Alexander."

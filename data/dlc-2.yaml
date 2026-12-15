@@ -591,7 +591,7 @@ sections:
         wiki: Enir-Ilim
         items:
           - id: 1
-            text: "From the Church of the Bud grace go south up the stairs and use [[Messmer's Kindling]] on the Sealing Tree. After the cutscene you arrive in [[Enir-Ilim]]: activate the Enir-Ilim: Outer Wall grace."
+            text: "From the Church of the Bud grace go south up the stairs and use [[Messmer's Kindling]] on the Sealing Tree. After the cutscene you arrive in [[Enir-Ilim]]: activate the Enir-Ilim: Outer Wall grace. Now also do Rauh Base and the Ancient Ruins of Rauh, Northern Nameless Mausoleum step 2: the painter with the [[Spiraltree Seal]] only appears once the tree has burned."
             tags: [key]
             missable: "Burning the tree changes no quest, and you can still warp out. The cut-offs come inside Enir-Ilim: when you walk up to Leda past the Cleansing Chamber Anteroom grace she speaks to you and leaves Highroad Cross (her talismans and the Storehouse signs are lost); accepting her summons sign removes Thiollier, Freyja, Ansbach and Dane (and Moore and Hornsent if they joined her) and ends Moore's question."
       - id: enir-ilim-first-rise
@@ -599,7 +599,7 @@ sections:
         wiki: Enir-Ilim
         items:
           - id: 1
-            text: "Follow the stairs east past a [[Divine Bird Warrior]] and up the left staircase to the First Rise grace. Go up the stairs to the southwest into the courtyards and kill the large Inquisitor patrolling the eastern courtyard: it drops a [[Revered Spirit Ash]]."
+            text: "Follow the stairs past a [[Divine Bird Warrior]] and up the left staircase to the First Rise grace, about 110 m south-southeast of the Outer Wall grace and about 40 m higher. Go up the stairs to the southwest into the courtyards and kill the large Inquisitor patrolling the eastern courtyard: it drops a [[Revered Spirit Ash]]."
             tags: [upgrade]
             get: ["Revered Spirit Ash (First Rise Inquisitor)"]
           - id: 2
@@ -716,7 +716,7 @@ sections:
             tags: [gesture, armor]
             get: ["Let Us Go Together", "Circlet of Light"]
           - id: 3
-            text: "Southeast of the grace, near the arena entrance, Thiollier's body (only if his summon sign was available at the Leda fight) holds [[Thiollier's Hidden Needle]] and [[Thiollier's Set]]."
+            text: "About 10 m east-northeast of the Gate of Divinity grace, Thiollier's body (only if his summon sign was available at the Leda fight) holds [[Thiollier's Hidden Needle]] and [[Thiollier's Set]]."
             tags: [npc, weapon, armor]
             get: ["Thiollier's Hidden Needle", "Thiollier's Set"]
             missable: "Lost if you did not beat Thiollier's invasion in the Garden of Deep Purple and exhaust his dialogue before fighting Leda's group."

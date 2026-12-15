@@ -72,7 +72,7 @@ sections:
             tags: [boss, weapon]
             get: ["Ornamental Straight Sword", "Golden Beast Crest Shield"]
           - id: 2
-            text: "Go through the previously locked side door of the chapel up to the roof of the south wing: a corpse there holds [[The Stormhawk King]], which you later hand to [[Nepheli Loux]] at the Roundtable Hold."
+            text: "Go through the previously locked side door of the chapel up to the roof: a corpse there holds [[The Stormhawk King]], which you later hand to [[Nepheli Loux]] at the Roundtable Hold."
             tags: [key, npc]
             get: ["The Stormhawk King"]
           - id: 3
@@ -208,6 +208,9 @@ sections:
             tags: [weapon]
             get: ["Forked Hatchet"]
             farm: "2% per kill; rest at the Stormfoot Catacombs grace to respawn them. Murkwater Catacombs has another pair in the corridor just past its entrance."
+          - id: 6
+            text: "Outside, about 270 m west-north-west of the Church of Elleh grace (about 50 m higher, near the catacombs), pick up [[Starlight Shards]]. Keep every Starlight Shard for Seluvis's puppets in Liurnia."
+            tags: [misc]
       - id: limgrave-west-coast
         title: "Western coast & Seaside Ruins"
         wiki: Limgrave
@@ -288,7 +291,7 @@ sections:
             tags: [npc, gesture]
             get: ["Nod In Thought"]
           - id: 5
-            text: "Buy Sellen's sorceries: [[Glintstone Pebble]], [[Glintstone Stars]], [[Glintstone Arc]], [[Crystal Barrage]], [[Scholar's Armament]] and [[Scholar's Shield]]. Show her the [[Royal House Scroll]] (Agheel Lake South) to add [[Glintblade Phalanx]] and [[Carian Slicer]]; scrolls found in Liurnia add more later."
+            text: "Buy Sellen's sorceries: [[Glintstone Pebble]], [[Glintstone Stars]], [[Glintstone Arc]], [[Crystal Barrage]], [[Scholar's Armament]] and [[Scholar's Shield]]. Once you have the [[Royal House Scroll]] (Agheel Lake South, next group), come back and show it to her for [[Glintblade Phalanx]] and [[Carian Slicer]]. Scrolls found in Liurnia add more later."
             tags: [npc, sorcery]
             get: ["Glintstone Pebble", "Glintstone Stars", "Glintstone Arc", "Crystal Barrage", "Scholar's Armament", "Scholar's Shield", "Glintblade Phalanx", "Carian Slicer"]
             missable: "Do not attack Sellen; her questline continues at the Witchbane Ruins in the Weeping Peninsula."
@@ -302,7 +305,7 @@ sections:
             tags: [weapon]
             get: ["Great Épée"]
           - id: 2
-            text: "On the hill directly east of the grace, a corpse on top of a small stone ruin holds the [[Royal House Scroll]]; give it to Sellen."
+            text: "On the hill directly east of the grace, a corpse on top of a small stone ruin holds the [[Royal House Scroll]]. Now show it to Sellen and buy Glintblade Phalanx (2,500) and Carian Slicer (1,500): Waypoint Ruins, step 5."
             tags: [key]
             get: ["Royal House Scroll"]
           - id: 3
@@ -318,6 +321,9 @@ sections:
             tags: [armor]
             get: ["Old Aristocrat Set", "Aristocrat Set"]
             farm: "Nobles around the Agheel Lake South grace; rest there to respawn them. Low drop chance."
+          - id: 6
+            text: "About 180 m east-south-east of the Agheel Lake South grace (about 40 m higher), pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
       - id: limgrave-dragon-burnt-ruins
         title: "Dragon-Burnt Ruins & Flying Dragon Agheel"
         wiki: Dragon-Burnt Ruins
@@ -387,9 +393,9 @@ sections:
             tags: [npc, gesture]
             get: ["Extreme Repentance"]
           - id: 4
-            text: "Rest or reload and talk to Patches again: his shop opens. Buy [[Margit's Shackle]] (5,000), the [[Parrying Dagger]], [[Estoc]], [[Horse Crest Wooden Shield]] and [[Missionary's Cookbook [2]]]; he also stocks a [[Stonesword Key]], a [[Sacrificial Twig]] (5,000), [[Grace Mimic]] and [[Fan Daggers]]."
+            text: "Rest or reload and talk to Patches again: his shop opens. Buy [[Margit's Shackle]] (5,000), the [[Parrying Dagger]], [[Horse Crest Wooden Shield]] and [[Missionary's Cookbook [2]]], plus his [[Stonesword Key]] (5,000): the Fringefolk Hero's Grave needs it. He also stocks a [[Sacrificial Twig]] (5,000), [[Grace Mimic]] and [[Fan Daggers]]. His [[Estoc]] only appears once he has left Murkwater Cave."
             tags: [npc, weapon, cookbook, key, talisman]
-            get: ["Margit's Shackle", "Parrying Dagger", "Estoc", "Horse Crest Wooden Shield", "Missionary's Cookbook [2]", "Sacrificial Twig"]
+            get: ["Margit's Shackle", "Parrying Dagger", "Horse Crest Wooden Shield", "Missionary's Cookbook [2]", "Sacrificial Twig"]
           - id: 5
             text: "Reload once more and he points you to a chest: open it and you are teleported into the Mistwood next to a bear (by [[Nomadic Warrior's Cookbook [4]]], see Mistwood). Travel back and talk to Patches for the [[Calm Down!]] gesture."
             tags: [npc, gesture]
@@ -938,6 +944,9 @@ sections:
           - id: 1
             text: "From the Beside the Crater-Pocked Glade grace, head north to the tip of the high ledge overlooking the Mistwood: a corpse sitting in a chair holds a [[Stonesword Key]]."
             tags: [key]
+          - id: 2
+            text: "About 160 m south-south-east of the Beside the Crater-Pocked Glade grace (about 40 m higher), pick up [[Starlight Shards]] for Seluvis's puppets."
+            tags: [misc]
       - id: weeping-earthbore-cave
         title: Earthbore Cave
         wiki: Earthbore Cave
@@ -1311,7 +1320,7 @@ sections:
             text: "Defeat the [[Grafted Scion]] in the hall (optional; it cannot follow you through the archways)."
             tags: [elite]
           - id: 5
-            text: "Upstairs in the assembly room east of the hall, a Banished Knight guards a chest on the podium: it holds the [[Mimic's Veil]]."
+            text: "Upstairs in the assembly room at the south end of the hall, a Banished Knight guards a chest on the podium: it holds the [[Mimic's Veil]]."
             tags: [key]
             get: ["Mimic's Veil"]
           - id: 6
@@ -1493,6 +1502,7 @@ sections:
       - id: roundtable-first-visit
         title: First visit
         wiki: Roundtable Hold
+        note: "You first arrive right after Margit, before Stormveil Castle. Leave steps 4, 10 and 15 for your next visit after the castle: they need the Godskin Prayerbook, the Chrysalids' Memento and the Stonesword Keys found there (the two seals take 3 keys in all). Step 16 waits until Liurnia."
         items:
           - id: 1
             text: "Talk to [[Gideon Ofnir]]; after a reload he stands in the room next to Ensha, so talk to him again."
@@ -1560,7 +1570,7 @@ sections:
             tags: [incantation, key]
             get: ["Assassin's Prayerbook", "Assassin's Approach", "Darkness", "Imp Seal: Roundtable Hold (second)"]
           - id: 16
-            text: "Once Roderika is the Spirit Tuner, upgrade any spirit ash to +4 with her and talk to her: you get the [[Curtsy]] gesture."
+            text: "Later (needs a Grave Glovewort [4], first found in the Black Knife Catacombs in Liurnia): once Roderika is the Spirit Tuner, upgrade a spirit ash from +3 to +4 with her and choose Talk: you get the [[Curtsy]] gesture."
             tags: [npc, gesture]
             get: ["Curtsy"]
           - id: 17

@@ -232,7 +232,7 @@ sections:
         tags: [npc, gesture]
         get: ["Triumphant Delight"]
       - id: 2
-        text: "[[Gael Tunnel]]: he waits behind the door at the Rear Gael Tunnel Entrance grace (the Limgrave side). Open the door from inside the tunnel and exhaust his dialogue."
+        text: "[[Gael Tunnel]]: he waits behind the door at the Rear Gael Tunnel Entrance grace (the Limgrave side). Open the door from inside the tunnel and exhaust his dialogue. He is only here until the Radahn Festival starts; after that he is at Redmane Castle (step 3) and nothing is lost."
         tags: [npc]
       - id: 3
         text: "[[Redmane Castle]] during the Radahn Festival: he stands in the plaza and can be summoned against [[Starscourge Radahn]]."
@@ -457,7 +457,7 @@ sections:
   - id: gostoc
     title: Gatekeeper Gostoc
     wiki: Gatekeeper Gostoc
-    note: "Gatekeeper of [[Stormveil Castle]]. His quest is linked to [[Nepheli Loux]]'s. Do not kill him: you lose the Ancient Dragon Smithing Stone he sells at the end (his bell bearing does not carry it), and it may also end Nepheli's quest. Rewards: a [[Grace Mimic]], his shop, and an [[Ancient Dragon Smithing Stone]] for 20,000 runes at the end. While he lurks in the castle he takes 30% of the runes you drop when you die there."
+    note: "Gatekeeper of [[Stormveil Castle]]. His quest is linked to [[Nepheli Loux]]'s. Do not kill him before you have spoken to him in Nepheli's throne room: the Ancient Dragon Smithing Stone he sells (20,000) is only stocked after that conversation, and only then does his bell bearing carry it to the Twin Maiden Husks. Killing him may also end Nepheli's quest. Rewards: a [[Grace Mimic]], his shop, and an [[Ancient Dragon Smithing Stone]] for 20,000 runes at the end. While he lurks in the castle he takes 30% of the runes you drop when you die there."
     items:
       - id: 1
         text: "[[Stormveil Castle]], gatehouse left of the main gate: talk to [[Gatekeeper Gostoc|Gostoc]]. Either answer is fine for the quest."
@@ -625,7 +625,7 @@ sections:
         text: "Optional dialogue: talk to her after defeating Morgott and after reaching Crumbling Farum Azula."
         tags: [npc]
       - id: 4
-        text: "[[Twin Maiden Husks]]: give them every Bell Bearing you find. They also sell the [[Spirit Calling Bell]] and [[Lone Wolf Ashes]] if you missed Renna at the Church of Elleh, and Gideon's unclaimed rewards once Maliketh is defeated."
+        text: "[[Twin Maiden Husks]]: give them every Bell Bearing you find. They also sell the [[Spirit Calling Bell]] and [[Lone Wolf Ashes]] if you missed Renna at the Church of Elleh (they appear once you have reached a grace in Liurnia of the Lakes; 100 and 500 runes), and Gideon's unclaimed rewards once Maliketh is defeated."
         tags: [npc]
   - id: corhyn-goldmask
     title: Brother Corhyn & Goldmask
@@ -633,7 +633,7 @@ sections:
     note: "Corhyn teaches incantations in the [[Roundtable Hold]]. After you reach the Altus Plateau he goes looking for Goldmask, who stands on a broken bridge. Rewards: Golden Order Totality gesture, [[Mending Rune of Perfect Order]] (Age of Order ending), [[Goldmask's Set]], [[Immutable Shield]] in Corhyn's shop, [[Corhyn's Robe]], [[Flail]] and [[Corhyn's Bell Bearing]]. **Solve the Law of Regression riddle (steps 5 and 6) before resting at the Forge of the Giants.** Do not use the Tonic of Forgetfulness on Corhyn if you want the normal ending of his quest."
     items:
       - id: 1
-        text: "[[Roundtable Hold]]: talk to [[Brother Corhyn|Corhyn]] and tell him you can still see the guidance of grace: he teaches the Prayer gesture. He sells incantations. After you reach the Altus Plateau he says he will look for Goldmask."
+        text: "[[Roundtable Hold]]: talk to [[Brother Corhyn|Corhyn]] and tell him you can still see the guidance of grace: he teaches the Prayer gesture. He sells incantations. After you have reached a grace on the Altus Plateau, come back and talk to him: he says he is leaving to look for Goldmask. He only leaves the Roundtable Hold after this talk, and steps 3 and 4 need it."
         tags: [npc, gesture]
         get: ["Prayer"]
       - id: 2
@@ -786,7 +786,7 @@ sections:
   - id: jar-bairn
     title: Jar-Bairn
     wiki: Jar-Bairn
-    note: "A small living jar in [[Jarburg]] (Liurnia). Never break the living jars here, or Jar-Bairn turns on you. Reward: the [[Companion Jar]] talisman. Needs [[Iron Fist Alexander|Alexander]]'s Innards; Diallos is optional."
+    note: "A small living jar in [[Jarburg]] (Liurnia). Never break the living jars here, or Jar-Bairn turns on you. Reward: the [[Companion Jar]] talisman. Needs [[Iron Fist Alexander|Alexander]]'s Innards, and Diallos must be dead: Jar-Bairn only takes the Innards after Diallos has died (normally in Jarburg at the end of his quest, see the Diallos section)."
     items:
       - id: 1
         text: "[[Jarburg]], in front of a house north-west of the grace: exhaust [[Jar-Bairn]]'s dialogue (your answer to his request does not matter). Rest and talk again."
@@ -795,7 +795,7 @@ sections:
         text: "Once you have met Alexander, rest and talk again. Reload until he talks about poachers (Diallos must have reached the Volcano Manor for this)."
         tags: [npc]
       - id: 3
-        text: "Optional: after Diallos leaves the Volcano Manor, follow the Jarburg steps in the Diallos section."
+        text: "Needed for step 4: after Diallos leaves the Volcano Manor, follow the Jarburg steps in the Diallos section until he has died there."
         tags: [npc]
       - id: 4
         text: "After beating Alexander in [[Crumbling Farum Azula]], give [[Alexander's Innards]] to Jar-Bairn (once Jarburg has been attacked, see Diallos step 6, he stands about 40 m north of the grace instead) and exhaust his dialogue. Reload: the [[Companion Jar]] lies where he sat."
@@ -946,7 +946,7 @@ sections:
         text: "[[Church of Elleh]]: after you have ridden Torrent, rest at a grace and travel to the Church of Elleh. [[Ranni the Witch|Renna]] sits on a broken wall. Answer yes to get the [[Spirit Calling Bell]] and [[Lone Wolf Ashes]]."
         tags: [npc, key, spirit]
         get: ["Spirit Calling Bell", "Lone Wolf Ashes"]
-        note: "If you miss her, the Twin Maiden Husks sell both (1,000 and 200 runes)."
+        note: "If you miss her, the Twin Maiden Husks sell both (Spirit Calling Bell 100 runes, Lone Wolf Ashes 500 runes) once you have reached a grace in Liurnia of the Lakes or Ranni's Rise."
       - id: 2
         text: "[[Liurnia of the Lakes]], next to the Road to the Manor grace past the [[Kingsrealm Ruins]]: talk to [[War Counselor Iji|Iji]]. If you helped Blaidd against Darriwil (Blaidd section), say \"Blaidd sent me\" to add the [[Carian Filigreed Crest]] to his shop (5,000 runes). If you skipped that, Iji adds it once you have entered Ranni's service."
         tags: [npc, talisman]
@@ -1316,7 +1316,7 @@ sections:
         text: "[[Gravesite Plain]], Main Gate Cross grace: talk to [[Sir Ansbach|Ansbach]]."
         tags: [npc]
       - id: 2
-        text: "Optional, before the charm breaks: visit Belurat's Miquella's Cross (about 100 m from the Belurat, Tower Settlement grace and about 30 m higher, route in the walkthrough group \"Storeroom Key, Well Depths Key and the Spider Scorpion tower\"), then the Cerulean Coast Cross or the Scaduview Cross grace, and tell him what you found (lore dialogue that is lost once the charm breaks)."
+        text: "Optional, before the charm breaks: visit Belurat's Miquella's Cross (about 100 m from the Belurat, Tower Settlement grace and about 30 m higher, route in the walkthrough group \"Storeroom Key, Well Depths Key and the Spider Scorpion tower\") and examine it (walking past is not enough), then the Cerulean Coast Cross or the Scaduview Cross grace, and tell him what you found (lore dialogue that is lost once the charm breaks)."
         tags: [npc]
       - id: 3
         text: "After Miquella's charm is broken, exhaust his dialogue at Main Gate Cross. He moves to the library reading room in the [[Shadow Keep]], about 80 m from the Storehouse, First Floor grace on the same floor."

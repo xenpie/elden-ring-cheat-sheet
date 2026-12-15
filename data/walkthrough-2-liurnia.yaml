@@ -11,7 +11,7 @@ sections:
     groups:
       - id: liurnia-lake-facing-cliffs
         title: Lake-Facing Cliffs
-        note: "First grace of Liurnia, on the cliff above the Stillwater Cave."
+        note: "First grace of Liurnia, on the cliff above the Stillwater Cave. Buy 3 Stonesword Keys before the Liurnia dungeons, from the Twin Maiden Husks (4,000 each) or the Isolated Merchant on the Weeping Peninsula (2,000 each). With the key below the Ruined Labyrinth they pay for the Cliffbottom (1), Black Knife (1) and Academy Crystal Cave (2) seals."
         items:
           - id: 1
             text: "Rest at the [[Lake-Facing Cliffs]] grace. If you freed [[Boc the Seamster]] in Limgrave and helped him in the Coastal Cave, he kneels by the grace (rest once if he is not there yet). Exhaust his dialogue: from now on he alters armor wherever he sits."
@@ -295,7 +295,7 @@ sections:
         note: "In the south-western marshes, about 480 m south of the Temple Quarter grace (about 290 m north-north-west of the Village of the Albinaurics grace). The top is sealed by an Erudition puzzle."
         items:
           - id: 1
-            text: "[[Converted Tower]]: perform the [[Erudition]] gesture (from Thops, Academy chapter) in front of the statue just inside the entrance and keep it going for a few seconds until the ladder appears (no glintstone crown needed here), or climb the broken wall at the back and double-jump with Torrent onto the balcony. Chest at the top: [[Memory Stone]]."
+            text: "[[Converted Tower]]: now, climb the broken wall at the back and double-jump with Torrent onto the balcony. Otherwise come back after Thops gives you [[Erudition]] (Academy of Raya Lucaria, Thops's Questline, step 1): perform it in front of the statue just inside the entrance and keep it going for a few seconds until the ladder appears (no glintstone crown needed here). Chest at the top: [[Memory Stone]]."
             tags: [upgrade]
             get: ["Memory Stone (Converted Tower)"]
 
@@ -443,6 +443,9 @@ sections:
             tags: [boss, spirit, key]
             get: ["Skeletal Bandit Ashes", "Deathroot (Liurnia Tibia Mariner)"]
             note: "Deathroot goes to Gurranq at the Bestial Sanctum."
+          - id: 5
+            text: "About 130 m east-north-east of the Gate Town Bridge grace and about 50 m above it, a glowing pickup: [[Starlight Shards]]. Keep it for Seluvis's puppets (Caria Manor and Three Sisters, Seluvis's Rise, step 5)."
+            tags: [misc]
 
       - id: liurnia-artists-shack
         title: Artist's Shack
@@ -560,6 +563,9 @@ sections:
             text: "On the cliffs about 90 m south-west of the Mausoleum Compound grace, on a corpse: [[Stalwart Horn Charm]]."
             tags: [talisman]
             get: ["Stalwart Horn Charm"]
+          - id: 4
+            text: "About 200 m east of the Ruined Labyrinth grace and about 110 m below it, at the far end of the labyrinth's underground passage, a corpse holds a [[Stonesword Key]]."
+            tags: [key]
           - id: 3
             text: "Two [[Walking Mausoleum]]s roam around the Mausoleum Compound and a third stands in the water north-east of Raya Lucaria by the Raya Lucaria Crystal Tunnel grace. Each one duplicates a single Remembrance, once (bring it down by breaking the skull-like growths on its legs). The two at the Mausoleum Compound have no bell and cannot copy Shardbearer Remembrances (Godrick, Rennala, Radahn, Rykard, Morgott, Mohg, Malenia); the one by the Crystal Tunnel has a bell and copies any."
             tags: [misc]
@@ -577,7 +583,7 @@ sections:
       - id: liurnia-black-knife-catacombs
         title: Black Knife Catacombs
         wiki: Black Knife Catacombs
-        note: "About 470 m north-east of the Ruined Labyrinth grace and about 50 m higher, past the Minor Erdtree; a Mausoleum Knight guards the entrance. Stonesword Key x1 for one side room. Kill the Necromancers to stop their skeletons from reviving."
+        note: "About 470 m north-east of the Ruined Labyrinth grace and about 50 m higher, past the Minor Erdtree; a Mausoleum Knight guards the entrance. Stonesword Key x1 for one side room. Kill the Necromancers to stop their skeletons from reviving. Two Grave Glovewort [4] grow here, the first on this route: with one, now also do Roundtable Hold, First visit, step 16 (Curtsy)."
         items:
           - id: 1
             text: "[[Black Knife Catacombs]]: first left after the stairs from the grace, imp statue room (Stonesword Key): [[Rosus' Axe]] on the body against the tombstone."
@@ -636,7 +642,7 @@ sections:
             tags: [key]
             get: ["Imp Seal: Academy Crystal Cave"]
           - id: 2
-            text: "East of the cavern, through the wooden door and past the Battlemage, a sorcerer stands on a raised platform. Hit the nearby illusory wall to reach the platform's chest: [[Crystal Staff]]."
+            text: "From the cavern, go through the wooden door and past the Battlemage: a sorcerer stands on a raised platform. Hit the nearby illusory wall to reach the platform's chest: [[Crystal Staff]]."
             tags: [weapon]
             get: ["Crystal Staff"]
             farm: "The Battlemage before the boss fog can drop the [[Stone Club]] (4%)."
@@ -717,7 +723,7 @@ sections:
             tags: [weapon]
             get: ["Great Mace"]
           - id: 2
-            text: "This one lies at the top of the lift, on the Altus Plateau, so it has to wait until you have ridden the lift or reached the Altus Plateau grace another way. About 200 m east-south-east of the Altus Plateau grace, on the road north-east of the lift's upper exit, in the small Misbegotten encampment on the right, on a body against a tent: [[Stonesword Key]]."
+            text: "Later: this key lies at the top of the lift, on the Altus Plateau. Fetch it right after Magma Wyrm Makar (Ravine-Veiled Village and Ruin-Strewn Precipice, step 6), whose lifts lead up to the Altus Plateau grace. About 200 m east-south-east of the Altus Plateau grace, on the road north-east of the lift's upper exit, in the small Misbegotten encampment on the right, on a body against a tent: [[Stonesword Key]]."
             tags: [key]
 
       - id: liurnia-frenzied-flame-village
@@ -773,7 +779,7 @@ sections:
         note: "At the cliff edge in the far north-east, east of the Frenzied Flame Village Outskirts grace (the chest at the top is about 180 m east of that grace and about 55 m above it). That grace lies about 380 m south of the Grand Lift of Dectus grace. Needs the Erudition gesture and a crown from the Academy chapter."
         items:
           - id: 1
-            text: "[[Converted Fringe Tower]]: perform [[Erudition]] at the statue while wearing a crown that lights up ([[Karolos Glintstone Crown]], [[Lazuli Glintstone Crown]], [[Olivinus Glintstone Crown]], [[Twinsage Glintstone Crown]] or [[Witch's Glintstone Crown]]; Azur's, Lusat's, Haima's and Hierodas's do not work). Run past the School of Graven Mages and take the lift: chest with [[Cannon of Haima]] and [[Gavel of Haima]]."
+            text: "Come back after Thops gives you [[Erudition]] (Academy of Raya Lucaria, Thops's Questline, step 1). [[Converted Fringe Tower]]: perform Erudition at the statue while wearing a crown that lights up ([[Karolos Glintstone Crown]], [[Lazuli Glintstone Crown]], [[Olivinus Glintstone Crown]], [[Twinsage Glintstone Crown]] or [[Witch's Glintstone Crown]]; Azur's, Lusat's, Haima's and Hierodas's do not work). Run past the School of Graven Mages and take the lift: chest with [[Cannon of Haima]] and [[Gavel of Haima]]."
             tags: [sorcery]
             get: ["Cannon of Haima", "Gavel of Haima"]
 
@@ -804,7 +810,7 @@ sections:
             get: ["Casual Greeting"]
             missable: "Tragoth is a later Volcano Manor target; get the gesture before you hunt him."
           - id: 6
-            text: "Defeat [[Magma Wyrm Makar]]: [[Magma Wyrm's Scalesword]] and a [[Dragon Heart]]. The Magma Wyrm grace and the lifts beyond lead up to the Altus Plateau."
+            text: "Defeat [[Magma Wyrm Makar]]: [[Magma Wyrm's Scalesword]] and a [[Dragon Heart]]. The Magma Wyrm grace and the lifts beyond lead up to the Altus Plateau. Now also do Grand Lift of Dectus, step 2: ride up and fetch its Stonesword Key."
             tags: [boss, weapon, upgrade]
             get: ["Magma Wyrm's Scalesword", "Dragon Heart (Magma Wyrm Makar)"]
 
@@ -823,7 +829,7 @@ sections:
             get: ["Pearldrake Talisman", "Beastman's Cleaver"]
             farm: "Beastman's Cleaver: 2% from cleaver-wielding Azula Beastmen. This one is scaled for Crumbling Farum Azula; the same enemy can be farmed later near the Dragon Temple Lift and Beside the Great Bridge graces there."
           - id: 3
-            text: "Third belfry, further up the hill to the west ('Night Sky Unceasing'): the waygate leads to a broken bridge in Nokron, Eternal City: [[Mottled Necklace]] on a corpse at the very edge."
+            text: "Later: this waygate needs the second Imbued Sword Key, from Academy of Raya Lucaria, Academy Rooftops, step 3. Come back with it. Third belfry, further up the hill to the west ('Night Sky Unceasing'): the waygate leads to a broken bridge in Nokron, Eternal City: [[Mottled Necklace]] on a corpse at the very edge."
             tags: [talisman]
             get: ["Mottled Necklace"]
           - id: 4
@@ -1072,7 +1078,7 @@ sections:
             tags: [armor]
             get: ["Lazuli Glintstone Crown"]
           - id: 3
-            text: "Leaving that room, go left and climb the ladder: a body inside the tower holds an [[Imbued Sword Key]]."
+            text: "Leaving that room, go left and climb the ladder: a body inside the tower holds an [[Imbued Sword Key]]. Now also do The Four Belfries, step 3 (Liurnia of the Lakes): the third belfry."
             tags: [key]
             get: ["Imbued Sword Key (Raya Lucaria)"]
           - id: 4
@@ -1105,7 +1111,7 @@ sections:
             text: "Warp to the Church of Irith and give [[Thops]] the spare Academy Glintstone Key: [[Erudition]] gesture. He leaves for the Academy."
             tags: [npc, gesture]
             get: ["Erudition"]
-            note: "Erudition alone opens the Converted Tower; the Converted Fringe Tower also needs a glintstone crown that lights up during the gesture (both in Liurnia)."
+            note: "Now also do Converted Tower, step 1 (if you did not climb in) and Converted Fringe Tower, step 1, both in Liurnia of the Lakes. Erudition alone opens the Converted Tower; the Converted Fringe Tower also needs a glintstone crown that lights up during the gesture."
           - id: 2
             text: "Reload, then find Thops's body just around the corner outside the Schoolhouse Classroom room: [[Thops's Barrier]], [[Thops's Bell Bearing]] and the [[Academy Glintstone Staff]]."
             tags: [npc, sorcery, bell, weapon]
@@ -1281,7 +1287,7 @@ sections:
             text: "In the ruins north of his tower (between Ranni's and Renna's Rise), roll onto the illusory floor: Seluvis's puppet workshop. At the back, hit the illusory wall: a puppet of [[Sorceress Sellen]] (needed for her questline later)."
             tags: [npc]
           - id: 5
-            text: "Carrying at least one [[Starlight Shards|Starlight Shard]], tell Seluvis about the workshop: he gives you one puppet for free. Rest and return to buy the rest with Starlight Shards: [[Finger Maiden Therolina Puppet]] (2), [[Jarwight Puppet]] (3) and, only if Nepheli drank the potion, [[Dolores the Sleeping Arrow Puppet]] (5; otherwise Dolores turns up on Pidia's body later)."
+            text: "Bring at least 2 [[Starlight Shards]]: one lies east of the Gate Town Bridge grace (Liurnia of the Lakes, Gate Town Bridge, step 5), another about 270 m west-north-west of the Church of Elleh grace in Limgrave. Carrying at least one, tell Seluvis about the workshop: he lets you pick one puppet for free (take the Jarwight Puppet). Rest and return to buy the rest with Starlight Shards: [[Finger Maiden Therolina Puppet]] (2), [[Jarwight Puppet]] (3) and, only if Nepheli drank the potion, [[Dolores the Sleeping Arrow Puppet]] (5; otherwise Dolores turns up on Pidia's body later)."
             tags: [npc, spirit]
             get: ["Jarwight Puppet", "Finger Maiden Therolina Puppet"]
 
@@ -1413,7 +1419,7 @@ sections:
             text: "After Radahn, read Blaidd's message at the Mistwood Ruins (optional) and find him locked in the Forlorn Hound Evergaol (Limgrave chapter). Then talk to Iji at the Road to the Manor again."
             tags: [npc]
           - id: 3
-            text: "Once you have taken Seluvis's free puppet and bought one more with Starlight Shards (his sorceries are not needed), ask him about his scheme and say you are interested; then bring him the [[Amber Starlight]] (Altus Plateau, in the dark ravine north-east of the Altus Highway Junction grace; see the Altus chapter). Exhaust his dialogue only until he gives the [[Magic Scorpion Charm]], then stop: after a reload he hands you an Amber Draught for Ranni, and giving it to her angers her (fixable only by atoning with Celestial Dew at the Church of Vows)."
+            text: "Once you have taken Seluvis's free puppet and bought one more with Starlight Shards (Caria Manor and Three Sisters, Seluvis's Rise, step 5; his sorceries are not needed), ask him about his scheme and say you are interested; then bring him the [[Amber Starlight]] (Altus Plateau, in the dark ravine north-east of the Altus Highway Junction grace; see the Altus chapter). Exhaust his dialogue only until he gives the [[Magic Scorpion Charm]], then stop: after a reload he hands you an Amber Draught for Ranni, and giving it to her angers her (fixable only by atoning with Celestial Dew at the Church of Vows)."
             tags: [npc, talisman]
             get: ["Magic Scorpion Charm"]
             missable: "Seluvis dies when Ranni receives the Fingerslayer Blade; do this first."

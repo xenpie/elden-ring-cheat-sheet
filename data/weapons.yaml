@@ -324,7 +324,7 @@ sections:
         text: "4% drop from the non-boss [[Cleanrot Knight]]s ([[Caelid]], [[The Shaded Castle]], [[Consecrated Snowfield Catacombs]], [[Miquella's Haligtree]])."
         farm: "[[Caelid]]: about six Cleanrot Knights, some hidden under the swamp, rise just south of the Inner Aeonia grace in the [[Swamp of Aeonia]]. Late-game alternative: the lone Cleanrot Knight right outside the Prayer Room grace in [[Elphael, Brace of the Haligtree]]. Drop chance 4%."
       - name: "Estoc"
-        text: "Starting weapon of the [[Prisoner]] class. Sold for 3,000 runes by the [[Nomadic Merchant]] in southern [[Liurnia of the Lakes]] next to the Liurnia Lake Shore grace, and by [[Patches]] wherever his shop is open ([[Murkwater Cave]], later at the Scenic Isle grace in Liurnia and in [[Volcano Manor]])."
+        text: "Starting weapon of the [[Prisoner]] class. Sold for 3,000 runes by the [[Nomadic Merchant]] in southern [[Liurnia of the Lakes]] next to the Liurnia Lake Shore grace, and by [[Patches]] (3,000) once he has moved on from [[Murkwater Cave]] (Scenic Isle grace in Liurnia, later [[Volcano Manor]]); he does not stock it at Murkwater."
       - name: "Frozen Needle"
         tags: [somber]
         text: "[[Liurnia of the Lakes]]: [[Kingsrealm Ruins]] in the north-west. At the east end of the ruins, near a pack of wolves, an illusory floor hides a staircase down; defeat the [[Royal Revenant]] in the underground area, then open the chest in the small room beyond it."

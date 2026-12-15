@@ -206,7 +206,7 @@ sections:
             tags: [weapon, aow]
             get: ["Great Katana", "Ash of War: Overhead Stance"]
           - id: 3
-            text: "On the small hill south-west of the lake, facing the natural stone bridge to Belurat: the painter of the Incursion painting. Once you own [[\"Incursion\" Painting]] (Artist's Shack, below) the reward here is the [[Serpent Crest Shield]]."
+            text: "Later: come back once you own the [[\"Incursion\" Painting]] (Artist's Shack and Church of Benediction, step 1). Only then does the painter's ghost appear on the small hill south-west of the lake, facing the natural stone bridge to Belurat, and leave the [[Serpent Crest Shield]]."
             tags: [weapon]
             get: ["Serpent Crest Shield"]
           - id: 4
@@ -282,7 +282,7 @@ sections:
         wiki: Church of Benediction
         items:
           - id: 1
-            text: "On the cliffs south-east of Prospect Town (above the starting grace), the [[Artist's Shack (Gravesite Plain)|Artist's Shack]]: [[\"Incursion\" Painting]]. Its reward is the Serpent Crest Shield by the Ghostflame Dragon lake (above)."
+            text: "On the cliffs south-east of Prospect Town (above the starting grace), the [[Artist's Shack (Gravesite Plain)|Artist's Shack]]: [[\"Incursion\" Painting]]. Now also do Ghostflame Dragon lake and Gravebird hill, step 3: its reward, the Serpent Crest Shield, appears only now."
             tags: [misc]
             get: ["\"Incursion\" Painting"]
           - id: 2
@@ -560,7 +560,7 @@ sections:
         title: Storeroom Key, Well Depths Key and the Spider Scorpion tower
         items:
           - id: 1
-            text: "North of the courtyard, follow the stream and go through the right doorway into a storeroom; climb its ladder: [[Storeroom Key]] on a sitting body."
+            text: "Head west from the courtyard along the stream and go through the right doorway into a storeroom, about 120 m west of the courtyard altar and a little higher. Climb its ladder: [[Storeroom Key]] on a sitting body."
             tags: [key]
             get: ["Storeroom Key"]
           - id: 2
@@ -578,7 +578,7 @@ sections:
             tags: [upgrade, misc, talisman]
             get: ["Dried Bouquet", "Scadutree Fragment (Belurat)"]
           - id: 6
-            text: "Continue through that room to Belurat's Miquella's Cross. Remember it for Sir Ansbach."
+            text: "Continue through that room to Belurat's Miquella's Cross and examine it (action prompt), so you can tell Sir Ansbach about it."
             tags: [npc]
       - id: belurat-well-depths
         title: Well Depths (sewers)
@@ -782,7 +782,7 @@ sections:
             text: "The sealed sending gate near this grace, on the islet just north of Castle Ensis (the castle lies about 160 m south-west of the grace), needs an [[Imbued Sword Key]] (Castle Ensis); it leads to an isolated pool in the Ancient Ruins of Rauh ([[Verdigris Discus]], see Rauh section), not into the ruins proper."
       - id: scadu-altus-shadow-keep-camp
         title: Messmer camp before the Shadow Keep
-        note: "Walking up to the Shadow Keep's front gate from this camp also breaks Miquella's Great Rune (same event as at the Bridge Leading to the Village); how close you may get is not documented. To be sure of Ansbach's optional cross dialogue (Scaduview Cross group), leave the pickups next to the gate (steps 3, 4 and 6) until after it. If the rune breaks early, do the group 'After the Great Rune breaks' right away."
+        note: "Walking up to the Shadow Keep's front gate from this camp also breaks Miquella's Great Rune (same event as at the Bridge Leading to the Village). The trigger area covers the ground by the main gate, including the tent of step 6. To keep Ansbach's optional cross dialogue (Scaduview Cross group) and Moore's cookbook [7] (Church of the Crusade group), leave step 6 (and the Furnace Visages lying by that tent) until the rune has broken. If the rune breaks early, do the group 'After the Great Rune breaks' right away."
         items:
           - id: 1
             text: "North of Highroad Cross, at the stele: [[Map: Scadu Altus]]."
@@ -805,7 +805,7 @@ sections:
             tags: [upgrade]
             get: ["Larval Tear (Shadow Keep Encampment)"]
           - id: 6
-            text: "In a tent by the wall east of the Shadow Keep main gate: [[Furnace Keeper's Note]]."
+            text: "Later: take this only after Miquella's Great Rune has broken (Whipping Hut and the Bridge Leading to the Village, step 2). The tent stands inside the area that breaks the rune. In a tent by the wall east of the Shadow Keep main gate: [[Furnace Keeper's Note]]."
             tags: [key]
             get: ["Furnace Keeper's Note"]
       - id: scadu-altus-ralva
@@ -841,7 +841,7 @@ sections:
             text: "At the cliff edge north-east of the church lies a freezing Forager Brood. Drop a [[Warming Stone]] (or Sunwarmth Stone) next to it, rest at a grace and come back: [[Forager Brood Cookbook [4]]] (and 3 Shadow Sunflowers)."
             tags: [npc, cookbook]
             get: ["Forager Brood Cookbook [4]"]
-            note: "Warming Stones are a base-game item (recipe in [[Nomadic Warrior's Cookbook [19]]]); one also lies in Bonny Gaol further along this route. If you have none, come back later."
+            note: "Warming Stones are base-game items: some lie in the graveyard by the Church of Irith in Liurnia, and [[Nomadic Warrior's Cookbook [19]]] teaches the recipe. None lie in the Realm of Shadow. If you have none, come back with a Sunwarmth Stone: three are in a chest about 20 m north-west of the Behind the Fort of Reprimand grace (Fort of Reprimand group, later in this section). Do step 5 only after this one."
           - id: 5
             text: "Talk to [[Moore]] at Main Gate Cross once that Forager has been warmed up ('Talk to Moore'): [[Forager Brood Cookbook [7]]]. The other cookbooks are not needed for it."
             tags: [npc, cookbook, missable]
@@ -1033,6 +1033,7 @@ sections:
             text: "From the courtyard drop into the basement and exit behind the fort: [[Messmer Soldier Ashes]] by a gravestone. Climb the ladder back up and rest at the Fort of Reprimand grace."
             tags: [spirit]
             get: ["Messmer Soldier Ashes"]
+            note: "If the Forager by the Church of the Crusade is still freezing (Church of the Crusade, step 4), take the 3 Sunwarmth Stones from the chest about 20 m north-west of the Behind the Fort of Reprimand grace."
           - id: 3
             text: "South of the grace, defeat [[Black Knight Edredd]]: [[Ash of War: Aspects of the Crucible: Wings]]."
             tags: [boss, aow]
@@ -1053,7 +1054,7 @@ sections:
             tags: [weapon]
             get: ["Tooth Whip"]
           - id: 2
-            text: "Cross the next bridge and rest at the Bridge Leading to the Village grace. Around here a message says Miquella's Great Rune has broken."
+            text: "Cross the next bridge and rest at the Bridge Leading to the Village grace. Around here a message says Miquella's Great Rune has broken. Now also do Messmer camp before the Shadow Keep, step 6."
             tags: [npc]
           - id: 3
             text: "On a small hill east of the road leading north from this grace (south-east of the Cathedral), kill the teleporting Teardrop Scarab: [[Ash of War: Raging Beast]]."
@@ -1223,7 +1224,7 @@ sections:
         wiki: Specimen Storehouse
         items:
           - id: 1
-            text: "Back on the first floor, follow the path past the base of the central specimen and upstairs to the library. In the reading room to the north-west, exhaust [[Sir Ansbach]]'s dialogue."
+            text: "Back on the first floor, follow the path past the base of the central specimen to the library. In the reading room about 80 m north-east of the Storehouse, First Floor grace (same floor), exhaust [[Sir Ansbach]]'s dialogue."
             tags: [npc]
           - id: 2
             text: "Up the stairs, take the right fork to its end, drop over the railing opposite: [[Boltdrake Talisman +3]]. The lever in that room opens a shortcut to the first floor grace."
@@ -1342,7 +1343,7 @@ sections:
             tags: [elite, sorcery]
             get: ["Mantle of Thorns"]
           - id: 6
-            text: "Defeat the second Ulcerated Tree Spirit, the one further north in the chapel grounds: [[Iris of Occultation]]. Rest at the Sunken Chapel grace on the west side."
+            text: "Defeat the second Ulcerated Tree Spirit, the one further north in the chapel grounds: [[Iris of Occultation]]. Rest at the Sunken Chapel grace at the south end of the chapel grounds, about 100 m south-south-west of this spirit."
             tags: [elite, key]
             get: ["Iris of Occultation (Church District)"]
           - id: 7
@@ -1528,7 +1529,7 @@ sections:
             tags: [boss, armor, weapon]
             get: ["Fang Helm", "Iron Rivet Armor", "Iron Rivet Gauntlets", "Iron Rivet Greaves", "Red Bear's Claw"]
           - id: 2
-            text: "Later, after the Sealing Tree has been burned, the painter of The Sacred Tower stands on the cliff edge south of this mausoleum: [[Spiraltree Seal]] (needs the painting from Gravesite Plain)."
+            text: "Later: come back after the Sealing Tree has been burned (part 2, Enir-Ilim & the Finale, The Sealing Tree). Then the painter of The Sacred Tower stands on the cliff edge south of this mausoleum: [[Spiraltree Seal]] (needs the painting from Gravesite Plain)."
             tags: [weapon]
             get: ["Spiraltree Seal"]
       - id: rauh-temple-town-ruins

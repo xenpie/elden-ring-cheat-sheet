@@ -36,7 +36,7 @@ sections:
             tags: [weapon]
             get: ["Cross-Naginata"]
           - id: 3
-            text: "Go down the west ladder and south: open the small wooden door first. It leads to the Rear Gael Tunnel Entrance grace, where [[Iron Fist Alexander]] is waiting behind the door if you freed him in Stormhill. Talk to him until his dialogue is exhausted. He reappears at the Radahn Festival."
+            text: "Go down the west ladder and south: open the small wooden door first. It leads to the Rear Gael Tunnel Entrance grace. [[Iron Fist Alexander]] waits behind the door only if you freed him in Stormhill and the Radahn Festival has not started yet: then talk to him until his dialogue is exhausted. If you followed the Liurnia chapter, the festival is already running and he is at Redmane Castle instead (step 3 there). Missing him here costs nothing."
             tags: [npc]
           - id: 4
             text: "Boss: the big gate leads to the [[Magma Wyrm]] (weak to magic). Drops the [[Moonveil]] katana and a [[Dragon Heart]]."
@@ -337,7 +337,7 @@ sections:
             tags: [sorcery]
             get: ["Rock Blaster"]
           - id: 2
-            text: "In the last section, kill the two Pests on the raised platform to the north-east: the corpse by the wall holds the [[Faithful's Canvas Talisman]]."
+            text: "In the last section, kill the two Pests on the raised platform about 60 m north-west of the Rock Blaster shed: the corpse by the wall holds the [[Faithful's Canvas Talisman]]."
             tags: [talisman]
             get: ["Faithful's Canvas Talisman"]
           - id: 3
@@ -412,7 +412,7 @@ sections:
             tags: [misc]
             get: ["\"Redmane\" Painting"]
           - id: 6
-            text: "Further north in the alley, a now-unsealed room on the right has a chest with [[Night Comet]]. Before the big staircase take the south-east stairs, first left: another unsealed room with a chest holding an [[Imbued Sword Key]]."
+            text: "Further north in the alley, a now-unsealed room on the right has a chest with [[Night Comet]]. Before the big staircase take the south-east stairs, first left: another unsealed room with a chest holding an [[Imbued Sword Key]]. Keep it for the Chapel of Anticipation waygate at the Four Belfries (\"Chapel of Anticipation (return visit)\" in the \"Stranded Graveyard & Chapel of Anticipation\" chapter): it is the only key left for it, and the chapel holds The Stormhawk King for Nepheli."
             tags: [sorcery, key]
             get: ["Night Comet", "Imbued Sword Key (Sellia)"]
           - id: 7
@@ -975,7 +975,7 @@ sections:
             text: "Ride the [[Grand Lift of Dectus]] and touch the Altus Plateau grace. [[Rya]] waits beside the lift (or outside the Lux Ruins): talk to her and accept her invitation to be taken to the [[Volcano Manor]] (see that section; if you only want the Mt. Gelmir map first, go outside before talking to anyone)."
             tags: [npc]
           - id: 2
-            text: "In the soldier camp north-east of the Grand Lift, a corpse holds a [[Stonesword Key]]."
+            text: "In the soldier camp about 200 m east-south-east of the Altus Plateau grace, a corpse holds a [[Stonesword Key]]. It is the same key as step 2 of \"Grand Lift of Dectus\" in the Liurnia chapter: if you have not taken it yet, take it now and tick both."
             tags: [key]
           - id: 3
             text: "Behind the lift, follow the cliff edge to its far east side and climb down to the [[Golden Lineage Evergaol]]; use a [[Stonesword Key]] on the imp statue. Boss: [[Godefroy the Grafted]]. Drops the [[Godfrey Icon]]."
@@ -1060,7 +1060,7 @@ sections:
             tags: [talisman]
             get: ["Sacrificial Twig", "Perfume Bottle (Altus Highway Junction)"]
           - id: 6
-            text: "[[Brother Corhyn]] (after he left the Roundtable Hold) stands by the road north of the junction: talk to him. He is looking for Goldmask. His shop now adds [[Great Heal]] (9,000) and [[Lightning Fortification]] (7,500)."
+            text: "First go back to the Roundtable Hold and talk to [[Brother Corhyn]]: now that you have touched an Altus Plateau grace, he says he is leaving to look for Goldmask. Without this talk he never comes here, and his and Goldmask's steps in this chapter and in Leyndell are lost. He then stands by the road north of the junction: talk to him. His shop now adds [[Great Heal]] (9,000) and [[Lightning Fortification]] (7,500)."
             tags: [npc, incantation]
             get: ["Great Heal", "Lightning Fortification"]
           - id: 7
@@ -1104,7 +1104,7 @@ sections:
         note: "Follow the road north-east from the Altus Highway Junction to the broken bridge."
         items:
           - id: 1
-            text: "Touch the [[Forest-Spanning Greatbridge]] grace. The Nomadic Merchant here sells the [[Ancient Dragon Apostle's Cookbook [2]]], the [[Red Crest Heater Shield]], [[Scorpion Kite Shield]], [[Crossed-Tree Towershield]], [[Tree Surcoat]], Stonesword Keys and two notes."
+            text: "Touch the [[Forest-Spanning Greatbridge]] grace. The Nomadic Merchant here sells the [[Ancient Dragon Apostle's Cookbook [2]]], the [[Red Crest Heater Shield]], [[Scorpion Kite Shield]], [[Crossed-Tree Towershield]], [[Tree Surcoat]], Stonesword Keys and two notes. Buy his three Stonesword Keys now (4,000 each): the seals of Wyndham Ruins, Seethewater Cave and Wyndham Catacombs need more keys than you will have found by then."
             tags: [cookbook, weapon, armor]
             get: ["Ancient Dragon Apostle's Cookbook [2]", "Red Crest Heater Shield", "Scorpion Kite Shield", "Crossed-Tree Towershield", "Tree Surcoat"]
           - id: 2
@@ -1214,7 +1214,7 @@ sections:
             tags: [boss, weapon, incantation]
             get: ["Godskin Peeler", "Scouring Black Flame"]
           - id: 5
-            text: "Rest at the [[Windmill Heights]] grace at the top of the village, about 210 m north-east of the Windmill Village grace: [[Millicent]] appears nearby once the Godskin Apostle is dead and you gave her the Valkyrie's Prosthesis. Exhaust her dialogue; she next waits in the Mountaintops of the Giants."
+            text: "Come back after you have given Millicent the Valkyrie's Prosthesis (\"The Shaded Castle\", step 7). Rest at the [[Windmill Heights]] grace at the top of the village, about 210 m north-east of the Windmill Village grace: [[Millicent]] appears nearby once the Godskin Apostle is dead too. Exhaust her dialogue; she next waits in the Mountaintops of the Giants."
             tags: [npc]
           - id: 6
             text: "In the clifftop ruins south of the village (north of the Rampartside Path grace), a [[Wandering Noble]] cowering in a corner is a disguised [[Lion Guardian]]: it drops a [[Larval Tear]]."
@@ -1314,7 +1314,7 @@ sections:
             tags: [armor]
             get: ["Briar Set"]
           - id: 7
-            text: "Bring the [[Valkyrie's Prosthesis]] to [[Millicent]] at Erdtree-Gazing Hill and exhaust her dialogue. (Gowry in Caelid now sells Pest Threads.)"
+            text: "Bring the [[Valkyrie's Prosthesis]] to [[Millicent]] at Erdtree-Gazing Hill and exhaust her dialogue. (Gowry in Caelid now sells Pest Threads.) Now also do \"Dominula, Windmill Village and the pastures\", step 5: she waits there next."
             tags: [npc]
           - id: 8
             text: "With the Champion's Song Painting in your inventory, climb the cliff south-west of the Rampartside Path grace (the ridge east of the Sainted Hero's Grave where Ancient Dragon Lansseax lands): the painter's ghost sits at its edge facing west; the reward is the [[Harp Bow]]."
@@ -1488,7 +1488,7 @@ sections:
             tags: [weapon]
             get: ["Scavenger's Curved Sword"]
           - id: 5
-            text: "Climb the ladder past the Grafted Scion and take the next ladder on the left to the Nomadic Merchant (Mt. Gelmir) on his ledge (from the Ninth Mt. Gelmir Campsite: cross the rope bridge east, climb the rocks and take the ladder down): [[Nomadic Warrior's Cookbook [20]]], [[Confessor Set]], [[Guilty Hood]], Stonesword Keys."
+            text: "Climb the ladder past the Grafted Scion and take the next ladder on the left to the Nomadic Merchant (Mt. Gelmir) on his ledge (from the Ninth Mt. Gelmir Campsite: cross the rope bridge east, climb the rocks and take the ladder down): [[Nomadic Warrior's Cookbook [20]]], [[Confessor Set]], [[Guilty Hood]] and one Stonesword Key (5,000; buy it)."
             tags: [cookbook, armor]
             get: ["Nomadic Warrior's Cookbook [20]", "Confessor Set", "Guilty Hood"]
           - id: 6
@@ -1585,7 +1585,7 @@ sections:
             text: "Patches' request: invade [[Great Horned Tragoth]] through the red sign in Magma Wyrm Makar's arena (Ruin-Strewn Precipice); he drops the [[Bull-Goat Set]]. Tell Patches, rest at a grace and talk to him again: [[Magma Whip Candlestick]]."
             tags: [npc, invader, weapon, armor]
             get: ["Bull-Goat Set", "Magma Whip Candlestick"]
-            missable: "Get the Letter to Patches, kill Tragoth and report it to Patches before Rykard dies. If you reported it but had not collected the whip yet, it can still be claimed after his death: talk to Patches twice (the first talk is his farewell) before you rest, because he leaves the manor after that. Once Tragoth is dead he can no longer be summoned: get his Casual Greeting gesture (summon him against Radahn, Makar or the Draconic Tree Sentinel) first."
+            missable: "Get the Letter to Patches, kill Tragoth and report it to Patches before Rykard dies. If you reported it but had not collected the whip yet, it can still be claimed after his death: talk to Patches twice (the first talk is his farewell) before you rest, because he leaves the manor after that. Once Tragoth is dead he can no longer be summoned. If you did not summon him against Radahn for the Casual Greeting gesture, first fight the Draconic Tree Sentinel (Capital Outskirts section) with his summon."
           - id: 9
             text: "After the second request, talk to [[Rya]] again in the room across the hall: she hears noises next door and asks you to investigate (the illusory wall of the next group). Bernahl now hands you the [[Letter to Bernahl]] (two targets in Leyndell's Fortified Manor, see the Leyndell section). Pick up the [[Red Letter]] from the drawing-room table: it names [[Juno Hoslow, Knight of Blood]] in the Mountaintops of the Giants (covered there)."
             tags: [npc, key]
@@ -1830,7 +1830,7 @@ sections:
             text: "If you bought prawns from [[Blackguard Big Boggart]] in Liurnia, he now sits in the northern outer moat below the capital's walls: talk to him and buy his boiled crab. His story ends here later, during the Dung Eater's questline (Subterranean Shunning-Grounds section)."
             tags: [npc]
           - id: 2
-            text: "Boss: [[Draconic Tree Sentinel]] guarding the great stairway to the capital's main gate. Drops the [[Dragon Greatclaw]] and the [[Dragonclaw Shield]]. Summon [[Great Horned Tragoth]] here for the [[Casual Greeting]] gesture if you still lack it."
+            text: "Boss: [[Draconic Tree Sentinel]] guarding the great stairway to the capital's main gate. Drops the [[Dragon Greatclaw]] and the [[Dragonclaw Shield]]. Summon [[Great Horned Tragoth]] here for the [[Casual Greeting]] gesture if you still lack it. His sign is gone once you have killed him for Patches (Volcano Manor)."
             tags: [boss, weapon, gesture]
             get: ["Dragon Greatclaw", "Dragonclaw Shield", "Casual Greeting"]
           - id: 3
@@ -1975,7 +1975,7 @@ sections:
             text: "Upstairs (from the dog yard on the other side of the gate, jump onto the stables and the balcony): at Hewg's spot pick up the [[Sanctified Whetblade]] and the [[Hammer]]; in the Two Fingers' room the [[Coded Sword]]; in the Dung Eater's library another [[Seedbed Curse]]."
             tags: [upgrade, weapon, key]
             get: ["Sanctified Whetblade", "Hammer", "Coded Sword", "Seedbed Curse (Leyndell Roundtable Hold)"]
-            missable: "The Sanctified Whetblade, Hammer and Coded Sword are lost after Maliketh; take the Seedbed Curse now as well (the Dung Eater needs five of the six)."
+            missable: "The Sanctified Whetblade, Hammer and Coded Sword are lost after Maliketh. The Seedbed Curse is not: the Ashen Capital has the same curse near this spot (one pickup counts for both), but take it now anyway."
           - id: 7
             text: "Later, after Malenia (Haligtree section): from the Divine Bridge take the waygate to the [[Isolated Divine Tower]] and restore [[Malenia's Great Rune]]."
             tags: [upgrade]
@@ -2065,7 +2065,7 @@ sections:
             tags: [incantation]
             get: ["Shadow Bait"]
           - id: 3
-            text: "Drop down the large pipe to the bottom of the pipe room: two [[Giant Crayfish]] guard [[Mohg's Shackle]] (stuns Mohg twice per attempt). Run south-east to the [[Leyndell Catacombs]] grace."
+            text: "Drop down the large pipe to the bottom of the pipe room: two [[Giant Crayfish]] guard [[Mohg's Shackle]] (stuns Mohg twice per attempt). Run about 40 m west-north-west to the [[Leyndell Catacombs]] grace."
             tags: [key]
             get: ["Mohg's Shackle"]
           - id: 4
@@ -2122,7 +2122,7 @@ sections:
             tags: [npc, invader, weapon, aow, bell, armor]
             get: ["Sword of Milos", "Iron Ball", "Ash of War: Braggart's Roar", "Blackguard's Bell Bearing", "Blackguard's Iron Mask", "Seedbed Curse (Blackguard Big Boggart)"]
           - id: 7
-            text: "His real body is now tied to the chair in the sewer cell: give it Seedbed Curses. After the fifth (two of them are in Elphael, Haligtree section) he dies and leaves the [[Mending Rune of the Fell Curse]] and the [[Omen Set]]."
+            text: "Later: this needs five Seedbed Curses, and only four can be found by the end of this chapter. His real body is now tied to the chair in the sewer cell: give it Seedbed Curses. After the fifth (two of them are in Elphael, Haligtree section) he dies and leaves the [[Mending Rune of the Fell Curse]] and the [[Omen Set]]."
             tags: [npc, key, armor]
             get: ["Mending Rune of the Fell Curse", "Omen Set"]
       - id: shunning-grounds-mohg
