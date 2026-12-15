@@ -175,7 +175,7 @@ sections:
           - name: "Golden Seed (Mohgwyn Palace)"
             wiki: Golden Seed
             text: "[[Mohgwyn Palace]]: under a golden tree on an island in the southern part of the blood lake, among the giant crows."
-            note: "The same seed can instead be looted from a corpse on the rocks behind the [[Sanguine Noble]] near the Dynasty Mausoleum Midpoint grace. The two spots share one seed: once you have taken one and the area reloads, the other is gone. Fextralife and two other guides report that both can be looted in one visit if you do not rest, fast-travel or die in between, which would make this a second seed; nothing in the game data blocks that, but it is not confirmed here and the seed counts on this site do not rely on it."
+            note: "The same seed can instead be looted from a corpse on the rocks behind the [[Sanguine Noble]] near the Dynasty Mausoleum Midpoint grace. The two spots share one seed, but both can be looted in the same visit, which gives a second seed (confirmed in a play test): take both without resting, fast-travelling, dying or quitting in between. Guides report that once the area reloads after the first pickup the other spot is empty. The seed counts on this site do not rely on the second one."
           - name: "Golden Seed (Nokstella)"
             wiki: Golden Seed
             text: "[[Nokstella, Eternal City]]: climb to the top of the city, leave the building holding the [[Moon of Nokstella]] and ride the lift beyond it down; the tree is on the western side."
@@ -804,7 +804,7 @@ sections:
           - name: "Larval Tear (Nokstella Building)"
             wiki: Larval Tear
             text: "[[Nokstella, Eternal City]]: dropped by the Giant Silver Tear hanging from the ceiling of the building on the right after the first bridge; it drops and shuts the door when you reach the middle."
-            missable: "Killing this Silver Tear while it still hangs from the ceiling can leave the tear out of reach."
+            note: "It can also be shot while it still hangs from the ceiling: the Larval Tear then lands on the floor (confirmed in a play test)."
           - name: "Larval Tear (Nokstella Stairs)"
             wiki: Larval Tear
             text: "[[Nokstella, Eternal City]]: dropped by the Giant Silver Tear hanging from the ceiling of the building up the stairs after the first bridge; electrified Silver Tears drop first."

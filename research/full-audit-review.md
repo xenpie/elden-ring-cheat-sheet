@@ -278,14 +278,26 @@ were left out; several apparent extra items turned out to be such leftovers.
 
 **Still open**
 
-- Whether both Mohgwyn Golden Seed spots pay out in one visit. The two pickups share one item and
-  one flag and no script touches them; three guides say both can be taken without resting,
-  travelling or dying in between. Only a play test can confirm it; kept as a note.
-- The Ring of Miquella gesture copy for players without the pre-order is awarded by a flag no
-  script sets (it comes from the game program); its exact condition is undetermined.
-- The Nokstella Larval Tear warning (killing the hanging Silver Tear can leave the tear out of
-  reach) is physics, not script; kept as advice.
-- Everything here is read from files, not seen in play.
+- The Ring and Ring of Miquella gestures for players without the pre-order: the copy is awarded
+  by a flag no script sets (it comes from the game program) and needs online co-op. A fresh
+  character on the owner's account (both pre-orders) has both gestures from the start; the
+  co-op route could not be tested.
+- Whether the second Mohgwyn Golden Seed spot is really empty after a rest or reload (reported
+  by guides, not tested).
+- Apart from the play test below, everything here is read from files, not seen in play.
+
+**Play test by the owner (2026-12-15)**
+
+Done on a test character built from a copy of the owner's save (level raised, graces and three
+quest flags set with a save library; game started offline without anti-cheat).
+
+- Mohgwyn Golden Seed: both spots could be looted in one visit, so a second seed exists. The
+  note now says so and keeps the warning not to rest, travel, die or quit in between.
+- Nokstella Larval Tear: the hanging Silver Tear was killed with a crossbow from the doorway;
+  the body sank down and the Larval Tear lay on the floor at once. The warning is removed.
+- Dung Eater Puppet: with the potion flag set and Seluvis dead through Ranni's quest, his body
+  still opened the puppet shop and sold the Dung Eater Puppet for 5 Starlight Shards (the two
+  basic puppets were listed as sold out). The quest state was set by flags, not played.
 
 **Follow-up checks (2026-12-15)**
 
