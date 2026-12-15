@@ -387,6 +387,12 @@ folder (`gamedata/AGENT_BRIEF.md` describes them). Tick these off here as they a
    St. Trina's whereabouts, or after his "heading south" line, which follows a talk after the
    charm broke plus two rests or reloads near him.
 
+## Navigation check
+
+Whether every walkthrough step says where to go was checked on 2026-12-15: 1,749 steps, 353
+findings, 337 applied from the map coordinates. See `research/navigation-check.md`, which also
+lists the spots that still need a look in the game.
+
 ## Re-running the checks
 
 ```

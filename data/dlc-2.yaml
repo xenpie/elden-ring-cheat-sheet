@@ -405,7 +405,7 @@ sections:
             tags: [cookbook]
             get: ["Mad Craftsman's Cookbook [1]"]
           - id: 7
-            text: "[[Mad Craftsman's Cookbook [2]]]: on a corpse among the large roots of a giant tree in the upper middle part of the woods, about 330 m southwest of the Abyssal Woods grace and about 40 m higher (about 440 m southeast of the Divided Falls grace). From Midra's Manse head northeast and follow the rock shelf north until you can climb on top of it."
+            text: "[[Mad Craftsman's Cookbook [2]]]: on a corpse among the large roots of a giant tree in the upper middle part of the woods, about 330 m southwest of the Abyssal Woods grace and about 40 m higher (about 440 m southeast of the Divided Falls grace). The way onto the roots starts at Midra's Manse, which the next group reaches: from the manse head northeast and follow the rock shelf north until you can climb on top of it. If you cannot get up from this side, tick it once you have reached the manse."
             tags: [cookbook]
             get: ["Mad Craftsman's Cookbook [2]"]
       - id: abyssal-midras-manse

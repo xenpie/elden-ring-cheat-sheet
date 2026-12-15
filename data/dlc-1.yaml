@@ -724,7 +724,7 @@ sections:
         title: Castle-Lord's Chamber
         items:
           - id: 1
-            text: "Follow the path down and up to the tower stairs; in the room at the top on the left, a chest holds an [[Imbued Sword Key]]. It opens the sealed Sending Gate on the islet just north of the castle (reached from the Highroad Cross grace in Scadu Altus), which leads to an isolated lake in the south of the [[Ancient Ruins of Rauh]]."
+            text: "Follow the path down and up to the tower stairs; in the room at the top on the left, a chest holds an [[Imbued Sword Key]]. It opens the sealed Sending Gate on the islet just north of the castle (reached from the Highroad Cross grace in Scadu Altus), which leads to an isolated pool in the [[Ancient Ruins of Rauh]], about 150 m east-north-east of the Rauh Ancient Ruins, East grace."
             tags: [key]
             get: ["Imbued Sword Key (Castle Ensis)"]
           - id: 2
@@ -1509,7 +1509,7 @@ sections:
     order: 70
     dlc: true
     level: "RL 145-165, +24-25 / +10, Scadutree Blessing 12-14, Revered Spirit Ash Blessing 7-8"
-    note: "Rauh Base: through the cave and poison swamp north of Moorth Ruins (Scadu Altus). Ancient Ruins of Rauh: only over the bridge from the Shadow Keep's West Rampart grace (the Imbued Sword Key sending gate west of Highroad Cross drops you at an isolated pool in the southern ruins, good only for an early Verdigris Discus; the rest of the ruins cannot be reached from there). **The Sealing Tree behind Romina leads to Enir-Ilim, where the questlines end: finish every questline step listed in this tab before you walk up to Leda there.**"
+    note: "Rauh Base: through the cave and poison swamp north of Moorth Ruins (Scadu Altus). Ancient Ruins of Rauh: only over the bridge from the Shadow Keep's West Rampart grace (the Imbued Sword Key sending gate west of Highroad Cross drops you at an isolated pool east of the Rauh Ancient Ruins, East grace, good only for an early Verdigris Discus; the rest of the ruins cannot be reached from there). **The Sealing Tree behind Romina leads to Enir-Ilim, where the questlines end: finish every questline step listed in this tab before you walk up to Leda there.**"
     groups:
       - id: rauh-base-entry
         title: Rauh Base and the map

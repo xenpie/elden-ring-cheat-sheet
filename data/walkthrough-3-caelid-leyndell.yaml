@@ -348,7 +348,7 @@ sections:
       - id: caelid-gowry-millicent
         title: Gowry's Shack and Church of the Plague (Gowry and Millicent)
         wiki: Gowry's Shack
-        note: "Gowry's Shack is below the hills just south of Sellia's main gate, about 190 m south-south-east of the Sellia Under-Stair grace. Kill the Giant Dog on the approach first: if it chases you into the shack it can kill Gowry."
+        note: "Gowry's Shack is below the hills just south of Sellia's main gate, about 190 m south-south-east of the Sellia Under-Stair grace. Kill the Giant Dog on the approach first: if it chases you into the shack it can kill Gowry. The first two steps can be done now. The steps from the Church of the Plague onward need the Sellia Backstreets open, so do the Sellia group below first (light its three braziers) and then come back."
         items:
           - id: 1
             text: "[[Gowry's Shack]]: talk to [[Gowry]] until his dialogue is exhausted. He asks you to fetch a needle from the swamp for a girl at the Church of the Plague."
@@ -358,7 +358,7 @@ sections:
             text: "After killing [[Commander O'Neil]] (Swamp of Aeonia), give Gowry the [[Unalloyed Gold Needle]]: he hands over [[Sellia's Secret]]. Reload the area (quit to menu) and talk again: he hands back the repaired needle."
             tags: [npc, key]
           - id: 4
-            text: "Reach the [[Church of the Plague]] (through the unsealed Sellia Backstreets, about 240 m south-east of the Sellia Backstreets grace and 60 m higher, or down the spiritspring south-west of Fort Faroth, about 300 m south-south-west of that grace). Pick up the [[Sacred Tear]] in front of the Marika statue."
+            text: "Reach the [[Church of the Plague]] (through the Sellia Backstreets, which open once the three braziers in Sellia are lit, see the next group; the church is about 240 m south-east of the Sellia Backstreets grace and 60 m higher, or down the spiritspring south-west of Fort Faroth, about 300 m south-south-west of that grace). Pick up the [[Sacred Tear]] in front of the Marika statue."
             tags: [upgrade]
             get: ["Sacred Tear (Church of the Plague)"]
           - id: 5
@@ -969,7 +969,7 @@ sections:
       - id: altus-grand-lift
         title: Grand Lift of Dectus and Golden Lineage Evergaol
         wiki: Grand Lift of Dectus
-        note: "If you came up the Ruin-Strewn Precipice, the Altus Plateau grace is about 380 m east-south-east of the Abandoned Coffin grace and about 110 m higher, with the top of the lift about 100 m south of it. From Liurnia, raise the Grand Lift at the end of the Bellum Highway with both Dectus Medallion halves."
+        note: "If you came up the Ruin-Strewn Precipice, the Altus Plateau grace is about 380 m east-south-east of the Abandoned Coffin grace and about 110 m higher, with the top of the lift about 100 m south of it. From Liurnia, raise the Grand Lift at the end of the Bellum Highway with both Dectus Medallion halves. The Stonesword Key listed in the Grand Lift of Dectus group of the Liurnia chapter lies up here, in the Misbegotten encampment about 200 m east-south-east of the Altus Plateau grace."
         items:
           - id: 1
             text: "Ride the [[Grand Lift of Dectus]] and touch the Altus Plateau grace. [[Rya]] waits beside the lift (or outside the Lux Ruins): talk to her and accept her invitation to be taken to the [[Volcano Manor]] (see that section; if you only want the Mt. Gelmir map first, go outside before talking to anyone)."

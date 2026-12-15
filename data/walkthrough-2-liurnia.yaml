@@ -717,7 +717,7 @@ sections:
             tags: [weapon]
             get: ["Great Mace"]
           - id: 2
-            text: "On the road north-east of the lift, in the small Misbegotten encampment on the right, on a body against a tent: [[Stonesword Key]]."
+            text: "This one lies at the top of the lift, on the Altus Plateau, so it has to wait until you have ridden the lift or reached the Altus Plateau grace another way. About 200 m east-south-east of the Altus Plateau grace, on the road north-east of the lift's upper exit, in the small Misbegotten encampment on the right, on a body against a tent: [[Stonesword Key]]."
             tags: [key]
 
       - id: liurnia-frenzied-flame-village
