@@ -285,6 +285,23 @@ were left out; several apparent extra items turned out to be such leftovers.
   rests after his post-charm talk. The checklist text there is still wiki-based.
 - Everything here is read from files, not seen in play.
 
+## Planned checks against the game files
+
+Agreed with the owner on 2026-12-15. Tools and extracted data are in the ignored `gamedata/`
+folder (`gamedata/AGENT_BRIEF.md` describes them). Tick these off here as they are done.
+
+1. **Reverse completeness** (in progress): list every item the game can actually give
+   (placements, drops, shops, script rewards) and report anything missing from the checklist.
+2. **Source check for every list entry** (in progress): join each entry to its real source and
+   compare region, enemy, drop rate, price and merchant with the text.
+3. **All cut-off statements**: trace every `missable:` warning against the scripts (only the ones
+   the wikis disagreed on are done), and the reverse: items whose source can be lost for good but
+   are not marked missable. Expensive; subagent work (Opus or Sonnet, never Fable).
+4. **Mutually exclusive rewards**: confirm from the scripts which items need a second journey.
+5. **Walkthrough links**: check that each step's `get:` item is really placed in that step's area.
+6. **Thiollier's leaving triggers** (Golden Hippopotamus, Church District, Fissure Depths): not
+   found in the scripts so far; the checklist text is still wiki-based.
+
 ## Re-running the checks
 
 ```
