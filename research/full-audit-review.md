@@ -258,13 +258,24 @@ were left out; several apparent extra items turned out to be such leftovers.
   in Limgrave. Edgar's invasion also unlocks through Hyetta's first grape. Rogier's Letter needs
   the "About D" talk.
 
+**Settled afterwards**
+
+- Achievement names: all 42 match the official English names in Steam's own achievement schema
+  (the local Steam cache file for the game); the four extra entries are the ending names.
+- Dungeon compass directions: the game's table that places dungeon maps on the world map
+  (WorldMapLegacyConvParam) only shifts them, it has no rotation, and dungeons with several
+  reference points show 0 degrees. Directions inside the Shadow Keep and the other dungeons stand.
+- Sealed spiritspring to Scaduview Cross: five sealed spiritsprings exist in the DLC. This one is
+  on the cliff above Bonny Village, about 180 m north-east of the Moorth Highway, South grace; its
+  stone stack stands about 40 m east-south-east of the spring. The plateau it leads to runs
+  south-east to the cross (wildlife placed along it at matching height).
+
 **Still open**
 
-- Achievement names (they are not in the game files).
-- Whether both Mohgwyn Golden Seed spots pay out in one visit (the data neither blocks nor
-  confirms it; kept as a note).
-- The exact spot of the sealed spiritspring to Scaduview Cross (one `verify:` flag left).
-- Compass directions inside dungeons rest on the assumption that dungeon maps are not rotated.
+- Whether both Mohgwyn Golden Seed spots pay out in one visit. The two pickups share one item and
+  one flag and no script touches them; three guides say both can be taken without resting,
+  travelling or dying in between. Only a play test can confirm it; kept as a note.
+- Everything here is read from files, not seen in play.
 
 ## Re-running the checks
 

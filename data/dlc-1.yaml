@@ -996,10 +996,9 @@ sections:
         title: Scaduview Cross
         items:
           - id: 1
-            text: "On the cliff east of the forge (above the Fort of Reprimand), break the stack of stones that seals the spiritspring, ride it up and head south-east: Scaduview Cross grace and a [[Scadutree Fragment]] by the cross. The rest of Scaduview is part 2."
+            text: "The sealed spiritspring is on the cliff edge above Bonny Village, about 180 m north-east of the Moorth Highway, South grace (east of the forge, some 200 m north of the Fort of Reprimand). Break the stack of stones that seals it, about 40 m east-south-east of the spring and slightly uphill, ride the spring up and cross the plateau to the south-east (about 250 m): Scaduview Cross grace and a [[Scadutree Fragment]] by the cross. The rest of Scaduview is part 2."
             tags: [upgrade]
             get: ["Scadutree Fragment (Scaduview Cross)"]
-            verify: "The exact spot of the sealed spiritspring is unconfirmed: Fextralife's fragment page puts it north-east of the cave that leads from the Moorth Highway, South grace to the Ghostflame Dragon; its walkthrough starts at the cliff west of the fort's main gate."
           - id: 2
             text: "Optional, only before Miquella's Great Rune breaks: examine the cross, then tell [[Sir Ansbach]] at Main Gate Cross about it (after the Belurat one) to hear his conclusion about Miquella."
             tags: [npc]
