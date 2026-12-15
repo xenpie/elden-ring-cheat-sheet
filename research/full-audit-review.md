@@ -328,8 +328,24 @@ folder (`gamedata/AGENT_BRIEF.md` describes them). Tick these off here as they a
    Count Ymir is invincible until his boss fight). Not done: a reverse check for collectibles and
    upgrades, and losses caused by killing a friendly NPC outright, which are only noted where a
    tracer came across them (Iji, Gowry, Millicent before Windmill Village).
-4. **Mutually exclusive rewards**: confirm from the scripts which items need a second journey.
-5. **Walkthrough links**: check that each step's `get:` item is really placed in that step's area.
+4. **Mutually exclusive rewards** (done 2026-12-15): the either/or rewards confirmed by the
+   check-3 tracers are Millicent's two talismans, Alexander's shards, the two potion puppets,
+   Sellen's or Jerren's side, Hornsent/Leda and Leda/Ansbach, Queelign, Jolan, the Dragon
+   Communion Priestess, the Heart of Bayle and the remembrances (25 remembrances, 51 rewards,
+   10 duplication points per journey: 7 mausoleums and 3 DLC coffins, confirmed by the ten
+   duplication menus in the dialogue scripts). A search for item lots that share a pickup flag
+   but give different listed items found no further pair (the unused "Gideon boss drop" lots
+   102860-102864 are not what the boss awards). Two journeys are enough for every item if the
+   opposite choice is taken each time (Leda twice in one journey, Hornsent in the other); the
+   three ending achievements need three journeys or a save backup. The list is now a note on
+   the last walkthrough step. Either/or choices made purely in dialogue cannot be found
+   mechanically; this rests on the tracers' reading of the quest scripts.
+5. **Walkthrough links** (done 2026-12-15): 1,133 `get:` links whose item has an exact placement
+   (pickup or enemy position) were compared with the step's area and text; 170 did not match by
+   name and were reviewed by hand: all are naming differences between the step title and the
+   nearest grace (e.g. the Elder's Hovel items lie 180 m below the Fort of Reprimand graces).
+   No wrong placement found. Not checkable this way: about 1,000 links to NPC gifts, boss
+   rewards and shop items, which have no map position.
 6. **Thiollier's leaving triggers** (done with check 3): the Golden Hippopotamus, the Church
    District and the Fissure Depths have no script role. He leaves at a rest after you tell him
    St. Trina's whereabouts, or after his "heading south" line, which follows a talk after the
