@@ -835,7 +835,7 @@ sections:
             dlc: true
             text: "[[Belurat, Tower Settlement]]: after defeating the [[Divine Beast Dancing Lion]], wear the [[Divine Beast Head]] and talk twice to the [[Hornsent Grandam]]. She is in the storeroom across the thin bridge to the left of the Small Private Altar grace (opened with the Storeroom Key)."
             note: "FAI 26, 1 slot"
-            missable: "Lost if you defeat [[Messmer the Impaler]] before speaking with her."
+            missable: "Lost if you defeat [[Messmer the Impaler]] before speaking with her while wearing the Divine Beast Head."
           - name: Divine Bird Feathers
             dlc: true
             text: "[[Ancient Ruins of Rauh]]: corpse in the pool east of the Church of the Bud, Main Entrance grace. Go north into the temple, down the central stairs and out to the south, then past a stone gazebo into the water."

@@ -1227,7 +1227,7 @@ sections:
         text: "Choice 1C, help neither: enter Messmer's arena without using either sign. Both quests continue and Leda goes after Ansbach next (no Lacerating Crossed-Tree, no Swift Slash)."
         tags: [npc]
       - id: 8
-        text: "Choice 2A (after 1A, or after 1C once Messmer is defeated), help Leda: talk to her at Highroad Cross until she names Ansbach (rest and talk again if needed), then go to the Storehouse, First Floor grace. Two signs appear next to Ansbach once he has the [[Secret Rite Scroll]] (Ansbach section). Use the red sign and kill him for [[Ansbach's Longbow]] and [[Ansbach's Set]] (plus the [[Letter for Freyja]] if he had not given it yet). Talk to Leda again for the [[Retaliatory Crossed-Tree]]."
+        text: "Choice 2A (after 1A, or after 1C once Messmer is defeated), help Leda: talk to her at Highroad Cross until she names Ansbach (rest and talk again if needed), then go to the Storehouse, First Floor grace. Two signs appear next to Ansbach once he has the [[Secret Rite Scroll]] (Ansbach section); if you told him about Freyja before giving it, they only appear after you have also delivered his letter to Freyja and passed her reply back to him. Use the red sign and kill him for [[Ansbach's Longbow]] and [[Ansbach's Set]] (plus the [[Letter for Freyja]] if he had not given it yet). Talk to Leda again for the [[Retaliatory Crossed-Tree]]."
         tags: [npc, invader, weapon, armor, talisman, missable]
         get: ["Ansbach's Longbow", "Ansbach's Set", "Retaliatory Crossed-Tree"]
         missable: "Do this, and collect the talisman, before you walk up to Leda in Enir-Ilim, past the Cleansing Chamber Anteroom grace (she speaks to you there and then leaves Highroad Cross for good); the signs are gone then too. Helping Ansbach or ignoring the signs loses the Retaliatory Crossed-Tree. Killing Ansbach here loses the Obsidian Lamina and Furious Blade of Ansbach (Ansbach section, step 7), so you cannot get everything in one playthrough."
@@ -1280,7 +1280,7 @@ sections:
     title: Redmane Freyja
     wiki: Redmane Freyja
     dlc: true
-    note: "Starts at the Three-Path Cross grace in the Gravesite Plain. Rewards: [[Golden Lion Shield]], and in the end [[Freyja's Greatsword]] and [[Freyja's Set]]. **Talk to Freyja in the Shadow Keep before you give [[Sir Ansbach]] the Secret Rite Scroll**, or he leaves without writing her letter (unless you later kill him for Leda, in which case he drops it)."
+    note: "Starts at the Three-Path Cross grace in the Gravesite Plain. Rewards: [[Golden Lion Shield]], and in the end [[Freyja's Greatsword]] and [[Freyja's Set]]. **Talk to Freyja in the Shadow Keep before you give [[Sir Ansbach]] the Secret Rite Scroll**. If he already has the scroll, tell him about her before you rest or travel; otherwise he leaves without writing her letter (unless you later kill him for Leda, in which case he drops it)."
     items:
       - id: 1
         text: "[[Gravesite Plain]], Three-Path Cross grace: talk to [[Redmane Freyja|Freyja]]. Her summon sign is available for the [[Divine Beast Dancing Lion]] (and later for [[Rugalea the Great Red Bear]] and the Golden Hippopotamus); talk to her again after the Dancing Lion fight."
@@ -1340,7 +1340,7 @@ sections:
     title: Moore & the Forager Brood
     wiki: Moore
     dlc: true
-    note: "Merchant at the Main Gate Cross grace. He leads the Forager Brood, small friendly Pests that each hold a cookbook. **Never kill a Forager**: killing two of them makes Moore invade you. Collect all seven cookbooks before answering his question after the charm breaks: \"I don't know\" is safe, but \"Put it behind you\" or \"Remain sad forever\" can lock the remaining cookbooks, and they are lost if he dies. Rewards: [[Black Syrup]] (for Thiollier), [[Forager Brood Cookbook [1]]] to [[Forager Brood Cookbook [7]]], [[Moore's Bell Bearing]], [[Verdigris Greatshield]] and [[Verdigris Set]]."
+    note: "Merchant at the Main Gate Cross grace. He leads the Forager Brood, small friendly Pests that each hold a cookbook. **Never kill a Forager**: killing two of them makes Moore invade you. After the charm breaks, collect cookbooks [1]-[6] before you answer his question \"Put it behind you\" or \"Remain sad forever\": \"I don't know\" locks nothing, but he keeps cookbook [7] and the Black Syrup back until you give one of the other answers. The cookbooks are lost if he dies or if you kill their Forager. Rewards: [[Black Syrup]] (for Thiollier), [[Forager Brood Cookbook [1]]] to [[Forager Brood Cookbook [7]]], [[Moore's Bell Bearing]], [[Verdigris Greatshield]] and [[Verdigris Set]]."
     items:
       - id: 1
         text: "[[Gravesite Plain]], Main Gate Cross grace: talk to [[Moore]], buy any item, then talk to him again."
@@ -1349,7 +1349,7 @@ sections:
         text: "Meet [[Thiollier]] at the Pillar Path Cross grace, then talk to Moore: he gives you the [[Black Syrup]] for Thiollier (Thiollier section, step 2)."
         tags: [npc, key, missable]
         get: ["Black Syrup"]
-        missable: "Get it before Miquella's charm breaks. Afterwards, per Fextralife, Moore still hands it over while he and Thiollier are both at their first spots (if you answer \"Put it behind you\", talk to him again at once, before you rest), and never once Thiollier has left the Pillar Path Cross (Thiollier section, step 3 lists what sends him off) or Moore is gone."
+        missable: "Get it before Miquella's charm breaks. Afterwards Moore hands it over only after you have answered his question \"Put it behind you\" or \"Remain sad forever\" (step 10; talk to him again at once, because either answer makes him leave Main Gate Cross at your next rest), and never once Thiollier has left the Pillar Path Cross (Thiollier section, step 3 lists what sends him off) or Moore is gone."
       - id: 3
         text: "[[Forager Brood Cookbook [1]]]: [[Scadu Altus]], north-west of the Ruined Forge of Starfall Past grace, along the cliffside (below the walls of Castle Ensis)."
         tags: [npc, cookbook]
@@ -1375,11 +1375,11 @@ sections:
         tags: [npc, cookbook]
         get: ["Forager Brood Cookbook [6]"]
       - id: 9
-        text: "After you have warmed up the freezing Forager (step 6), choose \"Talk to Moore\" at Main Gate Cross for [[Forager Brood Cookbook [7]]]. The option is hidden while he has other things to say, and it is lost if you have killed even one Forager."
+        text: "After you have warmed up the freezing Forager (step 6), choose \"Talk to Moore\" at Main Gate Cross for [[Forager Brood Cookbook [7]]]. The option is hidden while he has other things to say, and it is lost if you have killed even one Forager. After the charm breaks it only appears once you have answered his question (step 10) with \"Put it behind you\" or \"Remain sad forever\", or, if you never give either answer, after you accept Leda's summons sign in Enir-Ilim."
         tags: [npc, cookbook]
         get: ["Forager Brood Cookbook [7]"]
       - id: 10
-        text: "After the charm breaks, Moore asks whether we must be sad forever. \"Put it behind you\": he fights you in the Enir-Ilim battle. \"Remain sad forever\": he dies next to the Forager of cookbook [4], north of the Church of the Crusade. \"I don't know\" puts the choice off, but the question is gone once you accept Leda's summons sign in Enir-Ilim. Either answer makes Moore leave Main Gate Cross after your next rest, so take his Black Syrup and cookbook [7] first; \"Remain sad forever\" also removes the other Foragers, so collect cookbooks [1]-[6] before choosing it. If you never answer he stays at Main Gate Cross and takes no part in the Enir-Ilim battle; according to Fextralife his greatshield and set can then only be taken by provoking his invasion (kill two Foragers)."
+        text: "After the charm breaks, Moore asks whether we must be sad forever. \"Put it behind you\": he fights you in the Enir-Ilim battle. \"Remain sad forever\": he dies next to the Forager of cookbook [4], north of the Church of the Crusade. \"I don't know\" puts the choice off, but the question is gone once you accept Leda's summons sign in Enir-Ilim. Either answer makes Moore leave Main Gate Cross after your next rest, so talk to him again before resting for his Black Syrup and cookbook [7] (he holds both back while the question is open); \"Remain sad forever\" also removes the other Foragers at that rest and \"Put it behind you\" once you accept Leda's summons sign, so collect cookbooks [1]-[6] before answering. If you never answer he stays at Main Gate Cross and takes no part in the Enir-Ilim battle; according to Fextralife his greatshield and set can then only be taken by provoking his invasion (kill two Foragers)."
         tags: [npc]
       - id: 11
         text: "Loot [[Moore's Bell Bearing]], the [[Verdigris Greatshield]] and the [[Verdigris Set]] from his body (in Enir-Ilim after the battle, or north of the Church of the Crusade). If you kill him as an invader instead, you receive the greatshield and the set at once, and the bell bearing appears next to the Main Gate Cross grace."
@@ -1401,7 +1401,7 @@ sections:
         get: ["Thiollier's Concoction"]
         missable: "Only possible before he leaves Pillar Path Cross for the Garden of Deep Purple (step 3 lists what sends him off); after that Moore no longer hands over the [[Black Syrup]] either."
       - id: 3
-        text: "After the charm breaks, talk to him. He leaves for the Garden of Deep Purple after your next rest once you have found St. Trina and told him where she is, or once you talk to him after beating the [[Golden Hippopotamus]], entering the Church District in Shadow Keep or finding the Fissure Depths grace. Burning the Sealing Tree does not move him; accepting the summons to fight Leda's group in Enir-Ilim removes him from Pillar Path Cross and the Stone Coffin Fissure for good."
+        text: "After the charm breaks, talk to him. He leaves for the Garden of Deep Purple after your next rest once you have found St. Trina and told him where she is, or once he tells you he is heading south, which he does when you talk to him after you have rested or reloaded near him twice since that first talk after the charm broke. Burning the Sealing Tree does not move him; accepting the summons to fight Leda's group in Enir-Ilim removes him from Pillar Path Cross and the Stone Coffin Fissure for good."
         tags: [npc]
       - id: 4
         text: "[[Stone Coffin Fissure]]: his summon sign is available for the [[Putrescent Knight]] once he has gone south. At the end, in the Garden of Deep Purple, find [[St. Trina]] and Thiollier."
@@ -1457,7 +1457,7 @@ sections:
     title: Hornsent Grandam
     wiki: Hornsent Grandam
     dlc: true
-    note: "An old Hornsent woman locked in the Storeroom of [[Belurat, Tower Settlement]]. Rewards: [[Watchful Spirit]], [[Scorpion Stew]] (for Hornsent) and [[Gourmet Scorpion Stew]]. Meet her before you defeat Messmer."
+    note: "An old Hornsent woman locked in the Storeroom of [[Belurat, Tower Settlement]]. Rewards: [[Watchful Spirit]], [[Scorpion Stew]] (for Hornsent) and [[Gourmet Scorpion Stew]]. Talk to her wearing the [[Divine Beast Head]] before you defeat Messmer."
     items:
       - id: 1
         text: "[[Belurat, Tower Settlement]]: find the [[Storeroom Key]] and open the Storeroom. [[Hornsent Grandam]] mistakes you for one of Messmer's men."
@@ -1467,7 +1467,7 @@ sections:
         text: "Defeat the [[Divine Beast Dancing Lion]] to get the [[Divine Beast Head]]. Wear it and talk to her for [[Watchful Spirit]]."
         tags: [npc, boss, armor, incantation, missable]
         get: ["Divine Beast Head", "Watchful Spirit"]
-        missable: "Do this before you defeat [[Messmer the Impaler]]: if he dies before you have spoken with her, her questline is locked and [[Watchful Spirit]] is lost."
+        missable: "Do this before you defeat [[Messmer the Impaler]]: if he dies before you have spoken with her while wearing the Divine Beast Head, her questline is locked and [[Watchful Spirit]] is lost."
       - id: 3
         text: "Rest, then talk to her for a [[Scorpion Stew]] (she gives another each time after resting). Give one to Hornsent (Hornsent section, step 2)."
         tags: [npc, misc]
@@ -1543,7 +1543,7 @@ sections:
     title: Igon
     wiki: Igon
     dlc: true
-    note: "A one-legged drake hunter shouting near the Pillar Path Waypoint grace in the Gravesite Plain. Rewards: [[Igon's Furled Finger]], [[Igon's Greatbow]], [[Igon's Set]], [[Igon's Bell Bearing]] and [[Ash of War: Igon's Drake Hunt]]. **Summon him for the Bayle attempt you win**: the bow, set and bell bearing are on his body either way, but the Ash of War only if he was summoned (he does not have to survive)."
+    note: "A one-legged drake hunter shouting near the Pillar Path Waypoint grace in the Gravesite Plain. Rewards: [[Igon's Furled Finger]], [[Igon's Greatbow]], [[Igon's Set]], [[Igon's Bell Bearing]] and [[Ash of War: Igon's Drake Hunt]]. **Take his Furled Finger before you kill Bayle**: the bow, set and bell bearing are on his body either way, but the Ash of War only if you had taken the finger from him by then (summoning him for the fight is optional)."
     items:
       - id: 1
         text: "[[Gravesite Plain]], west of the Pillar Path Waypoint grace: talk to [[Igon]]."
@@ -1555,9 +1555,9 @@ sections:
       - id: 3
         text: "Jagged Peak summit: Igon's summon sign is inside [[Bayle the Dread]]'s arena, just past the entrance on the left; it cannot be used from outside (on the first attempt there is no fog wall and the sign only shows once Bayle has landed). Summon him and defeat Bayle."
         tags: [npc, boss, missable]
-        missable: "If Bayle dies in an attempt without Igon summoned, or if you kill Igon yourself, [[Ash of War: Igon's Drake Hunt]] is lost for this playthrough. He does not have to survive the fight."
+        missable: "If Bayle dies before you have taken Igon's Furled Finger, or if you kill Igon yourself, [[Ash of War: Igon's Drake Hunt]] is lost for this playthrough. Summoning him is optional, and he does not have to survive the fight."
       - id: 4
-        text: "Go back to where you fought the two Jagged Peak Drakes and loot Igon's body: [[Igon's Greatbow]], [[Igon's Set]], [[Igon's Bell Bearing]] and, if he was summoned for the winning Bayle attempt, [[Ash of War: Igon's Drake Hunt]]."
+        text: "Go back to where you fought the two Jagged Peak Drakes and loot Igon's body: [[Igon's Greatbow]], [[Igon's Set]], [[Igon's Bell Bearing]] and, if you took his Furled Finger before Bayle died, [[Ash of War: Igon's Drake Hunt]] (fitted to the greatbow)."
         tags: [npc, weapon, armor, bell, aow]
         get: ["Igon's Greatbow", "Igon's Set", "Igon's Bell Bearing", "Ash of War: Igon's Drake Hunt"]
 

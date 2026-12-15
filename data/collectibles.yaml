@@ -456,29 +456,29 @@ sections:
       - id: cookbooks-forager
         title: "Forager Brood Cookbooks"
         dlc: true
-        note: "Given by the friendly [[Forager Brood]] members of [[Moore]]'s questline. Collect all seven before you answer Moore's question after Miquella's charm breaks: \"I don't know\" is safe, but \"Put it behind you\" or \"Remain sad forever\" can lock the ones you have not collected. They are also lost if Moore dies (he invades once you kill two Foragers)."
+        note: "Given by the friendly [[Forager Brood]] members of [[Moore]]'s questline. After Miquella's charm breaks, collect [1]-[6] before you answer Moore's question \"Put it behind you\" or \"Remain sad forever\" (\"I don't know\" locks nothing, but he keeps [7] back until you give one of the other answers). They are also lost if Moore dies (he invades once you kill two Foragers), and killing a forager loses its book."
         items:
           - name: "Forager Brood Cookbook [1]"
             text: "[[Scadu Altus]]: talk to the forager by the cliffs north-west of the Ruined Forge of Starfall Past, near the walls of [[Castle Ensis]]."
-            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
+            missable: "Lost if Moore dies or if you kill this forager. After Miquella's charm breaks, answering Moore \"Remain sad forever\" removes all foragers at your next rest; \"Put it behind you\" removes them once you accept Leda's summons sign in Enir-Ilim. \"I don't know\" locks nothing."
           - name: "Forager Brood Cookbook [2]"
             text: "[[Gravesite Plain]]: talk to the forager on a small hill by the cliffs east of [[Prospect Town]] (east of the Cliffroad Terminus grace)."
-            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
+            missable: "Lost if Moore dies or if you kill this forager. After Miquella's charm breaks, answering Moore \"Remain sad forever\" removes all foragers at your next rest; \"Put it behind you\" removes them once you accept Leda's summons sign in Enir-Ilim. \"I don't know\" locks nothing."
           - name: "Forager Brood Cookbook [3]"
             text: "[[Ellac River]] (downstream end, on the way to the [[Cerulean Coast]]): talk to the forager by the cliffs at the north-east corner of the small forest with the lightning sheep, near the river's [[Furnace Golem]] and north-east of the Cerulean Coast grace."
-            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
+            missable: "Lost if Moore dies or if you kill this forager. After Miquella's charm breaks, answering Moore \"Remain sad forever\" removes all foragers at your next rest; \"Put it behind you\" removes them once you accept Leda's summons sign in Enir-Ilim. \"I don't know\" locks nothing."
           - name: "Forager Brood Cookbook [4]"
             text: "[[Scadu Altus]]: the shivering forager on the cliffs north of the [[Church of the Crusade]]. Place a [[Warming Stone]] or [[Sunwarmth Stone]] next to it, reload the area (rest, travel or die), then talk to it."
-            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
+            missable: "Lost if Moore dies or if you kill this forager. After Miquella's charm breaks, answering Moore \"Remain sad forever\" removes all foragers at your next rest; \"Put it behind you\" removes them once you accept Leda's summons sign in Enir-Ilim. \"I don't know\" locks nothing."
           - name: "Forager Brood Cookbook [5]"
             text: "[[Scadu Altus]]: talk to the forager by the poison swamp above the Castle Watering Hole, reached through the cave north of [[Moorth Ruins]]."
-            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
+            missable: "Lost if Moore dies or if you kill this forager. After Miquella's charm breaks, answering Moore \"Remain sad forever\" removes all foragers at your next rest; \"Put it behind you\" removes them once you accept Leda's summons sign in Enir-Ilim. \"I don't know\" locks nothing."
           - name: "Forager Brood Cookbook [6]"
             text: "[[Scadu Altus]]: talk to the forager by the walls of the [[Shadow Keep, Church District]], north-west of the Church District Highroad grace (climb the slope south-west of the tunnel entrance)."
-            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
+            missable: "Lost if Moore dies or if you kill this forager. After Miquella's charm breaks, answering Moore \"Remain sad forever\" removes all foragers at your next rest; \"Put it behind you\" removes them once you accept Leda's summons sign in Enir-Ilim. \"I don't know\" locks nothing."
           - name: "Forager Brood Cookbook [7]"
             text: "Talk to [[Moore]] (Main Gate Cross grace) after warming the shivering forager north of the Church of the Crusade."
-            missable: "Lost if Moore dies first. After Miquella's charm breaks, any answer to his question other than \"I don't know\" can also lock it."
+            missable: "Get it before Miquella's charm breaks if you can. Afterwards Moore hands it over only right after you answer his question \"Put it behind you\" or \"Remain sad forever\" (talk to him again before you rest, because he then leaves), or, if you never give either answer, again after you accept Leda's summons sign in Enir-Ilim. Lost if Moore dies or if you have killed a forager."
       - id: cookbooks-dlc
         title: Other Realm of Shadow cookbooks
         dlc: true
@@ -884,7 +884,7 @@ sections:
             text: "[[Cathedral of Manus Metyr]]: given by [[Count Ymir]] when you first talk to him. Rings the bells in the Finger Ruins."
           - name: Black Syrup
             text: "[[Gravesite Plain]]: given by [[Moore]] (outside [[Belurat, Tower Settlement]]) after you have met [[Thiollier]] at the Pillar Path Cross. Deliver it to Thiollier."
-            missable: "Moore no longer gives it once [[Thiollier]] has left the Pillar Path Cross to look for St. Trina (triggered by defeating the [[Golden Hippopotamus]], entering the Shadow Keep's Church District or telling him where she is), or once Moore has left his spot outside Belurat or died. Get it and hand it over before you approach the [[Shadow Keep]]."
+            missable: "Moore no longer gives it once [[Thiollier]] has left the Pillar Path Cross to look for St. Trina (he goes at your next rest after you tell him where she is, or after he tells you he is heading south, which he does a couple of rests or visits after your first talk with him once Miquella's charm has broken), or once Moore has left his spot outside Belurat or died. After the charm breaks Moore hands it over only once you have answered his question \"Put it behind you\" or \"Remain sad forever\". Get it and hand it over before you approach the [[Shadow Keep]]."
           - name: "Thiollier's Concoction"
             text: "Given by [[Thiollier]] after you deliver the [[Black Syrup]]: ask him about the syrup, then tell him you are tired of life."
             missable: "Lost if you have not given [[Thiollier]] the [[Black Syrup]] before he leaves the Pillar Path Cross."
@@ -892,7 +892,7 @@ sections:
             text: "[[Shadow Keep]] ([[Specimen Storehouse]]): from the Storehouse, Fourth Floor grace go outside, take the stairs on the left past the [[Fire Knight]], then the stairs down on the left before the giant bats; on a table near the ledge. Give it to [[Sir Ansbach]]."
           - name: Letter for Freyja
             text: "[[Shadow Keep]]: given by [[Sir Ansbach]] on the first floor of the [[Specimen Storehouse]]: tell him about [[Redmane Freyja]]'s decision and exhaust his dialogue first, then give him the [[Secret Rite Scroll]], rest at a grace and talk to him again."
-            missable: "If he gets the scroll before you have told him about Freyja, he leaves without handing over the letter (he then only drops it if you side with Leda against him)."
+            missable: "If he gets the scroll before you have told him about Freyja, tell him about her before you rest or travel and he hands over the letter at once; otherwise he leaves without it (he then only drops it if you side with Leda against him)."
           - name: "Igon's Furled Finger"
             text: "[[Jagged Peak]]: given by [[Igon]] when you talk to him after defeating the Jagged Peak Drakes near him. Lets you summon him against [[Bayle the Dread]]."
           - name: Bondstone

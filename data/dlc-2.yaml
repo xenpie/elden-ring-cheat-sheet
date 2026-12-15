@@ -160,7 +160,7 @@ sections:
             text: "Talk to [[St. Trina]] (the bright purple flower at the back) and choose to imbibe the nectar. Each drink kills you; keep drinking until you hear her voice on the death screen (about 4 drinks)."
             tags: [npc]
           - id: 3
-            text: "If [[Thiollier]] is not here yet, return to him at the Pillar Path Cross grace (Gravesite Plain) and tell him St. Trina's whereabouts; he moves here once you rest. He does not leave by himself: the Golden Hippopotamus's death, entering the Church District or finding the Fissure Depths grace only make him say he is heading south the next time you talk to him, and burning the Sealing Tree does not move him either; accepting the summons to fight Leda's group removes him for good. Then talk to him lying beside St. Trina and exhaust his dialogue."
+            text: "If [[Thiollier]] is not here yet, return to him at the Pillar Path Cross grace (Gravesite Plain) and tell him St. Trina's whereabouts; he moves here once you rest. He does not leave without a talk: once you have spoken to him after Miquella's charm broke and then rested or reloaded near him twice, he says he is heading south the next time you talk to him and leaves at your next rest. Burning the Sealing Tree does not move him either; accepting the summons to fight Leda's group removes him for good. Then talk to him lying beside St. Trina and exhaust his dialogue."
             tags: [npc]
             missable: "Get [[Thiollier's Concoction]] (give him Moore's [[Black Syrup]]) before he leaves the Pillar Path Cross: afterwards neither item can be obtained and the Dragon Communion Priestess's alternative rewards are lost."
           - id: 4
@@ -336,12 +336,12 @@ sections:
             text: "Enter the summit arena; once [[Bayle the Dread]] lands, summon Igon from his sign just inside on the left (it cannot be used from outside). Defeat Bayle for the [[Heart of Bayle]]; the Rest of the Dread Dragon grace appears."
             tags: [boss, npc, key]
             get: ["Heart of Bayle"]
-            missable: "Summon Igon in the attempt that kills Bayle (he need not survive): otherwise [[Ash of War: Igon's Drake Hunt]] is not on his body afterwards."
+            missable: "Take [[Igon's Furled Finger]] from Igon before Bayle dies, and do not kill Igon: otherwise [[Ash of War: Igon's Drake Hunt]] is not on his body afterwards. Summoning him for the fight is optional."
           - id: 2
-            text: "Return to Igon's spot by the twin-drake arena near the Foot of the Jagged Peak: his body holds [[Igon's Greatbow]], [[Igon's Set]], [[Igon's Bell Bearing]] and, if he was summoned for the successful Bayle attempt, [[Ash of War: Igon's Drake Hunt]]."
+            text: "Return to Igon's spot by the twin-drake arena near the Foot of the Jagged Peak: his body holds [[Igon's Greatbow]], [[Igon's Set]], [[Igon's Bell Bearing]] and, if you took his Furled Finger before Bayle died, [[Ash of War: Igon's Drake Hunt]] (fitted to the greatbow)."
             tags: [npc, weapon, armor, bell, aow]
             get: ["Igon's Greatbow", "Igon's Set", "Igon's Bell Bearing", "Ash of War: Igon's Drake Hunt"]
-            missable: "The Ash of War is not left if Bayle dies without Igon summoned, or if you kill Igon."
+            missable: "The Ash of War is not left if Bayle dies before you took Igon's Furled Finger, or if you kill Igon."
           - id: 3
             text: "At the Grand Altar, trade the Heart of Bayle at the altar for [[Bayle's Flame Lightning]] or [[Bayle's Tyranny]]."
             tags: [incantation]

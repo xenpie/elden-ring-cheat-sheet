@@ -402,12 +402,12 @@ sections:
             text: "Teleport to Main Gate Cross and talk to Moore: after you have met Thiollier he gives you [[Black Syrup]]."
             tags: [npc, key]
             get: ["Black Syrup"]
-            missable: "Get it before Miquella's charm breaks: afterwards, per Fextralife, Moore only hands it over right after the answer 'Put it behind you' (talk to him again before you rest). He stops giving it for good once Thiollier has left Pillar Path Cross (the next step lists what sends him off) or once Moore is dead or gone from Main Gate Cross."
+            missable: "Get it before Miquella's charm breaks: afterwards Moore hands it over only after you have answered his question 'Put it behind you' or 'Remain sad forever'; talk to him again at once, because either answer makes him leave Main Gate Cross at your next rest. He stops giving it for good once Thiollier has left Pillar Path Cross (the next step lists what sends him off) or once Moore is dead or gone from Main Gate Cross."
           - id: 5
             text: "Give the Black Syrup to Thiollier, ask about it and answer that you tire of life: you receive [[Thiollier's Concoction]] (used later with the Dragon Communion Priestess at the Grand Altar for an extra reward)."
             tags: [npc, key]
             get: ["Thiollier's Concoction"]
-            missable: "Do steps 4-5 as soon as you have met him, and in any case before Thiollier leaves this spot: he goes once you tell him where St. Trina is (Stone Coffin Fissure, part 2), once you talk to him after beating the Golden Hippopotamus, entering the Shadow Keep's Church District or finding the Fissure Depths grace, and in any case when you accept the summons to fight Leda's group in Enir-Ilim (burning the Sealing Tree alone does not move him). After that neither the syrup nor the concoction can be obtained."
+            missable: "Do steps 4-5 as soon as you have met him, and in any case before Thiollier leaves this spot: he goes at your next rest once you tell him where St. Trina is (Stone Coffin Fissure, part 2) or once he tells you he is heading south (after Miquella's charm has broken, this happens a couple of rests or visits after your first talk with him), and in any case when you accept the summons to fight Leda's group in Enir-Ilim (burning the Sealing Tree alone does not move him). After that neither the syrup nor the concoction can be obtained."
             note: "wiki.gg also warns that getting close to the Shadow Keep entrance (where Miquella's Great Rune breaks) already locks this step; Fextralife only names Thiollier leaving. Doing it before you go near the keep avoids the question."
           - id: 6
             text: "Continue to the Pillar Path Waypoint grace. On the road between it and the Suppressing Pillar, a corpse sitting on a stone platform: [[Gravebird Bracelets]]."
@@ -649,7 +649,7 @@ sections:
             text: "Wear the [[Divine Beast Head]] and talk to the Hornsent Grandam until she gives you [[Watchful Spirit]]."
             tags: [npc, incantation, missable]
             get: ["Watchful Spirit"]
-            missable: "Get it before you defeat [[Messmer the Impaler]]: afterwards she no longer gives Watchful Spirit."
+            missable: "Talk to her at least once while wearing the Divine Beast Head before you defeat [[Messmer the Impaler]]: otherwise her questline is locked and Watchful Spirit is lost."
           - id: 2
             text: "Rest at the Small Private Altar grace and talk to her again with the head on: [[Scorpion Stew]] (only one can be carried; store it in the chest to get another)."
             tags: [npc, key]
@@ -843,8 +843,9 @@ sections:
             note: "Warming Stones are a base-game item (recipe in [[Nomadic Warrior's Cookbook [19]]]); one also lies in Bonny Gaol further along this route. If you have none, come back later."
           - id: 5
             text: "Talk to [[Moore]] at Main Gate Cross once that Forager has been warmed up ('Talk to Moore'): [[Forager Brood Cookbook [7]]]. The other cookbooks are not needed for it."
-            tags: [npc, cookbook]
+            tags: [npc, cookbook, missable]
             get: ["Forager Brood Cookbook [7]"]
+            missable: "Get it before Miquella's charm breaks if you can: afterwards Moore hands it over only right after you answer his question 'Put it behind you' or 'Remain sad forever' (Rabbath's Rise group). Lost if Moore dies or if you have killed a Forager."
           - id: 6
             text: "At night only, near the cliffs south of the church: [[Larval Tear]]."
             tags: [upgrade]
@@ -1073,9 +1074,9 @@ sections:
             text: "Main Gate Cross: exhaust [[Sir Ansbach]]'s new dialogue."
             tags: [npc]
           - id: 2
-            text: "Main Gate Cross: [[Moore]] asks whether we must be sad forever. Answer 'I don't know' for now: [[Forager Brood Cookbook [6]]] is still ahead (Rabbath's Rise, next group), and you give him his final answer there once you hold all seven cookbooks."
+            text: "Main Gate Cross: [[Moore]] asks whether we must be sad forever. Answer 'I don't know' for now: [[Forager Brood Cookbook [6]]] is still ahead (Rabbath's Rise, next group), and you give him his final answer there once you hold cookbooks [1]-[6]."
             tags: [npc, missable]
-            missable: "Both final answers ('Put it behind you' and 'Remain sad forever') can lock out every Forager Brood Cookbook you have not collected yet and the Black Syrup for Thiollier; keep answering 'I don't know' until you have them."
+            missable: "'Remain sad forever' removes all Foragers (and the cookbooks they still hold) at your next rest, so answer 'I don't know' for now while you still need cookbooks [1]-[6]. While his question is open Moore does not hand over cookbook [7] or the Black Syrup; he gives them right after your final answer (next group)."
           - id: 3
             text: "Three-Path Cross: exhaust [[Redmane Freyja]]'s dialogue; she heads into the Shadow Keep."
             tags: [npc]
@@ -1109,9 +1110,9 @@ sections:
             tags: [npc, cookbook]
             get: ["Forager Brood Cookbook [6]"]
           - id: 6
-            text: "With Forager Brood Cookbooks [1]-[7] in hand, return to [[Moore]] at Main Gate Cross and give him his answer: 'Put it behind you' (he joins Leda against you in Enir-Ilim, part 2, and his gear comes from his body there) or 'Remain sad forever' (he dies after your next rest, see the next step, and all Foragers vanish)."
+            text: "With Forager Brood Cookbooks [1]-[6] in hand (and the freezing Forager warmed), return to [[Moore]] at Main Gate Cross and give him his answer: 'Put it behind you' (he joins Leda against you in Enir-Ilim, part 2, and his gear comes from his body there) or 'Remain sad forever' (he dies after your next rest, see the next step, and all Foragers vanish). Then, before you rest, talk to him again for [[Forager Brood Cookbook [7]]] if you do not have it yet, and for the Black Syrup if you still need it and Thiollier is still at Pillar Path Cross."
             tags: [npc, missable]
-            missable: "Either final answer locks every Forager Brood Cookbook you have not collected yet: check that you hold all seven (and have taken the Black Syrup) before you answer."
+            missable: "Either answer makes Moore leave Main Gate Cross at your next rest, so take cookbook [7] and the Black Syrup from him first. 'Remain sad forever' also removes all Foragers then; 'Put it behind you' removes them once you accept Leda's summons sign in Enir-Ilim."
           - id: 7
             text: "Only if you answered 'Remain sad forever': rest, then loot Moore's body next to the freezing Forager on the cliff north-east of the [[Church of the Crusade]]: [[Moore's Bell Bearing]], the [[Verdigris Greatshield]] and the [[Verdigris Set]]. Otherwise they come from his body after the fight against Leda and her allies (part 2)."
             tags: [npc, bell, weapon, armor]
@@ -1286,7 +1287,7 @@ sections:
         note: "If you used neither Hornsent/Leda sign, the signs here only appear once you have entered Messmer's arena: come back after that fight."
         items:
           - id: 1
-            text: "If Ansbach has the scroll and you either helped Leda kill Hornsent or used neither sign and have since entered Messmer's arena: talk to Leda at Highroad Cross until she names Ansbach as her next target, then return to the Storehouse, First Floor grace, where two summon signs lie near [[Sir Ansbach]]. Gold sign, helping Ansbach: [[Ansbach's Longbow]] and Leda's Rune, and Ansbach can be summoned later. Red sign, helping Leda: Ansbach's Longbow and his armor, then talk to Leda at Highroad Cross for the [[Retaliatory Crossed-Tree]]."
+            text: "If Ansbach has the scroll (if you told him about Freyja before giving it, also deliver the [[Letter for Freyja]] and pass her reply back to him: the signs only appear after that) and you either helped Leda kill Hornsent or used neither sign and have since entered Messmer's arena: talk to Leda at Highroad Cross until she names Ansbach as her next target, then return to the Storehouse, First Floor grace, where two summon signs lie near [[Sir Ansbach]]. Gold sign, helping Ansbach: [[Ansbach's Longbow]] and Leda's Rune, and Ansbach can be summoned later. Red sign, helping Leda: Ansbach's Longbow and his armor, then talk to Leda at Highroad Cross for the [[Retaliatory Crossed-Tree]]."
             tags: [npc, invader, missable, weapon, talisman]
             get: ["Ansbach's Longbow"]
             missable: "Must be done before you walk up to Leda in Enir-Ilim, past the Cleansing Chamber Anteroom grace (she speaks to you there and then leaves Highroad Cross for good). The two sides are mutually exclusive: helping Leda kills Ansbach, so the [[Obsidian Lamina]] and [[Furious Blade of Ansbach]] (on his body after the final boss) and his later summon signs are lost; helping Ansbach loses the [[Retaliatory Crossed-Tree]]. Killing Ansbach yourself (outside Leda's invasion) does not give the talisman."
@@ -1298,7 +1299,7 @@ sections:
             text: "Open the door by the Dark Chamber Entrance grace and defeat [[Messmer the Impaler]]: [[Remembrance of the Impaler]] and [[Messmer's Kindling]]. If [[Hornsent]] is still alive (you helped him or used neither sign), summon him from the sign inside the arena so his quest continues; he does not have to survive the fight."
             tags: [boss, upgrade, key, npc, missable]
             get: ["Remembrance of the Impaler", "Messmer's Kindling"]
-            missable: "Entering the arena removes the Hornsent/Leda summon signs above the Main Gate Plaza (if you used neither, both Ash of War: Swift Slash and the Lacerating Crossed-Tree are lost). Talk to the Hornsent Grandam in Belurat before killing Messmer, or her questline is locked."
+            missable: "Entering the arena removes the Hornsent/Leda summon signs above the Main Gate Plaza (if you used neither, both Ash of War: Swift Slash and the Lacerating Crossed-Tree are lost). Before killing Messmer, talk to the Hornsent Grandam in Belurat while wearing the Divine Beast Head, or her questline is locked."
           - id: 6
             text: "If you summoned Hornsent: talk to him in the arena afterwards (or at Highroad Cross) and exhaust his dialogue, so that he invades later at the Church of the Bud in Rauh (where he drops the Hornsent Set and Falx)."
             tags: [npc]
@@ -1312,7 +1313,7 @@ sections:
           - id: 2
             text: "Back in Belurat, talk to the Hornsent Grandam with the Divine Beast Head on: [[Gourmet Scorpion Stew]] (talk until she sleeps and reload for a second)."
             tags: [npc, missable]
-            missable: "Only works if you already spoke with her before killing Messmer (Belurat section); otherwise her questline is locked."
+            missable: "Only works if you already spoke with her while wearing the Divine Beast Head before killing Messmer (Belurat section); otherwise her questline is locked."
           - id: 3
             text: "Pick up the [[Message from Leda]] that now lies by a Miquella's Cross (the Highroad Cross, if Leda is not there)."
             tags: [npc, key]
@@ -1779,6 +1780,6 @@ sections:
             text: "At the [[Roundtable Hold]], trade the [[Remembrance of the Saint of the Bud]] with [[Finger Reader Enia]] for the [[Poleblade of the Bud]] or the [[Rotten Butterflies]] incantation. For both, duplicate the remembrance first at a [[Walking Mausoleum]] or a [[Remembrance Duplication Coffin]] (one use each)."
             tags: [weapon, incantation]
           - id: 11
-            text: "The Sealing Tree behind the arena (Messmer's Kindling, part 2) is not itself a cut-off, but Enir-Ilim behind it is. **Before you walk up to Leda there**: the Ansbach/Leda choice made and Leda's Crossed-Tree talisman collected if you sided with her. **Before you accept her summons sign**: Freyja's Golden Lion Shield, Thiollier's Concoction, Dane's duel, Moore's cookbooks [1]-[7] and his question. Queelign's reward is not affected."
+            text: "The Sealing Tree behind the arena (Messmer's Kindling, part 2) is not itself a cut-off, but Enir-Ilim behind it is. **Before you walk up to Leda there**: the Ansbach/Leda choice made and Leda's Crossed-Tree talisman collected if you sided with her. **Before you accept her summons sign**: Freyja's Golden Lion Shield, Thiollier's Concoction (and his invasion), Dane's duel and Moore's question (if you told him 'Put it behind you', also the cookbooks the Foragers still hold). Queelign's reward is not affected."
             tags: [npc, missable]
             missable: "Burning the tree moves Leda's group to Enir-Ilim and ends their remaining steps here."

@@ -1291,7 +1291,7 @@ sections:
         parts:
           - name: Dane's Hat
             text: "[[Scadu Altus]]: dropped by [[Dryleaf Dane]] when you beat him in a duel near the [[Moorth Ruins]] grace. Get the [[May the Best Win]] gesture (near the [[Highroad Cross]] grace) and perform it in front of him to start the duel."
-            missable: "Duel Dane before you accept the summons to fight Leda and her allies in [[Enir-Ilim]]: he then leaves Moorth Ruins for good (burning the Sealing Tree alone does not move him), and his body there only holds [[Dane's Footwork]]."
+            missable: "Duel Dane before you accept the summons to fight Leda and her allies in [[Enir-Ilim]]: he then leaves Moorth Ruins for good (burning the Sealing Tree alone does not move him), and his body in Enir-Ilim after that fight only holds [[Dane's Footwork]]."
           - name: Dryleaf Robe
             text: "[[Recluses' River]] (below Bonny Village, reached through the coffin under the [[Shadow Keep]]): on a corpse at the bottom of the waterfall north of the [[Recluses' River Downstream]] grace, just before the river forks."
           - name: Dryleaf Arm Wraps
@@ -1420,8 +1420,7 @@ sections:
           - name: Igon's Armor
           - name: Igon's Gauntlets
           - name: Igon's Loincloth
-        missable: "Quest-locked: follow Igon's questline; do not kill him when you first meet him near the [[Pillar Path Waypoint]] grace."
-        note: "The helm and the armor also have (Altered) versions."
+        note: "The helm and the armor also have (Altered) versions. Killing Igon (for example when you first meet him near the [[Pillar Path Waypoint]] grace) also gives the set, but loses [[Ash of War: Igon's Drake Hunt]]."
 
       - name: Iron Rivet Set
         text: "Pieces come from two bosses:"

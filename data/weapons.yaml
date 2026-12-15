@@ -1232,7 +1232,7 @@ sections:
       - name: "Ansbach's Longbow"
         dlc: true
         tags: [somber]
-        text: "[[Shadow Keep]]: after you help [[Needle Knight Leda]] against [[Hornsent]] or skip that fight (enter [[Messmer the Impaler]]'s arena without answering either sign), talk to Leda at the Highroad Cross grace: she goes after [[Sir Ansbach]] next. Once you have also given Ansbach the [[Secret Rite Scroll]] in the Storehouse, two summon signs appear near the Storehouse, First Floor grace: the gold one to help Ansbach, the red one to invade him with Leda. Either choice rewards this bow."
+        text: "[[Shadow Keep]]: after you help [[Needle Knight Leda]] against [[Hornsent]] or skip that fight (enter [[Messmer the Impaler]]'s arena without answering either sign), talk to Leda at the Highroad Cross grace: she goes after [[Sir Ansbach]] next. Once you have also given Ansbach the [[Secret Rite Scroll]] in the Storehouse (and, if you told him about Freyja before that, delivered his letter to Freyja and passed her reply back to him), two summon signs appear near the Storehouse, First Floor grace: the gold one to help Ansbach, the red one to invade him with Leda. Either choice rewards this bow."
         missable: "Lost if you help Hornsent against Leda (the Leda-Ansbach confrontation then never happens), if you never give Ansbach the [[Secret Rite Scroll]], or if you have not answered one of the two signs by the time you walk up to Leda in [[Enir-Ilim]] (past the Cleansing Chamber Anteroom grace): the signs are gone after that."
         note: "Help Ansbach if you also want the [[Obsidian Lamina]]: siding with Leda ends his questline."
   - id: greatbows
@@ -1257,7 +1257,7 @@ sections:
       - name: "Igon's Greatbow"
         dlc: true
         text: "[[Gravesite Plain]]: on [[Igon]]'s body. Either kill him at any of his locations (first met in eastern Gravesite Plain), or defeat [[Bayle the Dread]] on the [[Jagged Peak]] (the end of his questline); his body with the bow and his armor then lies at his previous spot just south-east of the Foot of the Jagged Peak grace, whether or not you summoned him."
-        note: "Summon Igon for the Bayle attempt you win: only then does his body also hold [[Ash of War: Igon's Drake Hunt]]. Beating Bayle without him or killing Igon yourself loses that Ash of War for the playthrough."
+        note: "Take [[Igon's Furled Finger]] from him before you kill Bayle: only then does his body also hold [[Ash of War: Igon's Drake Hunt]] (fitted to this bow). Beating Bayle before you have the finger or killing Igon yourself loses that Ash of War for the playthrough."
   - id: crossbows
     title: Crossbows
     wiki: Crossbows
