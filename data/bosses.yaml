@@ -1130,10 +1130,9 @@ sections:
         get: ["Lamenter's Mask"]
       - name: "Tibia Mariner"
         id: tibia-mariner-charo-s-hidden-grave
-        text: "[[Charo's Hidden Grave]]: from the Charo's Hidden Grave Site of Grace go east to a pool, then follow the water south. Drops [[Tibia's Cookbook]]."
+        text: "[[Charo's Hidden Grave]]: from the Charo's Hidden Grave Site of Grace go east to a pool, then follow the water south. It has no boss health bar and does not respawn. Drops [[Tibia's Cookbook]]."
         tags: [field, optional]
         get: ["Tibia's Cookbook"]
-        verify: "Fextralife lists it under bosses but says it has no boss health bar (it does not respawn); wiki.gg gives it a boss infobox yet leaves it out of its boss list by region. Check for a boss health bar."
 
   - id: stone-coffin
     title: "Stone Coffin Fissure"

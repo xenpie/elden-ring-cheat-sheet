@@ -500,7 +500,6 @@ sections:
           - name: "Scadutree Fragment (Rauh West Altar)"
             wiki: Scadutree Fragment
             text: "[[Ancient Ruins of Rauh]]: from the Rauh Ancient Ruins, West grace go up the stairs to the south-west into the large hall; the fragment lies in front of the altar at the far (north-west) end, where shadows are praying."
-            verify: "wiki.gg says a Horned Warrior guards this altar; Fextralife and PowerPyx name Shadow mages and a Curseblade in the hall and put the Horned Warriors at the gazebo outside."
 
       - id: scadutree-fragments-other
         title: Cerulean Coast, Charo's Hidden Grave, Stone Coffin Fissure and Jagged Peak (5)

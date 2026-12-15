@@ -506,7 +506,6 @@ sections:
             text: "In the dark side room at the top of the first flight of stairs, a corpse holds [[Nomadic Warrior's Cookbook [6]]]."
             tags: [cookbook]
             get: ["Nomadic Warrior's Cookbook [6]"]
-            verify: "The exact room: Fextralife says the dark room after the first set of stairs (its Cookbooks table: at the top of the main stairs); wiki.gg only says a room on the lower level of the fort."
           - id: 4
             text: "Defeat the blood-crazed [[Godrick Knight]] on top of the fort: drops [[Ash of War: Bloody Slash]]."
             tags: [elite, aow]

@@ -595,7 +595,6 @@ sections:
             tags: [armor, weapon]
             get: ["Mausoleum Knight Set", "Eclipse Crest Greatshield", "Knight's Greatsword"]
             farm: "Rest at the Black Knife Catacombs grace, step outside and kill him again. Eclipse Crest Greatshield and Knight's Greatsword 4%, armor pieces low; use Discovery."
-            verify: "Fextralife says Mausoleum Knights near a Walking Mausoleum may stop spawning once it is brought down; this one stands apart from any mausoleum and no source says he is affected."
 
       - id: liurnia-raya-lucaria-crystal-tunnel
         title: Raya Lucaria Crystal Tunnel
@@ -624,7 +623,6 @@ sections:
             tags: [armor, aow]
             get: ["Mausoleum Soldier Set", "Ash of War: Shield Bash"]
             farm: "Mausoleum Soldiers: about 1.5% per piece; rest at East Gate Bridge Trestle to respawn them. Use Discovery."
-            verify: "Only Fextralife says most Mausoleum Soldiers stop appearing once their own Walking Mausoleum has been brought down; wiki.gg does not mention it. To be safe, farm the set before you break the growths on this mausoleum's legs."
 
       - id: liurnia-academy-crystal-cave
         title: Academy Crystal Cave

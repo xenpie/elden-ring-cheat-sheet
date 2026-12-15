@@ -958,7 +958,6 @@ sections:
             get: ["Lost Ashes of War (Bonny Gaol)"]
           - id: 4
             text: "Flip the switch on the bridge and ride the jar lift up to a hidden floor: the [[Night Set]] on a body on a guillotine table, and the [[Shield of Night]] on a corpse slumped over a ledge up the stairs, behind a Jar Innards."
-            verify: "Fextralife (Bonny Gaol page): the Shield of Night is on the corpse slumped over a ledge at the top of the stairs, behind the Jar Innards; wiki.gg: on the body on the guillotine table. Loot both corpses."
             tags: [armor, weapon]
             get: ["Night Set", "Shield of Night"]
           - id: 5
@@ -1174,10 +1173,9 @@ sections:
             get: ["Shadow Militiaman Set"]
             farm: "1.5% per piece; use Discovery / Silver Scarab. Four of them appear right outside the south-east door of the Main Gate Plaza grace: kill them, rest, repeat. More stand before the lift to the Storehouse, First Floor grace and inside the Specimen Storehouse."
           - id: 3
-            text: "Head south-east past the burning boats and Shadow Militiamen. By the railing next to the body with a Silver-Pickled Fowl Foot, climb down the ladder, pass through the waterfall and take the second ladder down: [[\"Domain of Dragons\" Painting]] in the small storeroom. Its reward ([[Rock Heart]]) is at the Jagged Peak (part 2)."
+            text: "Head east past the burning boats and Shadow Militiamen. By the railing next to the body with a Silver-Pickled Fowl Foot, climb down the ladder, pass through the waterfall and take the second ladder down: [[\"Domain of Dragons\" Painting]] in the small storeroom. Its reward ([[Rock Heart]]) is at the Jagged Peak (part 2)."
             tags: [misc]
             get: ["\"Domain of Dragons\" Painting"]
-            verify: "The compass direction is unconfirmed: wiki.gg places the hidden room north-east of the Main Gate Plaza grace, by the moat on the way to the Specimen Storehouse; Fextralife only says the ladder is on the east side of the bridge with the burning boats."
           - id: 4
             text: "Hit the blank wall in that storeroom (illusory) and follow the water down to a coffin: resting in it carries you to the Castle Watering Hole (Shadow Keep Depths section below)."
       - id: shadow-keep-hornsent-vs-leda
@@ -1276,7 +1274,6 @@ sections:
             text: "Back on the sixth floor, climb the raised specimens to the one with the horn and jump to the western balcony; follow the path north to the bridge and defeat [[Kood, Captain of the Fire Knights]]: [[Winged Serpent Helm]] and [[Ash of War: Flame Spear]]."
             tags: [invader, armor, aow]
             get: ["Winged Serpent Helm", "Ash of War: Flame Spear"]
-            verify: "The wikis disagree on the side: Fextralife has a balcony on the west side, then north to the bridge; wiki.gg (Ash of War: Flame Spear) has a doorway in the eastern wall, then stairs on the right to the bridge."
           - id: 8
             text: "Through the door across the bridge: [[Scadutree Fragment]] at the Marika statue, then the Dark Chamber Entrance grace up the stairs."
             tags: [upgrade]
@@ -1307,9 +1304,8 @@ sections:
             text: "If you summoned Hornsent: talk to him in the arena afterwards (or at Highroad Cross) and exhaust his dialogue, so that he invades later at the Church of the Bud in Rauh (where he drops the Hornsent Set and Falx)."
             tags: [npc]
           - id: 4
-            text: "At the [[Roundtable Hold]], trade the [[Remembrance of the Impaler]] with [[Finger Reader Enia]] for the [[Spear of the Impaler]] or the [[Messmer's Orb]] incantation. For both, duplicate the remembrance first at a [[Walking Mausoleum]] with a bell or at a [[Remembrance Duplication Coffin]] (one use each)."
+            text: "At the [[Roundtable Hold]], trade the [[Remembrance of the Impaler]] with [[Finger Reader Enia]] for the [[Spear of the Impaler]] or the [[Messmer's Orb]] incantation. For both, duplicate the remembrance first at a [[Walking Mausoleum]] with a bell or at a [[Remembrance Duplication Coffin]] (one use each); the two bell-less mausoleums in Liurnia's Mausoleum Compound cannot copy it."
             tags: [weapon, incantation]
-            verify: "Fextralife says the two bell-less mausoleums in Liurnia's Mausoleum Compound cannot copy this remembrance; wiki.gg's general rule (only Shardbearer remembrances need a bell) would allow it. A belled mausoleum or a coffin works either way."
           - id: 5
             text: "Once Messmer is dead, [[Finger Reader Enia]] also sells [[Messmer's Set]] (helm, gauntlets and greaves 10,000 runes each, armor 15,000)."
             tags: [armor]
@@ -1345,10 +1341,9 @@ sections:
             tags: [elite, sorcery]
             get: ["Mantle of Thorns"]
           - id: 6
-            text: "Defeat the second Ulcerated Tree Spirit in the eastern/northern part of the chapel grounds: [[Iris of Occultation]]. Rest at the Sunken Chapel grace on the west side."
+            text: "Defeat the second Ulcerated Tree Spirit, the one further north in the chapel grounds: [[Iris of Occultation]]. Rest at the Sunken Chapel grace on the west side."
             tags: [elite, key]
             get: ["Iris of Occultation (Church District)"]
-            verify: "Fextralife: the second tree spirit is in the east; wiki.gg: the northern one."
           - id: 7
             text: "In the large central church defeat Wego, Fire Knight Elder (summons burning Putrid Corpses): [[Death Mask Helm]]. Behind the headless Marika statue: [[Fire Knight's Seal]]."
             tags: [invader, armor, weapon]
@@ -1725,7 +1720,6 @@ sections:
             text: "Up the stairs south-west of the West grace, in the large hall with Shadow mages and a Curseblade: [[Scadutree Fragment]] in front of the altar at the far north-west end."
             tags: [upgrade]
             get: ["Scadutree Fragment (Rauh West Altar)"]
-            verify: "wiki.gg says a Horned Warrior guards this altar; Fextralife and PowerPyx name Shadow mages and a Curseblade in the hall and put the Horned Warriors at the gazebo outside."
           - id: 3
             text: "Take the elevator down to the stone pillars, cross the gaps to the building on the far left and go through the square hole: chest with the [[Talisman of All Crucibles]]. The lift beyond rises to the Ancient Ruins, Grand Stairway grace."
             tags: [talisman]

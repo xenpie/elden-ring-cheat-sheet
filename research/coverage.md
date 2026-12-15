@@ -5,9 +5,6 @@ Items on the collection tabs that no walkthrough-style tab (Walkthrough, DLC, NP
 ## Weapons: 0 of 487 not mentioned
 
 
-## Armor: 0 of 197 not mentioned
-
-
 ## Talismans: 0 of 154 not mentioned
 
 

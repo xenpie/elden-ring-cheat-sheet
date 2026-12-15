@@ -932,7 +932,6 @@ sections:
             tags: [armor]
             get: ["Mausoleum Foot Soldier Set"]
             farm: "Rest at the Apostate Derelict grace to respawn them."
-            verify: "One source says the Mausoleum escorts disappear once every Walking Mausoleum has been brought down; another says some groups stay. Farm before stopping this mausoleum to be safe."
           - id: 5
             text: "Next to the giant Albinauric, use the summoning spot to call [[Latenna]] (she joins you at the Slumbering Wolf's Shack once you show her the right medallion half). Reward: a [[Somber Ancient Dragon Smithing Stone]]."
             tags: [npc, smithing]

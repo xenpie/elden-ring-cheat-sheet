@@ -1481,7 +1481,6 @@ sections:
         dlc: true
         tags: [somber]
         text: "[[Bonny Gaol]] ([[Scadu Altus]]): from the hidden top floor of the gaol. Ride the moving jar lift near the bridge down to the stone bridge level, jump off and hit the switch, then ride the jar all the way back up. The body on the guillotine table there holds the [[Night Set]]; the shield is on a second corpse slumped over a ledge up the stairs, behind a Jar Innards."
-        verify: "Fextralife: the shield is on the ledge corpse up the stairs, behind the table; wiki.gg: on the body on the guillotine table (the same sentence it uses for the Night Set pieces). Loot both corpses."
       - name: "Smithscript Shield"
         dlc: true
         text: "[[Taylew's Ruined Forge]]: after jumping across from the opening to the lever, turn left instead of going forward and defeat the two [[Golem Smith]]s (one uses fire). Keep right, climb the fallen column to the upper platform and follow the hallway to its end. Watch out for the molten blob that drops from the ceiling."
@@ -1517,7 +1516,6 @@ sections:
         text: "[[Weeping Peninsula]]: on a corpse at the end of a stone archway jutting out of the cliff north-west of the Minor Erdtree. From the Tombsward Catacombs grace go around east, north, west and then south along the cliff edge to the first big broken pillar, drop to the ledge with three Erdleaf Flowers, then drop almost due west onto the stone structure."
       - name: "Flame Crest Wooden Shield"
         text: "[[Weeping Peninsula]]: [[Ailing Village]], on a corpse inside a small hut on the north side of the village."
-        verify: "Fextralife places the hut on the north side of the village, wiki.gg calls it the easternmost cabin."
       - name: "Great Turtle Shell"
         text: "[[Weeping Peninsula]]: on a corpse on top of a rampart tower south of Oridys's Rise. From the Castle Morne Rampart grace (where the [[Nomadic Merchant Castle Morne Rampart|Nomadic Merchant]] sits) use the spiritspring to the east and jump with [[Torrent]] onto the tower roof."
       - name: "Hawk Crest Wooden Shield"
@@ -1597,8 +1595,7 @@ sections:
         text: "[[Capital Outskirts]]: guaranteed drop from the [[Draconic Tree Sentinel]] guarding the main gate into [[Leyndell, Royal Capital]], at the end of the path south-east of the Hermit Merchant's Shack (he also drops the [[Dragon Greatclaw]])."
       - name: "Eclipse Crest Greatshield"
         text: "4% drop from greatsword-wielding [[Mausoleum Knight]]s (the greatbow knights don't drop it), found in [[Liurnia of the Lakes]], [[Deeproot Depths]] and the [[Consecrated Snowfield]]."
-        missable: "The Mausoleum Knights guarding a [[Walking Mausoleum]] vanish once that mausoleum has been brought down; farm the shield before toppling the mausoleums in [[Liurnia of the Lakes]], [[Deeproot Depths]] and the [[Consecrated Snowfield]]."
-        verify: "Fextralife says the knights around a mausoleum disappear once it is brought down (Deeproot Depths: 'may stop spawning'); no source says whether any are left after all mausoleums have fallen, or whether the lone knight outside Black Knife Catacombs is affected. Fextralife's drop table also names some spear (Partisan) knights as dropping the shield, wiki.gg only the greatsword knights."
+        note: "Only the Deeproot Depths knights vanish once their mausoleum is brought down; the Liurnia and Snowfield ones stay."
         farm: "[[Liurnia of the Lakes]]: a lone greatsword Mausoleum Knight stands with its back turned just outside [[Black Knife Catacombs]]. Drop chance 4%."
       - name: "Erdtree Greatshield"
         tags: [somber]

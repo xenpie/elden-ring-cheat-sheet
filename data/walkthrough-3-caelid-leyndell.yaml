@@ -1430,10 +1430,9 @@ sections:
             tags: [armor, misc, npc]
             get: ["Hierodas Glintstone Crown", "Prattling Pate \"You're beautiful\""]
           - id: 2
-            text: "In the house at the north-east end of the village, a corpse holds the rest of the [[Errant Sorcerer Set]]: robe, manchettes and boots."
+            text: "In the house at the north-west end of the village, a corpse holds the rest of the [[Errant Sorcerer Set]]: the robe (in its altered form; change it back with Alter Garments), manchettes and boots."
             tags: [armor]
             get: ["Errant Sorcerer Robe", "Errant Sorcerer Manchettes", "Errant Sorcerer Boots"]
-            verify: "Sources disagree on the house: the Errant Sorcerer Set pages of wiki.gg and Fextralife say the north-west corner of the village, Fextralife's Hermit Village page says north-east."
           - id: 3
             text: "Boss: [[Demi-Human Queen Maggie]] in the village. Drops a [[Memory Stone]]."
             tags: [boss, upgrade]
@@ -1720,7 +1719,6 @@ sections:
             text: "At the top of that staircase, a corpse by the capital's locked gate holds [[Lost Ashes of War]]."
             tags: [misc]
             get: ["Lost Ashes of War (Leyndell Outer Gate)"]
-            verify: "Both wikis put it at a locked gate outside the capital (Fextralife: north-western gate, wiki.gg: front gate); neither says outright that it is the gate at the top of this staircase."
           - id: 7
             text: "In the western moat east of the grace (two pools with an arch full of slugs between them), an invisible scarab drops the [[Ash of War: Prayerful Strike]]."
             tags: [aow]
@@ -1768,10 +1766,9 @@ sections:
             get: ["Sentry's Torch", "Distinguished Greatshield", "Prophet Set", "Upper-Class Robe", "Consort's Trousers", "Perfume Bottle (Hermit Merchant)"]
           - id: 8
             tp: true
-            text: "South-east of the Hermit Merchant's Shack grace (north of Outer Wall Battleground), behind two birch trees by the Second Defense of Leyndell sword monument, a small sword stuck in the ground is the [[Spectral Steed Regalia: Funereal Night]]."
+            text: "South-east of the Hermit Merchant's Shack grace (up on the cliff east-south-east of Outer Wall Battleground), behind two birch trees by the Second Defense of Leyndell sword monument, a small sword stuck in the ground is the [[Spectral Steed Regalia: Funereal Night]]."
             tags: [misc]
             get: ["Spectral Steed Regalia: Funereal Night"]
-            verify: "wiki.gg puts the monument north of the Outer Wall Battleground grace, Fextralife a bit south-east of that grace, up the stairs on the cliffside; neither mentions the Hermit Merchant's Shack or the birch trees."
           - id: 4
             text: "Buy something, then rest at the shack's grace at night: a [[Bell Bearing Hunter]] appears. Drops the [[Medicine Peddler's Bell Bearing]]."
             tags: [boss, bell]

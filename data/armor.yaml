@@ -403,10 +403,9 @@ sections:
           - name: Festive Hood
           - name: Festive Garb
           - name: "Festive Garb (Altered)"
-            text: "Enemy drop (1.5%) from the yellow-clad [[Celebrant]]s already wearing it."
+            text: "Enemy drop (1.5%) from the cleaver-wielding [[Celebrant]]s, which are most of Dominula's Celebrants; the rake-wielding and hooded ones drop the regular Festive Garb instead."
             farm: "Celebrants around the [[Windmill Village]] Site of Grace; 1.5%, use Discovery."
             note: "Cannot be made from the normal Festive Garb, nor turned back into it."
-            verify: "Fextralife says only Celebrants with a cleaver or Fire Pots drop it; wiki.gg only says 'those that wear it'."
         farm: "Yellow-clad Celebrants around the [[Windmill Village]] Site of Grace, about 1.5% per piece; they respawn in groups, so Discovery helps."
         note: "The hood also has an (Altered) version."
 
@@ -787,20 +786,17 @@ sections:
         text: "Enemy drop from the headless Mausoleum Foot Soldiers (they carry horns). They only appear in the [[Consecrated Snowfield]], in the escort of the [[Walking Mausoleum]] in the north-west, south of the [[Apostate Derelict]]."
         parts:
           - name: Bloodsoaked Tabard
-        missable: "Farm the tabard before you bring down the Consecrated Snowfield mausoleum: a mausoleum's escort reportedly stops appearing once it is down, and these foot soldiers exist nowhere else."
         note: "Only the tabard is unique; arms and legs are the [[Foot Soldier Gauntlets]] and [[Foot Soldier Greaves]] (listed under Godrick Foot Soldier Set)."
-        verify: "Fextralife (Walking Mausoleum, Mausoleum Soldier pages) says an escort disappears or mostly despawns once its mausoleum is brought down; no source confirms it for the Snowfield foot soldiers specifically."
 
       - name: Mausoleum Knight Set
-        text: "Enemy drop from the headless Mausoleum Knights that escort [[Walking Mausoleum]]s, mostly in [[Liurnia of the Lakes]] (also the Weeping Peninsula, Consecrated Snowfield and Deeproot Depths)."
+        text: "Enemy drop from the headless Mausoleum Knights that escort [[Walking Mausoleum]]s, in [[Liurnia of the Lakes]], the Consecrated Snowfield and Deeproot Depths."
         parts:
           - name: Mausoleum Knight Armor
           - name: Mausoleum Knight Gauntlets
           - name: Mausoleum Knight Greaves
         farm: "The Mausoleum Knight right outside the [[Black Knife Catacombs]] entrance (Liurnia), reset at that grace; about 3% per piece, use Discovery."
-        missable: "The Mausoleum Knights guarding a [[Walking Mausoleum]] vanish once that mausoleum has been brought down; farm the set before toppling the mausoleums."
+        note: "Only the Deeproot Depths escort vanishes once its mausoleum is brought down; the Liurnia knights (including the lone one outside the Black Knife Catacombs) and the Snowfield knights stay."
         note: "No helmet exists for this set. The armor also has an (Altered) version."
-        verify: "Fextralife says the knights around a mausoleum disappear once it is brought down (Deeproot Depths: 'may stop spawning'); no source says whether the lone knight outside the Black Knife Catacombs is affected."
 
       - name: Mausoleum Soldier Set
         text: "Enemy drop from the headless Mausoleum Soldiers escorting [[Walking Mausoleum]]s ([[Liurnia of the Lakes]], [[Consecrated Snowfield]], [[Deeproot Depths]], [[Weeping Peninsula]])."
@@ -809,9 +805,8 @@ sections:
           - name: Mausoleum Gauntlets
           - name: Mausoleum Greaves
         farm: "[[Liurnia of the Lakes]]: about 20 Mausoleum Soldiers patrol the Walking Mausoleum east of the [[East Gate Bridge Trestle]] grace; about 1.5% per piece, use Discovery."
-        missable: "Most Mausoleum Soldiers escorting a [[Walking Mausoleum]] vanish once that mausoleum has been brought down; farm the set before toppling the mausoleums. The five outside the [[Fourth Church of Marika]] ([[Weeping Peninsula]]) reportedly stay."
+        note: "The escorts of the Weeping Peninsula (Tombsward) and Deeproot Depths mausoleums vanish for good once their mausoleum is brought down. The Liurnia and Snowfield escorts and the five soldiers outside the [[Fourth Church of Marika]] stay."
         note: "No helmet exists for this set."
-        verify: "Only Fextralife (Mausoleum Soldier page) states that most escort soldiers despawn with their mausoleum and that the Fourth Church of Marika group stays; wiki.gg is silent."
 
       - name: Mushroom Set
         text: "[[Seethewater Cave]] ([[Mt. Gelmir]]): Head, Body, Arms and Legs are on one corpse in the cavern full of mushroom people and a giant poison flower."
