@@ -1407,7 +1407,6 @@ sections:
           - id: 2
             text: "After Radahn, read Blaidd's message at the Mistwood Ruins (optional) and find him locked in the Forlorn Hound Evergaol (Limgrave chapter). Then talk to Iji at the Road to the Manor again."
             tags: [npc]
-            verify: "Only Fextralife's dialogue list for Blaidd names a message left at the Mistwood Ruins; neither wiki's quest steps mention it, so there may be nothing to read there. The evergaol part is confirmed by both."
           - id: 3
             text: "Once you have taken Seluvis's free puppet and bought one more with Starlight Shards (his sorceries are not needed), ask him about his scheme and say you are interested; then bring him the [[Amber Starlight]] (Altus Plateau, in the dark ravine north-east of the Altus Highway Junction grace; see the Altus chapter). Exhaust his dialogue only until he gives the [[Magic Scorpion Charm]], then stop: after a reload he hands you an Amber Draught for Ranni, and giving it to her angers her (fixable only by atoning with Celestial Dew at the Church of Vows)."
             tags: [npc, talisman]
@@ -1422,10 +1421,9 @@ sections:
             get: ["Witch's Glintstone Crown", "Eccentric Set"]
             missable: "Pick one side: Sellen's side gives the Glintstone Kris, Shard Spiral and the Lusat and Azur sets; Jerren's side gives Sellen's Bell Bearing and an Ancient Dragon Smithing Stone."
           - id: 6
-            text: "After [[Diallos]] leaves Volcano Manor (after his second request or Rykard's death) he comes to Jarburg, once Jar-Bairn has reached his poacher dialogue. Talk to him and Jar-Bairn, then rest about five times and come back: Jarburg has been attacked and Diallos lies dying in the village. Talk to him (either answer), then reload: his body holds [[Hoslow's Petal Whip]], [[Diallos's Mask]] and a Numen's Rune."
+            text: "After [[Diallos]] leaves Volcano Manor (after his second request or Rykard's death) he comes to Jarburg, once Jar-Bairn has reached his poacher dialogue. Talk to him and Jar-Bairn, then rest at a grace five or six times and come back: Jarburg has been attacked and Diallos lies dying in the village. Talk to him (either answer), then reload: his body holds [[Hoslow's Petal Whip]], [[Diallos's Mask]] and a Numen's Rune."
             tags: [npc, weapon, armor]
             get: ["Hoslow's Petal Whip", "Diallos's Mask"]
-            verify: "wiki.gg ties the attack to resting about five times; Fextralife ties it to exhausting Alexander's dialogue in Radahn's arena (Wailing Dunes) after Radahn's death. Do both if it does not trigger."
 
       - id: liurnia-later-fingerslayer
         title: After the Fingerslayer Blade

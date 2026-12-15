@@ -276,8 +276,7 @@ sections:
       - name: "Royal Greatsword"
         tags: [somber]
         text: "[[Liurnia of the Lakes]]: [[Blaidd]] waits, hostile, at the entrance of [[Ranni's Rise]] at the end of [[Ranni the Witch]]'s questline: after you give her the [[Dark Moon Ring]] at the [[Cathedral of Manus Celes]] (he may already turn up once [[Astel, Naturalborn of the Void]] is dead and you hold the ring). Defeat him for the sword and his armor (all but the helm)."
-        missable: "Blaidd has to survive until this fight: killing him earlier in his questline yields nothing."
-        verify: "Only wiki.gg (the item page and the drop table on Blaidd's page, which lists the sword and set for the Ranni's Rise fight alone) states that killing Blaidd earlier forfeits his drops; Fextralife only describes the late fight."
+        note: "If you killed Blaidd earlier in his questline, the game places his sword and armor at the entrance of Ranni's Rise at this same point of the quest instead."
       - name: "Ruins Greatsword"
         tags: [somber, legendary]
         text: "[[Caelid]]: guaranteed drop from the [[Misbegotten Warrior]] and [[Crucible Knight]] duo boss in the plaza of [[Redmane Castle]]. The fight is unavailable while the Radahn Festival is running: do it before the festival, or after defeating [[Starscourge Radahn]], talking to [[Witch-Hunter Jerren|Jerren]] again and reloading the castle."

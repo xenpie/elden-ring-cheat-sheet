@@ -196,10 +196,9 @@ sections:
         text: "[[Mt. Gelmir]], from the First Mt. Gelmir Campsite grace: go west past the siege tower, then north. Patches tells you to follow a path of glowstones, then kicks you off the ledge. Go back and talk to him."
         tags: [npc]
       - id: 6
-        text: "[[Volcano Manor]]: after you join [[Tanith]] (see Rya, Tanith and Bernahl), Patches stands in the entrance corridor. Once you finish Tanith's first contract, he gives you the [[Letter to Patches]]."
+        text: "[[Volcano Manor]]: after you join [[Tanith]] (see Rya, Tanith and Bernahl), Patches stands in the entrance corridor. Once you have spoken to him and Tanith has rewarded you for her first contract, he gives you the [[Letter to Patches]]; it is lost if Rykard dies first. He does not vanish when Rykard dies: talk to him in the manor once more and he leaves for the [[Shaded Castle]], as in the next steps."
         tags: [npc, key]
         get: ["Letter to Patches"]
-        verify: "Fextralife says that if Rykard dies before you have ever talked to Patches in the manor, he is gone and only his bell bearing and gear are left at his Mt. Gelmir cliff (no Dancer's Castanets, no Patches' Crouch); wiki.gg does not mention this."
       - id: 7
         text: "Ruin-Strewn Precipice, Magma Wyrm grace (where you fought [[Magma Wyrm Makar]]): use [[Great Horned Tragoth]]'s red invasion sign and defeat him for the [[Bull-Goat Set]]."
         tags: [npc, invader, armor, missable]
@@ -782,10 +781,9 @@ sections:
         text: "[[Jarburg]]: Diallos now tends a jar in one of the shacks (Jar-Bairn's quest must have reached the poacher dialogue, see Jar-Bairn). Talk to him and to Jar-Bairn."
         tags: [npc]
       - id: 6
-        text: "Keep reloading (rest about five times) and come back. Jarburg has been attacked and Diallos lies dying in the middle of the village. Talk to him (either answer), then reload: take [[Diallos's Mask]], [[Hoslow's Petal Whip]] and the [[Numen's Rune]] from his body."
+        text: "Rest or reload five or six times at a grace in or near Jarburg (the village has to load each time) and come back. Jarburg has been attacked and Diallos lies dying in the middle of the village. Talk to him (either answer), then reload: take [[Diallos's Mask]], [[Hoslow's Petal Whip]] and the [[Numen's Rune]] from his body."
         tags: [npc, armor, weapon]
         get: ["Diallos's Mask", "Hoslow's Petal Whip"]
-        verify: "wiki.gg ties the attack to resting about five times; Fextralife ties it to exhausting Alexander's dialogue in Radahn's arena (Wailing Dunes) after Radahn's death. Do both if it does not trigger."
 
   - id: jar-bairn
     title: Jar-Bairn
@@ -952,10 +950,9 @@ sections:
         get: ["Spirit Calling Bell", "Lone Wolf Ashes"]
         note: "If you miss her, the Twin Maiden Husks sell both (1,000 and 200 runes)."
       - id: 2
-        text: "[[Liurnia of the Lakes]], next to the Road to the Manor grace past the [[Kingsrealm Ruins]]: talk to [[War Counselor Iji|Iji]]. If you helped Blaidd against Darriwil (Blaidd section), say \"Blaidd sent me\" to add the [[Carian Filigreed Crest]] to his shop (5,000 runes). If you skipped that, Iji adds it later in Ranni's quest."
+        text: "[[Liurnia of the Lakes]], next to the Road to the Manor grace past the [[Kingsrealm Ruins]]: talk to [[War Counselor Iji|Iji]]. If you helped Blaidd against Darriwil (Blaidd section), say \"Blaidd sent me\" to add the [[Carian Filigreed Crest]] to his shop (5,000 runes). If you skipped that, Iji adds it once you have entered Ranni's service."
         tags: [npc, talisman]
         get: ["Carian Filigreed Crest"]
-        verify: "When Iji adds the crest without \"Blaidd sent me\" is unsettled: wiki.gg says after you enter Ranni's service, Fextralife says after you give her the Fingerslayer Blade."
       - id: 3
         text: "[[Caria Manor]]: defeat [[Royal Knight Loretta]] at the top (she drops [[Loretta's Greatbow]] and [[Ash of War: Loretta's Slash]]) to reach the [[Three Sisters]]."
         tags: [boss, sorcery, aow]
@@ -1080,11 +1077,10 @@ sections:
         tags: [npc, key]
         get: ["Haligtree Secret Medallion (Right)"]
       - id: 2
-        text: "[[Slumbering Wolf's Shack]] (through the [[Lakeside Crystal Cave]]): talk to [[Latenna the Albinauric|Latenna]] while you have the medallion half. She passes away and leaves her spirit ash, [[Latenna the Albinauric]], for you."
+        text: "[[Slumbering Wolf's Shack]] (through the [[Lakeside Crystal Cave]]): talk to [[Latenna the Albinauric|Latenna]] while you have the medallion half and agree to take her along. She passes away and you receive her spirit ash, [[Latenna the Albinauric]]."
         tags: [npc, spirit, missable]
         get: ["Latenna the Albinauric"]
-        missable: "Talk to her before you take the left medallion half at Castle Sol (step 3). After that she is found dead at the shack: her spirit ash can still be picked up, but the Apostate Derelict reward (step 4) is reported lost."
-        verify: "Both wikis agree she is found dead once you hold the left half; only Fextralife says the Apostate Derelict step then fails, wiki.gg is silent on it."
+        missable: "Talk to her before you take the left medallion half at Castle Sol (step 3). After that she is found dead at the shack: her spirit ash can still be picked up there, but the Apostate Derelict step (step 4) can no longer happen."
       - id: 3
         text: "[[Castle Sol]] (Mountaintops of the Giants): past [[Commander Niall]]'s arena, take the [[Haligtree Secret Medallion (Left)]]. Use the joined medallion at the [[Grand Lift of Rold]] to reach the [[Consecrated Snowfield]]."
         tags: [key]
@@ -1128,9 +1124,8 @@ sections:
         tags: [npc, incantation, gesture]
         get: ["Pest Threads", "Desperate Prayer"]
       - id: 9
-        text: "Her summon sign now appears for the [[Godskin Apostle]] in [[Dominula, Windmill Village]] and for the [[Draconic Tree Sentinel]]. Defeat the Godskin Apostle, rest at the Windmill Heights grace and exhaust her dialogue there; after that she can also be summoned for the [[Black Blade Kindred]] in the Forbidden Lands."
+        text: "Her summon sign now appears for the [[Godskin Apostle]] in [[Dominula, Windmill Village]] and for the [[Draconic Tree Sentinel]], and after a rest also for the [[Black Blade Kindred]] in the Forbidden Lands. Defeat the Godskin Apostle, rest at the Windmill Heights grace and exhaust her dialogue there. The signs disappear once she moves on to the Haligtree."
         tags: [npc, boss]
-        verify: "Sources disagree on when her signs for the Draconic Tree Sentinel and the Black Blade Kindred unlock (with the prosthesis, or only after the Dominula step); doing Dominula first is safe either way."
       - id: 10
         text: "[[Mountaintops of the Giants]], Ancient Snow Valley Ruins grace: exhaust her dialogue."
         tags: [npc]

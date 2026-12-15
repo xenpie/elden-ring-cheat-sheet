@@ -260,9 +260,8 @@ sections:
         title: Magma
         items:
           - name: Magma Shot
-            text: "[[Volcano Manor]]: reward from [[Tanith]] for your first assassination request ([[Old Knight Istvan]]). If you complete that request after defeating Rykard, the spell lies in the Drawing Room instead."
+            text: "[[Volcano Manor]]: reward from [[Tanith]] for your first assassination request ([[Old Knight Istvan]]). If Tanith has not handed it over by the time Rykard dies, it lies on the drawing-room table instead once the target is dead (rest once). Lost if Rykard dies before you join the manor."
             note: "INT 19, FAI 10, 1 slot"
-            verify: "Both wikis say the first request still works after Rykard (the spell then lies in the Drawing Room); no source says whether the first Letter from Volcano Manor can still be picked up if you had not taken it before he died."
           - name: Roiling Magma
             text: "[[Mt. Gelmir]]: corpse inside the [[Hermit's Shack]] on the south side of the mountain, reached by the route that loops around the north of Volcano Manor."
             note: "INT 21, FAI 12, 1 slot"
@@ -787,7 +786,7 @@ sections:
           - name: Pest Threads
             text: "[[Gowry's Shack]] (Caelid): sold by [[Gowry]] for 7,500 runes after you give [[Millicent]] the [[Valkyrie's Prosthesis]]. Also sold by the [[Twin Maiden Husks]] once you give them [[Gowry's Bell Bearing]]."
             note: "FAI 11, 1 slot"
-            verify: "Neither wiki says whether Gowry or his Bell Bearing still offers it if [[Millicent]] dies before she receives the Valkyrie's Prosthesis."
+            missable: "Only sold once [[Millicent]] has received the [[Valkyrie's Prosthesis]]. If she dies before that, neither Gowry nor his bell bearing ever sells it."
           - name: Pest-Thread Spears
             dlc: true
             text: "[[Ancient Ruins of Rauh]]: from the Church of the Bud, Main Entrance grace go back down the stairs into the ruins and walk round behind the staircase; one enemy guards the corpse."

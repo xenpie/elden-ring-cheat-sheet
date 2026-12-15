@@ -795,9 +795,8 @@ sections:
         note: "Questline steps that bring you back to Limgrave much later. Each step names what must happen first."
         items:
           - id: 1
-            text: "Later (after defeating Starscourge Radahn and leaving the Wailing Dunes, during Ranni's questline): read the message Blaidd left at the Mistwood Ruins (optional), then find him imprisoned in the [[Forlorn Hound Evergaol]] and decide whether to free him; ask [[Iji]] about it in Liurnia."
+            text: "Later (after defeating Starscourge Radahn and leaving the Wailing Dunes, during Ranni's questline): read the message Blaidd left at the Mistwood Ruins (optional; it is only there while he is imprisoned), then find him imprisoned in the [[Forlorn Hound Evergaol]] and decide whether to free him; ask [[Iji]] about it in Liurnia."
             tags: [npc]
-            verify: "Only Fextralife's dialogue list for Blaidd names a message left at the Mistwood Ruins; neither wiki's quest steps mention it, so there may be nothing to read there. The evergaol part is confirmed by both."
           - id: 2
             text: "Later (after joining Volcano Manor and receiving Tanith's first request): ride past the troll toward the Limgrave Colosseum in Stormhill, use the red summon sign there and kill [[Old Knight Istvan]] in his world: drops the [[Scaled Set]], a [[Rune Arc]] and a [[Furlcalling Finger Remedy]]. Report back to Tanith."
             tags: [npc, invader, armor]

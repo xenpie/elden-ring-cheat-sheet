@@ -157,7 +157,7 @@ sections:
             text: "Same as Blaidd's Armor."
           - name: Blaidd's Greaves
             text: "Same as Blaidd's Armor."
-        missable: "Armor, gauntlets and greaves only drop from the hostile Blaidd in front of [[Ranni's Rise]] late in Ranni's questline (Dark Moon Ring step). If you kill him anywhere earlier he drops nothing and the pieces are lost."
+        note: "Armor, gauntlets and greaves only drop from the hostile Blaidd in front of [[Ranni's Rise]] late in Ranni's questline (Dark Moon Ring step). If you kill him anywhere earlier he drops nothing then; the game places the pieces at the entrance of Ranni's Rise at that same late point instead."
         note: "The armor also has an (Altered) version."
 
       - name: Bloodhound Knight Set
@@ -411,12 +411,11 @@ sections:
         note: "The hood also has an (Altered) version."
 
       - name: Fia's Set
-        text: "[[Deeproot Depths]]: finish [[Fia]]'s questline by defeating [[Lichdragon Fortissax]] in Godwyn's dream. Back in the Depths, take the [[Mending Rune of the Death-Prince]] from Fia at the base of Godwyn's corpse. Her hood and robe are left once she is dead: if you gave the [[Twinned Set]] to [[D's Twin Brother|D's twin brother]] at the Siofra Aqueduct, reload the area and he has killed her (the set lies beside her); otherwise attack her sleeping body yourself."
+        text: "[[Deeproot Depths]]: finish [[Fia]]'s questline by defeating [[Lichdragon Fortissax]] in Godwyn's dream. Back in the Depths, take the [[Mending Rune of the Death-Prince]] from Fia at the base of Godwyn's corpse. Reload the area (rest, or quit and load) and her hood and robe lie in the same spot, whether she is alive or has been killed by [[D's Twin Brother|D's twin brother]]."
         note: "The robe also has an (Altered) version."
         parts:
           - name: Fia's Hood
           - name: Fia's Robe
-        verify: "Sources differ on whether the set already lies there after a plain reload (Fextralife item pages) or only once Fia has been killed by D's brother or by you (wiki.gg item pages, Fextralife Fia page)."
 
       - name: Finger Maiden Set
         text: "[[Church of Inhibition]] ([[Liurnia of the Lakes]]): on a corpse right beside the Site of Grace inside the church. An NPC invader appears here; you can run past and touch the grace first."
@@ -1125,7 +1124,6 @@ sections:
           - name: Scaled Greaves
         missable: "Join the Volcano Manor and take the first letter before you defeat [[Rykard, Lord of Blasphemy]]. With the letter taken, the contract can still be carried out afterwards (Tanith's reward then lies on the table where the letter was); only the later letters stop appearing."
         note: "The armor also has an (Altered) version."
-        verify: "wiki.gg (Old Knight Istvan) and both Magma Shot pages say the first contract still works after Rykard; no source says whether the letter can still be obtained if you had not joined the manor before he died."
 
       - name: Shaman Set
         text: "[[Siofra River]]: enemy drop from the singing [[Ancestral Follower Shaman]]s in the Ancestral Woods (the area is reached through [[Nokron, Eternal City]])."

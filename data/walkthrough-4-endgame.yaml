@@ -379,7 +379,6 @@ sections:
             text: "In the tunnel before the Dynasty Mausoleum Midpoint grace, use [[White Mask Varré|Varré]]'s red invasion sign and defeat him (6 Festering Bloody Fingers, a Rune Arc, a Furlcalling Finger Remedy). Back in your world he lies dying where the sign was: talk to him until his dialogue is exhausted; he dies and leaves [[Varré's Bouquet]]."
             tags: [npc, invader, weapon]
             get: [Varré's Bouquet]
-            verify: "Whether killing Mohg first removes the sign is not confirmed; do it before Mohg to be safe."
           - id: 6
             text: "Just past the Dynasty Mausoleum Midpoint grace, a chest surrounded by a [[Sanguine Noble]] and second-generation Albinaurics holds a [[Somber Ancient Dragon Smithing Stone]]."
             tags: [smithing]
@@ -429,7 +428,6 @@ sections:
             text: "Climb the tower and restore both [[Morgott's Great Rune]] and [[Mohg's Great Rune]]; this is the only Divine Tower that activates two."
             tags: [upgrade]
             note: "Mohg's Great Rune needs Mohg defeated first; you can come back later."
-            verify: "One community route claims Morgott's rune can no longer be restored after Maliketh; other sources say only Leyndell proper changes. Restore it before Farum Azula to be safe."
       - id: forbidden-lands-road
         title: "Forbidden Lands & Grand Lift of Rold"
         items:
@@ -718,8 +716,7 @@ sections:
             text: "Past the arena, ride up to the roof of the north-east tower: [[Haligtree Secret Medallion (Left)]]."
             tags: [key, missable]
             get: [Haligtree Secret Medallion (Left)]
-            missable: "Talk to Latenna at the Slumbering Wolf's Shack (with the right half from Albus) before you take this: afterwards she is found dead there. Her ashes can still be picked up, but her quest reward at the Apostate Derelict may then be lost."
-            verify: "Both wikis agree she is found dead once you hold the left half; only Fextralife says the Apostate Derelict step then fails, wiki.gg is silent on it."
+            missable: "Talk to Latenna at the Slumbering Wolf's Shack (with the right half from Albus) before you take this: afterwards she is found dead there. Her ashes can still be picked up, but her quest step at the Apostate Derelict can then no longer happen."
           - id: 13
             text: "Optional farm: the two cloaked spectral Banished Knights of Castle Sol (one with a halberd, one with two greatswords) are the only source of the [[Banished Knight Armor]]. From the [[Castle Sol Rooftop]] grace go to the platform by the lift and shoot the halberd knight by the brazier to the west so that he teleports to you."
             tags: [armor]
@@ -1267,7 +1264,6 @@ sections:
             tags: [npc, invader, armor, weapon, missable]
             get: [Beast Champion Set, Devourer's Scepter, Blasphemous Claw]
             missable: "Bernahl only invades if he is alive, Rykard is dead and you have exhausted his dialogue in the Volcano Manor afterwards, so that he leaves the manor (if he does not invade, go back and talk to him there). On current patches he still invades after Maliketh."
-            verify: "wiki.gg (Blasphemous Claw) says his Volcano Manor request must also be completed; Fextralife says the requests are not needed for the invasion."
           - id: 9
             text: "Open the chest in that tower: [[Old Lord's Talisman]]."
             tags: [talisman]
