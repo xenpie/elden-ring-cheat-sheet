@@ -370,7 +370,7 @@ sections:
           - name: Great Heal
             text: "[[Altus Plateau]]: sold by [[Brother Corhyn]] for 9,000 runes once he leaves the Roundtable Hold for the road north of the Altus Highway Junction grace."
             note: "FAI 15, 1 slot"
-            missable: "Lost if you light the [[Forge of the Giants]] before it appears in Corhyn's stock."
+            missable: "Buy it before you burn the Erdtree at the [[Forge of the Giants]], unless you have solved Goldmask's riddle (then Corhyn stays and keeps selling it)."
           - name: Lord's Heal
             text: "[[Roundtable Hold]] / [[Church of Vows]]: give the [[Two Fingers' Prayerbook]] (Fortified Manor, Leyndell, Royal Capital) to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]], then buy it for 8,000 runes."
             note: "FAI 20, 1 slot"
@@ -391,7 +391,7 @@ sections:
           - name: Lightning Fortification
             text: "[[Altus Plateau]]: sold by [[Brother Corhyn]] for 7,500 runes once he leaves the Roundtable Hold for the road north of the Altus Highway Junction grace."
             note: "FAI 10, 1 slot"
-            missable: "Lost if you light the [[Forge of the Giants]] before it appears in Corhyn's stock."
+            missable: "Buy it before you burn the Erdtree at the [[Forge of the Giants]], unless you have solved Goldmask's riddle (then Corhyn stays and keeps selling it)."
           - name: Divine Fortification
             text: "[[Weeping Peninsula]]: teardrop scarab on top of a moss-covered fallen stone structure a short way southwest of the [[Tombsward Ruins]]."
             note: "FAI 10, 1 slot"

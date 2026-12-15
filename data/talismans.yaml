@@ -22,7 +22,7 @@ sections:
         text: "[[Caelid]]: chest on top of the wooden siege tower next to the [[Impassable Greatbridge]] grace, in front of [[Redmane Castle]]."
       - name: "Arsenal Charm"
         text: "[[Roundtable Hold]]: gift from [[Nepheli Loux]]. Find her in [[Stormveil Castle]] near the Secluded Cell grace and talk until her dialogue repeats, defeat [[Godrick the Grafted]], then talk to her at the Hold."
-        missable: "Talk to Nepheli in Stormveil Castle before you defeat Godrick; if he dies first she does not give the charm at the Hold."
+        missable: "Talk to Nepheli in Stormveil Castle before you defeat Godrick, and do not talk to her at the Hold until Godrick is dead (she can be there early); otherwise she does not give the charm."
       - name: "Arsenal Charm +1"
         text: "[[Altus Tunnel]] ([[Altus Plateau]]): in the second cavern take the south tunnel to a wooden balcony over a pit. Drop onto the big root on the left and climb it to the upper balcony; corpse there."
       - name: "Assassin's Cerulean Dagger"

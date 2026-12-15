@@ -602,7 +602,7 @@ sections:
             tags: [npc, sorcery]
             get: ["Stars of Ruin"]
           - id: 7
-            text: "After Sellen's questline is finished on her side (help Sellen, not Witch-Hunter Jerren, at Raya Lucaria), return here: Lusat's body has left [[Lusat's Set]] (crown, robe, manchettes and the Old Sorcerer's Legwraps)."
+            text: "After Sellen's questline is finished on her side (help Sellen, not Witch-Hunter Jerren, at Raya Lucaria, and tell her about Lusat), return here: Lusat's body has left [[Lusat's Set]] (crown, robe, manchettes and the Old Sorcerer's Legwraps)."
             tags: [armor, npc]
             get: ["Lusat's Set"]
             missable: "Only on Sellen's side: if you side with Witch-Hunter Jerren the set never appears."

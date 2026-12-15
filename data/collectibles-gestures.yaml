@@ -64,7 +64,7 @@ sections:
       - name: Finger Snap
         wiki: Gestures
         text: "[[Church of Elleh]] (Limgrave): after hearing the strangely human howl at the [[Mistwood Ruins]], ask [[Merchant Kalé]] about it. You need it to recruit Blaidd against [[Bloodhound Knight Darriwil]]."
-        missable: "Kalé no longer teaches it if you reach the Altus Plateau without having heard the howl."
+        missable: "Kalé only teaches it if you heard the howl while Blaidd was still in the Mistwood. Blaidd leaves once you agree to serve Ranni, once you reach Redmane Castle after the Radahn Festival has begun, or once Radahn dies. If Kalé dies, the gesture is given automatically."
         note: "If Kalé dies before teaching it, the game gives you the gesture automatically."
       - name: Rallying Cry
         wiki: Gestures
@@ -162,7 +162,7 @@ sections:
       - name: Sitting Sideways
         wiki: Gestures
         text: "[[Stormhill Shack]]: talk to [[Roderika]] until she teaches it."
-        note: "Not missable: if she has already moved to the Roundtable Hold, she teaches it the first time you speak to her there as spirit tuner."
+        missable: "If you miss it at the shack, she teaches it at the Roundtable Hold the first time you speak to her after she becomes a spirit tuner (persuade Hewg). Lost if neither happens before you burn the Erdtree at the Forge of the Giants, or if she dies."
       - name: Dejection
         wiki: Gestures
         text: "Known from the start of the game."

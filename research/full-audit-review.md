@@ -230,8 +230,9 @@ were left out; several apparent extra items turned out to be such leftovers.
   the table after his death and its contract and reward still work; a later letter only appears
   after Tanith has rewarded the previous contract in person. Eruption and Assassin's Gambit only
   need you to have joined (Bernahl or his bell bearing). Bernahl's drops, bell bearing included,
-  lie at the Warmaster's Shack if Rykard dies before you join. His Farum Azula invasion needs one
-  talk in the manor after Rykard, not his request. Patches does not vanish.
+  lie at the Warmaster's Shack if Rykard dies before you join. His Farum Azula invasion needs
+  either one talk in the manor after Rykard or his death (killed at the shack, or Rykard beaten
+  before you joined); his request is not needed. Patches does not vanish.
 - Jarburg attack: five rests or loads of the village after Jar-Bairn's poacher line; Alexander's
   Wailing Dunes dialogue is not involved.
 - Fia's set lies there after a plain reload. Iji adds the crest once you serve Ranni. Latenna's
@@ -280,9 +281,10 @@ were left out; several apparent extra items turned out to be such leftovers.
 - Whether both Mohgwyn Golden Seed spots pay out in one visit. The two pickups share one item and
   one flag and no script touches them; three guides say both can be taken without resting,
   travelling or dying in between. Only a play test can confirm it; kept as a note.
-- Thiollier's own triggers for leaving the Pillar Path Cross (Golden Hippopotamus, Church
-  District, Fissure Depths) were not found in the scripts; the only setter found is a counter of
-  rests after his post-charm talk. The checklist text there is still wiki-based.
+- The Ring of Miquella gesture copy for players without the pre-order is awarded by a flag no
+  script sets (it comes from the game program); its exact condition is undetermined.
+- The Nokstella Larval Tear warning (killing the hanging Silver Tear can leave the tear out of
+  reach) is physics, not script; kept as advice.
 - Everything here is read from files, not seen in play.
 
 ## Planned checks against the game files
@@ -309,13 +311,29 @@ folder (`gamedata/AGENT_BRIEF.md` describes them). Tick these off here as they a
    are no evidence; the upgrades, collectibles and walkthrough pages were not part of this check;
    shop rows 600000+ and 1600000+ (unlabelled, e.g. Longsword 600) are opened by no dialogue
    script found and were treated as unused.
-3. **All cut-off statements**: trace every `missable:` warning against the scripts (only the ones
-   the wikis disagreed on are done), and the reverse: items whose source can be lost for good but
-   are not marked missable. Expensive; subagent work (Opus or Sonnet, never Fable).
+3. **All cut-off statements** (done 2026-12-15): all 411 `missable:` warnings were traced
+   against the event and dialogue scripts by six Opus subagents (reports in the ignored folder
+   `gamedata/work/agent-cut/result-*.md`). About 290 were confirmed, about 110 were wrong or
+   incomplete, 5 undetermined. Every correction was re-read against the cited script lines (by
+   the main session or by a second Opus subagent) before it was applied. Main groups: Volcano
+   Manor (what must have happened before Rykard is Tanith's in-person reward, the Letter to
+   Patches/Bernahl, Diallos' second Hold talk, Rya's Amnion), Moore's three answers and what each
+   removes, Thiollier, Igon's Drake Hunt (Furled Finger, not the summon), the Hornsent Grandam
+   (Divine Beast Head), Hyetta/Edgar, Corhyn's Immutable Shield talk, and several warnings that
+   turned out not to be cut-offs (Sitting Sideways at the Hold, Gostoc's stone via his Bell
+   Bearing, altered Twinned armor, Finger Snap, mausoleum armor, Agheel and Nerijus).
+   The reverse direction was done for the six item tabs only: items whose only source is an NPC
+   or invader and that carry no warning were listed and reviewed (invaders Ghiza, Vyke, Okina,
+   Anastasia, Sanguine Noble, Leontiel have no cut-off; Shabriri appears regardless of Yura;
+   Count Ymir is invincible until his boss fight). Not done: a reverse check for collectibles and
+   upgrades, and losses caused by killing a friendly NPC outright, which are only noted where a
+   tracer came across them (Iji, Gowry, Millicent before Windmill Village).
 4. **Mutually exclusive rewards**: confirm from the scripts which items need a second journey.
 5. **Walkthrough links**: check that each step's `get:` item is really placed in that step's area.
-6. **Thiollier's leaving triggers** (Golden Hippopotamus, Church District, Fissure Depths): not
-   found in the scripts so far; the checklist text is still wiki-based.
+6. **Thiollier's leaving triggers** (done with check 3): the Golden Hippopotamus, the Church
+   District and the Fissure Depths have no script role. He leaves at a rest after you tell him
+   St. Trina's whereabouts, or after his "heading south" line, which follows a talk after the
+   charm broke plus two rests or reloads near him.
 
 ## Re-running the checks
 

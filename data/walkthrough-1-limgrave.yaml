@@ -17,7 +17,7 @@ intro: >-
   killing an NPC or merchant ends their questline (their shop can return through a Bell Bearing
   given to the Twin Maiden Husks, their quest rewards cannot); the Limgrave invader Recusant Henricus
   no longer appears once you have joined the Volcano Manor; let Mad Tongue Alberich finish his bow in the Roundtable Hold for Reverential Bow; collect
-  Bravo! from Varré's message at The First Step before meeting him at the Rose Church; never give
+  Bravo! from Varré's message at The First Step before he gives you the Pureblood Knight's Medal at the Rose Church; never give
   Seluvis's potion to Nepheli; and the Shadow of the Erdtree DLC only opens after Starscourge Radahn
   and Mohg, Lord of Blood are dead.
 sections:
@@ -452,7 +452,7 @@ sections:
             text: "In the Mistwood Ruins you hear a strange, almost human howl. Ride back to [[Merchant Kalé]] at the Church of Elleh and ask him about it: he teaches you [[Finger Snap]]."
             tags: [npc, gesture]
             get: ["Finger Snap"]
-            missable: "Hear the howl before Blaidd leaves the Mistwood (after the Radahn festival is announced and you have been to Redmane Castle, or once Radahn is dead). Finger Snap itself cannot be lost: if Kalé dies it is given automatically."
+            missable: "Hear the howl before Blaidd leaves the Mistwood (once you agree to serve Ranni, after the Radahn festival is announced and you have been to Redmane Castle, or once Radahn is dead). Finger Snap itself cannot be lost: if Kalé dies it is given automatically."
           - id: 5
             text: "Return to the north part of the Mistwood Ruins (do not wake the bear) and use Finger Snap: [[Blaidd]] appears. Talk to him; he sends you to the Forlorn Hound Evergaol. Then talk to Kalé once more."
             tags: [npc]
@@ -627,7 +627,7 @@ sections:
             text: "Talk to [[Roderika]] in the shack until her dialogue runs out: you get the [[Spirit Jellyfish Ashes]] and the [[Sitting Sideways]] gesture."
             tags: [npc, spirit, gesture]
             get: ["Spirit Jellyfish Ashes", "Sitting Sideways"]
-            missable: "Talk to her here before you defeat Godrick or rest at a grace in Liurnia, or she moves to the Roundtable Hold on her own. Nothing is lost by that: at the Hold she still offers the Spirit Jellyfish Ashes, and she gives Sitting Sideways the first time you speak to her as spirit tuner."
+            missable: "Talk to her here before you defeat Godrick or rest at a grace in Liurnia, or she moves to the Roundtable Hold on her own. Nothing is lost by that if she becomes a spirit tuner before you burn the Erdtree: at the Hold she still offers the Spirit Jellyfish Ashes, and she gives Sitting Sideways the first time you speak to her as spirit tuner."
           - id: 3
             text: "On the front of the shack, a corpse at the top of the little wooden stairs holds a [[Stonesword Key]]."
             tags: [key]
@@ -1390,7 +1390,7 @@ sections:
           - id: 3
             text: "In a small side room on the way toward the main gate, talk to [[Nepheli Loux]] until her dialogue runs out: her summon sign appears at Godrick's fog."
             tags: [npc, missable]
-            missable: "Talk to her before you defeat Godrick: otherwise she does not give you the [[Arsenal Charm]] at the Roundtable Hold."
+            missable: "Talk to her before you defeat Godrick, and do not talk to her at the Roundtable Hold until Godrick is dead (she can be there early): otherwise she does not give you the [[Arsenal Charm]]."
           - id: 4
             text: "From the Secluded Cell grace, go back through the tunnel to the wooden platform where the Kukri lie, jump to the ledge on the north-east wall and through the window: in a room full of Commoners beyond, the [[Manor Towershield]] stands next to the stairs."
             tags: [weapon]

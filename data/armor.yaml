@@ -362,8 +362,7 @@ sections:
           - name: Eccentric's Armor
           - name: Eccentric's Manchettes
           - name: Eccentric's Breeches
-        missable: "Quest-locked: Jerren drops the set from the Witchbane Ruins stage of [[Sorceress Sellen]]'s questline onwards (after Radahn is defeated and Sellen has given you her Primal Glintstone)."
-        note: "The hood also has an (Altered) version."
+        note: "Not missable: Jerren drops the set whenever you kill him, also earlier at [[Redmane Castle]] (before the Radahn Festival, or after Radahn in the church). Killing him before the library fight puts Sellen's questline on her side. The hood also has an (Altered) version."
 
       - name: Elden Lord Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Godfrey, First Elden Lord]] (Hoarah Loux) in Leyndell, Ashen Capital."
@@ -741,7 +740,7 @@ sections:
           - name: Lusat's Manchettes
           - name: Old Sorcerer's Legwraps
             note: "Also serves as the legs of Azur's Glintstone Set."
-        missable: "Only if you side with Sellen; siding with [[Witch-Hunter Jerren]] means you never get it."
+        missable: "Only if you side with Sellen and have told her where Lusat is (at the Waypoint Ruins or later in the library); siding with [[Witch-Hunter Jerren]] means you never get it."
 
       - name: Malenia's Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Malenia, Blade of Miquella]] (helm, gauntlet, greaves 12,000 runes each; armor 20,000)."
@@ -891,7 +890,7 @@ sections:
           - name: Omen Armor
           - name: Omen Gauntlets
           - name: Omen Greaves
-        missable: "If you kill him after the potion and leave or reload before looting, the body (and the set) disappears."
+        missable: "After the potion, bring him down before you leave or reload: after a reload he is gone without the set. Once he is down, the set waits at his spot even after a reload."
 
       - name: Omenkiller Set
         text: "Two different [[Omenkiller]]s:"
@@ -1029,7 +1028,7 @@ sections:
           - name: Twinsage Glintstone Crown
             text: "Guaranteed drop from a [[Crystal Crab]] on the balcony/scaffolding near the [[Church of the Cuckoo]] grace (reach it over the rooftops left of the Debate Parlor, or by the ladder at that grace)."
           - name: Witch's Glintstone Crown
-            text: "Reward at the end of [[Sorceress Sellen]]'s questline: lying next to Sellen in the academy's Grand Library if you side with her, or dropped by her if you side with [[Witch-Hunter Jerren]]."
+            text: "Reward at the end of [[Sorceress Sellen]]'s questline: lying next to Sellen in the academy's Grand Library if you side with her (once you have told her about [[Master Lusat]] and reloaded), or dropped by her if you side with [[Witch-Hunter Jerren]]."
           - name: Raya Lucarian Robe
             text: "Enemy drop from [[Glintstone Sorcerer]]s and Twinsage Sorcerers in the academy."
           - name: Sorcerer Manchettes
@@ -1176,7 +1175,7 @@ sections:
           - name: Twinned Armor
           - name: Twinned Gauntlets
           - name: Twinned Greaves
-        note: "Optional in [[Fia]]'s questline: [[D's Twin Brother|D's twin brother]], on the balcony outside the Valiant Gargoyles' arena at the Siofra Aqueduct ([[Nokron, Eternal City]]), takes the whole unaltered set. You get it back in [[Deeproot Depths]]: once Fia has given you the [[Mending Rune of the Death-Prince]] he stands over her body; reload and the set lies there with the [[Inseparable Sword]]. If you got the set by killing D yourself, the brother instead turns hostile on the next reload and drops both when killed. The armor also has an (Altered) version."
+        note: "Optional in [[Fia]]'s questline: [[D's Twin Brother|D's twin brother]], on the balcony outside the Valiant Gargoyles' arena at the Siofra Aqueduct ([[Nokron, Eternal City]]), takes the whole set (the armor may be altered). You get it back in [[Deeproot Depths]]: once Fia has given you the [[Mending Rune of the Death-Prince]] he stands over her body; reload and the set lies there with the [[Inseparable Sword]]. If you got the set by killing D yourself, the brother instead turns hostile on the next reload and drops both when killed. The armor also has an (Altered) version."
 
       - name: Vagabond Knight Set
         text: "Starting gear of the [[Vagabond]] class. Any class can buy it from the [[Hermit Merchant]] in the eastern [[Mountaintops of the Giants]] (helm, gauntlets and greaves 1,000 runes each; armor 1,500)."
@@ -1538,7 +1537,7 @@ sections:
     items:
       - name: Golden Order Set
         text: "[[Leyndell, Royal Capital]]: dropped by [[The Noble Broken Mask]], who invades after you cast [[Law of Regression]] at the Radagon statue (west lift down from the [[Erdtree Sanctuary]]). He also drops the [[Golden Order Flail]]."
-        missable: "Fight him before you tell Goldmask what the statue revealed, and before Maliketh: he does not appear once Goldmask's quest has moved on or Leyndell has become the Ashen Capital."
+        missable: "Fight him before Maliketh: he only invades in Leyndell, Royal Capital, and does not appear once it has become the Ashen Capital. Telling Goldmask what the statue revealed does not remove him."
         note: "wiki.gg calls it the Broken Mask's Set. The tattoos raise Faith: chest +2, arm +1, leg +1."
         parts:
           - name: Broken Gold Mask
@@ -1615,7 +1614,7 @@ sections:
 
       - name: Iji's Mirrorhelm
         text: "[[Liurnia of the Lakes]]: after Blaidd turns on you in [[Ranni]]'s questline, talk to [[War Counselor Iji]] at the [[Road to the Manor]] grace, then come back; his body lies by his anvil with the helm and [[Iji's Bell Bearing]]."
-        missable: "Quest-locked: needs Ranni's questline to reach Blaidd's confrontation."
+        missable: "Quest-locked: needs Ranni's questline to reach Blaidd's confrontation. Killing Iji yourself loses the helm and his Bell Bearing; he drops nothing."
 
       - name: Imp Head (Cat)
         text: "Rare enemy drop (0.5%) from cat-headed imps in catacombs, e.g. [[Murkwater Catacombs]] and [[Impaler's Catacombs]]."

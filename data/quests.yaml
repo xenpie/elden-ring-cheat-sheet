@@ -20,7 +20,7 @@ sections:
         text: "After you have spoken to [[Finger Reader Enia]] at the Roundtable Hold with a Great Rune, Varré is gone from The First Step. Touch the glowing message he left on the spot for the Bravo! gesture."
         tags: [npc, gesture, missable]
         get: ["Bravo!"]
-        missable: "The message is only there until you talk to Varré at the Rose Church."
+        missable: "The message is gone once Varré has given you the Pureblood Knight's Medal at the [[Rose Church]], or if he is hostile or dead."
       - id: 4
         text: "[[Liurnia of the Lakes]], [[Rose Church]] (south-west of the lake, near the Fallen Ruins of the Lake grace): talk to Varré. When he asks about the Two Fingers, answer that they didn't seem right. Exhaust his dialogue to get five Festering Bloody Fingers."
         tags: [npc, key]
@@ -86,12 +86,12 @@ sections:
       - id: 1
         text: "[[Limgrave]], [[Mistwood Ruins]]: go to the ruins in the Mistwood and listen for a howl that sounds human."
         tags: [npc, missable]
-        missable: "Hear the howl while Blaidd is still in the Mistwood: he leaves once Radahn's festival has been announced (reaching the Altus Plateau does that) and you have been to Redmane Castle, or once Radahn is dead. Finger Snap itself cannot be lost: if Kalé dies it is given automatically."
+        missable: "Hear the howl while Blaidd is still in the Mistwood: he leaves once you agree to serve Ranni, once Radahn's festival has been announced (reaching the Altus Plateau does that) and you have been to Redmane Castle, or once Radahn is dead. Finger Snap itself cannot be lost: if Kalé dies it is given automatically."
       - id: 2
         text: "[[Church of Elleh]]: ask [[Merchant Kalé]] about the howling in the Mistwood to get the Finger Snap gesture. Next step: the Blaidd section."
         tags: [npc, gesture, missable]
         get: ["Finger Snap"]
-        missable: "Lost if Kalé dies before you ask him, or if you reach the Altus Plateau without having heard the howl at the Mistwood Ruins."
+        missable: "Kalé only teaches it if you heard the howl while Blaidd was still in the Mistwood (see step 1 for when he leaves). If Kalé dies, the gesture is given automatically."
 
   - id: blaidd
     title: Blaidd
@@ -108,7 +108,7 @@ sections:
       - id: 3
         text: "Talk to Blaidd outside the evergaol for a [[Somber Smithing Stone [2]]]. Talk to him again until he mentions the smith [[War Counselor Iji|Iji]]: tell Iji \"Blaidd sent me\" in Liurnia and he sells the [[Carian Filigreed Crest]]. His story continues in the Siofra River (Ranni section)."
         tags: [npc, missable]
-        missable: "Blaidd leaves Limgrave once Ranni's quest has sent him to the Siofra River or the Radahn Festival has started (first Altus Plateau or Mt. Gelmir grace): the Mistwood meeting, his help against Darriwil and this stone are skipped then."
+        missable: "Blaidd leaves Limgrave once you agree to serve Ranni (he goes to the Siofra River), once you reach Redmane Castle after the Radahn Festival has begun, or once Radahn dies: the Mistwood meeting, his help against Darriwil and this stone are skipped then."
 
   - id: boc
     title: Boc the Seamster
@@ -389,13 +389,13 @@ sections:
   - id: roderika-hewg
     title: Roderika & Smithing Master Hewg
     wiki: Roderika
-    note: "Roderika starts in the [[Stormhill Shack]] in Limgrave. Rewards: the Sitting Sideways and Curtsy gestures, [[Spirit Jellyfish Ashes]], a [[Golden Seed]], the [[Crimson Hood]] and spirit-ash upgrades at the Roundtable Hold. Being a Spirit Tuner also matters for [[Nepheli Loux]]. Talk to her in the shack before defeating Godrick or resting at a grace in Liurnia: after that she moves to the Hold on her own and you lose the Sitting Sideways gesture (she still hands over the Spirit Jellyfish Ashes at the Hold, and the Golden Seed is then left in the shack)."
+    note: "Roderika starts in the [[Stormhill Shack]] in Limgrave. Rewards: the Sitting Sideways and Curtsy gestures, [[Spirit Jellyfish Ashes]], a [[Golden Seed]], the [[Crimson Hood]] and spirit-ash upgrades at the Roundtable Hold. Being a Spirit Tuner also matters for [[Nepheli Loux]]. Talk to her in the shack before defeating Godrick or resting at a grace in Liurnia: after that she moves to the Hold on her own (she still teaches Sitting Sideways and hands over the Spirit Jellyfish Ashes at the Hold once she is a spirit tuner, until you burn the Erdtree, and the Golden Seed is then left in the shack)."
     items:
       - id: 1
         text: "[[Stormhill Shack]]: exhaust [[Roderika]]'s dialogue to get the Sitting Sideways gesture and the [[Spirit Jellyfish Ashes]]."
         tags: [npc, gesture, spirit, missable]
         get: ["Sitting Sideways", "Spirit Jellyfish Ashes"]
-        missable: "If you defeat Godrick or rest at a Liurnia grace first, she moves to the Roundtable Hold on her own. The gesture is not lost (she teaches it the first time you speak to her as spirit tuner) and she still offers the Spirit Jellyfish Ashes there, but only until the Erdtree is burned."
+        missable: "If you defeat Godrick or rest at a Liurnia grace first, she moves to the Roundtable Hold on her own. The gesture is not lost (she teaches it the first time you speak to her as spirit tuner) and she still offers the Spirit Jellyfish Ashes there, but only until you burn the Erdtree at the Forge of the Giants."
       - id: 2
         text: "[[Stormveil Castle]]: in a side room off the hall with the [[Grafted Scion]], pick up the [[Chrysalids' Memento]] from the pile of corpses. Give it to Roderika in the shack. She moves to the Roundtable Hold and gives you a [[Golden Seed]] when you talk to her there."
         tags: [npc, key, upgrade]
@@ -485,7 +485,7 @@ sections:
       - id: 1
         text: "[[Stormveil Castle]], chapel past the Rampart Tower grace: talk to [[Sorcerer Rogier|Rogier]] at the altar."
         tags: [npc, missable]
-        missable: "Talk to him here before you touch his bloodstain under the castle (step 2) or defeat Godrick; either one makes him leave."
+        missable: "Talk to him here before you defeat Godrick. After your first talk, going down to his bloodstain under the castle (step 2) also makes him leave."
       - id: 2
         text: "Under the castle (from the Liftside Chamber grace): defeat the [[Ulcerated Tree Spirit]] and touch the bloodstain in front of the rotting face beyond it to watch a memory."
         tags: [npc, elite]
@@ -503,7 +503,7 @@ sections:
       - id: 6
         text: "Give Rogier the Black Knifeprint. Optional: [[Fia]] now has an \"About Rogier\" topic that gives a [[Sacrificial Twig]]. Reload and talk to Rogier again: he asks you to look into Ranni at [[Ranni's Rise]] (Three Sisters, north-west Liurnia)."
         tags: [npc, talisman, missable]
-        missable: "Give him the Knifeprint before you first talk to Ranni at Ranni's Rise. If you join her first, the rejection steps below are skipped: Rogier falls asleep and dies anyway, and his set, bell bearing and letter (see step 3) are still left at his spot."
+        missable: "Give him the Knifeprint before you agree to serve Ranni at Ranni's Rise. If you serve her first, the rejection steps below are skipped: Rogier falls asleep and dies anyway, and his set, bell bearing and letter (see step 3) are still left at his spot."
       - id: 7
         text: "Talk to Ranni at the top of Ranni's Rise: she sends you away. Tell Rogier; he suggests you enter her service. Go back and join Ranni (Ranni section)."
         tags: [npc]
@@ -516,7 +516,7 @@ sections:
   - id: nepheli-loux
     title: Nepheli Loux
     wiki: Nepheli Loux
-    note: "First met in [[Stormveil Castle]] near the Liftside Chamber. Prerequisites: [[Roderika]] must already be a Spirit Tuner (Roderika section, step 4) before you give Nepheli The Stormhawk King (step 8). Rewards: [[Arsenal Charm]], an [[Ancient Dragon Smithing Stone]], plus a second one sold by [[Gatekeeper Gostoc|Gostoc]]. [[Kenneth Haight]] is not required. **Fails if**: you rest at the Forge of the Giants grace before finishing the Omenkiller step and her Roundtable dialogue, Maliketh dies before you give her The Stormhawk King, or you give her [[Preceptor Seluvis|Seluvis]]'s potion (that ends her quest with a puppet instead). Do not kill Gostoc either: the stone he sells is then lost, and the sources disagree on whether her quest still finishes."
+    note: "First met in [[Stormveil Castle]] near the Liftside Chamber. Prerequisites: [[Roderika]] must already be a Spirit Tuner (Roderika section, step 4) before you give Nepheli The Stormhawk King (step 8). Rewards: [[Arsenal Charm]], an [[Ancient Dragon Smithing Stone]], plus a second one sold by [[Gatekeeper Gostoc|Gostoc]]. [[Kenneth Haight]] is not required. **Fails if**: you rest at the Forge of the Giants grace before finishing the Omenkiller step and her Roundtable dialogue, Maliketh dies before you give her The Stormhawk King, or you give her [[Preceptor Seluvis|Seluvis]]'s potion (that ends her quest with a puppet instead). Do not kill Gostoc before you have spoken to him in the throne room, or the stone he sells is lost (her quest itself still finishes)."
     items:
       - id: 1
         text: "Roundtable Hold: exhaust [[Sir Gideon Ofnir, the All-Knowing|Gideon]]'s dialogue so that he moves into his study."
@@ -524,7 +524,7 @@ sections:
       - id: 2
         text: "[[Stormveil Castle]], past the first two Stormhawks on the way from the Liftside Chamber to the Secluded Cell: talk to [[Nepheli Loux|Nepheli]] in a small room. Her summon sign then appears outside Godrick's fog gate."
         tags: [npc, missable]
-        missable: "Talk to her before defeating Godrick, or she does not give the Arsenal Charm."
+        missable: "Talk to her here before defeating Godrick, and do not talk to her at the Roundtable Hold until Godrick is dead (she can be there early), or she does not give the Arsenal Charm."
       - id: 3
         text: "After Godrick, she stands outside Gideon's study in the Roundtable Hold. Talk to her for the [[Arsenal Charm]]."
         tags: [npc, talisman]
@@ -597,7 +597,7 @@ sections:
         text: "Roundtable Hold: try to talk to [[Ensha of the Royal Remains|Ensha]] to get the What Do You Want? gesture."
         tags: [npc, gesture, missable]
         get: ["What Do You Want?"]
-        missable: "Talk to him before you pick up either half of the Haligtree Secret Medallion: after that he only appears as an invader."
+        missable: "Lost once Ensha has invaded and been defeated (that follows picking up either half of the Haligtree Secret Medallion), or once you burn the Erdtree at the Forge of the Giants."
       - id: 2
         text: "Pick up either half of the Haligtree Secret Medallion (Albus or Castle Sol, see Latenna & Albus). The next time you travel to the Hold, Ensha invades. Defeat him for the [[Clinging Bone]]."
         tags: [npc, invader, weapon, missable]
@@ -656,10 +656,10 @@ sections:
         missable: "Must be done before resting at the Forge of the Giants grace."
       - id: 10
         tp: true
-        text: "Tarnished Pack: the moment the statue changes, [[The Noble Broken Mask]] invades. Defeat him for the [[Golden Order Flail]] and the [[Golden Order Set]] before you tell Goldmask what the statue revealed."
+        text: "Tarnished Pack: the moment the statue changes, [[The Noble Broken Mask]] invades. Defeat him for the [[Golden Order Flail]] and the [[Golden Order Set]]."
         tags: [npc, invader, weapon, armor, missable]
         get: ["Golden Order Flail", "Golden Order Set"]
-        missable: "He does not appear once Goldmask's quest has moved past the riddle or Leyndell has become the Ashen Capital."
+        missable: "He does not appear once Leyndell has become the Ashen Capital (after Maliketh). Telling Goldmask what the statue revealed does not remove him."
       - id: 7
         text: "[[Mountaintops of the Giants]]: they move to the bridge south of the [[Stargazers' Ruins]]. Exhaust their dialogue. Optional: offering Corhyn the Tonic of Forgetfulness (from Tanith) changes his ending; he refuses it but keeps waiting there."
         tags: [npc]
@@ -690,7 +690,7 @@ sections:
         tags: [npc, key]
         get: ["Sellian Sealbreaker"]
       - id: 4
-        text: "[[Caelid]], [[Sellia Hideaway]]: open the sealed tunnel with the Sealbreaker and take [[Stars of Ruin]] from [[Primeval Sorcerer Lusat]]. Telling Sellen \"Lusat's location\" gives [[Starlight Shards]]; you can keep this for later."
+        text: "[[Caelid]], [[Sellia Hideaway]]: open the sealed tunnel with the Sealbreaker and take [[Stars of Ruin]] from [[Primeval Sorcerer Lusat]]. Telling Sellen \"Lusat's location\" gives [[Starlight Shards]]; you can keep this for later, but on her side the [[Witch's Glintstone Crown]] and [[Lusat's Set]] need it."
         tags: [npc, sorcery]
         get: ["Stars of Ruin"]
       - id: 5
@@ -708,7 +708,7 @@ sections:
         text: "[[Three Sisters]]: in the ruin north-east of Ranni's Rise, roll into or hit the floor to reveal stairs down to a puppet cellar. Pass the illusory wall at the far end and put the Primal Glintstone into the Sellen puppet."
         tags: [npc]
       - id: 9
-        text: "Choice A (Sellen): outside the [[Raya Lucaria Grand Library]] door, use the gold sign and help Sellen kill Witch-Hunter Jerren. You get the [[Eccentric Set]]. Talk to Sellen in the library for the [[Glintstone Kris]] (and the Starlight Shards if you have not told her about Lusat); she now also sells [[Shard Spiral]] (8,000 runes), which is only available on this branch."
+        text: "Choice A (Sellen): outside the [[Raya Lucaria Grand Library]] door, use the gold sign and help Sellen kill Witch-Hunter Jerren. You get the [[Eccentric Set]]. Talk to Sellen in the library for the [[Glintstone Kris]] (and tell her about Lusat here for the Starlight Shards if you have not yet; step 10 needs it); she now also sells [[Shard Spiral]] (8,000 runes), which is only available on this branch."
         tags: [npc, invader, armor, weapon, sorcery, missable]
         get: ["Eccentric Set", "Glintstone Kris", "Shard Spiral"]
         missable: "Choosing the red sign (step 11) loses this branch: no Glintstone Kris, Shard Spiral or Azur and Lusat sets in this playthrough."
@@ -720,7 +720,7 @@ sections:
         text: "Choice B (Jerren): use the red sign instead and help Jerren kill Sellen. You get the [[Witch's Glintstone Crown]] and [[Sellen's Bell Bearing]]; Jerren, just outside the room, gives you an [[Ancient Dragon Smithing Stone]]; after that you can kill him for the [[Eccentric Set]]."
         tags: [npc, invader, armor, bell, smithing, missable]
         get: ["Witch's Glintstone Crown", "Sellen's Bell Bearing", "Ancient Dragon Smithing Stone (Witch-Hunter Jerren)"]
-        missable: "Choosing the gold sign (step 9) loses this branch."
+        missable: "Choosing the gold sign (step 9) loses Sellen's Bell Bearing and Jerren's Ancient Dragon Smithing Stone (the Witch's Glintstone Crown is also found on Sellen's side, step 10)."
 
   - id: thops
     title: Sorcerer Thops
@@ -973,7 +973,7 @@ sections:
         text: "Before Radahn is defeated: ask Seluvis about Nokron to get [[Seluvis's Introduction]]. Show the introduction to [[Sorceress Sellen|Sellen]], then report to Blaidd in Siofra. This starts the Radahn Festival."
         tags: [npc, key, missable]
         get: ["Seluvis's Introduction"]
-        missable: "Seluvis only hands out the introduction before Radahn is defeated."
+        missable: "Seluvis only hands out the introduction once Blaidd in the Siofra River has suggested asking him (step 6); Blaidd leaves the river once Radahn is dead, but after his hint Radahn's death does not remove the offer. Seluvis dies once Ranni gets the Fingerslayer Blade or his Amber Draught."
         note: "The festival also starts when you touch a grace on the Altus Plateau or Mt. Gelmir; this step is optional."
       - id: 8
         text: "Seluvis's Potion: give it to [[Nepheli Loux]] (at the Roundtable Hold after her Omenkiller step), to the [[Dung Eater]] (tied up in his cell, see the Dung Eater section) or to [[Sir Gideon Ofnir, the All-Knowing|Gideon]]. Then talk to Seluvis and exhaust his dialogue; his sorcery shop opens."
@@ -1180,7 +1180,7 @@ sections:
         text: "Give the body Seedbed Curses until he has five in total. You get the [[Mending Rune of the Fell Curse]]. Reload and pick up the [[Omen Set]] where he was."
         tags: [npc, key, armor, missable]
         get: ["Mending Rune of the Fell Curse", "Omen Set"]
-        missable: "Giving him Seluvis's Potion instead ends the quest (no mending rune), though Seluvis then sells the Dung Eater Puppet. On that branch kill him once he has gone quiet, before you leave or reload, to still get the Omen Set."
+        missable: "Giving him Seluvis's Potion instead ends the quest (no mending rune), though Seluvis then sells the Dung Eater Puppet. On that branch kill him once he has gone quiet, before you leave or reload, to still get the Omen Set (it then waits at his spot until you take it)."
 
   - id: great-jar
     title: The Great-Jar
