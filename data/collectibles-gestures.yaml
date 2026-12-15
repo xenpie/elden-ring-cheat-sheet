@@ -64,15 +64,14 @@ sections:
       - name: Finger Snap
         wiki: Gestures
         text: "[[Church of Elleh]] (Limgrave): after hearing the strangely human howl at the [[Mistwood Ruins]], ask [[Merchant Kalé]] about it. You need it to recruit Blaidd against [[Bloodhound Knight Darriwil]]."
-        missable: "Lost if Kalé dies first, or if you reach the Altus Plateau without having heard the howl."
-        verify: "wiki.gg says killing Kalé loses the gesture; Fextralife lists Finger Snap among his drops when he is killed."
+        missable: "Kalé no longer teaches it if you reach the Altus Plateau without having heard the howl."
+        note: "If Kalé dies before teaching it, the game gives you the gesture automatically."
       - name: Rallying Cry
         wiki: Gestures
         text: "Known from the start of the game."
       - name: Heartening Cry
         wiki: Gestures
         text: "[[Redmane Castle]] (Caelid): talk to [[Witch-Hunter Jerren]] on the podium when the Radahn Festival begins, before the Radahn fight, and stay until he has finished speaking after the cutscene."
-        verify: "Probably lost if you defeat Starscourge Radahn without hearing Jerren's festival speech, but neither wiki states it."
       - name: Bow
         wiki: Gestures
         text: "Known from the start of the game."

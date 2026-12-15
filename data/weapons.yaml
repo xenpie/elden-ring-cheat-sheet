@@ -52,9 +52,7 @@ sections:
       - name: "Reduvia"
         tags: [somber]
         text: "[[Limgrave]]: dropped by the NPC invader [[Bloody Finger Nerijus]], who invades on the riverbed below the bridge near [[Murkwater Cave]] (north-east of Lake Agheel)."
-        missable: "The invasion may stop appearing once all major Limgrave bosses ([[Tree Sentinel]], [[Flying Dragon Agheel]], [[Mad Pumpkin Head]], [[Tibia Mariner]] and [[Margit, the Fell Omen]]) are dead: trigger it before the last of them."
         note: "[[Bloody Finger Hunter Yura]] joins this fight; afterwards talk to him under the next bridge further up the ravine to continue his questline."
-        verify: "Only wiki.gg's Reduvia page states this for Nerijus; Fextralife says the same of Recusant Henricus ('as with most invader NPCs') but not on its Nerijus page, and wiki.gg's Henricus page words it in the past tense, so it may have been patched out."
       - name: "Scorpion's Stinger"
         tags: [somber]
         text: "[[Lake of Rot]]: in a chest in the small shrine at the bottom of the [[Grand Cloister]], west of the Grand Cloister grace; a large group of [[Kindred of Rot]] guards it."

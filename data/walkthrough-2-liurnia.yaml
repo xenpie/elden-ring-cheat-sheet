@@ -339,11 +339,10 @@ sections:
         note: "North of the south-western Minor Erdtree."
         items:
           - id: 1
-            text: "Touch the [[Revenger's Shack]] grace: [[Edgar the Revenger]] invades (only after you met Edgar at Irina's body in Weeping Peninsula). Defeat him: [[Banished Knight's Halberd]] +8, a [[Shabriri Grape]] for Hyetta, a Furlcalling Finger Remedy and Raw Meat Dumplings. The halberd comes with [[Ash of War: Spinning Strikes]] on it."
+            text: "Touch the [[Revenger's Shack]] grace: [[Edgar the Revenger]] invades (only once you have either spoken to Edgar at Irina's body in Weeping Peninsula or given Hyetta her first Shabriri Grape). Defeat him: [[Banished Knight's Halberd]] +8, a [[Shabriri Grape]] for Hyetta, a Furlcalling Finger Remedy and Raw Meat Dumplings. The halberd comes with [[Ash of War: Spinning Strikes]] on it."
             tags: [npc, invader, weapon, aow]
             get: ["Banished Knight's Halberd", "Ash of War: Spinning Strikes", "Shabriri Grape (Edgar the Revenger)"]
             missable: "Edgar does not invade if you already killed him in the Weeping Peninsula (his halberd and grape then drop there, the grape after a reload). Killing Irina yourself removes Hyetta, who needs this grape."
-            verify: "Fextralife describes Edgar invading here even before the Castle Morne boss is dead; whether meeting him at Irina's body first is really required is unconfirmed."
 
       - id: liurnia-cuckoos-evergaol
         title: Cuckoo's Evergaol
@@ -936,12 +935,11 @@ sections:
         title: Main Academy Gate
         items:
           - id: 1
-            text: "Rest at [[Main Academy Gate]]. Walk north along the bridge past the seal: if you beat [[Bloody Finger Nerijus]] by Murkwater Cave in Limgrave and talked to [[Bloody Finger Hunter Yura]] afterwards, his red sign is here. Use it and defeat the [[Bloody Finger Ravenmount Assassin]] (Rune Arc, Furlcalling Finger Remedy); back in your world you receive [[Ash of War: Raptor of the Mists]] and Yura gives you a Smithing Stone [5]."
+            text: "Rest at [[Main Academy Gate]]. Walk north along the bridge past the seal: if you have spoken to [[Bloody Finger Hunter Yura]] anywhere in Limgrave (Nerijus need not be dead), his red sign is here. Use it and defeat the [[Bloody Finger Ravenmount Assassin]] (Rune Arc, Furlcalling Finger Remedy); back in your world you receive [[Ash of War: Raptor of the Mists]] and Yura gives you a Smithing Stone [5]."
             tags: [npc, invader, aow, missable]
             get: ["Ash of War: Raptor of the Mists"]
             missable: "Use the sign while Yura is alive: he dies at the Second Church of Marika (Altus Plateau), and his quest is locked for good once you reach the Mountaintops of the Giants."
             note: "Yura next waits at the Second Church of Marika on the Altus Plateau."
-            verify: "wiki.gg says the sign only appears once you have talked to Yura after Nerijus is dead; Fextralife says speaking to him once anywhere in Limgrave is enough."
           - id: 2
             text: "At the north end of that bridge, under a golden sapling: [[Golden Seed]]."
             tags: [upgrade]

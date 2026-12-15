@@ -224,11 +224,47 @@ were left out; several apparent extra items turned out to be such leftovers.
   Headband guaranteed from the one shaman, Ancient Dragons' Lightning Strike 10,000, Silver Grooved
   Shield 2,000; Comet is in a chest; the second Mohgwyn Stonesword Key exists.
 
-**Not answerable from tables and placements alone**
+**Settled from the event and dialogue scripts**
+
+- Volcano Manor: the manor cannot be joined after Rykard dies. A letter that has appeared stays on
+  the table after his death and its contract and reward still work; a later letter only appears
+  after Tanith has rewarded the previous contract in person. Eruption and Assassin's Gambit only
+  need you to have joined (Bernahl or his bell bearing). Bernahl's drops, bell bearing included,
+  lie at the Warmaster's Shack if Rykard dies before you join. His Farum Azula invasion needs one
+  talk in the manor after Rykard, not his request. Patches does not vanish.
+- Jarburg attack: five rests or loads of the village after Jar-Bairn's poacher line; Alexander's
+  Wailing Dunes dialogue is not involved.
+- Fia's set lies there after a plain reload. Iji adds the crest once you serve Ranni. Latenna's
+  Apostate Derelict step is lost if the left medallion half is taken first. Pest Threads needs the
+  prosthesis given. Spirit Jellyfish Ashes are lost when the Erdtree is burned. Blaidd's message
+  at the Mistwood Ruins exists. Varré's sign survives Mohg; Morgott's rune can still be restored
+  after Maliketh. Blaidd's gear is placed at Ranni's Rise even if he was killed earlier.
+  Millicent's signs unlock with the prosthesis.
+- Mausoleum escorts: only the Weeping Peninsula and Deeproot Depths escorts are removed when their
+  mausoleum falls. Seven Walking Mausoleums, five with a bell; the two bell-less ones cannot copy
+  the two newest remembrances.
+- Placements: Shield of Night is a second pickup; Funereal Night lies east-south-east of the Outer
+  Wall Battleground grace; the Errant Sorcerer house is at the north-west end and holds the altered
+  robe; the Iris of Occultation tree spirit is the northern one; no Horned Warrior guards the Rauh
+  West altar; the Charo Tibia Mariner has no boss health bar.
+- Shadow of the Erdtree: burning the Sealing Tree changes no quest. The cut-off for Dane, Freyja
+  and the Golden Lion Shield is accepting the summons to fight Leda's group in Enir-Ilim. Dane's
+  Hat only comes from the duel. Moore's Bell Bearing appears at Main Gate Cross after an invasion
+  kill. Jolán has a sign at the Cerulean Coast dragon. Count Ymir takes no scrolls; the Grand
+  Altar only offers DLC incantations.
+- Base game NPCs: Finger Snap is awarded automatically if Kalé dies. Killing Gostoc does not fail
+  Nepheli's quest. Ensha's cut-off is burning the Erdtree. Nerijus and Henricus have no
+  Limgrave-boss condition. The Margit commoner has no cut-off. Yura's academy sign needs one talk
+  in Limgrave. Edgar's invasion also unlocks through Hyetta's first grape. Rogier's Letter needs
+  the "About D" talk.
+
+**Still open**
 
 - Achievement names (they are not in the game files).
-- Quest cut-offs that depend on dialogue scripts (Ensha, Blaidd, Latenna, Kenneth Haight, the Red
-  Letter, Gostoc and Nepheli, Rogier, Freyja, Moore, Dane): these need the talk scripts decoded.
+- Whether both Mohgwyn Golden Seed spots pay out in one visit (the data neither blocks nor
+  confirms it; kept as a note).
+- The exact spot of the sealed spiritspring to Scaduview Cross (one `verify:` flag left).
+- Compass directions inside dungeons rest on the assumption that dungeon maps are not rotated.
 
 ## Re-running the checks
 

@@ -107,8 +107,7 @@ sections:
             text: "[[Merchant Kalé]]: buy the [[Crafting Kit]] (300), [[Telescope]] (500) and [[Torch]] (200), plus [[Nomadic Warrior's Cookbook [1]]], [[Nomadic Warrior's Cookbook [2]]], [[Missionary's Cookbook [1]]], the [[Large Leather Shield]] and four pieces of the [[Chain Set]]: Chain Coif, Chain Armor, Gauntlets and Chain Leggings (4,500 for all four). He also sells three [[Cracked Pot|Cracked Pots]] (300 each)."
             tags: [npc, key, cookbook, weapon, armor]
             get: ["Crafting Kit", "Telescope", "Torch", "Nomadic Warrior's Cookbook [1]", "Nomadic Warrior's Cookbook [2]", "Missionary's Cookbook [1]", "Large Leather Shield", "Chain Coif", "Chain Armor", "Gauntlets", "Chain Leggings", "Cracked Pot (Merchant Kalé 1)", "Cracked Pot (Merchant Kalé 2)", "Cracked Pot (Merchant Kalé 3)"]
-            missable: "Killing Kalé gives Kalé's Bell Bearing, but you need him alive to learn Finger Snap for Blaidd's questline."
-            verify: "wiki.gg says Finger Snap is lost if Kalé dies before teaching it; Fextralife lists the gesture among his drops when he is killed."
+            note: "Killing Kalé gives Kalé's Bell Bearing; if he had not taught you Finger Snap yet, you receive the gesture automatically."
           - id: 2
             text: "Defeat the [[Tree Sentinel]] patrolling on horseback south of the church: drops the [[Golden Halberd]]."
             tags: [boss, weapon]
@@ -118,8 +117,7 @@ sections:
             text: "Optional, end of playthrough only: kill [[Merchant Kalé]] for [[Kalé's Bell Bearing]]; once you hand it over, the [[Twin Maiden Husks]] stock his goods."
             tags: [bell, npc]
             get: ["Kalé's Bell Bearing"]
-            missable: "Closes his shop at the church for good. Do it only after Blaidd's questline no longer needs him (he teaches Finger Snap) and after buying what you want."
-            verify: "wiki.gg says Finger Snap is lost if Kalé dies before teaching it; Fextralife lists the gesture among his drops when he is killed."
+            missable: "Closes his shop at the church for good. Do it only after buying what you want (Finger Snap is given automatically if he had not taught it yet)."
       - id: limgrave-gatefront-ruins
         title: Gatefront Ruins
         wiki: Gatefront Ruins
@@ -364,8 +362,6 @@ sections:
             text: "Walk up the stream north of the lake: [[Bloody Finger Nerijus]] invades. Survive until Yura arrives to help, then kill Nerijus: drops [[Reduvia]] and a [[Furlcalling Finger Remedy]]."
             tags: [npc, invader, weapon]
             get: ["Reduvia"]
-            missable: "Nerijus may never invade once Flying Dragon Agheel, the Mad Pumpkin Head, the Tibia Mariner, the Tree Sentinel and Margit are all dead."
-            verify: "Only wiki.gg's Reduvia page states this for Nerijus; Fextralife says it of Recusant Henricus (\"as with most invader NPCs\") but not on its Nerijus page."
           - id: 2
             text: "Continue north up the stream and talk to Yura under the next overpass. His questline continues in Liurnia (Raya Lucaria bridge) and Altus Plateau."
             tags: [npc]
@@ -1474,8 +1470,7 @@ sections:
             tags: [npc, smithing, missable]
             get: ["Ancient Dragon Smithing Stone (Nepheli Loux)", "Ancient Dragon Smithing Stone (Gatekeeper Gostoc)"]
             missable: "Lost if Nepheli is given Seluvis's potion or dies, or if she did not get The Stormhawk King before Maliketh was defeated. If Gostoc is dead, the second stone is lost for certain: his Bell Bearing does not add it to the Twin Maiden Husks."
-            note: "If they do not show up, exhaust Gostoc's dialogue by Godrick's corpse and rest at the Godrick the Grafted grace."
-            verify: "wiki.gg says Nepheli's quest also fails if Gostoc is killed; Fextralife says it still completes and only his Ancient Dragon Smithing Stone is lost."
+            note: "They only show up after you have rested or reloaded in Stormveil about three times once all conditions are met; Nepheli's quest does not need Gostoc alive."
           - id: 3
             text: "Optional, end of playthrough only: kill [[Gatekeeper Gostoc]] for [[Gostoc's Bell Bearing]], which adds his wares to the [[Twin Maiden Husks]]."
             tags: [bell, npc]
@@ -1513,9 +1508,8 @@ sections:
             text: "Talk to [[Diallos]], who is looking for his servant Lanya. His story continues in Liurnia."
             tags: [npc]
           - id: 6
-            text: "Talk to [[D, Hunter of the Dead]] and [[Smithing Master Hewg]] (weapon upgrades; he also turns Lost Ashes of War into copies of Ashes you own)."
+            text: "Talk to [[D, Hunter of the Dead]] (if he is not here yet, he arrives once you have killed the Tibia Mariner in Summonwater Village or touched a grace in Caelid or on the Altus Plateau) and [[Smithing Master Hewg]] (weapon upgrades; he also turns Lost Ashes of War into copies of Ashes you own)."
             tags: [npc]
-            verify: "Sources disagree on whether D is already here on a first visit: wiki.gg says he always is, Fextralife says that if you never spoke to him in Limgrave he only arrives after Godrick or a grace in Caelid or Altus. Come back later if he is missing."
           - id: 7
             text: "Try to talk to the silent [[Ensha]] by Gideon's door: you learn the [[What Do You Want?]] gesture."
             tags: [npc, gesture, missable]

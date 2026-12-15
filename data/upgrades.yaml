@@ -889,7 +889,6 @@ sections:
             wiki: Ancient Dragon Smithing Stone
             text: "[[Stormveil Castle]]: [[Nepheli Loux]] gives it in the throne room at the end of her questline, once she rules the castle."
             missable: "Lost if her questline fails: you give her [[Seluvis's Potion]], [[Maliketh, the Black Blade]] is defeated before you have given her [[The Stormhawk King]], or you burn the Erdtree at the Forge of the Giants before finishing her Village of the Albinaurics step ([[Omenkiller]]) and her Roundtable Hold dialogue."
-            verify: "wiki.gg says killing Gatekeeper Gostoc also fails Nepheli's questline; Fextralife says it can still be completed without him."
           - name: "Ancient Dragon Smithing Stone (Gatekeeper Gostoc)"
             wiki: Ancient Dragon Smithing Stone
             text: "[[Stormveil Castle]]: [[Gatekeeper Gostoc]] sells one for 20,000 runes after Nepheli's questline is complete."

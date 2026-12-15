@@ -462,7 +462,6 @@ sections:
       - id: 1
         text: "[[Stormveil Castle]], gatehouse left of the main gate: talk to [[Gatekeeper Gostoc|Gostoc]]. Either answer is fine for the quest."
         tags: [npc]
-        verify: "Fextralife says Gostoc does not appear at his hiding spots (Grace Mimic, step 3) if you had him open the main gate; wiki.gg does not mention this."
       - id: 2
         text: "In a dark room in the castle's west section, Gostoc locks you in with a [[Banished Knight]]. Take the [[Rusty Key]] from the room to open the door."
         tags: [npc, key]
@@ -477,7 +476,6 @@ sections:
         text: "At the end of Nepheli's quest (Nepheli section, step 10) Gostoc stands at the back of the throne room and sells an [[Ancient Dragon Smithing Stone]] for 20,000 runes."
         tags: [npc, smithing]
         get: ["Ancient Dragon Smithing Stone (Gatekeeper Gostoc)"]
-        verify: "wiki.gg says Nepheli's quest fails if Gostoc is killed; Fextralife says it still completes and only his Ancient Dragon Smithing Stone is lost."
 
   - id: rogier
     title: Sorcerer Rogier
@@ -513,6 +511,7 @@ sections:
         text: "Tell Rogier you serve Ranni now. He says he is close to falling asleep. Reload: he is unresponsive. Reload again (activating a new grace helps): he is dead. Take the [[Spellblade Set]], [[Rogier's Bell Bearing]] and [[Rogier's Letter]] from his body (and his rapier if you never got it)."
         tags: [npc, armor, bell, key]
         get: ["Spellblade Set", "Rogier's Bell Bearing"]
+        note: "The letter is only on his body (as a second pickup) if you had met D and chosen \"About D\" with Rogier before he fell asleep."
 
   - id: nepheli-loux
     title: Nepheli Loux
@@ -603,8 +602,7 @@ sections:
         text: "Pick up either half of the Haligtree Secret Medallion (Albus or Castle Sol, see Latenna & Albus). The next time you travel to the Hold, Ensha invades. Defeat him for the [[Clinging Bone]]."
         tags: [npc, invader, weapon, missable]
         get: ["Clinging Bone"]
-        missable: "Pick up a medallion half before you defeat the [[Fire Giant]] and rest at the Forge of the Giants grace; otherwise Ensha leaves the Hold without invading."
-        verify: "Only Fextralife (Ensha of the Royal Remains page) reports that Ensha vanishes after the Fire Giant without invading; wiki.gg mentions no cutoff."
+        missable: "Pick up a medallion half before you burn the Erdtree at the Forge of the Giants; otherwise Ensha leaves the Hold without invading, and the [[Clinging Bone]] and the [[Royal Remains Set]] are lost."
       - id: 3
         text: "Pick up the [[Royal Remains Set]] where Ensha used to stand. Gideon now has dialogue about Ensha and the secret medallions."
         tags: [npc, armor]
