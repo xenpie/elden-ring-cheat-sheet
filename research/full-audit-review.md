@@ -287,6 +287,30 @@ were left out; several apparent extra items turned out to be such leftovers.
   reach) is physics, not script; kept as advice.
 - Everything here is read from files, not seen in play.
 
+**Follow-up checks (2026-12-15)**
+
+- Reverse cut-off check for Collectibles, Gestures and Upgrades: 147 entries without a warning
+  whose only source is a script award or an NPC were listed; most are boss rewards, merchants'
+  bell bearings (obtained by killing) and items whose text already gives every outcome. Six
+  warnings were missing and are added: the Volcano Manor Invitation (Rya leaves Liurnia once you
+  join the manor through Tanith; the manor-join line sets the flag that moves her), and
+  Varré's three items and Sellen's two key items if the NPC is killed first.
+- Killing a friendly NPC: every listed item awarded in dialogue was compared with the item lots
+  that share its pickup flag. Items with a second copy (the NPC's drop or body) survive a kill:
+  bell bearings, worn armor and weapons such as the Nagakiba, Royal Greatsword, Iron Ball,
+  Devourer's Scepter, Millicent's Prosthesis, Irina's Letter, the Beast Eye. Gifts without a
+  second copy are lost; the rule and the main examples are now in quest-safety rule 1 on the
+  quests page. Whether a given NPC can be damaged at all was not checked.
+- Links without map position: 70 links to boss rewards were checked through the boss's defeat
+  flag and the map whose script sets it; 350 links to NPC gifts and event rewards through the
+  maps where the awarding dialogue or event runs. Mismatches by name (11 and 76) were read by
+  hand: quest steps that do not name the region, and false hits of the number search. No wrong
+  placement found. Shop items were only checked loosely (many are also pickups elsewhere).
+- Extra farm spots: for the 179 item entries with a farm tip, the enemy placements were compared
+  with the spot named. Only nine have a placement in an earlier region, and none is better: the
+  listed spots are already early-game, or have the higher drop rate (Vulgar Militia weapons:
+  4% in Dragonbarrow against 2% in Liurnia). Nothing added.
+
 ## Planned checks against the game files
 
 Agreed with the owner on 2026-12-15. Tools and extracted data are in the ignored `gamedata/`
@@ -325,9 +349,8 @@ folder (`gamedata/AGENT_BRIEF.md` describes them). Tick these off here as they a
    The reverse direction was done for the six item tabs only: items whose only source is an NPC
    or invader and that carry no warning were listed and reviewed (invaders Ghiza, Vyke, Okina,
    Anastasia, Sanguine Noble, Leontiel have no cut-off; Shabriri appears regardless of Yura;
-   Count Ymir is invincible until his boss fight). Not done: a reverse check for collectibles and
-   upgrades, and losses caused by killing a friendly NPC outright, which are only noted where a
-   tracer came across them (Iji, Gowry, Millicent before Windmill Village).
+   Count Ymir is invincible until his boss fight). The reverse check for collectibles and
+   upgrades and the kill losses were done afterwards (see "Follow-up checks").
 4. **Mutually exclusive rewards** (done 2026-12-15): the either/or rewards confirmed by the
    check-3 tracers are Millicent's two talismans, Alexander's shards, the two potion puppets,
    Sellen's or Jerren's side, Hornsent/Leda and Leda/Ansbach, Queelign, Jolan, the Dragon
@@ -344,8 +367,8 @@ folder (`gamedata/AGENT_BRIEF.md` describes them). Tick these off here as they a
    (pickup or enemy position) were compared with the step's area and text; 170 did not match by
    name and were reviewed by hand: all are naming differences between the step title and the
    nearest grace (e.g. the Elder's Hovel items lie 180 m below the Fort of Reprimand graces).
-   No wrong placement found. Not checkable this way: about 1,000 links to NPC gifts, boss
-   rewards and shop items, which have no map position.
+   No wrong placement found. The links to NPC gifts and boss rewards, which have no map
+   position, were checked by owner afterwards (see "Follow-up checks").
 6. **Thiollier's leaving triggers** (done with check 3): the Golden Hippopotamus, the Church
    District and the Fissure Depths have no script role. He leaves at a rest after you tell him
    St. Trina's whereabouts, or after his "heading south" line, which follows a talk after the
