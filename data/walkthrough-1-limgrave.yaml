@@ -106,7 +106,7 @@ sections:
           - id: 1
             text: "[[Merchant Kalé]]: buy the [[Crafting Kit]] (300), [[Telescope]] (500) and [[Torch]] (200), plus [[Nomadic Warrior's Cookbook [1]]], [[Nomadic Warrior's Cookbook [2]]], [[Missionary's Cookbook [1]]], the [[Large Leather Shield]] and four pieces of the [[Chain Set]]: Chain Coif, Chain Armor, Gauntlets and Chain Leggings (4,500 for all four). He also sells three [[Cracked Pot|Cracked Pots]] (300 each)."
             tags: [npc, key, cookbook, weapon, armor]
-            get: ["Crafting Kit", "Telescope", "Torch", "Nomadic Warrior's Cookbook [1]", "Nomadic Warrior's Cookbook [2]", "Missionary's Cookbook [1]", "Large Leather Shield", "Chain Coif", "Chain Armor", "Gauntlets", "Chain Leggings"]
+            get: ["Crafting Kit", "Telescope", "Torch", "Nomadic Warrior's Cookbook [1]", "Nomadic Warrior's Cookbook [2]", "Missionary's Cookbook [1]", "Large Leather Shield", "Chain Coif", "Chain Armor", "Gauntlets", "Chain Leggings", "Cracked Pot (Merchant Kalé 1)", "Cracked Pot (Merchant Kalé 2)", "Cracked Pot (Merchant Kalé 3)"]
             missable: "Killing Kalé gives Kalé's Bell Bearing, but you need him alive to learn Finger Snap for Blaidd's questline."
             verify: "wiki.gg says Finger Snap is lost if Kalé dies before teaching it; Fextralife lists the gesture among his drops when he is killed."
           - id: 2
@@ -178,6 +178,7 @@ sections:
           - id: 1
             text: "Near the entrance, a corpse holds a [[Cracked Pot]]."
             tags: [misc]
+            get: ["Cracked Pot (Groveside Cave)"]
           - id: 2
             text: "Defeat the [[Beastman of Farum Azula]] at the end: drops the [[Flamedrake Talisman]]."
             tags: [boss, talisman]
@@ -308,6 +309,7 @@ sections:
           - id: 3
             text: "On the raised ledge east of the grace, kill the lone [[Wandering Noble]]: it turns into a [[Runebear]] and drops a [[Larval Tear]]."
             tags: [upgrade]
+            get: ["Larval Tear (Agheel Lake South)"]
           - id: 4
             text: "Kill the [[Scarab]] in the water at the south-east corner of Agheel Lake, among the giant crabs north-west of the grace, for [[Ash of War: Unsheathe]]."
             tags: [aow]
@@ -338,6 +340,7 @@ sections:
           - id: 5
             text: "Fight [[Flying Dragon Agheel]] over the lake once without killing it, then talk to Yura again for extra dialogue. Defeat it next (after talking to Yura you can summon him for this fight): drops a [[Dragon Heart]]. Talk to Yura afterwards."
             tags: [boss, npc, upgrade]
+            get: ["Dragon Heart (Flying Dragon Agheel)"]
             missable: "Killing Agheel is one of the kills that can stop the Nerijus invasion; do the Murkwater river steps first if you have not."
       - id: limgrave-limgrave-tunnels
         title: Limgrave Tunnels
@@ -494,6 +497,7 @@ sections:
           - id: 1
             text: "Pick up the [[Golden Seed]] under the golden sapling by the fort entrance."
             tags: [upgrade]
+            get: ["Golden Seed (Fort Haight)"]
           - id: 2
             text: "The [[Mad Pumpkin Head]] guarding the entrance can drop the [[Chainlink Flail]] and [[Pumpkin Helm]]."
             tags: [weapon, armor]
@@ -547,6 +551,7 @@ sections:
           - id: 2
             text: "Collect the [[Sacred Tear]] at the statue."
             tags: [upgrade]
+            get: ["Sacred Tear (Third Church of Marika)"]
           - id: 3
             text: "Rest here and talk to [[Melina]] for extra dialogue (optional)."
             tags: [npc]
@@ -573,7 +578,7 @@ sections:
           - id: 3
             text: "[[Nomadic Merchant North Limgrave|Nomadic Merchant (North Limgrave)]], beside the road east of Saintsbridge: buy [[Nomadic Warrior's Cookbook [3]]] (500), the [[Short Sword]] (600), [[Halberd]] (1,200), [[Bandit Mask]] (1,500) and a [[Cracked Pot]] (600)."
             tags: [cookbook, weapon, armor]
-            get: ["Nomadic Warrior's Cookbook [3]", "Short Sword", "Halberd", "Bandit Mask"]
+            get: ["Nomadic Warrior's Cookbook [3]", "Short Sword", "Halberd", "Bandit Mask", "Cracked Pot (Northern Limgrave merchant)"]
           - id: 4
             text: "Optional, end of playthrough only: kill this merchant for [[Nomadic Merchant's Bell Bearing [1]]], which moves his stock to the [[Twin Maiden Husks]]."
             tags: [bell, npc]
@@ -596,14 +601,14 @@ sections:
           - id: 1
             text: "Defeat the [[Tibia Mariner]] in the flooded village: drops a [[Deathroot]] and the [[Skeletal Militiaman Ashes]]."
             tags: [boss, spirit, key]
-            get: ["Skeletal Militiaman Ashes"]
+            get: ["Skeletal Militiaman Ashes", "Deathroot (Summonwater Village)"]
           - id: 2
             text: "Talk to D in the village: he marks the waygate to the Bestial Sanctum (north of the Third Church of Marika) on your map."
             tags: [npc]
           - id: 3
             text: "Near the village, open the imp-statue seal of the cellar with 1 [[Stonesword Key]]: the chest holds the [[Green Turtle Talisman]]."
             tags: [talisman, key]
-            get: ["Green Turtle Talisman"]
+            get: ["Green Turtle Talisman", "Imp Seal: Summonwater Village"]
       - id: limgrave-highroad-cave
         title: Highroad Cave
         wiki: Highroad Cave
@@ -625,6 +630,7 @@ sections:
           - id: 1
             text: "On the road between the Stormgate and the shack, pick up the [[Golden Seed]] under the golden sapling."
             tags: [upgrade]
+            get: ["Golden Seed (Stormhill)"]
           - id: 2
             text: "Talk to [[Roderika]] in the shack until her dialogue runs out: you get the [[Spirit Jellyfish Ashes]] and the [[Sitting Sideways]] gesture."
             tags: [npc, spirit, gesture]
@@ -714,6 +720,7 @@ sections:
           - id: 3
             text: "Before leaving, open the chest by the boss for a [[Deathroot]] (for Gurranq)."
             tags: [key]
+            get: ["Deathroot (Deathtouched Catacombs)"]
           - id: 4
             text: "The scimitar-and-shield [[Skeletons|skeletons]] near the start (the first enemy past the grace, and one around the corner by the second flight of stairs) can drop the [[Scripture Wooden Shield]], even the ones holding a different shield."
             tags: [weapon]
@@ -745,7 +752,7 @@ sections:
           - id: 1
             text: "At the top of the narrow ramp, drop off to the right onto the ledge below and follow the hallway past imps and a flame pillar (a bow shot stops it) to a candle-lit statue room: take [[Erdtree's Favor]] from the altar. Two [[Grafted Scion]]s drop from the ceiling."
             tags: [talisman]
-            get: ["Erdtree's Favor"]
+            get: ["Erdtree's Favor", "Imp Seal: Fringefolk Hero's Grave"]
           - id: 2
             text: "From that room drop down twice to the water and ride the lift up to the overlook above the chariot track: a corpse here holds a [[Stonesword Key]]."
             tags: [key]
@@ -761,7 +768,7 @@ sections:
           - id: 5
             text: "Defeat the [[Ulcerated Tree Spirit]] at the end: drops a [[Golden Seed]] and the [[Banished Knight Oleg Ashes]]."
             tags: [boss, spirit, upgrade]
-            get: ["Banished Knight Oleg Ashes"]
+            get: ["Banished Knight Oleg Ashes", "Golden Seed (Fringefolk Hero's Grave)"]
       - id: limgrave-divine-tower
         title: Divine Tower of Limgrave
         wiki: Divine Tower of Limgrave
@@ -858,7 +865,7 @@ sections:
           - id: 4
             text: "[[Nomadic Merchant Castle Morne Rampart|Nomadic Merchant]] next to the Castle Morne Rampart grace: buy the [[Bastard Sword]] (3,000), [[Light Crossbow]] (1,500), [[Red Thorn Roundshield]] (600), [[Round Shield]] (1,000), [[Crimson Amber Medallion]] (1,500) and the [[Iron Set]] (Iron Helmet 1,500, Scale Armor 2,400, Iron Gauntlets 1,500, Leather Trousers 1,500). He also sells a [[Stonesword Key]] (2,000) and a [[Cracked Pot]]."
             tags: [weapon, armor, talisman, key]
-            get: ["Bastard Sword", "Light Crossbow", "Red Thorn Roundshield", "Round Shield", "Crimson Amber Medallion", "Iron Set"]
+            get: ["Bastard Sword", "Light Crossbow", "Red Thorn Roundshield", "Round Shield", "Crimson Amber Medallion", "Iron Set", "Cracked Pot (Castle Morne Rampart merchant)"]
           - id: 10
             text: "Optional, end of playthrough only: kill the merchant by the Castle Morne Rampart grace for [[Nomadic Merchant's Bell Bearing [4]]], which moves his stock to the [[Twin Maiden Husks]]."
             tags: [bell, npc]
@@ -867,6 +874,7 @@ sections:
           - id: 5
             text: "Pick up the [[Golden Seed]] under the golden sapling south of the Castle Morne Rampart grace."
             tags: [upgrade]
+            get: ["Golden Seed (Weeping Peninsula)"]
           - id: 6
             text: "At night, the [[Night's Cavalry]] rides the road west of the Castle Morne Rampart grace: drops [[Ash of War: Barricade Shield]] and the [[Nightrider Flail]]."
             tags: [boss, aow, weapon]
@@ -894,6 +902,7 @@ sections:
           - id: 2
             text: "With the seal broken, climb the tower and open the chest at the top for a [[Memory Stone]]."
             tags: [upgrade]
+            get: ["Memory Stone (Oridys's Rise)"]
       - id: weeping-ailing-village
         title: "Ailing Village & Callu Baptismal Church"
         wiki: Ailing Village
@@ -910,6 +919,7 @@ sections:
           - id: 3
             text: "Collect the [[Sacred Tear]] at the foot of the statue in Callu Baptismal Church."
             tags: [upgrade]
+            get: ["Sacred Tear (Callu Baptismal Church)"]
       - id: weeping-impalers-catacombs
         title: "Impaler's Catacombs"
         wiki: Impaler's Catacombs
@@ -982,6 +992,7 @@ sections:
           - id: 1
             text: "Collect the [[Sacred Tear]] in the church."
             tags: [upgrade]
+            get: ["Sacred Tear (Church of Pilgrimage)"]
           - id: 2
             text: "West of the church, a corpse holds the [[Gilded Iron Shield]]."
             tags: [weapon]
@@ -1003,7 +1014,7 @@ sections:
           - id: 2
             text: "Right after the grace, open the imp-statue seal with 1 [[Stonesword Key]]: the room behind it holds [[Nomadic Warrior's Cookbook [9]]]."
             tags: [cookbook, key]
-            get: ["Nomadic Warrior's Cookbook [9]"]
+            get: ["Nomadic Warrior's Cookbook [9]", "Imp Seal: Tombsward Catacombs"]
           - id: 1
             text: "Deeper in, at the end of the first level, the room left of the fire-spitting pillar holds [[Prattling Pate \"Thank you\"]]."
             tags: [misc]
@@ -1064,10 +1075,11 @@ sections:
           - id: 1
             text: "Collect the [[Sacred Tear]] in front of the altar of the [[Fourth Church of Marika]]."
             tags: [upgrade]
+            get: ["Sacred Tear (Fourth Church of Marika)"]
           - id: 2
             text: "[[Weeping Evergaol]] (between the Fourth Church and the Tombsward Ruins): unlock it with 1 [[Stonesword Key]] and defeat the [[Ancient Hero of Zamor]]: drops [[Radagon's Scarseal]]."
             tags: [boss, talisman, key]
-            get: ["Radagon's Scarseal"]
+            get: ["Radagon's Scarseal", "Imp Seal: Weeping Evergaol"]
       - id: weeping-tombsward-cave
         title: Tombsward Cave
         wiki: Tombsward Cave
@@ -1107,7 +1119,7 @@ sections:
           - id: 1
             text: "[[Isolated Merchant Weeping Peninsula|Isolated Merchant]]: buy the [[Lantern]] (1,800), [[Zweihander]] (3,500) and [[Note: Wandering Mausoleum]]; he also stocks three [[Stonesword Key|Stonesword Keys]] (2,000 each), [[Sacrificial Twig|Sacrificial Twigs]] (3,000) and [[Lost Ashes of War]] (3,000)."
             tags: [weapon, key, misc]
-            get: ["Lantern", "Zweihander"]
+            get: ["Lantern", "Zweihander", "Lost Ashes of War (Weeping Peninsula Merchant)"]
           - id: 4
             tp: true
             text: "The Isolated Merchant also sells the [[Steel Armor Set]]: helm, gauntlets and greaves (1,000 each) and armor (1,500)."
@@ -1208,6 +1220,7 @@ sections:
           - id: 4
             text: "Defeat [[Margit, the Fell Omen]] ([[Margit's Shackle]] from Patches pins him down briefly): drops a [[Talisman Pouch]]."
             tags: [boss, upgrade]
+            get: ["Talisman Pouch (Margit)"]
           - id: 5
             text: "Once you have fought Margit (win or lose), rest at a grace in Limgrave: Melina offers to take you to the [[Roundtable Hold]]. Accept (see the Roundtable Hold section)."
             tags: [npc]
@@ -1285,7 +1298,7 @@ sections:
           - id: 1
             text: "Open the imp-statue seal of the armory beside the hall with 1 [[Stonesword Key]]: corpses inside hold the [[Hawk Crest Wooden Shield]], the [[Miséricorde]] and the [[Iron Whetblade]]."
             tags: [weapon, key]
-            get: ["Hawk Crest Wooden Shield", "Miséricorde", "Iron Whetblade"]
+            get: ["Hawk Crest Wooden Shield", "Miséricorde", "Iron Whetblade", "Imp Seal: Stormveil Castle (Iron Whetblade)"]
           - id: 2
             text: "In the room next to the hall, take the [[Chrysalids' Memento]] from the top of the pile of wrapped bodies, then give it to Roderika at the Stormhill Shack and talk to her: she leaves for the Roundtable Hold."
             tags: [npc, key]
@@ -1317,7 +1330,7 @@ sections:
           - id: 1
             text: "Right after stepping into the courtyard, turn hard left down the stairs past the rats and open the imp-statue seal: the two chests hold the [[Godslayer's Seal]] and the [[Godskin Prayerbook]] (give the prayerbook to Brother Corhyn later)."
             tags: [weapon, key]
-            get: ["Godslayer's Seal", "Godskin Prayerbook"]
+            get: ["Godslayer's Seal", "Godskin Prayerbook", "Imp Seal: Stormveil Castle courtyard cellar"]
           - id: 2
             text: "Behind the cellar, climb the ladders: past two Banished Knights and across a narrow bridge, the [[Arbalest]] is on a corpse along the path toward the ballista crew."
             tags: [weapon]
@@ -1354,6 +1367,7 @@ sections:
           - id: 2
             text: "Drop into the pit and defeat the [[Ulcerated Tree Spirit]]: a [[Golden Seed]]."
             tags: [boss, upgrade]
+            get: ["Golden Seed (Stormveil Tree Spirit)"]
           - id: 3
             text: "In the pit, just past the first big roots on the left, a corpse holds a [[Stonesword Key]]."
             tags: [key]
@@ -1377,9 +1391,11 @@ sections:
           - id: 2
             text: "Just outside, down the steps (a Troll guards this area), pick up the [[Golden Seed]] under the small golden tree."
             tags: [upgrade]
+            get: ["Golden Seed (Stormveil Castle)"]
           - id: 5
             text: "South-west of the Secluded Cell grace, in the yard guarded by [[Living Jar|Living Jars]] opposite the grace room, pick up the two [[Cracked Pot|Cracked Pots]]."
             tags: [misc]
+            get: ["Cracked Pot (Stormveil Castle 1)", "Cracked Pot (Stormveil Castle 2)"]
           - id: 3
             text: "In a small side room on the way toward the main gate, talk to [[Nepheli Loux]] until her dialogue runs out: her summon sign appears at Godrick's fog."
             tags: [npc, missable]
@@ -1419,6 +1435,7 @@ sections:
           - id: 2
             text: "In the west room past the throne, go down the steps and ladder: next to a praying spirit lies a [[Shabriri Grape]] (for Hyetta in Liurnia). The passage behind leads out to Liurnia of the Lakes."
             tags: [npc, key]
+            get: ["Shabriri Grape (Stormveil Castle)"]
           - id: 3
             text: "Restore the Great Rune at the Divine Tower of Limgrave (Limgrave section) and return to the Roundtable Hold: Nepheli, Rogier, Enia and others have new steps there."
             tags: [misc]
@@ -1459,6 +1476,7 @@ sections:
           - id: 2
             text: "Later (The Stormhawk King given to Nepheli at the Roundtable Hold before Maliketh, and Morgott, the Omen King defeated): Nepheli and Gostoc gather in Godrick's throne room; Kenneth Haight joins them if you did his Fort Haight steps, but he is not required. Talk to Nepheli for an [[Ancient Dragon Smithing Stone]] and buy a second one from Gostoc (20,000)."
             tags: [npc, smithing, missable]
+            get: ["Ancient Dragon Smithing Stone (Nepheli Loux)", "Ancient Dragon Smithing Stone (Gatekeeper Gostoc)"]
             missable: "Lost if Nepheli is given Seluvis's potion or dies, or if she did not get The Stormhawk King before Maliketh was defeated. If Gostoc is dead, the second stone is lost for certain: his Bell Bearing does not add it to the Twin Maiden Husks."
             note: "If they do not show up, exhaust Gostoc's dialogue by Godrick's corpse and rest at the Godrick the Grafted grace."
             verify: "wiki.gg says Nepheli's quest also fails if Gostoc is killed; Fextralife says it still completes and only his Ancient Dragon Smithing Stone is lost."
@@ -1511,9 +1529,9 @@ sections:
             text: "Let [[Fia]] hold you: you receive [[Baldachin's Blessing]]. Being held also lowers your maximum HP until you use the blessing."
             tags: [npc, misc]
           - id: 9
-            text: "[[Twin Maiden Husks]]: buy the [[Blue Cipher Ring]] and [[White Cipher Ring]] (1,000 each), [[Finger Seal]] (800), [[Host's Trick-Mirror]] and [[Furled Finger's Trick-Mirror]] (5,000 each), the [[Dagger]], [[Longsword]], [[Rapier]], [[Scimitar]], [[Battle Axe]], [[Mace]], [[Short Spear]], [[Longbow]] and [[Heater Shield]], and the [[Knight Set]] (13,500 for all four pieces). They also sell a [[Memory Stone]] (3,000), [[Stonesword Key|Stonesword Keys]] (4,000) and [[Rune Arc|Rune Arcs]] (4,000)."
+            text: "[[Twin Maiden Husks]]: buy the [[Blue Cipher Ring]] and [[White Cipher Ring]] (1,000 each), [[Finger Seal]] (800), [[Host's Trick-Mirror]] and [[Furled Finger's Trick-Mirror]] (5,000 each), the [[Dagger]], [[Longsword]], [[Rapier]], [[Scimitar]], [[Battle Axe]], [[Mace]], [[Short Spear]], [[Longbow]] and [[Heater Shield]], the [[Knight Set]] (13,500 for all four pieces) and a [[Memory Stone]] (3,000). They also sell [[Stonesword Key|Stonesword Keys]] (4,000) and [[Rune Arc|Rune Arcs]] (4,000)."
             tags: [npc, weapon, armor, talisman, misc, upgrade]
-            get: ["Blue Cipher Ring", "White Cipher Ring", "Finger Seal", "Host's Trick-Mirror", "Furled Finger's Trick-Mirror", "Dagger", "Longsword", "Rapier", "Scimitar", "Battle Axe", "Mace", "Short Spear", "Longbow", "Heater Shield", "Knight Set"]
+            get: ["Blue Cipher Ring", "White Cipher Ring", "Finger Seal", "Host's Trick-Mirror", "Furled Finger's Trick-Mirror", "Dagger", "Longsword", "Rapier", "Scimitar", "Battle Axe", "Mace", "Short Spear", "Longbow", "Heater Shield", "Knight Set", "Memory Stone (Twin Maiden Husks)"]
             note: "Hand every Bell Bearing you find (merchants, Bell Bearing Hunters, smithing and glovewort bearings) to the Husks to add their stock."
           - id: 18
             tp: true
@@ -1523,6 +1541,7 @@ sections:
           - id: 10
             text: "If you gave Roderika the Chrysalids' Memento, talk to [[Roderika]] by the fireplace until she gives you a [[Golden Seed]]."
             tags: [npc, upgrade]
+            get: ["Golden Seed (Stormhill Shack)"]
             note: "If she skipped ahead (Godrick dead first, or Liurnia reached before Margit), her Golden Seed lies at the Stormhill Shack instead."
           - id: 11
             text: "Talk to Roderika and Hewg back and forth until both have nothing new to say; after leaving and coming back, Roderika has become the Spirit Tuner (spirit ash upgrades)."
@@ -1539,11 +1558,11 @@ sections:
           - id: 14
             text: "Down the stairs past Hewg, turn around and open the first imp-statue seal with 1 [[Stonesword Key]]: the chest holds [[Crepus's Black-Key Crossbow]] and 20 [[Black-Key Bolt|Black-Key Bolts]]."
             tags: [weapon, key]
-            get: ["Crepus's Black-Key Crossbow"]
+            get: ["Crepus's Black-Key Crossbow", "Imp Seal: Roundtable Hold (first)"]
           - id: 15
             text: "Open the second seal behind it with 2 more Stonesword Keys: the chest holds the [[Assassin's Prayerbook]]. Give it to Corhyn and buy [[Assassin's Approach]] (2,000) and [[Darkness]] (3,500)."
             tags: [incantation, key]
-            get: ["Assassin's Prayerbook", "Assassin's Approach", "Darkness"]
+            get: ["Assassin's Prayerbook", "Assassin's Approach", "Darkness", "Imp Seal: Roundtable Hold (second)"]
           - id: 16
             text: "Once Roderika is the Spirit Tuner, upgrade any spirit ash to +4 with her and talk to her: you get the [[Curtsy]] gesture."
             tags: [npc, gesture]
@@ -1595,6 +1614,7 @@ sections:
           - id: 2
             text: "Later (after defeating two Shardbearers): talk to Enia for a [[Talisman Pouch]]."
             tags: [npc, upgrade]
+            get: ["Talisman Pouch (Finger Reader Enia)"]
           - id: 6
             text: "Later (after the Omenkiller in the Village of the Albinaurics is dead, with [[The Stormhawk King]] from the return visit to the Chapel of Anticipation, and Roderika already the Spirit Tuner): [[Nepheli Loux]] now sits at the bottom of the stairs past Hewg. Talk to her, ask Gideon about \"Nepheli's despair\", talk to her again, then give her The Stormhawk King and exhaust her dialogue. Once Morgott is dead she moves to Godrick's throne room (Stormveil Castle: later visits)."
             tags: [npc, missable]

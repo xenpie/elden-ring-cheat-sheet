@@ -42,6 +42,7 @@ sections:
           - id: 1
             text: "[[Church of Irith]]: by the statue inside the ruined church, pick up a [[Sacred Tear]]."
             tags: [upgrade]
+            get: ["Sacred Tear (Church of Irith)"]
           - id: 2
             text: "Talk to [[Thops]] on the bench (donate the 10 runes he asks for). He sells [[Glintstone Pebble]] (1,000), [[Glintstone Arc]] (1,500) and [[Starlight]] (2,500). Exhaust his dialogue: he wants to return to the Academy and needs a spare [[Academy Glintstone Key]], which is found inside Raya Lucaria (next chapter)."
             tags: [npc, sorcery]
@@ -83,6 +84,7 @@ sections:
           - id: 1
             text: "[[Laskyar Ruins]]: by the pillars on the north side, on a corpse: [[Ritual Pot]]."
             tags: [misc]
+            get: ["Ritual Pot (Laskyar Ruins)"]
           - id: 2
             text: "Underground hall in the north-west of the ruins: chest with the [[Wraith Calling Bell]]."
             tags: [misc]
@@ -183,6 +185,7 @@ sections:
           - id: 3
             text: "Rest at the [[Village of the Albinaurics]] grace. Next to the stone coffins north-east of the grace, on a corpse: [[Larval Tear]]."
             tags: [upgrade]
+            get: ["Larval Tear (Village of the Albinaurics)"]
           - id: 4
             text: "Kill the [[Depraved Perfumer]] up the hill (he can drop pieces of the [[Depraved Perfumer Set]]), walk past the two houses and hit the odd object on the right (usually a pot, sometimes a bush or tree): it is [[Albus]] in disguise. Talk to him for the [[Haligtree Secret Medallion (Right)]]."
             tags: [npc, key]
@@ -237,6 +240,7 @@ sections:
           - id: 1
             text: "Rest at the [[Fallen Ruins of the Lake]] grace. South of it a lone [[Giant Crayfish]] sits apart from the three around the small building: it is a disguised [[Grafted Scion]]. Kill it for a [[Larval Tear]]."
             tags: [upgrade]
+            get: ["Larval Tear (Fallen Ruins of the Lake)"]
           - id: 2
             text: "North-east of the grace, west-north-west of the Academy Gate Town grace, a Teardrop Scarab hangs from the ceiling of an archway above poison-spitting Land Squirts. Shoot it down for [[Ash of War: Charge Forth]]."
             tags: [aow]
@@ -291,6 +295,7 @@ sections:
           - id: 1
             text: "[[Converted Tower]]: perform the [[Erudition]] gesture (from Thops, Academy chapter) in front of the statue just inside the entrance and keep it going for a few seconds until the ladder appears (no glintstone crown needed here), or climb the broken wall at the back and double-jump with Torrent onto the balcony. Chest at the top: [[Memory Stone]]."
             tags: [upgrade]
+            get: ["Memory Stone (Converted Tower)"]
 
       - id: liurnia-minor-erdtree-southwest
         title: Minor Erdtree (Liurnia Southwest)
@@ -336,7 +341,7 @@ sections:
           - id: 1
             text: "Touch the [[Revenger's Shack]] grace: [[Edgar the Revenger]] invades (only after you met Edgar at Irina's body in Weeping Peninsula). Defeat him: [[Banished Knight's Halberd]] +8, a [[Shabriri Grape]] for Hyetta, a Furlcalling Finger Remedy and Raw Meat Dumplings. The halberd comes with [[Ash of War: Spinning Strikes]] on it."
             tags: [boss, npc, weapon, aow]
-            get: ["Banished Knight's Halberd", "Ash of War: Spinning Strikes"]
+            get: ["Banished Knight's Halberd", "Ash of War: Spinning Strikes", "Shabriri Grape (Edgar the Revenger)"]
             missable: "Edgar does not invade if you already killed him in the Weeping Peninsula (his halberd and grape then drop there, the grape after a reload). Killing Irina yourself removes Hyetta, who needs this grape."
             verify: "Fextralife describes Edgar invading here even before the Castle Morne boss is dead; whether meeting him at Irina's body first is really required is unconfirmed."
 
@@ -358,7 +363,7 @@ sections:
           - id: 1
             text: "Hyetta now stands on the shore by the [[Purified Ruins]] and wants another grape. In the middle of the ruins, roll onto the wooden boards to reveal stairs: in the cellar a corpse with a [[Shabriri Grape]] and a chest with the [[Two Fingers Heirloom]]."
             tags: [talisman, key]
-            get: ["Two Fingers Heirloom"]
+            get: ["Two Fingers Heirloom", "Shabriri Grape (Purified Ruins)"]
           - id: 2
             text: "Give Hyetta the grape and exhaust her dialogue; she moves on to the Gate Town Bridge grace."
             tags: [npc]
@@ -371,7 +376,7 @@ sections:
           - id: 1
             text: "[[Cliffbottom Catacombs]]: up the stairs past the patrolling Omen, use a Stonesword Key on the imp statue: [[Nox Mirrorhelm]] in the sealed room."
             tags: [armor, key]
-            get: ["Nox Mirrorhelm"]
+            get: ["Nox Mirrorhelm", "Imp Seal: Cliffbottom Catacombs"]
           - id: 2
             text: "Follow the path to the area above the entrance stairs: in the room on the left with three imps, the corpse holds the [[Scythe]]."
             tags: [weapon]
@@ -434,7 +439,7 @@ sections:
           - id: 4
             text: "South-west of the Carian Study Hall, the [[Tibia Mariner]] sails the shallows. Defeat it: [[Deathroot]] and [[Skeletal Bandit Ashes]]."
             tags: [boss, spirit, key]
-            get: ["Skeletal Bandit Ashes"]
+            get: ["Skeletal Bandit Ashes", "Deathroot (Liurnia Tibia Mariner)"]
             note: "Deathroot goes to Gurranq at the Bestial Sanctum."
 
       - id: liurnia-artists-shack
@@ -477,6 +482,7 @@ sections:
           - id: 2
             text: "Loot the village (only harm the hostile jars): [[Ritual Pot]]s on a rooftop near Jar-Bairn and on a large decorative jar, three [[Cracked Pot]]s around town and three Smithing Stone [3] on the first hut's roof."
             tags: [misc]
+            get: ["Ritual Pot (Jarburg 1)", "Ritual Pot (Jarburg 2)", "Cracked Pot (Jarburg 1)", "Cracked Pot (Jarburg 2)", "Cracked Pot (Jarburg 3)"]
 
       - id: liurnia-carian-study-hall
         title: Carian Study Hall
@@ -574,7 +580,7 @@ sections:
           - id: 1
             text: "[[Black Knife Catacombs]]: first left after the stairs from the grace, imp statue room (Stonesword Key): [[Rosus' Axe]] on the body against the tombstone."
             tags: [weapon, key]
-            get: ["Rosus' Axe"]
+            get: ["Rosus' Axe", "Imp Seal: Black Knife Catacombs"]
           - id: 2
             text: "In the room with swinging guillotines, ride a rising blade up to the platform above. At the end of the long hall of Watchdog statues, hit the wall: secret boss [[Black Knife Assassin]] (D's gold sign can be outside if his and Rogier's quests are far enough). Drops the [[Black Knifeprint]] and the [[Assassin's Cerulean Dagger]]."
             tags: [boss, talisman, key]
@@ -583,7 +589,7 @@ sections:
           - id: 3
             text: "In the same hall, drop down the shaft on the right (behind a Grave Glovewort) to the lever that opens the locked doors by the entrance. Defeat the [[Cemetery Shade]] behind them: [[Twinsage Sorcerer Ashes]]; chest in the boss room: [[Deathroot]]."
             tags: [boss, spirit, key]
-            get: ["Twinsage Sorcerer Ashes"]
+            get: ["Twinsage Sorcerer Ashes", "Deathroot (Black Knife Catacombs)"]
           - id: 4
             text: "The [[Mausoleum Knight]] standing with its back to you right outside the catacombs entrance can drop the [[Mausoleum Knight Set]], the [[Eclipse Crest Greatshield]] and the [[Knight's Greatsword]]."
             tags: [armor, weapon]
@@ -628,6 +634,7 @@ sections:
           - id: 1
             text: "[[Academy Crystal Cave]]: after the Twinsage Sorcerers in the big crystal cavern, a small room with a cage in the north-west: [[Stonesword Key]] on the caged corpse."
             tags: [key]
+            get: ["Imp Seal: Academy Crystal Cave"]
           - id: 2
             text: "East of the cavern, through the wooden door and past the Battlemage, a sorcerer stands on a raised platform. Hit the nearby illusory wall to reach the platform's chest: [[Crystal Staff]]."
             tags: [weapon]
@@ -650,6 +657,7 @@ sections:
           - id: 1
             text: "[[Testu's Rise]]: read the book at the imp statue, then find and hit the three ghostly tortoises while skeletons spawn: one by the cliffs north-west of the tower, one high in a tree east of it (shoot it down), one on a ledge halfway down the cliff to the south-east. Climb the ladder: chest at the top with a [[Memory Stone]]."
             tags: [upgrade]
+            get: ["Memory Stone (Testu's Rise)"]
 
       - id: liurnia-bellum-highway
         title: Bellum Highway and East Raya Lucaria Gate
@@ -679,6 +687,7 @@ sections:
           - id: 1
             text: "[[Bellum Church]]: among the flowers in front of the statue: [[Sacred Tear]]."
             tags: [upgrade]
+            get: ["Sacred Tear (Bellum Church)"]
           - id: 2
             text: "Hyetta waits here (fourth location) and asks for a [[Fingerprint Grape]]; the only one comes from Vyke at the Church of Inhibition (below)."
             tags: [npc]
@@ -745,7 +754,7 @@ sections:
           - id: 2
             text: "The dead Finger Maiden on the chair by the statue: [[Finger Maiden Set]] (Fillet, Robe, Shoes) and a [[Sacred Tear]]."
             tags: [armor, upgrade]
-            get: ["Finger Maiden Set"]
+            get: ["Finger Maiden Set", "Sacred Tear (Church of Inhibition)"]
           - id: 3
             text: "South of the church, near the frenzied rats, a Teardrop Scarab drops [[Frenzied Burst]]."
             tags: [incantation]
@@ -776,6 +785,7 @@ sections:
           - id: 1
             text: "Where the river ends at the northern tip of the lake, under a golden sapling: [[Golden Seed]]."
             tags: [upgrade]
+            get: ["Golden Seed (Ruin-Strewn Precipice)"]
           - id: 2
             text: "Rest at the [[Ravine-Veiled Village]] grace; a Teardrop Scarab north of it drops [[Ash of War: Barbaric Roar]]."
             tags: [aow]
@@ -783,6 +793,7 @@ sections:
           - id: 3
             text: "[[Ruin-Strewn Precipice]]: near the singing Chanting Winged Dame, drop off the wooden platform behind it: [[Lost Ashes of War]] on a body at the cliff edge."
             tags: [misc]
+            get: ["Lost Ashes of War (Ruin-Strewn Precipice)"]
           - id: 4
             text: "Just before the last ladder up to the Ruin-Strewn Precipice Overlook grace, take the side ladder on the right to the sloped roof with a giant Land Octopus: [[Serpent-God's Curved Sword]] on the corpse."
             tags: [weapon]
@@ -795,7 +806,7 @@ sections:
           - id: 6
             text: "Defeat [[Magma Wyrm Makar]]: [[Magma Wyrm's Scalesword]] and a [[Dragon Heart]]. The Magma Wyrm grace and the lifts beyond lead up to the Altus Plateau."
             tags: [boss, weapon, upgrade]
-            get: ["Magma Wyrm's Scalesword"]
+            get: ["Magma Wyrm's Scalesword", "Dragon Heart (Magma Wyrm Makar)"]
 
       - id: liurnia-four-belfries
         title: The Four Belfries
@@ -872,6 +883,7 @@ sections:
           - id: 2
             text: "Optional: defeat Smarag for a [[Dragon Heart]] (about 14,000 runes); this also adds [[Smarag's Glintstone Breath]] to the Cathedral of Dragon Communion."
             tags: [boss, upgrade]
+            get: ["Dragon Heart (Glintstone Dragon Smarag)"]
 
       - id: raya-lucaria-academy-gate-town
         title: Academy Gate Town
@@ -885,6 +897,7 @@ sections:
           - id: 2
             text: "At the golden sapling in the town: [[Golden Seed]]."
             tags: [upgrade]
+            get: ["Golden Seed (Academy Gate Town)"]
           - id: 3
             text: "In the sunken church north-west of the grace, chest in its tower: [[Glintstone Craftsman's Cookbook [4]]]."
             tags: [cookbook]
@@ -935,10 +948,11 @@ sections:
           - id: 2
             text: "At the north end of that bridge, under a golden sapling: [[Golden Seed]]."
             tags: [upgrade]
+            get: ["Golden Seed (Main Academy Gate)"]
           - id: 3
             text: "Face the seal teleporter south-east of the grace, walk straight through it and follow the path down: the [[Isolated Merchant]] sells [[Fanged Imp Ashes]] (2,000), 3 [[Stonesword Key]]s (3,000 each), [[Lost Ashes of War]] (4,000), [[Fevor's Cookbook [2]]] (3,500), 3 [[Sacrificial Twig]]s, the [[Blue Cloth Cowl]], [[Blue Cloth Vest]], [[Warrior Gauntlets]] and [[Warrior Greaves]], plus Festering Bloody Fingers, Meteor Bolts and three notes."
             tags: [spirit, key, cookbook, armor]
-            get: ["Fanged Imp Ashes", "Fevor's Cookbook [2]", "Blue Cloth Cowl", "Blue Cloth Vest", "Warrior Gauntlets", "Warrior Greaves"]
+            get: ["Fanged Imp Ashes", "Fevor's Cookbook [2]", "Blue Cloth Cowl", "Blue Cloth Vest", "Warrior Gauntlets", "Warrior Greaves", "Lost Ashes of War (Liurnia Merchant)"]
           - id: 5
             text: "Optional, end of playthrough only: kill the [[Isolated Merchant]] for [[Isolated Merchant's Bell Bearing [2]]], which moves his stock to the [[Twin Maiden Husks]]."
             tags: [bell, npc]
@@ -974,7 +988,7 @@ sections:
           - id: 6
             text: "At the bottom an [[Abductor Virgin]] lurks (letting its grab kill you sends you to the [[Subterranean Inquisition Chamber]] under Volcano Manor; skip that for now, the Volcano Manor chapter covers the [[Abductor Virgins]] boss there). Corpses here: [[Longtail Cat Talisman]] and a Smithing Stone [5]; jump across the crystals to the small building: [[Lost Ashes of War]]."
             tags: [talisman, misc]
-            get: ["Longtail Cat Talisman"]
+            get: ["Longtail Cat Talisman", "Lost Ashes of War (Raya Lucaria Academy)"]
           - id: 7
             text: "From the Church of the Cuckoo grace, climb the shortcut ladder inside the church; at the end of the long hallway on the far side a [[High Page]] can drop the [[High Page Set]] (hood and clothes; the legs are the Page Trousers)."
             tags: [armor]
@@ -1004,6 +1018,7 @@ sections:
           - id: 7
             text: "From the Schoolhouse Classroom grace go right along the hallway and up the short stairs: the hall ahead is held by three Glintstone Sorcerers and a giant Living Jar, and the chest in it holds a [[Ritual Pot]]."
             tags: [misc]
+            get: ["Ritual Pot (Raya Lucaria)"]
           - id: 4
             text: "At the top of the stairs before the boss door, the first empty bookshelf on the left is illusory: chest with [[Comet]] and a [[Stonesword Key]] on the corpse behind the altar. Climb the ladder, follow the terrace and drop through the hole into the Living Jar room: [[Graven-School Talisman]]."
             tags: [sorcery, talisman, key]
@@ -1012,6 +1027,7 @@ sections:
           - id: 5
             text: "Defeat the [[Red Wolf of Radagon]] in the Debate Parlor: [[Memory Stone]]."
             tags: [boss, upgrade]
+            get: ["Memory Stone (Red Wolf of Radagon)"]
 
       - id: raya-lucaria-debate-parlor
         title: Debate Parlor and Courtyard
@@ -1023,6 +1039,7 @@ sections:
           - id: 5
             text: "Entering the courtyard from the Debate Parlor, turn left (west) and go up the stairs to a dead end with Living Jars and a Glintstone Sorcerer: [[Cracked Pot]] on a corpse."
             tags: [misc]
+            get: ["Cracked Pot (Raya Lucaria)"]
           - id: 6
             text: "The [[Glintstone Sorcerer]]s around the courtyard (and all over the Academy) can drop the [[Raya Lucarian Robe]], [[Sorcerer Manchettes]] and [[Sorcerer Leggings]]."
             tags: [armor]
@@ -1031,6 +1048,7 @@ sections:
           - id: 2
             text: "Courtyard: a [[Stonesword Key]] on the body atop the central fountain, and a [[Golden Seed]] at the sapling on the west side (three Wandering Nobles)."
             tags: [key, upgrade]
+            get: ["Golden Seed (Raya Lucaria Academy)"]
           - id: 3
             text: "Follow the slope west and around the corner of the building to a dead end: a Crystallized Crab hiding behind a bush drops the [[Karolos Glintstone Crown]]."
             tags: [armor]
@@ -1159,6 +1177,7 @@ sections:
           - id: 1
             text: "Out the western doorway of the Manor Upper Level grace, past the staircase: [[Golden Seed]]."
             tags: [upgrade]
+            get: ["Golden Seed (Caria Manor)"]
           - id: 2
             text: "On the long staircase to the boss (past Lazuli Sorcerers), the [[Troll Knight]] drops the [[Troll Knight's Sword]] the first time you kill it (the ladder on the left lets you skip him)."
             tags: [weapon]
@@ -1171,7 +1190,7 @@ sections:
           - id: 3
             text: "From the top of the staircases, go south through a hole in the wall and drop down the wooden platforms into the cliffside graveyards: a [[Cracked Pot]] on the ledge to the east; at the lowest level, drop onto a ruined stretch of the manor wall to the south-west: [[Ash of War: Carian Grandeur]] on a corpse hanging off the ledge."
             tags: [aow, misc]
-            get: ["Ash of War: Carian Grandeur"]
+            get: ["Ash of War: Carian Grandeur", "Cracked Pot (Caria Manor)"]
           - id: 4
             text: "Through the stone archway into the round arena: defeat [[Royal Knight Loretta]]: [[Loretta's Greatbow]] and [[Ash of War: Loretta's Slash]]. The [[Royal Moongazing Grounds]] grace appears and the way to the Three Sisters opens."
             tags: [boss, sorcery, aow]
@@ -1188,7 +1207,7 @@ sections:
           - id: 2
             text: "With the [[Resurrection Painting]] from the Artist's Shack, go south-south-east of the grace to the graveyard on the eastern cliffs: the painter's spirit (invisible until you get close) waits by a toppled rock pillar behind a big rock. Reward: the [[Juvenile Scholar Set]] and a [[Larval Tear]]."
             tags: [armor, upgrade]
-            get: ["Juvenile Scholar Set"]
+            get: ["Juvenile Scholar Set", "Larval Tear (Resurrection Painting)"]
           - id: 3
             text: "By the graveyard east of the manor, the [[Royal Grave Evergaol]] (no key needed): defeat the [[Onyx Lord]]: [[Meteorite]]."
             tags: [boss, sorcery]
@@ -1249,6 +1268,7 @@ sections:
           - id: 2
             text: "Climb the ladder behind Seluvis to the top floor: chest with a [[Memory Stone]]."
             tags: [upgrade]
+            get: ["Memory Stone (Seluvis's Rise)"]
           - id: 3
             text: "Use the potion at the Roundtable Hold: **give it to [[Gideon Ofnir]]**, who disposes of it and harms no one. Return to Seluvis: his shop opens with [[Carian Phalanx]] (12,000), [[Carian Retaliation]] (9,000), [[Glintstone Icecrag]] (7,500) and [[Freezing Mist]] (6,000), plus the scroll spells you unlocked."
             tags: [npc, sorcery]
@@ -1270,7 +1290,7 @@ sections:
           - id: 1
             text: "Talk to [[Pidia, Carian Servant]] on the chapel balcony. He sells [[Glintstone Craftsman's Cookbook [7]]] (2,500), [[Ash of War: Carian Retaliation]] (3,000), [[Ripple Blade]] (3,500), [[Black Leather Shield]] (2,500), a [[Larval Tear]] (3,000), a [[Celestial Dew]] (5,000), a [[Ritual Pot]] (1,500) and the [[Weathered Map]] (600), which points to the Amber Starlight."
             tags: [npc, cookbook, aow, weapon, upgrade, map]
-            get: ["Glintstone Craftsman's Cookbook [7]", "Ash of War: Carian Retaliation", "Ripple Blade", "Black Leather Shield", "Weathered Map"]
+            get: ["Glintstone Craftsman's Cookbook [7]", "Ash of War: Carian Retaliation", "Ripple Blade", "Black Leather Shield", "Weathered Map", "Larval Tear (Pidia)", "Ritual Pot (Pidia)"]
             note: "Pidia dies together with Seluvis; his stock then moves to the Twin Maiden Husks through Pidia's Bell Bearing."
           - id: 2
             text: "Continue down the rooftops past Pidia to the rampart over the main gate: a Giant Crab guards a body with a [[Stonesword Key]]."
@@ -1338,7 +1358,7 @@ sections:
           - id: 3
             text: "From Worshippers' Woods climb the scaffolding directly west, cross the wooden bridge and follow the passage down into a stone room: the [[Abandoned Merchant]] sells [[Nomadic Warrior's Cookbook [17]]] (1,000), [[Nomadic Warrior's Cookbook [18]]] (6,000), the [[Shotel]] (2,500), a [[Larval Tear]] (3,000), 3 [[Stonesword Key]]s (2,000 each), Nascent Butterflies and Soap."
             tags: [cookbook, weapon, upgrade, key]
-            get: ["Nomadic Warrior's Cookbook [17]", "Nomadic Warrior's Cookbook [18]", "Shotel"]
+            get: ["Nomadic Warrior's Cookbook [17]", "Nomadic Warrior's Cookbook [18]", "Shotel", "Larval Tear (Abandoned Merchant)"]
           - id: 6
             text: "Optional, end of playthrough only: kill the [[Abandoned Merchant]] for the [[Abandoned Merchant's Bell Bearing]], which moves his stock to the [[Twin Maiden Husks]]."
             tags: [bell, npc]
@@ -1347,6 +1367,7 @@ sections:
           - id: 4
             text: "On the way north, detour west: a [[Golden Seed]] under a golden tree, and nearby a ruined wall whose support beams and pillars you can climb across to a corpse with a [[Stonesword Key]]."
             tags: [upgrade, key]
+            get: ["Golden Seed (Siofra River)"]
           - id: 5
             text: "The [[Ancestral Follower]]s all over the river can drop the [[Jawbone Axe]], the [[Greathorn Hammer]] and the [[Fur Set]]."
             tags: [weapon, armor]

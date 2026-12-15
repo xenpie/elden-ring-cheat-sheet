@@ -21,11 +21,13 @@ sections:
           - id: 2
             text: "Defeat the [[Ghostflame Dragon]] that lands on the open ground south of the Cerulean Coast grace: drops a [[Dragon Heart]] and a [[Somber Ancient Dragon Smithing Stone]]."
             tags: [boss, upgrade, smithing]
+            get: ["Dragon Heart (Cerulean Coast Ghostflame Dragon)", "Somber Ancient Dragon Smithing Stone (Cerulean Coast Ghostflame Dragon)"]
             note: "Once you have rung the Rhia bell and reported to Count Ymir, [[Jolán]]'s summon sign is available for this fight; it disappears for good when you defeat Metyr."
             verify: "Only Fextralife's Jolan page lists a summon sign for the Cerulean Coast Ghostflame Dragon; wiki.gg names only Messmer and the Hinterland Tree Sentinels."
           - id: 3
             text: "Continue southeast to the Cerulean Coast Cross grace: pick up the [[Scadutree Fragment]] at [[Miquella's Cross]] and examine the cross."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Cerulean Coast Cross)"]
           - id: 4
             text: "From Cerulean Coast Cross ride north across the wrecked coffin ship and double-jump with Torrent onto the hill with a large withered tree guarded by a [[Lesser Cemetery Shade]]: the corpse sitting under the tree holds [[St. Trina Disciple's Cookbook [1]]]."
             tags: [cookbook]
@@ -33,6 +35,7 @@ sections:
           - id: 5
             text: "From Cerulean Coast Cross ride west along the cliff on your left: the pot-throwing [[Troll]] at the end drops a [[Hefty Cracked Pot]]."
             tags: [misc]
+            get: ["Hefty Cracked Pot (Cerulean Coast)"]
           - id: 6
             text: "Keep going south to the giant hole in the ground. Before going down, climb east to the highest cliff top: a corpse there holds [[St. Trina Disciple's Cookbook [2]]]."
             tags: [cookbook]
@@ -50,6 +53,7 @@ sections:
           - id: 1
             text: "Northwest of the withered tree, in a lower area past some trees, activate the Cerulean Coast West grace. Southeast of the grace, a corpse surrounded by floating blue lightning orbs holds a [[Lost Ashes of War]]."
             tags: [misc]
+            get: ["Lost Ashes of War (Cerulean Coast)"]
           - id: 2
             text: "From the grace go northeast around the fallen structure and through the opening in the cliff to a large gravestone guarded by a [[Demi-Human Swordmaster]] with a glowing sword. Head east past the blue worms into the triangular ravine: the [[Spirit Sword]] lies at the foot of the tall gravestone in the right-hand corner, among demi-humans."
             tags: [weapon]
@@ -57,6 +61,7 @@ sections:
           - id: 3
             text: "Back at the large gravestone, follow the left cliff northwest: a small cave on the right holds a [[Scadutree Fragment]], guarded by a [[Demi-Human Chief]]."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Cerulean Coast Cave)"]
           - id: 4
             text: "Continue northwest past the summoning pool and Stake of Marika and defeat the field boss [[Demi-Human Queen Marigga]] and her pack: drops the [[Star-Lined Sword]]. A [[Great Grave Glovewort]] lies on top of the structure behind her."
             tags: [boss, weapon]
@@ -126,6 +131,7 @@ sections:
           - id: 6
             text: "In the pond directly above the cookbook, kill the lone [[Hippopotamus]]: it drops a [[Scadutree Fragment]]."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Charo's Hidden Grave)"]
           - id: 7
             text: "From the grace go through the northwest arch, turn right and follow the ramp north along the ridge lined with Gravebird statues to the edge of the Gravesite Plain: the [[Spirit Glaive]] lies on a grave."
             tags: [weapon]
@@ -161,7 +167,7 @@ sections:
           - id: 5
             text: "Continue up to the room overlooking the Living Jar pit and go down into it. Clear the jars: a [[Hefty Cracked Pot]] lies on top of the pile of remains (ringed by small Living Jars), 6 [[Living Jar Shard]]s are on a body in the southwest corner, and a chest in the southwest section holds the [[Gaol Lower Level Key]]."
             tags: [key]
-            get: ["Gaol Lower Level Key"]
+            get: ["Gaol Lower Level Key", "Hefty Cracked Pot (Lamenter's Gaol)"]
           - id: 6
             text: "Back where the floor collapsed, go up the stairs into the first doorway and roll into the wall at the end of the passage (illusory wall); open the gate behind it with the Lower Level Key: the [[Lamenting Visage]] is inside."
             tags: [weapon]
@@ -198,6 +204,7 @@ sections:
           - id: 2
             text: "Drop through the collapsing floor to the lower level, deal with the two Cursed Bloodfiends in the centre and head east to the Fissure Cross grace: [[Miquella's Cross]] (\"I abandon here my love\") with a [[Scadutree Fragment]]."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Fissure Cross)"]
           - id: 3
             text: "From Fissure Cross look over the cliff to the northwest beside the large collapsed stone (a tilted coffin) and drop to the ledge below; head east to the bottom: the short cave straight ahead (slimes drop from the ceiling) ends at the [[Velvet Sword of St. Trina]]."
             tags: [weapon]
@@ -262,6 +269,7 @@ sections:
           - id: 1
             text: "East of the Dragon's Pit Terminus grace a [[Jagged Peak Drake]] rests in the open: defeat it for a [[Dragon Heart]] and [[Dragonscale Flesh]]."
             tags: [boss, upgrade]
+            get: ["Dragon Heart (Jagged Peak Drake, Dragon's Pit Terminus)"]
           - id: 2
             text: "Ride south along the narrowing path: inside the broken watchtower on the right, north of the altar, a corpse holds [[Igon's Cookbook [1]]]."
             tags: [cookbook]
@@ -288,6 +296,7 @@ sections:
           - id: 2
             text: "Ahead, two [[Jagged Peak Drake]]s fight you together; only the one with the health bar has to die: [[Dragon Heart]] and [[Dragonscale Flesh]]."
             tags: [boss, upgrade]
+            get: ["Dragon Heart (Jagged Peak Drake Pair)"]
           - id: 3
             text: "Follow Igon's voice east into the thick red smoke and exhaust his dialogue: he gives [[Igon's Furled Finger]] (reload the area if he does not)."
             tags: [npc, key]
@@ -299,9 +308,11 @@ sections:
           - id: 1
             text: "Take the spiritsprings behind Igon up two levels to the cave with rolling boulders. Keep to the right side: at its far end a corpse holds a [[Scadutree Fragment]]; cross between boulders to the left."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Jagged Peak)"]
           - id: 2
             text: "Defeat [[Ancient Dragon Senessax]] in the arena past the cave: drops an [[Ancient Dragon Smithing Stone]] and a [[Somber Ancient Dragon Smithing Stone]]. Leave by the north exit and activate the Jagged Peak Mountainside grace."
             tags: [boss, smithing]
+            get: ["Ancient Dragon Smithing Stone (Ancient Dragon Senessax)", "Somber Ancient Dragon Smithing Stone (Ancient Dragon Senessax)"]
           - id: 3
             text: "[[Igon's Cookbook [2]]] lies on a corpse at the cliff edge east of the Jagged Peak Mountainside grace."
             tags: [cookbook]
@@ -309,6 +320,7 @@ sections:
           - id: 4
             text: "Follow the dragon remains southwest from the Mountainside grace and use the two spiritsprings. After the second one, turn around, drop to the area just below and follow it northeast: a corpse holds a [[Somber Ancient Dragon Smithing Stone]]."
             tags: [smithing]
+            get: ["Somber Ancient Dragon Smithing Stone (Jagged Peak Mountainside)"]
           - id: 5
             text: "With the [[Domain of Dragons Painting]] (Shadow Keep) in your inventory: from the Mountainside grace climb toward the spiritspring, drop down to the right at the end of the long ledge, then right again and down two small ledges to the spot where the storm clears: the painter's spirit leaves the [[Rock Heart]]."
             tags: [misc]
@@ -316,6 +328,7 @@ sections:
           - id: 6
             text: "Back on the main route, keep to the left wall and take the next spiritspring to a level with dragon remains: the small cave ahead (three skeletal slimes) holds an [[Ancient Dragon Smithing Stone]] on the right. The last spiritspring on the left leads to the Jagged Peak Summit grace (do not enter the arena yet if you still need the Priestess choice)."
             tags: [smithing]
+            get: ["Ancient Dragon Smithing Stone (Jagged Peak)"]
       - id: jagged-peak-summit
         title: "Jagged Peak Summit (Bayle the Dread)"
         wiki: Bayle the Dread
@@ -379,7 +392,7 @@ sections:
           - id: 3
             text: "Inside the [[Abandoned Church]] (Church Ruins grace nearby): 2 [[Scadutree Fragment]]s in front of the altar, and a corpse sitting against the north wall holds the [[Frenzyflame Perfume Bottle]]."
             tags: [upgrade, weapon]
-            get: ["Frenzyflame Perfume Bottle"]
+            get: ["Frenzyflame Perfume Bottle", "Scadutree Fragment (Abandoned Church)"]
           - id: 4
             text: "The [[Aging Untouchable]] nearest to the Abandoned Church drops [[Aged One's Exultation]]: parry its grab attack, then punish it while it is vulnerable."
             tags: [talisman]
@@ -387,6 +400,7 @@ sections:
           - id: 5
             text: "From the Woodland Trail grace go west, drop down and follow the river to the Abyssal Woods grace. Head north, then west: a corpse sitting against a tree holds a [[Scadutree Fragment]]."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Abyssal Woods)"]
           - id: 6
             text: "Go north through the tall archway, then west to the waterfall and the Divided Falls grace. West of the grace, climb the rocks toward the waterfall for [[Mad Craftsman's Cookbook [1]]]."
             tags: [cookbook]
@@ -417,9 +431,11 @@ sections:
           - id: 5
             text: "Take the newly opened stairs up into the hidden upper library: defeat the large Inquisitor for a [[Revered Spirit Ash]]."
             tags: [upgrade]
+            get: ["Revered Spirit Ash (Midra's Manse Library)"]
           - id: 6
             text: "Continue east to the Second Floor Chamber grace. Just north of it, jump onto the chandelier for another [[Revered Spirit Ash]], then drop down safely."
             tags: [upgrade]
+            get: ["Revered Spirit Ash (Midra's Manse Chandelier)"]
           - id: 7
             text: "From the grace go east through the archway to the wailing man and attack him: defeat [[Midra, Lord of Frenzied Flame]] for the [[Remembrance of the Lord of Frenzied Flame]] (trade at [[Enia]] for the [[Greatsword of Damnation]] or [[Midra's Flame of Frenzy]]); the Discussion Chamber grace appears."
             tags: [boss, upgrade]
@@ -445,6 +461,7 @@ sections:
           - id: 1
             text: "Activate the Shadow Keep, Back Gate grace. In the small room beside it (next to the summoning pool, message \"Have mercy, For the spirited-away shamans\") take the [[Scadutree Fragment]] at the altar with Marika's statue."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Back Gate)"]
           - id: 2
             text: "Go north through the archway and defeat [[Commander Gaius]]: [[Remembrance of the Wild Boar Rider]] (trade at [[Enia]] for the [[Sword Lance]], which comes with [[Ash of War: Spinning Gravity Thrust]], or the [[Blades of Stone]] sorcery; duplicate the remembrance at a [[Walking Mausoleum]] or [[Remembrance Duplication Coffin]] for both); the Scaduview grace appears. Afterwards [[Enia]] sells [[Gaius's Helm]] (8,000), [[Gaius's Armor]] (12,000) and [[Gaius's Gauntlets]] (8,000)."
             tags: [boss, upgrade, armor]
@@ -460,6 +477,7 @@ sections:
           - id: 2
             text: "Through the archway in the large wall to the north lies the [[Scadutree Chalice]]: pick up 5 [[Scadutree Fragment]]s by the giant chalice and 6 [[Blessed Bone Shard]]s from the skeletons around it."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Scadutree Chalice)"]
       - id: scaduview-hinterland
         title: Hinterland & Shaman Village
         wiki: Shaman Village
@@ -585,9 +603,11 @@ sections:
           - id: 1
             text: "Follow the stairs east past a [[Divine Bird Warrior]] and up the left staircase to the First Rise grace. Go up the stairs to the southwest into the courtyards and kill the large Inquisitor patrolling the eastern courtyard: it drops a [[Revered Spirit Ash]]."
             tags: [upgrade]
+            get: ["Revered Spirit Ash (First Rise Inquisitor)"]
           - id: 2
             text: "Take the stairs down beside the courtyard to the base of the giant tree and follow the path west of the roots to a room with three praying [[Man-Fly|Man-Flies]]: 2 [[Revered Spirit Ash]] lie on the tree-like remains."
             tags: [upgrade]
+            get: ["Revered Spirit Ash (Man-Fly Altar)"]
           - id: 3
             text: "Back up, take the southeast stairs past a Tree Shaman to a [[Divine Beast Warrior]], then drop onto the tree branches below (3 [[Furlcalling Finger Remedy]] behind you) and cross north to the platform: [[Spira]] lies on the altar."
             tags: [incantation]
@@ -599,6 +619,7 @@ sections:
           - id: 5
             text: "Open the door at the top of the stairs: Spiral Rise grace, [[Miquella's Cross]] and a [[Scadutree Fragment]]."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Spiral Rise)"]
       - id: enir-ilim-belurat-detour
         title: Hidden Belurat section (Euporia)
         wiki: Euporia
@@ -607,6 +628,7 @@ sections:
           - id: 1
             text: "From the archway next to the Inquisitor Ashes room, drop onto the broken staircase, then down the ledges on its east side and follow the narrow wall ledges south (several drops) to their end; sprint-jump through the window to the south. In the courtyard of this part of [[Belurat, Tower Settlement]], a [[Scadutree Fragment]] lies at the foot of the covered statue (a Spider Scorpion guards it)."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Belurat Secret Room)"]
           - id: 2
             text: "Ride the lift in the courtyard's south room down, pass the Inquisitors and sneak past or kill the [[Divine Beast Warrior]], then take the next lift down and cross the bridge: the corpse at the altar holds [[Euporia]]. The lift in the courtyard's east room returns you to Enir-Ilim."
             tags: [weapon]
@@ -618,6 +640,7 @@ sections:
           - id: 1
             text: "From Spiral Rise climb out onto the rooftops (Gravebirds) and head west: the room guarded by a large Gravebird holds a [[Revered Spirit Ash]]."
             tags: [upgrade]
+            get: ["Revered Spirit Ash (Spiral Rise Rooftops)"]
           - id: 2
             text: "Detour: partway up the next staircase, drop onto the staircase below and climb it to a room with the [[Horned Warrior Ashes]]; a ladder in the room leads back up."
             tags: [spirit]
@@ -625,6 +648,7 @@ sections:
           - id: 3
             text: "Continue up the stairs to the room with a [[Scadutree Fragment]] on an altar."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Outer Tower)"]
           - id: 4
             text: "Cross the rooftops past the frost-wielding warrior back into the Spiral Rise tower, above its broken staircase. Drop from the broken section onto the central altar platform below: [[Gravebird Helm]] (you can also reach it by jumping off the lift halfway down)."
             tags: [armor]
@@ -632,6 +656,7 @@ sections:
           - id: 5
             text: "From that platform take the staircase east down to the lever room; through the room with a hidden [[Curseblade]], the broken staircase outside ends at a corpse with a [[Somber Ancient Dragon Smithing Stone]]."
             tags: [smithing]
+            get: ["Somber Ancient Dragon Smithing Stone (Enir-Ilim)"]
           - id: 6
             text: "Pull the lever, ride the lift up and climb the stairs south: defeat the wind-aspected [[Divine Beast Warrior]] on the bridge for the [[Horned Warrior's Greatsword]] (guaranteed drop)."
             tags: [weapon]
@@ -639,6 +664,7 @@ sections:
           - id: 7
             text: "Activate the Cleansing Chamber Anteroom grace: a [[Scadutree Fragment]] lies just southeast of it."
             tags: [upgrade]
+            get: ["Scadutree Fragment (Cleansing Chamber Anteroom)"]
           - id: 8
             text: "The [[Divine Beast Warrior]]s and [[Divine Bird Warrior]]s of Enir-Ilim drop their armor: the [[Divine Beast Set]] (Divine Beast Helm and Divine Beast Warrior Armor only) and the [[Divine Bird Set]]."
             tags: [armor]

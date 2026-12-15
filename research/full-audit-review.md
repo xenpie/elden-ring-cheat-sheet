@@ -14,7 +14,7 @@ at `a329473`.
 - No list entry was missing, renamed or removed. The item lists (weapons, armor, talismans, spells,
   ashes, spirits, upgrades, collectibles, bosses, achievements) match the wiki category lists.
   The farming tab gained 7 entries.
-- The step pages gained 50 new steps (items and one-off events that no step mentioned, plus
+- The step pages gained 52 new steps (items and one-off events that no step mentioned, plus
   optional farm steps for drop-only gear) and 4 steps moved to the group where they happen.
 - All checks pass: build 0 errors / 0 warnings, coverage 0 gaps, wiki links 0 broken.
 
@@ -40,7 +40,7 @@ survive (exceptions listed below).
 
 | Check | `main` | this branch |
 |---|---|---|
-| `tools/build.py` | 4,879 checkboxes, 0 errors, 0 warnings | 4,936 checkboxes, 0 errors, 0 warnings |
+| `tools/build.py` | 4,879 checkboxes, 0 errors, 0 warnings | 4,938 checkboxes, 0 errors, 0 warnings |
 | `tools/coverage.py` (list entries no step page mentions) | 0 | 0 |
 | `tools/check_links.py` | 3,281 targets, 0 broken | 3,297 targets, 0 broken |
 | Steps whose tags do not match the entries they award | 11 | 0 |
@@ -53,6 +53,8 @@ survive (exceptions listed below).
 | Spells no step ticks | 20 | 19 |
 | Ashes of War no step ticks | 9 | 4 |
 | Spirit ashes no step ticks | 1 | 3 |
+| Upgrade items no step ticks (of 321) | 242 | 2 |
+| Collectibles no step ticks (of 475) | 114 | 14 |
 
 The rise in `verify` flags is intended: these are statements that turned out to rest on one wiki
 only, or on which the wikis contradict each other. The text of each flag says what is unclear.
@@ -83,7 +85,7 @@ because the item is not actually lost (e.g. Patches at Scenic Isle).
 The larger ones: `gelmir-hermit-village`, `gelmir-campsites`, `volcano-manor-temple`,
 `haligtree-canopy`, and the quest sections `rya-tanith-bernahl` and `ranni`.
 
-**Missing content.** 50 new steps, among them: Lost Ashes of War pickups, two Blessings of Marika,
+**Missing content.** 52 new steps, among them: Lost Ashes of War pickups, two Blessings of Marika,
 Cracked Pots in Stormveil, the Kenneth Haight Golden Seed, Gowry's end of quest, the Tarnished Pack
 invader in the Goldmask quest, Hornsent's and Ansbach's optional DLC steps, the Abductor Virgins
 boss step, and about 25 optional farm steps for gear that only drops from enemies (see "Links").
@@ -123,8 +125,17 @@ about obtaining exactly that entry.
     remembrance or the Heart of Bayle, and the three Seluvis puppets. Linking them would tick both
     choices.
   - "Warrior Jar Shard" (only if you kill Alexander early instead of finishing his quest).
-- **Location-keyed counted items** (Golden Seeds, Sacred Tears, Scadutree Fragments, Smithing-stone
-  bell bearings, Stonesword Keys, Imp Seals and the like): see the separate commit on this branch.
+- **Location-keyed counted items** (Golden Seeds, Sacred Tears, Memory Stones, Scadutree Fragments,
+  Revered Spirit Ashes, Dragon Hearts, Ancient Dragon Smithing Stones, Lost Ashes of War, Larval
+  Tears, Cracked and Ritual Pots, Imp Seals and the like). On `main` the steps mention these but
+  almost none tick the matching entry on the Upgrades or Collectibles tab (356 entries unticked).
+  A separate commit on this branch adds 344 such links to 313 steps, each matched by location
+  ("Golden Seed (Fort Haight)" to the step that picks up the seed at Fort Haight), plus two short
+  steps for imp seals that only a group note described (Deep Siofra Well lift, Dragon Temple Lift).
+  It is its own commit so it can be dropped if the two tabs should stay hand-ticked.
+  What is left unticked: "Golden Seed (Keepsake)" and the twelve starting gestures (you have them
+  from the start), "Ancient Dragon Smithing Stone (Fort of Reprimand)" (open decision 9),
+  "Bernahl's Bell Bearing" (kill only) and "Regal Omen Bairn" (either/or).
 
 ## Open decisions
 

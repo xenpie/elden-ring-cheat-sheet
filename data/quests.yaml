@@ -286,6 +286,7 @@ sections:
       - id: 6
         text: "Optional, for the Golden Seed count: Kenneth drops a [[Golden Seed]] when killed, and it cannot be had any other way. He gives nothing more after the Erdsteel Dagger, so kill him once you have heard his throne-room dialogue (step 5), or any time after step 3 if you do not care about it."
         tags: [npc, upgrade]
+        get: ["Golden Seed (Kenneth Haight)"]
 
   - id: d-fia
     title: D, Hunter of the Dead & Fia
@@ -384,6 +385,7 @@ sections:
       - id: 9
         text: "9th Deathroot: an [[Ancient Dragon Smithing Stone]], then Gurranq leaves the sanctum. You meet him again as the [[Beast Clergyman]] at the end of [[Crumbling Farum Azula]]."
         tags: [npc, smithing]
+        get: ["Ancient Dragon Smithing Stone (Gurranq)"]
 
   - id: roderika-hewg
     title: Roderika & Smithing Master Hewg
@@ -398,7 +400,7 @@ sections:
       - id: 2
         text: "[[Stormveil Castle]]: in a side room off the hall with the [[Grafted Scion]], pick up the [[Chrysalids' Memento]] from the pile of corpses. Give it to Roderika in the shack. She moves to the Roundtable Hold and gives you a [[Golden Seed]] when you talk to her there."
         tags: [npc, key, upgrade]
-        get: ["Chrysalids' Memento"]
+        get: ["Chrysalids' Memento", "Golden Seed (Stormhill Shack)"]
       - id: 3
         text: "[[Roundtable Hold]]: talk to Roderika by the fireplace, then to [[Smithing Master Hewg|Hewg]] (\"About Roderika\"), then tell Roderika what he said."
         tags: [npc]
@@ -451,7 +453,7 @@ sections:
       - id: 5
         text: "[[Liurnia of the Lakes]], [[Revenger's Shack]] (west side, north of the Minor Erdtree): Edgar the Revenger invades as you approach. Defeat him for the [[Banished Knight's Halberd]] +8 (it carries [[Ash of War: Spinning Strikes]]) and the third [[Shabriri Grape]] for Hyetta."
         tags: [npc, boss, weapon, aow, key]
-        get: ["Banished Knight's Halberd", "Ash of War: Spinning Strikes"]
+        get: ["Banished Knight's Halberd", "Ash of War: Spinning Strikes", "Shabriri Grape (Edgar the Revenger)"]
 
   - id: gostoc
     title: Gatekeeper Gostoc
@@ -475,6 +477,7 @@ sections:
       - id: 5
         text: "At the end of Nepheli's quest (Nepheli section, step 10) Gostoc stands at the back of the throne room and sells an [[Ancient Dragon Smithing Stone]] for 20,000 runes."
         tags: [npc, smithing]
+        get: ["Ancient Dragon Smithing Stone (Gatekeeper Gostoc)"]
         verify: "wiki.gg says Nepheli's quest fails if Gostoc is killed; Fextralife says it still completes and only his Ancient Dragon Smithing Stone is lost."
 
   - id: rogier
@@ -552,6 +555,7 @@ sections:
       - id: 10
         text: "Stormveil throne room (beyond Godrick's arena): Nepheli is now lord of the castle. Exhaust her dialogue to receive an [[Ancient Dragon Smithing Stone]]. Gostoc stands at the back, and [[Kenneth Haight]] is here too if you did his Fort Haight steps (Kenneth section, step 5)."
         tags: [npc, smithing]
+        get: ["Ancient Dragon Smithing Stone (Nepheli Loux)"]
       - id: 11
         text: "Optional: [[Leyndell, Ashen Capital]], Queen's Bedchamber: her summon sign is outside [[Godfrey, First Elden Lord]]'s fog gate."
         tags: [npc]
@@ -619,6 +623,7 @@ sections:
       - id: 2
         text: "With two Great Runes, talk to Enia for a [[Talisman Pouch]]. If you get too far without doing this, the Twin Maiden Husks sell it instead."
         tags: [npc, upgrade]
+        get: ["Talisman Pouch (Finger Reader Enia)"]
       - id: 3
         text: "Optional dialogue: talk to her after defeating Morgott and after reaching Crumbling Farum Azula."
         tags: [npc]
@@ -673,7 +678,7 @@ sections:
       - id: 11
         text: "Choice B (Jerren): use the red sign instead and help Jerren kill Sellen. You get the [[Witch's Glintstone Crown]] and [[Sellen's Bell Bearing]]; Jerren, just outside the room, gives you an [[Ancient Dragon Smithing Stone]]; after that you can kill him for the [[Eccentric Set]]."
         tags: [npc, armor, bell, smithing, missable]
-        get: ["Witch's Glintstone Crown", "Sellen's Bell Bearing"]
+        get: ["Witch's Glintstone Crown", "Sellen's Bell Bearing", "Ancient Dragon Smithing Stone (Witch-Hunter Jerren)"]
         missable: "Choosing the gold sign (step 9) loses this branch."
 
   - id: thops
@@ -876,7 +881,7 @@ sections:
       - id: 4
         text: "After the invasion, loot Boggart's body: [[Blackguard's Bell Bearing]], [[Blackguard's Iron Mask]], the [[Iron Ball]] (it carries [[Ash of War: Braggart's Roar]], the only source of that skill) and a Seedbed Curse."
         tags: [npc, bell, armor, weapon, aow]
-        get: ["Blackguard's Bell Bearing", "Blackguard's Iron Mask", "Iron Ball", "Ash of War: Braggart's Roar"]
+        get: ["Blackguard's Bell Bearing", "Blackguard's Iron Mask", "Iron Ball", "Ash of War: Braggart's Roar", "Seedbed Curse (Blackguard Big Boggart)"]
 
   - id: ranni
     title: Ranni the Witch (with Iji, Blaidd, Seluvis & Pidia)
@@ -927,7 +932,7 @@ sections:
       - id: 11
         text: "Caria Manor, second floor near the Manor Lower Level grace (reach it from the roof by climbing down from the Three Sisters cliff): talk to Pidia and buy the [[Weathered Map]] (600 runes), which marks the Amber Starlight of step 12. He also sells, among other things, a [[Larval Tear]], a [[Ritual Pot]], [[Glintstone Craftsman's Cookbook [7]]], [[Ash of War: Carian Retaliation]], the [[Ripple Blade]] and the [[Black Leather Shield]]."
         tags: [npc, key, upgrade, cookbook, aow, weapon]
-        get: ["Weathered Map"]
+        get: ["Weathered Map", "Larval Tear (Pidia)", "Ritual Pot (Pidia)"]
       - id: 12
         text: "After you have bought a puppet (step 9), ask Seluvis \"About the scheme\". [[Altus Plateau]]: the [[Amber Starlight]] is in a small grotto north-east of the Altus Highway Junction grace, north of the big staircase with the [[Tree Sentinel]]. Give it to Seluvis for the [[Magic Scorpion Charm]]; reload and talk again for the [[Amber Draught]]."
         tags: [npc, talisman, key]
@@ -1012,6 +1017,7 @@ sections:
       - id: 4
         text: "[[Consecrated Snowfield]], [[Apostate Derelict]] (far north): walk up to the giant Albinauric woman to summon Latenna. Exhaust her dialogue for a [[Somber Ancient Dragon Smithing Stone]]."
         tags: [npc, smithing]
+        get: ["Somber Ancient Dragon Smithing Stone (Latenna)"]
 
   - id: millicent-gowry
     title: Millicent & Sage Gowry
@@ -1067,7 +1073,7 @@ sections:
       - id: 14
         text: "Choice A, continued: after defeating [[Malenia, Blade of Miquella]], reload and use the needle on the Scarlet Aeonia flower in her arena for [[Miquella's Needle]] and a [[Somber Ancient Dragon Smithing Stone]]. Back at the shack, Gowry talks about Malenia and stops selling. Killing him now gives the [[Flock's Canvas Talisman]] and [[Gowry's Bell Bearing]]."
         tags: [npc, key, smithing, talisman, bell]
-        get: ["Miquella's Needle", "Flock's Canvas Talisman", "Gowry's Bell Bearing"]
+        get: ["Miquella's Needle", "Flock's Canvas Talisman", "Gowry's Bell Bearing", "Somber Ancient Dragon Smithing Stone (Malenia's Flower)"]
       - id: 15
         text: "Choice B, red sign: invade Millicent's world and kill her together with her sisters for [[Millicent's Prosthesis]]. Gowry then lies dead in his shack; take the [[Flock's Canvas Talisman]] and [[Gowry's Bell Bearing]] from his body."
         tags: [npc, boss, talisman, bell, missable]
