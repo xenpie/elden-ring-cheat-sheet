@@ -36,6 +36,9 @@ at `a329473`.
 Ids were treated as frozen: no step was renumbered and no list entry renamed, so saved checkmarks
 survive (exceptions listed below).
 
+The per-finding record (what was decided, what changed, which source) is in
+`research/full-audit/<file>-decisions.md`, one file per data file, about 1,200 rows in total.
+
 ## Numbers
 
 | Check | `main` | this branch |
