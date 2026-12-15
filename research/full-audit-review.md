@@ -290,8 +290,13 @@ were left out; several apparent extra items turned out to be such leftovers.
 Agreed with the owner on 2026-12-15. Tools and extracted data are in the ignored `gamedata/`
 folder (`gamedata/AGENT_BRIEF.md` describes them). Tick these off here as they are done.
 
-1. **Reverse completeness** (in progress): list every item the game can actually give
-   (placements, drops, shops, script rewards) and report anything missing from the checklist.
+1. **Reverse completeness** (done): every item the game can give through a placement, drop, shop
+   or script reward was compared with the lists. Nothing is missing: weapons 485, armor pieces 637,
+   talismans 154, Ashes of War 116, sorceries and incantations 213, spirit ashes, crystal tears,
+   remembrances, Great Runes and key items all match. Deliberately not listed: ammunition (29
+   kinds found or sold), altered armor that is made with Alter Garments (83 pieces), the merchants'
+   "Note:" items and the tutorial "About ..." notes. Items named in the files without any source
+   are cut content (Millicent's and the Brave's sets, Deathbed Smalls, crafted bone arrows).
 2. **Source check for every list entry** (in progress): join each entry to its real source and
    compare region, enemy, drop rate, price and merchant with the text.
 3. **All cut-off statements**: trace every `missable:` warning against the scripts (only the ones
