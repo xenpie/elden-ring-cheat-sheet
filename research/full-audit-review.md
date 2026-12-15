@@ -297,8 +297,17 @@ folder (`gamedata/AGENT_BRIEF.md` describes them). Tick these off here as they a
    kinds found or sold), altered armor that is made with Alter Garments (83 pieces), the merchants'
    "Note:" items and the tutorial "About ..." notes. Items named in the files without any source
    are cut content (Millicent's and the Brave's sets, Deathbed Smalls, crafted bone arrows).
-2. **Source check for every list entry** (in progress): join each entry to its real source and
-   compare region, enemy, drop rate, price and merchant with the text.
+2. **Source check for every list entry** (done for weapons, armor, talismans, spells, Ashes of War
+   and spirit ashes; 1,365 entry texts): every stated price and drop rate matches the tables. The
+   texts were compared with the real placements by six Sonnet subagents; after checking their
+   findings against the full data, six corrections remained (Aristocrat Boots drop from both noble
+   kinds, Shaman furs and leggings are 4%, Consort's Trousers are also sold by the Hermit Merchant,
+   the Divine Beast Warrior stands west of Spiral Rise and one more is in Belurat, Auriza Hero's
+   Grave belongs to the Capital Outskirts). Caveats: the community labels in the tables are wrong
+   in places (Thops' shop is labelled Seluvis, Nox Monk and Swordstress are swapped), so labels
+   are no evidence; the upgrades, collectibles and walkthrough pages were not part of this check;
+   shop rows 600000+ and 1600000+ (unlabelled, e.g. Longsword 600) are opened by no dialogue
+   script found and were treated as unused.
 3. **All cut-off statements**: trace every `missable:` warning against the scripts (only the ones
    the wikis disagreed on are done), and the reverse: items whose source can be lost for good but
    are not marked missable. Expensive; subagent work (Opus or Sonnet, never Fable).

@@ -92,7 +92,7 @@ sections:
         text: "[[Liurnia of the Lakes]]: [[Village of the Albinaurics]]. From the grace go north past the well and across the wooden bridge; the sword is on a corpse near the cliff edge."
       - name: "Golden Epitaph"
         tags: [somber]
-        text: "[[Altus Plateau]]: [[Auriza Hero's Grave]]. Just past the grace near the entrance, an imp statue seal (one [[Stonesword Key]]) closes off a small room; the sword is on a corpse inside, guarded by a [[Basilisk]]."
+        text: "[[Capital Outskirts]]: [[Auriza Hero's Grave]]. Just past the grace near the entrance, an imp statue seal (one [[Stonesword Key]]) closes off a small room; the sword is on a corpse inside, guarded by a [[Basilisk]]."
       - name: "Lazuli Glintstone Sword"
         tags: [somber]
         text: "2% drop from [[Lazuli Sorcerer]]s in the [[Academy of Raya Lucaria]] and [[Caria Manor]]."

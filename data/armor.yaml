@@ -46,7 +46,7 @@ sections:
         note: "The armor also has an (Altered) version."
 
       - name: Aristocrat Set
-        text: "Enemy drops from the [[Wandering Noble]] groups that roam the roads (often around a troll-pulled carriage). Headband, Garb and Boots drop from the staff-carrying Noble Sorcerers; the Hat and Coat drop from the sword-carrying nobles that wear them."
+        text: "Enemy drops from the [[Wandering Noble]] groups that roam the roads (often around a troll-pulled carriage). Headband and Garb drop from the staff-carrying Noble Sorcerers, the Boots from both kinds, and the Hat and Coat from the sword-carrying nobles that wear them."
         parts:
           - name: Aristocrat Headband
           - name: Aristocrat Hat
@@ -291,7 +291,7 @@ sections:
           - name: Confessor Boots
 
       - name: Consort's Set
-        text: "[[Volcano Manor]]: after defeating [[Rykard, Lord of Blasphemy]], talk to [[Tanith]] in the manor until her dialogue is exhausted and reload; she then sits by Rykard's head at the Rykard, Lord of Blasphemy grace. Attack her, defeat the Crucible Knight bodyguard she summons, then loot her corpse."
+        text: "[[Volcano Manor]]: after defeating [[Rykard, Lord of Blasphemy]], talk to [[Tanith]] in the manor until her dialogue is exhausted and reload; she then sits by Rykard's head at the Rykard, Lord of Blasphemy grace. Attack her, defeat the Crucible Knight bodyguard she summons, then loot her corpse. The trousers alone are also sold by the [[Hermit Merchant]] at the Hermit Merchant's Shack ([[Capital Outskirts]]) for 1,500 runes."
         parts:
           - name: Consort's Mask
           - name: Consort's Robe
@@ -299,7 +299,7 @@ sections:
             text: "On Tanith's corpse with the rest, or bought from the [[Hermit Merchant]] at the Hermit Merchant's Shack in the Capital Outskirts for 1,500 runes."
 
       - name: Crucible Axe Set
-        text: "[[Auriza Hero's Grave]] ([[Altus Plateau]]): the whole set drops from the boss duo [[Crucible Knight Ordovis]] and his Crucible Knight."
+        text: "[[Auriza Hero's Grave]] ([[Capital Outskirts]]): the whole set drops from the boss duo [[Crucible Knight Ordovis]] and his Crucible Knight."
         note: "The armor also has an (Altered) version."
         parts:
           - name: Crucible Axe Helm
@@ -1124,7 +1124,7 @@ sections:
             text: "A guaranteed one-time drop from one particular shaman: the one singing in the small ruins north-east of the [[Ancestral Woods]] Site of Grace, west of the Hallowhorn Grounds."
           - name: Shaman Furs
           - name: Shaman Leggings
-        farm: "Shamans near the [[Ancestral Woods]] Site of Grace; low drop chance, use Discovery."
+        farm: "Shamans near the [[Ancestral Woods]] Site of Grace; furs and leggings 4% each, use Discovery."
 
       - name: Snow Witch Set
         text: "[[Renna's Rise]] ([[Liurnia of the Lakes]]): in a chest on the upper floor, at the back of the room with the lift. The tower only opens partway through [[Ranni]]'s questline."
@@ -1161,7 +1161,7 @@ sections:
           - name: Traveling Maiden Boots
 
       - name: Tree Sentinel Set
-        text: "[[Auriza Hero's Grave]] ([[Altus Plateau]]): destroy the dungeon's three chariots by making them collide. Find the hall where two chariots run side by side, drop down the pit at its bottom to reach the hall with a single chariot, and hit the flame pillar in the side room there; that sends the single chariot into the pair, and the set (with [[Ash of War: Holy Ground]]) is awarded when they crash."
+        text: "[[Auriza Hero's Grave]] ([[Capital Outskirts]]): destroy the dungeon's three chariots by making them collide. Find the hall where two chariots run side by side, drop down the pit at its bottom to reach the hall with a single chariot, and hit the flame pillar in the side room there; that sends the single chariot into the pair, and the set (with [[Ash of War: Holy Ground]]) is awarded when they crash."
         note: "The armor also has an (Altered) version."
         parts:
           - name: Tree Sentinel Helm
@@ -1309,11 +1309,11 @@ sections:
           - name: Death Knight Greaves
 
       - name: Divine Beast Set
-        text: "[[Enir-Ilim]]: enemy drop from Divine Beast Warriors (the lion-masked warriors that attack with ice, wind or lightning)."
+        text: "[[Enir-Ilim]]: enemy drop from Divine Beast Warriors (the lion-masked warriors that attack with ice, wind or lightning). One more stands in [[Belurat, Tower Settlement]], near the Belurat, Tower Settlement grace."
         parts:
           - name: Divine Beast Helm
           - name: Divine Beast Warrior Armor
-        farm: "The Divine Beast Warrior just east of the [[Spiral Rise]] grace, or the one on the rooftops between the Spiral Rise and the [[Cleansing Chamber Anteroom]] grace; 5% per piece, use Discovery."
+        farm: "The Divine Beast Warrior just west of the [[Spiral Rise]] grace, or the one on the rooftops between the Spiral Rise and the [[Cleansing Chamber Anteroom]] grace; 5% per piece, use Discovery."
         note: "Not to be confused with the [[Divine Beast Head]] (single piece). No gauntlets or greaves exist for this set."
 
       - name: Divine Bird Set
