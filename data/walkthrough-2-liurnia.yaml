@@ -239,7 +239,7 @@ sections:
         items:
           - id: 1
             text: "Rest at the [[Fallen Ruins of the Lake]] grace. South of it a lone [[Giant Crayfish]] sits apart from the three around the small building: it is a disguised [[Grafted Scion]]. Kill it for a [[Larval Tear]]."
-            tags: [upgrade]
+            tags: [boss, upgrade]
             get: ["Larval Tear (Fallen Ruins of the Lake)"]
           - id: 2
             text: "North-east of the grace, west-north-west of the Academy Gate Town grace, a Teardrop Scarab hangs from the ceiling of an archway above poison-spitting Land Squirts. Shoot it down for [[Ash of War: Charge Forth]]."
@@ -340,7 +340,7 @@ sections:
         items:
           - id: 1
             text: "Touch the [[Revenger's Shack]] grace: [[Edgar the Revenger]] invades (only after you met Edgar at Irina's body in Weeping Peninsula). Defeat him: [[Banished Knight's Halberd]] +8, a [[Shabriri Grape]] for Hyetta, a Furlcalling Finger Remedy and Raw Meat Dumplings. The halberd comes with [[Ash of War: Spinning Strikes]] on it."
-            tags: [boss, npc, weapon, aow]
+            tags: [npc, invader, weapon, aow]
             get: ["Banished Knight's Halberd", "Ash of War: Spinning Strikes", "Shabriri Grape (Edgar the Revenger)"]
             missable: "Edgar does not invade if you already killed him in the Weeping Peninsula (his halberd and grape then drop there, the grape after a reload). Killing Irina yourself removes Hyetta, who needs this grape."
             verify: "Fextralife describes Edgar invading here even before the Castle Morne boss is dead; whether meeting him at Irina's body first is really required is unconfirmed."
@@ -491,7 +491,7 @@ sections:
         items:
           - id: 1
             text: "[[Carian Study Hall]]: chase [[Preceptor Miriam]] up the tower (she teleports away at several health thresholds) and defeat her: [[Magic Downpour]]."
-            tags: [boss, sorcery]
+            tags: [invader, sorcery]
             get: ["Magic Downpour"]
           - id: 2
             text: "Before the second lift: [[Carian Glintstone Staff]]."
@@ -748,7 +748,7 @@ sections:
         items:
           - id: 1
             text: "At the [[Church of Inhibition]], [[Festering Fingerprint Vyke]] invades (touch the grace inside the church first if you can, for a nearby respawn). Defeat him: [[Vyke's War Spear]] and the [[Fingerprint Grape]]."
-            tags: [boss, weapon, key]
+            tags: [invader, weapon, key]
             get: ["Vyke's War Spear", "Fingerprint Grape"]
             note: "Some players report that Vyke never invades; the cause is unknown."
           - id: 2
@@ -940,7 +940,7 @@ sections:
         items:
           - id: 1
             text: "Rest at [[Main Academy Gate]]. Walk north along the bridge past the seal: if you beat [[Bloody Finger Nerijus]] by Murkwater Cave in Limgrave and talked to [[Bloody Finger Hunter Yura]] afterwards, his red sign is here. Use it and defeat the [[Bloody Finger Ravenmount Assassin]] (Rune Arc, Furlcalling Finger Remedy); back in your world you receive [[Ash of War: Raptor of the Mists]] and Yura gives you a Smithing Stone [5]."
-            tags: [npc, boss, aow, missable]
+            tags: [npc, invader, aow, missable]
             get: ["Ash of War: Raptor of the Mists"]
             missable: "Use the sign while Yura is alive: he dies at the Second Church of Marika (Altus Plateau), and his quest is locked for good once you reach the Mountaintops of the Giants."
             note: "Yura next waits at the Second Church of Marika on the Altus Plateau."
@@ -960,7 +960,8 @@ sections:
             missable: "Closes his shop here for good; buy what you need first."
           - id: 4
             text: "At the end of that path: [[Celestial Dew]]."
-            tags: [misc]
+            tags: [misc, key]
+            get: ["Celestial Dew (Main Academy Gate)"]
 
       - id: raya-lucaria-church-of-the-cuckoo
         title: Church of the Cuckoo and Graveyard
@@ -979,7 +980,7 @@ sections:
             get: ["Carian Knight Set"]
           - id: 4
             text: "Walk straight past the lift to the monolith ringed by maiden statues: an [[Alabaster Lord]] steps out of a portal. Defeat it: [[Gravity Well]]. Two Somber Smithing Stone [3] lie on top of the monolith."
-            tags: [boss, sorcery]
+            tags: [elite, sorcery]
             get: ["Gravity Well"]
           - id: 5
             text: "Ride the rotating lift down and hop off at the ledge partway down (Avionette Soldiers and nobles): [[Avionette Soldier Ashes]]."
@@ -1119,7 +1120,7 @@ sections:
         items:
           - id: 2
             text: "At the top of the iron-ball stairs the right doorway leads to a waygate to the Church of Vows; straight ahead [[Moongrum, Carian Knight]] guards the garden. Defeat him: [[Carian Knight's Shield]]."
-            tags: [boss, weapon]
+            tags: [invader, weapon]
             get: ["Carian Knight's Shield"]
           - id: 1
             text: "Before riding the lift, take the side gate from Moongrum's garden down to the small balcony garden (a Glintstone Sorcerer and Wandering Nobles), hop over its railing onto the ledge and follow it to a ladder: at the top kill the three Glintstone Sorcerers (this stops the iron balls) and the Lesser Mad Pumpkin Head; chest: [[Glintstone Scarab]]."
@@ -1214,7 +1215,7 @@ sections:
             get: ["Meteorite"]
           - id: 4
             text: "In the small graveyard east of the manor a [[Lesser Red Wolf of Radagon|Red Wolf]] sits upright among the graves: a strong one-time enemy, not a boss (about 1,400 runes, no item)."
-            tags: [misc]
+            tags: [elite, misc]
           - id: 5
             text: "In the pond above the ravine south-east of Caria Manor, an invisible Teardrop Scarab drops [[Ash of War: Hoarfrost Stomp]]."
             tags: [aow]
@@ -1289,8 +1290,8 @@ sections:
         items:
           - id: 1
             text: "Talk to [[Pidia, Carian Servant]] on the chapel balcony. He sells [[Glintstone Craftsman's Cookbook [7]]] (2,500), [[Ash of War: Carian Retaliation]] (3,000), [[Ripple Blade]] (3,500), [[Black Leather Shield]] (2,500), a [[Larval Tear]] (3,000), a [[Celestial Dew]] (5,000), a [[Ritual Pot]] (1,500) and the [[Weathered Map]] (600), which points to the Amber Starlight."
-            tags: [npc, cookbook, aow, weapon, upgrade, map]
-            get: ["Glintstone Craftsman's Cookbook [7]", "Ash of War: Carian Retaliation", "Ripple Blade", "Black Leather Shield", "Weathered Map", "Larval Tear (Pidia)", "Ritual Pot (Pidia)"]
+            tags: [npc, cookbook, aow, weapon, upgrade, map, key]
+            get: ["Glintstone Craftsman's Cookbook [7]", "Ash of War: Carian Retaliation", "Ripple Blade", "Black Leather Shield", "Weathered Map", "Larval Tear (Pidia)", "Ritual Pot (Pidia)", "Celestial Dew (Pidia)"]
             note: "Pidia dies together with Seluvis; his stock then moves to the Twin Maiden Husks through Pidia's Bell Bearing."
           - id: 2
             text: "Continue down the rooftops past Pidia to the rampart over the main gate: a Giant Crab guards a body with a [[Stonesword Key]]."
@@ -1419,7 +1420,7 @@ sections:
             tags: [npc, key]
           - id: 5
             text: "Once Jerren has joined her at the Witchbane Ruins, go out of the [[Raya Lucaria Grand Library]] (don't take the lift) and turn around: gold sign to help Sellen, red sign to help Jerren. Helping Sellen: Jerren's [[Eccentric Set]]; talk to Sellen in the library for the [[Glintstone Kris]] and [[Shard Spiral]] in her shop; tell her where Master Lusat is (if you have not yet) and reload: she has turned into a ball of Graven sorcerers and her [[Witch's Glintstone Crown]] lies beside her; Lusat's and Azur's sets appear where you met those masters. Helping Jerren: Sellen drops the [[Witch's Glintstone Crown]] and [[Sellen's Bell Bearing]], Jerren outside gives an [[Ancient Dragon Smithing Stone]] (you can then kill him for the Eccentric Set)."
-            tags: [npc, boss, armor, sorcery, smithing]
+            tags: [npc, invader, armor, sorcery, smithing]
             get: ["Witch's Glintstone Crown", "Eccentric Set"]
             missable: "Pick one side: Sellen's side gives the Glintstone Kris, Shard Spiral and the Lusat and Azur sets; Jerren's side gives Sellen's Bell Bearing and an Ancient Dragon Smithing Stone."
           - id: 6
@@ -1448,7 +1449,7 @@ sections:
             note: "The puppet depends on your potion choice, so it is not ticked automatically; mark it on the Spirit Ashes tab."
           - id: 4
             text: "Place the statue on the pedestal by the Celestial Globe at the Carian Study Hall entrance: the hall turns upside down. Drop through the window in the lift shaft and defeat [[Preceptor Miriam]] again on the inverted archway: [[Lucidity]]. On that archway near the lift shaft: [[Mask of Confidence]]."
-            tags: [boss, sorcery, armor]
+            tags: [invader, sorcery, armor]
             get: ["Lucidity", "Mask of Confidence"]
           - id: 5
             text: "Drop from the rafters onto the lift, ride down and cross the bridge (Liurnia Tower Bridge grace): the [[Godskin Noble]] drops the [[Godskin Noble Set]]."
@@ -1470,7 +1471,7 @@ sections:
         items:
           - id: 1
             text: "Leave Ranni's Rise: [[Blaidd]], now mad, attacks you in front of the tower. Kill him: [[Royal Greatsword]], [[Blaidd's Armor]], [[Blaidd's Gauntlets]] and [[Blaidd's Greaves]]."
-            tags: [boss, npc, weapon, armor]
+            tags: [npc, invader, weapon, armor]
             get: ["Royal Greatsword", "Blaidd's Armor", "Blaidd's Gauntlets", "Blaidd's Greaves"]
           - id: 2
             text: "Tell Iji at the Road to the Manor what happened to Blaidd and reload: Iji is dead at his forge with [[Iji's Bell Bearing]] and [[Iji's Mirrorhelm]]."

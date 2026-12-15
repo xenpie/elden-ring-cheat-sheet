@@ -137,78 +137,71 @@ about obtaining exactly that entry.
   steps for imp seals that only a group note described (Deep Siofra Well lift, Dragon Temple Lift).
   It is its own commit so it can be dropped if the two tabs should stay hand-ticked.
   What is left unticked: "Golden Seed (Keepsake)" and the twelve starting gestures (you have them
-  from the start), "Ancient Dragon Smithing Stone (Fort of Reprimand)" (open decision 9),
+  from the start), "Ancient Dragon Smithing Stone (Fort of Reprimand)" (parked, see below),
   "Bernahl's Bell Bearing" (kill only) and "Regal Omen Bairn" (either/or).
 
-## Open decisions
+## Decisions taken by the owner
 
-None of these block a merge. Each one is a choice about structure, naming or convention that the
-audit did not make on the owner's behalf.
+The open questions of the audit were put to the owner one by one. The outcome is applied in the
+last commit on this branch (4,972 checkboxes, 0 errors, 0 warnings, 0 coverage gaps, 0 broken links).
 
-**Bosses tab**
+**Rules**
 
-1. Enemies without a boss health bar are counted as bosses (Elder Dragon Greyoll, Grafted Scion,
-   Godskin Noble at the Divine Tower of Liurnia, the Volcano Manor Magma Wyrm and several more).
-   They are kept and labelled. Dropping Greyoll alone would make the intro 219 / 175 / 44 instead of
-   220 / 176 / 44.
-2. The Hinterland Tree Sentinel pair is two checkboxes, while the Altus pair is one.
-3. The `great-enemy` tag in the DLC follows no single source; the `boss` tag in the walkthroughs
-   also sits on NPC invaders and one-time elites that are not on the Bosses tab.
-4. Achievement name "Valiant Gargoyle" (wiki.gg) or "Valiant Gargoyles" (Fextralife).
+- **boss** (step tag) = the enemy has an entry on the Bosses tab, i.e. a source lists it as a boss,
+  with or without a health bar. New step tags: **elite** = strong one-time enemy that no source
+  lists as a boss; **invader** = NPC fight that is not on the Bosses tab (invasion, red-sign
+  invasion, hostile or duelling NPC). 108 steps moved from `boss` to one of the two, 33 untagged
+  steps gained one. Bar-less enemies already on the Bosses tab stay there.
+- Entries carry the in-game name; our own location labels must point to the right place.
+- `missable` means a cut-off, not a choice: the six remembrance-choice entries now use `note`.
+- A step ticks only what it awards; either/or routes are separate steps.
+- DLC section headers show a tally: the Scadutree and Revered Spirit Ash blessing levels on entering
+  and leaving the section if everything on the route so far was picked up.
 
-**Names**
+**Changes**
 
-5. Six spirit ashes carry an "Ashes" suffix that is the wiki page title, not the in-game name.
-   Renaming resets those six checkmarks.
-6. "Revered Spirit Ash (Moorth Shack)": the text now describes an altar; the name still says Shack.
-7. Prattling Pates: the wikis capitalise "You're Beautiful" and "My Beloved"; the checklist uses
-   sentence case throughout.
-8. Link spelling `[[Wandering Mausoleum]]` (10 uses) next to `[[Walking Mausoleum]]` (about 78);
-   both resolve.
+- Bosses: the Hinterland Tree Sentinels are one "Tree Sentinel Duo" checkbox (219 total, 43 DLC);
+  `great-enemy` removed from Ancient Dragon-Man; Wyndham Ruins and Catacombs bosses listed under
+  Mt. Gelmir.
+- Renamed (checkbox ids change): six spirit ashes lose the "Ashes" suffix (Kristoff, Engvall, Oleg,
+  Hugues, Tricia, Ogha); "Revered Spirit Ash (East of Moorth Ruins)"; Prattling Pate "You're
+  Beautiful" and "My Beloved". "Walking Mausoleum" is used everywhere.
+- New checkboxes: ten Celestial Dews, two Letters from Volcano Manor, Red Letter, two Irises of
+  Grace, two Irises of Occultation, eight DLC messages and notes (Collectibles); five drop-only
+  altered armor pieces (Armor, 621 pieces). 55 sets gained the "(Altered) version" note.
+- Route: the Rykard group moved to part 4 after the Juno Hoslow contract; Wyndham Catacombs moved
+  to Mt. Gelmir; Charo's Hidden Grave and Lamenter's Gaol moved behind the Grand Altar of Dragon
+  Communion; Corhyn/Goldmask follow Enia and Miriel follows Thops on the Quests tab. Groups keep
+  their ids, so no checkmark is lost by these moves.
+- Steps with a new key: Antiquity Scholar's Cookbook [1] (`rauh-base-entry` 2 to
+  `rauh-temple-town-ruins` 7); the Ordina Rotten Duelist (new `snowfield-ordina` 9); Ranni's quest
+  steps 28 to 31 (Seluvis's Introduction, Dung Eater Puppet, the two puppets on Pidia's body).
+- Pidia's quest step ticks the same purchases as the walkthrough step.
 
-**Counts**
+**Notes on the applied decisions**
 
-9. "Ancient Dragon Smithing Stone (Fort of Reprimand)": the evidence leans towards that chest
-   holding a Smithing Stone [8]. If so the DLC group has 8 stones, not 9. No step mentions it.
-10. A possible second Golden Seed pickup at Mohgwyn Palace (flagged; the section says 43 seeds).
-11. Whether the ten Celestial Dews, the three other Volcano Manor letters, and the DLC Irises and
-    cross messages should be checkboxes on the Collectibles tab.
-12. Whether the five drop-only altered armor pieces get checkboxes, and whether every alterable set
-    carries the "also has an (Altered) version" note (about 20 sets lack it).
+- The two Hinterland Tree Sentinels each drop a Blessing of Marika; only the runes are shared.
+  The merged entry says so.
+- Named hostile humanoids that are not on the Bosses tab (Moongrum, Preceptor Miriam, Chief Guardian
+  Arghanthy, Maleigh Marais, Logur, Moonrithyll, Kood, Wego, Salza, Devonia, Madding Hand) are tagged
+  `invader`; `elite` would also be defensible for some.
+- Not added as checkboxes: "Note: Sealed Spiritsprings" (bought from Moore; base-game bought notes
+  are not tracked either) and the automatic DLC tutorials.
+- Fire Prelate Armor (Altered) did not get its own checkbox: the wikis disagree on whether it can be
+  altered.
 
-**Order and grouping**
+**Parked for a check against the game files**
 
-13. The Rykard group sits before Leyndell although its last steps need the Mountaintops. It now
-    says so; moving it to part 4 is the cleaner fix.
-14. Wyndham Catacombs: listed under Altus, both wikis file it under Mt. Gelmir.
-15. Quests tab: Corhyn/Goldmask and Miriel are out of the "order you meet them" sequence.
-16. DLC part 2: Charo's Hidden Grave and Lamenter's Gaol belong after the Jagged Peak altar by
-    access. The Scadutree level headers do not match what the route hands out by then.
-17. One DLC cookbook step and the Ordina Rotten Duelist sit in a neighbouring group.
-
-**Conventions**
-
-18. "One remembrance buys one reward": six entries state it as `missable`, the others as `note`.
-19. Ranni's quest: steps 10 and 18 cover two routes each, so they tick no puppet; step 7 ticks
-    "Seluvis's Introduction" although that is only handed out before Radahn.
-20. Duplicate links: "Horned Warrior's Sword" is ticked by its guaranteed-drop step and by a later
-    farm reminder.
-21. The bar-less hippos are named and tagged differently in DLC part 1 and part 2.
-
-**Needs an in-game check** (most carry a `verify` flag)
-
-22. Does Greyoll have a boss health bar; is she west or south of Fort Faroth.
-23. Does Blaidd leave a message at the Mistwood Ruins after Radahn.
-24. Ensha's cut-off (Fire Giant): one Fextralife sentence, shown without "?" in all five places.
-25. Does killing Blaidd early forfeit his sword and armor (flagged on the sword, stated as fact on
-    the armor).
-26. Latenna: does taking the left medallion half first lose her reward.
-27. Kenneth Haight: is the throne-room meeting required (the wikis disagree).
-28. wiki.gg's "Red Letter" page says Tanith's reward is still given after Rykard is dead, which
-    contradicts the cut-off stated in the Rykard steps.
-29. Does the Grand Altar of Dragon Communion also sell the base-game dragon incantations.
-30. Freyja's letter, the condition for Moore's seventh cookbook, whether Gostoc's death fails
-    Nepheli's quest, and the condition for Rogier's letter: the two wikis differ or only one speaks.
+- "Ancient Dragon Smithing Stone (Fort of Reprimand)": 9 or 8 stones in the DLC.
+- A possible second Golden Seed at Mohgwyn Palace.
+- Greyoll: boss health bar, and west or south of Fort Faroth.
+- Achievement name "Valiant Gargoyle" or "Valiant Gargoyles".
+- Single-wiki cut-offs: Ensha (Fire Giant), killing Blaidd early, Latenna and the left medallion
+  half, Kenneth Haight's throne-room meeting, the Red Letter after Rykard, Blaidd's Mistwood message,
+  the Grand Altar's base-game incantations, Freyja's letter, Moore's seventh cookbook, Gostoc and
+  Nepheli, Rogier's letter.
+- New in this round: where exactly the Nokron and Ainsel River Celestial Dews lie (the wikis
+  describe them differently), and whether the Fort of Reprimand Iris is a drop or a pickup.
 
 ## Re-running the checks
 

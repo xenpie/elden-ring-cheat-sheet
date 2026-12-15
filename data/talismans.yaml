@@ -15,7 +15,7 @@ sections:
     items:
       - name: "Ancestral Spirit's Horn"
         text: "[[Roundtable Hold]]: remembrance trade with [[Finger Reader Enia]] for the [[Remembrance of the Regal Ancestor]], dropped by the [[Regal Ancestor Spirit]] in [[Nokron, Eternal City]]."
-        missable: "Choice with the Winged Greathorn: one remembrance gives one item. A Walking Mausoleum can duplicate the remembrance to get both."
+        note: "Choice with the Winged Greathorn: one remembrance gives one item. A Walking Mausoleum can duplicate the remembrance to get both."
       - name: "Arrow's Reach Talisman"
         text: "[[Stormhill]] ([[Limgrave]]): chest inside the [[Stormgate]] tower, over the gateway, just north-east of the [[Stormhill Evergaol]]. Kill the guards in the tower and enter; the chest is on the left."
       - name: "Arrow's Sting Talisman"
@@ -308,7 +308,7 @@ sections:
         text: "[[Belurat, Tower Settlement]]: in a storeroom hidden behind rubble. Leaving the room with the [[Bone Bow]], turn hard left and climb over the pile of rubble into the room behind."
       - name: "Enraged Divine Beast"
         text: "[[Roundtable Hold]]: remembrance trade with [[Finger Reader Enia]] for the [[Remembrance of the Dancing Lion]], dropped by the [[Divine Beast Dancing Lion]] in [[Belurat, Tower Settlement]]."
-        missable: "Choice with Ash of War: Divine Beast Frost Stomp: one remembrance gives one item. A Walking Mausoleum in the Lands Between or a Remembrance Duplication Coffin in the Realm of Shadow can duplicate the remembrance to get both."
+        note: "Choice with Ash of War: Divine Beast Frost Stomp: one remembrance gives one item. A Walking Mausoleum in the Lands Between or a Remembrance Duplication Coffin in the Realm of Shadow can duplicate the remembrance to get both."
       - name: "Fine Crucible Feather Talisman"
         text: "[[Ancient Ruins of Rauh]]: from the Rauh Ancient Ruins, East grace go north-west through the cave to a room with large tree roots and Man-Flies; climb the root and jump across to the other root on the left."
       - name: "Flamedrake Talisman +3"

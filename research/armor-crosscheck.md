@@ -1,7 +1,7 @@
 # Armor cross-check (data/armor.yaml)
 
 Scope: every obtainable armor piece in the base game and Shadow of the Erdtree. Each piece is one
-checkbox: a set's `parts`, or a single-piece item. "(Altered)" variants are not separate checkboxes.
+checkbox: a set's `parts`, or a single-piece item. "(Altered)" variants are not separate checkboxes. (Changed after the full audit: the five altered pieces that only drop from enemies and cannot be made or undone, Aristocrat Garb, Banished Knight Helm and Armor, Commoner's Headband and Festive Garb, now have their own checkbox, so the tab has 621 pieces; the counts below describe the original 616.)
 Tarnished Edition / "Tarnished Pack" bonus items and cut/unobtainable items are excluded.
 
 Working files (scripts, extracted source data, digests): `REFS\work-armor\`.

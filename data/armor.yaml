@@ -1,5 +1,5 @@
 # Armor checklist: every obtainable armor piece of Elden Ring and Shadow of the Erdtree.
-# Sets are grouped by their Fextralife set page; "(Altered)" variants are not separate checkboxes.
+# Sets are grouped by their Fextralife set page; "(Altered)" variants made with Alter Garments are not separate checkboxes; the five drop-only ones are.
 # Research notes and source counts: research/armor-crosscheck.md
 page: armor
 title: Armor
@@ -7,11 +7,12 @@ nav: Armor
 kind: list
 tab_order: 70
 intro: >-
-  Every armor piece in the base game and Shadow of the Erdtree (616 pieces), grouped by set. Each
+  Every armor piece in the base game and Shadow of the Erdtree (621 pieces), grouped by set. Each
   piece has its own checkbox. "(Altered)" variants are not listed separately: nearly all are made
   from the normal piece with Alter Garments at a Site of Grace (after getting the
-  [[Tailoring Tools]]; demigod sets need the [[Golden Tailoring Tools]]). A few altered pieces are
-  enemy drops that cannot be made; they are named in the note of their set.
+  [[Tailoring Tools]]; demigod sets need the [[Golden Tailoring Tools]]). Five altered pieces are
+  enemy drops that cannot be made or undone, so they have their own checkbox: Aristocrat Garb,
+  Banished Knight Helm and Armor, Commoner's Headband and Festive Garb (Altered).
 sections:
   - id: base-sets
     title: Armor Sets - Base Game
@@ -24,6 +25,7 @@ sections:
           - name: Alberich's Bracers
           - name: Alberich's Trousers
         missable: "Pick it up before defeating [[Maliketh, the Black Blade]]; once Leyndell becomes the Ashen Capital it is gone for this playthrough."
+        note: "The hat and robe also have (Altered) versions."
 
       - name: Albinauric Set
         text: "Pieces come from two places:"
@@ -49,13 +51,17 @@ sections:
           - name: Aristocrat Headband
           - name: Aristocrat Hat
           - name: Aristocrat Garb
+          - name: "Aristocrat Garb (Altered)"
+            text: "Enemy drop (1.5%) from the plain Wandering Nobles that wear it (bare-headed, carrying a [[Noble's Slender Sword]] or no weapon), not from the Noble Sorcerers."
+            farm: "The nobles escorting the troll-pulled carriage on the road west of the [[Waypoint Ruins]] ([[Limgrave]]); 1.5%, use Discovery."
+            note: "Cannot be made from the normal Aristocrat Garb, nor turned back into it."
           - name: Aristocrat Coat
           - name: Aristocrat Boots
         farm: "[[Limgrave]]: the noble caravan on the road north of the [[Agheel Lake South]] grace has Noble Sorcerers and sword-carrying nobles. Lure away or let the [[Kaiden Sellsword]] pass first. The Headband is the rarest piece; use Discovery."
-        note: "[[Aristocrat Garb (Altered)]] drops directly from nobles carrying the [[Noble's Slender Sword]] and cannot be made by the player."
 
       - name: Astrologer Set
         text: "Starting gear of the [[Astrologer]] class. Any class can buy it from the [[Nomadic Merchant]] at Liurnia Lake Shore in [[Liurnia of the Lakes]] (hood, gloves, trousers 1,000 each; robe 1,500 runes)."
+        note: "The robe also has an (Altered) version."
         parts:
           - name: Astrologer Hood
           - name: Astrologer Robe
@@ -89,12 +95,20 @@ sections:
         parts:
           - name: Banished Knight Helm
             text: "Banished Knights wearing the unaltered helm, e.g. at the [[Cathedral of Dragon Communion]] ([[Caelid]])."
+          - name: "Banished Knight Helm (Altered)"
+            text: "Enemy drop (3%) from Banished Knights wearing the helm without the red scarf, e.g. most of the knights in [[Stormveil Castle]]."
+            farm: "The halberd knight down the stairs from the [[Rampart Tower]] grace in Stormveil Castle (drops this helm and the altered armor); 3% each, use Discovery."
+            note: "Cannot be made from the normal helm, nor turned back into it."
           - name: Banished Knight Armor
             text: "Only from the two spectral Banished Knights in [[Castle Sol]] wearing the cloaked armor (one with a halberd, one with two greatswords). From the [[Castle Sol Rooftop]] grace go to the platform by the lift, shoot the halberd knight by the brazier to the west so he teleports to you, kill him and repeat."
+          - name: "Banished Knight Armor (Altered)"
+            text: "Enemy drop (3%) from most Banished Knights: those in [[Stormveil Castle]] and the red-scarfed knights at the [[Cathedral of Dragon Communion]] ([[Caelid]])."
+            farm: "Same halberd knight below the [[Rampart Tower]] grace as the altered helm; or the knight patrolling the [[Cathedral of Dragon Communion]] entrance. 3%, use Discovery."
+            note: "Cannot be made from the normal armor, nor turned back into it."
           - name: Banished Knight Gauntlets
           - name: Banished Knight Greaves
         farm: "Gauntlets/greaves: any Banished Knight, e.g. the ones in Stormveil Castle; low drop chance, use Discovery."
-        note: "Most Banished Knights drop the (Altered) helm and armor instead; those are not separate checkboxes."
+        note: "Neither the helm nor the armor can be altered by the player in either direction; each version only drops from knights wearing it."
 
       - name: Battlemage Set
         text: "[[Altus Plateau]]: guaranteed drop (first kill) from one particular [[Battlemage]] standing on a hill east of [[West Windmill Pasture]], near the north end of the collapsed bridge where you first meet [[Goldmask]] (north of the Road of Iniquity Side Path grace)."
@@ -106,6 +120,7 @@ sections:
 
       - name: Beast Champion Set
         text: "Dropped by [[Knight Bernahl]]: once [[Rykard, Lord of Blasphemy]] is defeated and Bernahl has left [[Volcano Manor]], he invades you as Recusant Bernahl past the [[Beside the Great Bridge]] grace in [[Crumbling Farum Azula]], on the walkway to the tower with the [[Old Lord's Talisman]] chest; kill him there. Or kill him earlier at the [[Warmaster's Shack]] ([[Limgrave]]) where you first meet him, which ends his questline."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Beast Champion Helm
           - name: Beast Champion Armor
@@ -115,6 +130,7 @@ sections:
 
       - name: Black Knife Set
         text: "[[Ordina, Liturgical Town]] ([[Consecrated Snowfield]]): on a corpse under an archway beneath the big stairway on the north side of the town."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Black Knife Hood
           - name: Black Knife Armor
@@ -142,9 +158,11 @@ sections:
           - name: Blaidd's Greaves
             text: "Same as Blaidd's Armor."
         missable: "Armor, gauntlets and greaves only drop from the hostile Blaidd in front of [[Ranni's Rise]] late in Ranni's questline (Dark Moon Ring step). If you kill him anywhere earlier he drops nothing and the pieces are lost."
+        note: "The armor also has an (Altered) version."
 
       - name: Bloodhound Knight Set
         text: "[[Gelmir Hero's Grave]] ([[Mt. Gelmir]]): dropped by the [[Bloodhound Knight]] who guards the Gelmir Knight Set corpse (drop into the pit beside the first chariot corridor, go through the small window and down the ladder)."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Bloodhound Knight Helm
           - name: Bloodhound Knight Armor
@@ -185,9 +203,11 @@ sections:
           - name: Blue Silver Bracelets
           - name: Blue Silver Mail Skirt
         farm: "Wolf-riding archer just north of the [[Consecrated Snowfield]] grace (follow the howl), or three archers on the rocks just south of the [[Ordina, Liturgical Town]] grace; 2% per piece."
+        note: "The armor also has an (Altered) version."
 
       - name: Briar Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Elemer of the Briar]] in [[The Shaded Castle]]."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Briar Helm
           - name: Briar Armor
@@ -205,6 +225,7 @@ sections:
 
       - name: Carian Knight Set
         text: "[[Raya Lucaria Academy]]: from the [[Church of the Cuckoo]] grace go to the graveyard with the big rotating lift. Right of the gate, drop onto a ledge below and follow the narrow path to Glintstone zombies worshipping a statue; the set is the glowing item next to the statue."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Carian Knight Helm
           - name: Carian Knight Armor
@@ -241,12 +262,17 @@ sections:
           - name: Cleanrot Gauntlets
           - name: Cleanrot Greaves
         farm: "The single Cleanrot Knight outside the [[Prayer Room]] grace (Elphael), or the knights rising from the swamp around the [[Inner Aeonia]] grace; low drop chance, use Discovery."
+        note: "The helm and armor also have (Altered) versions."
 
       - name: Commoner's Set
         text: "Pieces come from different places:"
         parts:
           - name: Commoner's Headband
             text: "[[Volcano Manor]]: on a corpse lying on the head of a serpent statue above the lava lake. From the [[Temple of Eiglay]] grace take the lift up, drop from the balcony, pass the [[Abductor Virgin]] and enter the manor through the window."
+          - name: "Commoner's Headband (Altered)"
+            text: "Enemy drop (1.5%) from [[Commoner]]s ([[Stormveil Castle]], [[Leyndell, Royal Capital]] and elsewhere)."
+            farm: "Commoners in [[Stormveil Castle]]: the wine cellar ([[Stormveil Cliffside]] grace) or the storeroom of sleeping Commoners past the [[Secluded Cell]] grace; 1.5%, use Discovery."
+            note: "Cannot be made from the normal headband, nor turned back into it."
           - name: Commoner's Garb
             text: "Enemy drop from [[Commoner]]s ([[Stormveil Castle]], [[Leyndell, Royal Capital]] and elsewhere)."
           - name: Commoner's Simple Garb
@@ -254,10 +280,11 @@ sections:
           - name: Commoner's Shoes
             text: "Enemy drop from [[Commoner]]s ([[Stormveil Castle]], [[Leyndell, Royal Capital]] and elsewhere)."
         farm: "Garb and Shoes: kill [[Commoner]]s in [[Stormveil Castle]] or [[Leyndell, Royal Capital]]; low drop chance, so use Discovery ([[Silver Scarab]], [[Silver-Pickled Fowl Foot]])."
-        note: "[[Commoner's Headband (Altered)]] drops directly from Commoners wearing it. The non-altered headband only comes from the Volcano Manor corpse."
+        note: "The non-altered headband only comes from the Volcano Manor corpse. The Commoner's Garb and Commoner's Simple Garb also have (Altered) versions."
 
       - name: Confessor Set
         text: "Starting gear of the [[Confessor]] class. Any class can buy it from the [[Nomadic Merchant]] on [[Mt. Gelmir]] (1,000 runes per piece, armor 1,500)."
+        note: "The hood and armor also have (Altered) versions."
         parts:
           - name: Confessor Hood
           - name: Confessor Armor
@@ -274,6 +301,7 @@ sections:
 
       - name: Crucible Axe Set
         text: "[[Auriza Hero's Grave]] ([[Altus Plateau]]): the whole set drops from the boss duo [[Crucible Knight Ordovis]] and his Crucible Knight."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Crucible Axe Helm
           - name: Crucible Axe Armor
@@ -287,7 +315,7 @@ sections:
         parts:
           - name: Crucible Tree Helm
           - name: Crucible Tree Armor
-        note: "The same chest holds the [[Crucible Gauntlets]] and [[Crucible Greaves]] (listed under Crucible Axe Set)."
+        note: "The same chest holds the [[Crucible Gauntlets]] and [[Crucible Greaves]] (listed under Crucible Axe Set). The armor also has an (Altered) version."
 
       - name: Cuckoo Knight Set
         text: "[[Liurnia of the Lakes]]: enemy drop from Cuckoo Knights (Raya Lucaria knights), e.g. the group along the road north-east of the [[East Raya Lucaria Gate]] grace."
@@ -297,6 +325,7 @@ sections:
           - name: Cuckoo Knight Gauntlets
           - name: Cuckoo Knight Greaves
         farm: "North-east of the [[East Raya Lucaria Gate]] grace: several knights, some on horseback (the mounted one on the road appears only by day); low drop chance, use Discovery."
+        note: "The armor also has an (Altered) version."
 
       - name: Depraved Perfumer Set
         text: "Enemy drop from Depraved Perfumers in and around [[The Shaded Castle]], and one in [[Liurnia of the Lakes]] up the hill east of the [[Village of the Albinaurics]] grace."
@@ -306,6 +335,7 @@ sections:
           - name: Depraved Perfumer Gloves
           - name: Depraved Perfumer Trousers
         farm: "The single Depraved Perfumer near the [[Village of the Albinaurics]] Site of Grace (rest, kill, repeat); low drop chance, use Discovery."
+        note: "The robe also has an (Altered) version."
 
       - name: Drake Knight Set
         text: "[[Crumbling Farum Azula]]: from the [[Dragon Temple Rooftop]] grace drop to the lift shaft with the Warhawks, climb down the ladder, turn left and drop onto a floating rock, then onto the platform around the lift shaft. Follow the round walkway to its end for a chest with the whole set."
@@ -324,7 +354,7 @@ sections:
           - name: Duelist Greaves
         farm: "The two colosseum Duelists; 3% per piece, use Discovery."
         missable: "The Leyndell Duelists are gone once the capital becomes the Ashen Capital (after [[Maliketh, the Black Blade]])."
-        note: "The only other Duelist, the shadow-wrapped one in the [[Sainted Hero's Grave]], does not respawn, so the set cannot be farmed once the capital is ash."
+        note: "The only other Duelist, the shadow-wrapped one in the [[Sainted Hero's Grave]], does not respawn, so the set cannot be farmed once the capital is ash. The Gravekeeper Cloak also has an (Altered) version."
 
       - name: Eccentric Set
         text: "[[Raya Lucaria Academy]]: dropped by [[Witch-Hunter Jerren]] during [[Sorceress Sellen]]'s questline. Side with Sellen and defeat Jerren, or side with Jerren and then kill him outside the academy library after he hands over his reward. He also drops it if you kill him one stage earlier at the [[Witchbane Ruins]] ([[Weeping Peninsula]]), where he stands by Sellen's cellar once she has given you [[Sellen's Primal Glintstone]]."
@@ -334,9 +364,11 @@ sections:
           - name: Eccentric's Manchettes
           - name: Eccentric's Breeches
         missable: "Quest-locked: Jerren drops the set from the Witchbane Ruins stage of [[Sorceress Sellen]]'s questline onwards (after Radahn is defeated and Sellen has given you her Primal Glintstone)."
+        note: "The hood also has an (Altered) version."
 
       - name: Elden Lord Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Godfrey, First Elden Lord]] (Hoarah Loux) in Leyndell, Ashen Capital."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Elden Lord Crown
           - name: Elden Lord Armor
@@ -345,6 +377,7 @@ sections:
 
       - name: Errant Sorcerer Set
         text: "[[Hermit Village]] ([[Mt. Gelmir]]): two corpses in the village."
+        note: "The robe also has an (Altered) version."
         parts:
           - name: Hierodas Glintstone Crown
             text: "On a corpse behind a house at the southern end of the village."
@@ -369,11 +402,17 @@ sections:
         parts:
           - name: Festive Hood
           - name: Festive Garb
+          - name: "Festive Garb (Altered)"
+            text: "Enemy drop (1.5%) from the yellow-clad [[Celebrant]]s already wearing it."
+            farm: "Celebrants around the [[Windmill Village]] Site of Grace; 1.5%, use Discovery."
+            note: "Cannot be made from the normal Festive Garb, nor turned back into it."
+            verify: "Fextralife says only Celebrants with a cleaver or Fire Pots drop it; wiki.gg only says 'those that wear it'."
         farm: "Yellow-clad Celebrants around the [[Windmill Village]] Site of Grace, about 1.5% per piece; they respawn in groups, so Discovery helps."
-        note: "[[Festive Garb (Altered)]] drops from Celebrants already wearing it; the player cannot make it."
+        note: "The hood also has an (Altered) version."
 
       - name: Fia's Set
         text: "[[Deeproot Depths]]: finish [[Fia]]'s questline by defeating [[Lichdragon Fortissax]] in Godwyn's dream. Back in the Depths, take the [[Mending Rune of the Death-Prince]] from Fia at the base of Godwyn's corpse. Her hood and robe are left once she is dead: if you gave the [[Twinned Set]] to [[D's Twin Brother|D's twin brother]] at the Siofra Aqueduct, reload the area and he has killed her (the set lies beside her); otherwise attack her sleeping body yourself."
+        note: "The robe also has an (Altered) version."
         parts:
           - name: Fia's Hood
           - name: Fia's Robe
@@ -381,6 +420,7 @@ sections:
 
       - name: Finger Maiden Set
         text: "[[Church of Inhibition]] ([[Liurnia of the Lakes]]): on a corpse right beside the Site of Grace inside the church. An NPC invader appears here; you can run past and touch the grace first."
+        note: "The robe also has an (Altered) version."
         parts:
           - name: Finger Maiden Fillet
           - name: Finger Maiden Robe
@@ -388,6 +428,7 @@ sections:
 
       - name: Fingerprint Set
         text: "[[Lord Contender's Evergaol]] ([[Mountaintops of the Giants]]): dropped by [[Roundtable Knight Vyke]]. The evergaol sits on a cliff south-west of the frozen lake in the north-east; reach it with the spiritspring by the graveyard on the hill past the Giant Crayfish."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Fingerprint Helm
           - name: Fingerprint Armor
@@ -413,6 +454,7 @@ sections:
           - name: Fire Prelate Gauntlets
           - name: Fire Prelate Greaves
         farm: "The Fire Prelate outside the [[Guardians' Garrison]] ([[Whiteridge Road]] grace); low drop chance, use Discovery."
+        note: "The armor also has an (Altered) version."
 
       - name: Fur Set
         text: "Enemy drop from [[Ancestral Follower]] warriors (normal and spectral) in [[Siofra River]] and [[Nokron, Eternal City]]."
@@ -424,6 +466,7 @@ sections:
 
       - name: Gelmir Knight Set
         text: "[[Gelmir Hero's Grave]] ([[Mt. Gelmir]]): in the first chariot corridor, drop into the left-hand pit onto wooden beams, go through a small window and down a ladder; the set is on a corpse guarded by a [[Bloodhound Knight]]."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Gelmir Knight Helm
           - name: Gelmir Knight Armor
@@ -432,6 +475,7 @@ sections:
 
       - name: General Radahn Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Starscourge Radahn]] (helm, gauntlets, greaves 8,000 runes each; armor 12,000)."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Radahn's Redmane Helm
           - name: Radahn's Lion Armor
@@ -457,6 +501,7 @@ sections:
           - name: Godrick Knight Gauntlets
           - name: Godrick Knight Greaves
         farm: "The patrolling knight at the [[Gatefront Ruins]] (Gatefront grace); low drop chance, use Discovery."
+        note: "The armor also has an (Altered) version."
 
       - name: Godrick Soldier Set
         text: "Enemy drop from Godrick Soldiers (shield-carrying soldiers) in [[Limgrave]] and the [[Weeping Peninsula]]: [[Gatefront Ruins]], [[Stormgate]], [[Castle Morne]]."
@@ -539,6 +584,7 @@ sections:
           - name: Haligtree Knight Greaves
             text: "Enemy drop from Haligtree Knights."
         farm: "The two Haligtree Knights flanking the doorway just outside the [[Elphael Inner Wall]] grace room; low drop chance, use Discovery."
+        note: "The armor also has an (Altered) version."
 
       - name: Haligtree Soldier Set
         text: "[[Elphael, Brace of the Haligtree]]: enemy drop from Haligtree Soldiers found throughout Elphael."
@@ -555,7 +601,7 @@ sections:
           - name: High Page Hood
           - name: High Page Clothes
         farm: "High Pages, about 3% per piece. The Leyndell ones vanish once the capital becomes the Ashen Capital, but the Raya Lucaria one stays."
-        note: "The set's legs are the [[Page Trousers]] (listed under Page Set), which High Pages also drop."
+        note: "The set's legs are the [[Page Trousers]] (listed under Page Set), which High Pages also drop. The High Page Clothes also have an (Altered) version."
 
       - name: Highwayman Set
         text: "[[Murkwater Cave]] ([[Limgrave]]): enemy drop from the Highwaymen (bandits) inside the cave."
@@ -568,6 +614,7 @@ sections:
 
       - name: Hoslow's Set
         text: "Pieces come from two quests:"
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Hoslow's Helm
             text: "[[Mountaintops of the Giants]]: final [[Volcano Manor]] contract. Use the red invasion sign east of the [[Shack of the Lofty]] and kill [[Juno Hoslow, Knight of Blood]]; he drops the whole set (and [[Hoslow's Petal Whip]])."
@@ -624,6 +671,7 @@ sections:
 
       - name: Land of Reeds Set
         text: "Starting gear of the [[Samurai]] class. Any class can buy it from the [[Isolated Merchant]] in northern [[Dragonbarrow]] (1,000 runes per piece, armor 1,500)."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Land of Reeds Helm
           - name: Land of Reeds Armor
@@ -668,6 +716,7 @@ sections:
           - name: Leyndell Knight Gauntlets
           - name: Leyndell Knight Greaves
         farm: "The greatbow knight on the platform east of the [[Altus Highway Junction]] grace; low drop chance, use Discovery."
+        note: "The armor also has an (Altered) version."
 
       - name: Leyndell Soldier Set
         text: "Enemy drop from Leyndell Soldiers on the [[Altus Plateau]] and in [[Leyndell, Royal Capital]]."
@@ -686,6 +735,7 @@ sections:
           - name: Lionel's Gauntlets
           - name: Lionel's Greaves
         missable: "Pick it up before defeating [[Maliketh, the Black Blade]]; once Leyndell becomes the Ashen Capital it is gone for this playthrough."
+        note: "The armor also has an (Altered) version."
 
       - name: Lusat's Set
         text: "[[Sellia Hideaway]] ([[Caelid]]): after finishing [[Sorceress Sellen]]'s questline on her side, return to [[Master Lusat]]'s spot behind the seal at the bottom of the big crystal cavern (drop to the floor below the overlapping crystals; the small side cave is in its north-west corner); the set lies there."
@@ -699,6 +749,7 @@ sections:
 
       - name: Malenia's Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Malenia, Blade of Miquella]] (helm, gauntlet, greaves 12,000 runes each; armor 20,000)."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Malenia's Winged Helm
           - name: Malenia's Armor
@@ -715,6 +766,7 @@ sections:
 
       - name: Maliketh's Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Maliketh, the Black Blade]]."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Maliketh's Helm
           - name: Maliketh's Armor
@@ -810,7 +862,7 @@ sections:
           - name: Nomadic Merchant's Chapeau
           - name: Nomadic Merchant's Finery
           - name: Nomadic Merchant's Trousers
-        note: "No gauntlets exist for this set."
+        note: "No gauntlets exist for this set. The Nomadic Merchant's Finery also has an (Altered) version."
 
       - name: Nox Monk Set
         text: "Enemy drop from Nox Monks, which only appear in [[Nokstella, Eternal City]]; the hood and armor drop from them alone."
@@ -824,7 +876,7 @@ sections:
             wiki: Nox Monk Greaves
             text: "Drops from Nox Monks, Nox Swordstresses and Night Maidens."
         farm: "[[Nokstella, Eternal City]]: two pairs of Nox Monks in the ruins north/north-west of the Nokstella, Eternal City grace; low drop chance, use Discovery."
-        note: "The Nox boss duo in [[Sellia, Town of Sorcery]] does not drop the set."
+        note: "The Nox boss duo in [[Sellia, Town of Sorcery]] does not drop the set. The hood and armor also have (Altered) versions."
 
       - name: Nox Swordstress Set
         text: "Enemy drop from Nox Swordstresses in [[Nokron, Eternal City]] and [[Nokstella, Eternal City]]."
@@ -832,7 +884,7 @@ sections:
           - name: Nox Swordstress Crown
           - name: Nox Swordstress Armor
         farm: "Three Nox Swordstresses close to the Nokstella, Eternal City grace (one up the stairs in a side room, two riding giant ants in the river); low drop chance, use Discovery."
-        note: "Arms and legs are the [[Nox Bracelets]] and [[Nox Greaves]] (listed under Nox Monk Set)."
+        note: "Arms and legs are the [[Nox Bracelets]] and [[Nox Greaves]] (listed under Nox Monk Set). The crown and armor also have (Altered) versions."
 
       - name: Old Aristocrat Set
         text: "Enemy drop: the banner- and horn-carrying Old Nobles who travel with the [[Wandering Noble]] groups in [[Limgrave]] and [[Liurnia of the Lakes]]."
@@ -872,6 +924,7 @@ sections:
           - name: Page Trousers
             note: "Also drops from High Pages (see High Page Set)."
         farm: "[[Caria Manor]]: three Pages partway down the stairs from the [[Royal Moongazing Grounds]] Site of Grace. Low drop chance; use Discovery."
+        note: "The garb also has an (Altered) version."
 
       - name: Perfumer Set
         text: "Enemy drop from [[Perfumer]]s: [[Leyndell, Royal Capital]], [[Perfumer's Ruins]] (two) and [[Perfumer's Grotto]] (four right at the start). With Shadow of the Erdtree, a camp of seven Perfumers also stands south of the [[Shadow Keep]] (down the lift and south from the Shadow Keep Main Gate grace)."
@@ -881,9 +934,11 @@ sections:
           - name: Perfumer Gloves
           - name: Perfumer Sarong
         farm: "[[Perfumer's Grotto]] ([[Altus Plateau]]): the four Perfumers near the entrance; low drop chance, use Discovery."
+        note: "The robe also has an (Altered) version."
 
       - name: Perfumer Traveler's Set
         text: "[[Street of Sages Ruins]] ([[Caelid]], in the north-west of the [[Swamp of Aeonia]]): the whole set is on a corpse in the corner of one of the ruined buildings."
+        note: "The garb also has an (Altered) version."
         parts:
           - name: Traveler's Hat
           - name: Perfumer's Traveling Garb
@@ -892,6 +947,7 @@ sections:
 
       - name: Preceptor's Set
         text: "[[Seluvis's Rise]] ([[Liurnia of the Lakes]]): looted from [[Preceptor Seluvis]]'s body once he dies: after you give [[Ranni]] the [[Fingerslayer Blade]], or earlier if you try to give her his [[Amber Draught]] (that angers Ranni; her questline continues only after absolution at the [[Church of Vows]])."
+        note: "The gown also has an (Altered) version."
         parts:
           - name: Preceptor's Big Hat
           - name: Mask of Confidence
@@ -909,6 +965,7 @@ sections:
 
       - name: Prophet Set
         text: "Starting gear of the [[Prophet]] class. Any class can buy it from the [[Hermit Merchant]] at the Hermit Merchant's Shack in the Capital Outskirts (blindfold 1,000, robe 1,500, trousers 1,000 runes)."
+        note: "The robe also has an (Altered) version."
         parts:
           - name: Prophet Blindfold
           - name: Prophet Robe
@@ -947,6 +1004,7 @@ sections:
           - name: Raging Wolf Gauntlets
           - name: Raging Wolf Greaves
         missable: "Lost if you defeat [[Rykard, Lord of Blasphemy]] (ends the Volcano Manor contracts) or [[Maliketh, the Black Blade]] (Leyndell turns into the Ashen Capital) before doing this contract."
+        note: "The armor also has an (Altered) version."
 
       - name: Raptor's Set
         text: "[[Sage's Cave]] ([[Altus Plateau]]): mask and feathers are in two chests side by side behind an illusory wall."
@@ -998,6 +1056,7 @@ sections:
           - name: Redmane Knight Gauntlets
           - name: Redmane Knight Greaves
         farm: "Any of the knights listed; low drop chance, use Discovery."
+        note: "The armor also has an (Altered) version."
 
       - name: Ronin's Set
         text: "[[Mountaintops of the Giants]]: [[Shabriri]], in the body of [[Bloody Finger Hunter Yura]], waits by the [[Zamor Ruins]] Site of Grace (he appears whatever the state of Yura's questline, even if it was never started); kill him there for the whole set. Alternatively, after accepting the Frenzied Flame from the Three Fingers, the set is left at that spot instead."
@@ -1006,10 +1065,11 @@ sections:
           - name: Ronin's Armor
           - name: Ronin's Gauntlets
           - name: Ronin's Greaves
-        note: "Killing Yura before the possession does not give the set (Shabriri still appears later)."
+        note: "Killing Yura before the possession does not give the set (Shabriri still appears later). The armor also has an (Altered) version."
 
       - name: Rotten Duelist Set
         text: "[[Consecrated Snowfield]]: each piece drops once from a different rotten duelist:"
+        note: "The Rotten Gravekeeper Cloak also has an (Altered) version."
         parts:
           - name: Rotten Duelist Helm
             text: "The Rotten Duelist in the open graveyard due west (slightly north) of the [[Consecrated Snowfield]] Site of Grace."
@@ -1020,6 +1080,7 @@ sections:
 
       - name: Royal Knight Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Loretta, Knight of the Haligtree]] (the Haligtree fight, not the spirit in Caria Manor). Helm, gauntlets and greaves cost 4,000 runes each; the armor 6,000."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Royal Knight Helm
           - name: Royal Knight Armor
@@ -1083,10 +1144,11 @@ sections:
           - name: Snow Witch Hat
           - name: Snow Witch Robe
           - name: Snow Witch Skirt
-        note: "No gauntlets exist for this set."
+        note: "No gauntlets exist for this set. The robe also has an (Altered) version."
 
       - name: Spellblade Set
         text: "[[Roundtable Hold]]: left on the body of [[Sorcerer Rogier]] when he dies at the end of his questline."
+        note: "The traveling attire also has an (Altered) version."
         parts:
           - name: Spellblade's Pointed Hat
           - name: Spellblade's Traveling Attire
@@ -1103,6 +1165,7 @@ sections:
 
       - name: Traveling Maiden Set
         text: "[[Mountaintops of the Giants]]: the whole set is on a corpse inside the [[Shack of the Lofty]], at the western end of the river in the north."
+        note: "The robe also has an (Altered) version."
         parts:
           - name: Traveling Maiden Hood
           - name: Traveling Maiden Robe
@@ -1111,6 +1174,7 @@ sections:
 
       - name: Tree Sentinel Set
         text: "[[Auriza Hero's Grave]] ([[Altus Plateau]]): destroy the dungeon's three chariots by making them collide. Find the hall where two chariots run side by side, drop down the pit at its bottom to reach the hall with a single chariot, and hit the flame pillar in the side room there; that sends the single chariot into the pair, and the set (with [[Ash of War: Holy Ground]]) is awarded when they crash."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Tree Sentinel Helm
           - name: Tree Sentinel Armor
@@ -1124,10 +1188,11 @@ sections:
           - name: Twinned Armor
           - name: Twinned Gauntlets
           - name: Twinned Greaves
-        note: "Optional in [[Fia]]'s questline: [[D's Twin Brother|D's twin brother]], on the balcony outside the Valiant Gargoyles' arena at the Siofra Aqueduct ([[Nokron, Eternal City]]), takes the whole unaltered set. You get it back in [[Deeproot Depths]]: once Fia has given you the [[Mending Rune of the Death-Prince]] he stands over her body; reload and the set lies there with the [[Inseparable Sword]]. If you got the set by killing D yourself, the brother instead turns hostile on the next reload and drops both when killed."
+        note: "Optional in [[Fia]]'s questline: [[D's Twin Brother|D's twin brother]], on the balcony outside the Valiant Gargoyles' arena at the Siofra Aqueduct ([[Nokron, Eternal City]]), takes the whole unaltered set. You get it back in [[Deeproot Depths]]: once Fia has given you the [[Mending Rune of the Death-Prince]] he stands over her body; reload and the set lies there with the [[Inseparable Sword]]. If you got the set by killing D yourself, the brother instead turns hostile on the next reload and drops both when killed. The armor also has an (Altered) version."
 
       - name: Vagabond Knight Set
         text: "Starting gear of the [[Vagabond]] class. Any class can buy it from the [[Hermit Merchant]] in the eastern [[Mountaintops of the Giants]] (helm, gauntlets and greaves 1,000 runes each; armor 1,500)."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Vagabond Knight Helm
           - name: Vagabond Knight Armor
@@ -1136,6 +1201,7 @@ sections:
 
       - name: Veteran's Set
         text: "[[Roundtable Hold]]: sold by [[Finger Reader Enia]] after you defeat [[Commander Niall]] at [[Castle Sol]] (helm, gauntlets, greaves 4,000 runes each; armor 6,000)."
+        note: "The armor also has an (Altered) version."
         parts:
           - name: Veteran's Helm
           - name: Veteran's Armor
@@ -1160,6 +1226,7 @@ sections:
           - name: War Surgeon Gloves
           - name: War Surgeon Trousers
         missable: "Get it before defeating [[Mohg, Lord of Blood]]; the invaders are gone afterwards."
+        note: "The gown also has an (Altered) version."
 
       - name: White Reed Set
         text: "Pieces come from two places in the [[Mountaintops of the Giants]]:"

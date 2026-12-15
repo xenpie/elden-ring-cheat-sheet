@@ -26,7 +26,7 @@ DATA_DIR = os.path.join(ROOT, "data")
 OUT_FILE = os.path.join(ROOT, "js", "data.js")
 
 STEP_TAGS = {
-    "boss", "npc", "missable", "weapon", "armor", "talisman", "sorcery", "incantation",
+    "boss", "elite", "invader", "npc", "missable", "weapon", "armor", "talisman", "sorcery", "incantation",
     "aow", "spirit", "upgrade", "smithing", "key", "map", "bell", "cookbook", "crystal",
     "gesture", "misc",
 }

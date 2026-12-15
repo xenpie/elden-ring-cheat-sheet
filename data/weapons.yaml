@@ -1483,7 +1483,7 @@ sections:
       - name: "Smoldering Shield"
         text: "[[Volcano Manor]]: from the Prison Town Church grace head out into the prison town and drop off the first rooftops, then follow the rooftops and rocky ground downhill to a small graveyard in a cave. The shield is on a corpse among the gravestones."
       - name: "Spiralhorn Shield"
-        text: "[[Liurnia of the Lakes]]: [[Mausoleum Compound]]. From the Ruined Labyrinth grace head north towards the [[Wandering Mausoleum]] in the lower lake, then turn left and go uphill along the lake shore; the shield is on a corpse hanging off the cliff south of the mausoleum's pond."
+        text: "[[Liurnia of the Lakes]]: [[Mausoleum Compound]]. From the Ruined Labyrinth grace head north towards the [[Walking Mausoleum]] in the lower lake, then turn left and go uphill along the lake shore; the shield is on a corpse hanging off the cliff south of the mausoleum's pond."
       - name: "Shield of Night"
         dlc: true
         tags: [somber]
@@ -1604,7 +1604,7 @@ sections:
         text: "[[Capital Outskirts]]: guaranteed drop from the [[Draconic Tree Sentinel]] guarding the main gate into [[Leyndell, Royal Capital]], at the end of the path south-east of the Hermit Merchant's Shack (he also drops the [[Dragon Greatclaw]])."
       - name: "Eclipse Crest Greatshield"
         text: "4% drop from greatsword-wielding [[Mausoleum Knight]]s (the greatbow knights don't drop it), found in [[Liurnia of the Lakes]], [[Deeproot Depths]] and the [[Consecrated Snowfield]]."
-        missable: "The Mausoleum Knights guarding a [[Wandering Mausoleum]] vanish once that mausoleum has been brought down; farm the shield before toppling the mausoleums in [[Liurnia of the Lakes]], [[Deeproot Depths]] and the [[Consecrated Snowfield]]."
+        missable: "The Mausoleum Knights guarding a [[Walking Mausoleum]] vanish once that mausoleum has been brought down; farm the shield before toppling the mausoleums in [[Liurnia of the Lakes]], [[Deeproot Depths]] and the [[Consecrated Snowfield]]."
         verify: "Fextralife says the knights around a mausoleum disappear once it is brought down (Deeproot Depths: 'may stop spawning'); no source says whether any are left after all mausoleums have fallen, or whether the lone knight outside Black Knife Catacombs is affected. Fextralife's drop table also names some spear (Partisan) knights as dropping the shield, wiki.gg only the greatsword knights."
         farm: "[[Liurnia of the Lakes]]: a lone greatsword Mausoleum Knight stands with its back turned just outside [[Black Knife Catacombs]]. Drop chance 4%."
       - name: "Erdtree Greatshield"

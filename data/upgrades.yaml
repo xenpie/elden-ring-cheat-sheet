@@ -580,7 +580,7 @@ sections:
           - name: "Revered Spirit Ash (Temple Town Ruins)"
             wiki: Revered Spirit Ash
             text: "[[Rauh Base]]: on an altar south of the Temple Town Ruins."
-          - name: "Revered Spirit Ash (Moorth Shack)"
+          - name: "Revered Spirit Ash (East of Moorth Ruins)"
             wiki: Revered Spirit Ash
             text: "[[Scadu Altus]]: on an altar at the cliff edge a short way east of the [[Moorth Ruins]]."
           - name: "Revered Spirit Ash (Bonny Village Ravine)"
@@ -660,7 +660,7 @@ sections:
     title: Remembrances
     wiki: Remembrances
     order: 90
-    note: "25 remembrances (15 base game, 10 DLC) plus the Heart of Bayle. Each can be consumed for runes or traded with [[Finger Reader Enia]] at the [[Roundtable Hold]] for one of two (three for A God and a Lord) items; Enia's shop stays usable at her body after Maliketh. To get the other reward, duplicate the remembrance: each of the 7 [[Wandering Mausoleum|Wandering Mausoleums]] duplicates one per playthrough (western Weeping Peninsula; Liurnia, north-east of the Academy; two bell-less ones at Liurnia's Mausoleum Compound; Deeproot Depths, north of the Nameless Eternal City grace; Mountaintops of the Giants, outside Castle Sol; Consecrated Snowfield, beside the Apostate Derelict). The two bell-less ones refuse the seven Shardbearer remembrances (Godrick, Rennala, Radahn, Rykard, Morgott, Mohg, Malenia), the Remembrance of the Impaler and the Remembrance of a God and a Lord. The Realm of Shadow adds three Remembrance Duplication Coffins that take any remembrance, one use each: in the marsh south-west of the [[Cathedral of Manus Metyr]], on a plateau in the south-east of the [[Finger Ruins of Rhia]] and at the [[Finger Ruins of Dheo]] below the Fingerstone Hill grace. That makes 10 duplications per playthrough, so getting both rewards of every remembrance takes New Game+ (remembrances carry over)."
+    note: "25 remembrances (15 base game, 10 DLC) plus the Heart of Bayle. Each can be consumed for runes or traded with [[Finger Reader Enia]] at the [[Roundtable Hold]] for one of two (three for A God and a Lord) items; Enia's shop stays usable at her body after Maliketh. To get the other reward, duplicate the remembrance: each of the 7 [[Walking Mausoleum|Walking Mausoleums]] duplicates one per playthrough (western Weeping Peninsula; Liurnia, north-east of the Academy; two bell-less ones at Liurnia's Mausoleum Compound; Deeproot Depths, north of the Nameless Eternal City grace; Mountaintops of the Giants, outside Castle Sol; Consecrated Snowfield, beside the Apostate Derelict). The two bell-less ones refuse the seven Shardbearer remembrances (Godrick, Rennala, Radahn, Rykard, Morgott, Mohg, Malenia), the Remembrance of the Impaler and the Remembrance of a God and a Lord. The Realm of Shadow adds three Remembrance Duplication Coffins that take any remembrance, one use each: in the marsh south-west of the [[Cathedral of Manus Metyr]], on a plateau in the south-east of the [[Finger Ruins of Rhia]] and at the [[Finger Ruins of Dheo]] below the Fingerstone Hill grace. That makes 10 duplications per playthrough, so getting both rewards of every remembrance takes New Game+ (remembrances carry over)."
     groups:
       - id: remembrances-base
         title: Base game

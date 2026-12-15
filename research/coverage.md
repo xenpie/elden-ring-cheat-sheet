@@ -23,9 +23,9 @@ Items on the collection tabs that no walkthrough-style tab (Walkthrough, DLC, NP
 ## Upgrades & Progression Items: 0 of 319 not mentioned
 
 
-## Collectibles & Key Items: 0 of 463 not mentioned
+## Collectibles & Key Items: 0 of 488 not mentioned
 
 
-## Bosses: 0 of 220 not mentioned
+## Bosses: 0 of 219 not mentioned
 
 

@@ -8,14 +8,14 @@
   // Pages whose progress is reset by "Begin next journey" (NG+). Collections and achievements persist.
   var JOURNEY_PAGES = { walkthrough: 1, dlc: 1, quests: 1, bosses: 1 };
   var TAG_GROUPS = [
-    { label: 'Progress', tags: ['boss', 'npc', 'missable', 'key', 'map'] },
+    { label: 'Progress', tags: ['boss', 'elite', 'invader', 'npc', 'missable', 'key', 'map'] },
     { label: 'Gear', tags: ['weapon', 'armor', 'talisman', 'aow', 'spirit'] },
     { label: 'Magic', tags: ['sorcery', 'incantation'] },
     { label: 'Upgrades', tags: ['upgrade', 'smithing', 'crystal'] },
     { label: 'Collectibles', tags: ['bell', 'cookbook', 'gesture', 'misc'] }
   ];
   var TAG_LABELS = {
-    boss: 'Bosses', npc: 'NPCs', missable: 'Missable', key: 'Key items', map: 'Maps',
+    boss: 'Bosses', elite: 'Elites', invader: 'Invaders', npc: 'NPCs', missable: 'Missable', key: 'Key items', map: 'Maps',
     weapon: 'Weapons', armor: 'Armor', talisman: 'Talismans', aow: 'Ashes of War', spirit: 'Spirit Ashes',
     sorcery: 'Sorceries', incantation: 'Incantations', upgrade: 'Upgrades', smithing: 'Smithing',
     crystal: 'Crystal Tears', bell: 'Bell Bearings', cookbook: 'Cookbooks', gesture: 'Gestures', misc: 'Misc'

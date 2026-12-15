@@ -96,7 +96,9 @@ sections:
 
 | Tag | Meaning |
 | --- | --- |
-| boss | boss fight (field boss, dungeon boss, Great Enemy) |
+| boss | fight against an enemy that has its own entry on the Bosses tab (a source lists it as a boss, with or without a boss health bar) |
+| elite | strong one-time (non-respawning) enemy that no source lists as a boss and that is not on the Bosses tab |
+| invader | fight against an NPC who is not on the Bosses tab: an invasion of your world, a red-sign invasion you start, or a named NPC who turns hostile or duels you |
 | npc | NPC questline step / NPC interaction |
 | missable | can be permanently lost in this playthrough |
 | weapon | armament, shield, staff, seal, bow, ammo-free ranged weapon |

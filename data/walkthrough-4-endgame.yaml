@@ -14,11 +14,12 @@ sections:
         items:
           - id: 1
             text: "[[Ainsel River Well]]: from the Ainsel River Well Depths grace go through the ant tunnels on the left, past the Giant Ant Queen's chamber, until you come out on a high ledge above [[Uhl Palace Ruins]]. Drop onto the beam with a [[Smithing Stone [4]]], then to the corpse holding a [[Celestial Dew]]."
-            tags: [misc]
+            tags: [misc, key]
+            get: ["Celestial Dew (Uhl Palace Ruins)"]
           - id: 2
             text: "[[Uhl Palace Ruins]]: inside the ruined building under the huge [[Malformed Star]], buy from the [[Hermit Merchant (Ainsel River)|Hermit Merchant]]: [[Prisoner Iron Mask]], [[Prisoner Clothing]] and [[Prisoner Trousers]], [[Nomadic Warrior's Cookbook [16]]], [[Perfumer's Cookbook [4]]], a [[Celestial Dew]] (7,500 runes), a [[Lost Ashes of War]] and Gravity Stone Fans/Chunks."
-            tags: [npc, armor, cookbook, misc]
-            get: [Prisoner Set, "Nomadic Warrior's Cookbook [16]", "Perfumer's Cookbook [4]", "Lost Ashes of War (Ainsel River Merchant)"]
+            tags: [npc, armor, cookbook, misc, key]
+            get: ["Prisoner Set", "Nomadic Warrior's Cookbook [16]", "Perfumer's Cookbook [4]", "Lost Ashes of War (Ainsel River Merchant)", "Celestial Dew (Ainsel River Merchant)"]
           - id: 3
             text: "Optional: kill the Hermit Merchant for the [[Hermit Merchant's Bell Bearing [3]]], which moves his stock to the [[Twin Maiden Husks]]. Buy everything you want first."
             tags: [bell, npc]
@@ -65,10 +66,12 @@ sections:
         items:
           - id: 1
             text: "[[Nokstella, Eternal City]]: from the grace stay on ground level and follow the stream north-west, past the Silver Tears sniping from a ledge; in an alcove on the right three snails guard a corpse with a [[Celestial Dew]]."
-            tags: [misc]
+            tags: [misc, key]
+            get: ["Celestial Dew (Nokstella snails)"]
           - id: 2
             text: "Follow the stream as far west as it goes to the large structure at the edge of the waterfall: under it, guarded by Silver Tears, lies the second [[Celestial Dew]]. The lift here goes down to the Nokstella Waterfall Basin grace (needed for the Baleful Shadow)."
-            tags: [misc]
+            tags: [misc, key]
+            get: ["Celestial Dew (Nokstella waterfall)"]
           - id: 3
             text: "On the right-hand ledge north of the Waterfall Basin lift, guarded by [[Giant Ant]]s, a corpse holds a [[Stonesword Key]]."
             tags: [key]
@@ -108,7 +111,7 @@ sections:
         items:
           - id: 1
             text: "From the Nokstella Waterfall Basin grace follow the river into the narrow tunnel with three [[Basilisk]]s. The [[Baleful Shadow]] invades there; defeat it for the [[Discarded Palace Key]]."
-            tags: [boss, npc, key]
+            tags: [npc, invader, key]
             get: [Discarded Palace Key]
           - id: 2
             text: "Continue south to the building with a lift and ride it down to the [[Lake of Rot]] (Lake of Rot Shoreside grace)."
@@ -143,7 +146,7 @@ sections:
             get: [Immunizing Horn Charm +1]
           - id: 3
             text: "On a raised stone-column walkway (needs two pressure plates: one raises the walkway, the other lifts you onto it) an [[Alabaster Lord]] drops the [[Alabaster Lord's Sword]]."
-            tags: [weapon]
+            tags: [elite, weapon]
             get: [Alabaster Lord's Sword]
           - id: 4
             text: "Field boss [[Dragonkin Soldier]] in the south-east of the lake (raise the platforms around it first). Reward: 58,000 runes, [[Dragonscale Blade]]."
@@ -163,7 +166,7 @@ sections:
         items:
           - id: 1
             text: "[[Grand Cloister]]: near the waterfall a [[Putrid Tree Spirit]] erupts from the ground; kill it for a [[Golden Seed]]."
-            tags: [upgrade]
+            tags: [elite, upgrade]
             get: ["Golden Seed (Grand Cloister)"]
           - id: 2
             text: "Fight through the [[Kindred of Rot]] in the brazier-lit cloister to the chest at its end: [[Scorpion's Stinger]]."
@@ -204,7 +207,7 @@ sections:
         items:
           - id: 1
             text: "West of the Moonlight Altar grace three non-boss Glintstone Dragons rest on the plain; each drops a [[Dragon Heart]]."
-            tags: [upgrade]
+            tags: [elite, upgrade]
             get: ["First Glintstone Dragon", "Second Glintstone Dragon", "Third Glintstone Dragon"]
           - id: 2
             text: "[[Lunar Estate Ruins]]: next to a lone imp statue an illusory floor hides a cellar. Open the seal with a [[Stonesword Key]] and loot the chest: [[Cerulean Amber Medallion +2]]."
@@ -270,7 +273,7 @@ sections:
             missable: "Their armor only drops from these enemies, and most of them stop spawning once the mausoleum is brought down."
             farm: "Mausoleum Knights (Mausoleum Knight Armor, Gauntlets, Greaves: about 3% each) and Mausoleum Soldiers (Mausoleum Surcoat, Gauntlets, Greaves: about 1.5% each) around the Walking Mausoleum; nearest grace The Nameless Eternal City. Rest to respawn them."
           - id: 2
-            text: "Climb onto the [[Wandering Mausoleum|Walking Mausoleum]] from the roots to the north-east and break the skulls on top to stop it."
+            text: "Climb onto the [[Walking Mausoleum|Walking Mausoleum]] from the roots to the north-east and break the skulls on top to stop it."
             tags: [misc]
           - id: 3
             text: "On the cliff edge north of the Walking Mausoleum, a small dead tree has the [[Mausoleum Soldier Ashes]] at its base."
@@ -331,7 +334,7 @@ sections:
         items:
           - id: 1
             text: "[[Mohgwyn Palace]]: three [[Nameless White Mask]] invaders attack you in the blood lake; one of them drops the [[War Surgeon Set]]."
-            tags: [boss, armor, missable]
+            tags: [invader, armor, missable]
             get: [War Surgeon Set]
             missable: "They stop appearing once Mohg is dead."
           - id: 2
@@ -375,7 +378,7 @@ sections:
             get: [Imprisoned Merchant's Bell Bearing]
           - id: 5
             text: "In the tunnel before the Dynasty Mausoleum Midpoint grace, use [[White Mask Varré|Varré]]'s red invasion sign and defeat him (6 Festering Bloody Fingers, a Rune Arc, a Furlcalling Finger Remedy). Back in your world he lies dying where the sign was: talk to him until his dialogue is exhausted; he dies and leaves [[Varré's Bouquet]]."
-            tags: [npc, boss, weapon]
+            tags: [npc, invader, weapon]
             get: [Varré's Bouquet]
             verify: "Whether killing Mohg first removes the sign is not confirmed; do it before Mohg to be safe."
           - id: 6
@@ -532,7 +535,7 @@ sections:
             get: [Traveling Maiden Set]
           - id: 6
             text: "Volcano Manor's last contract: near the Shack of the Lofty use the red invasion sign and kill [[Juno Hoslow]]. He performs the [[Hoslow's Oath]] gesture when you arrive; let him finish. Reward: [[Hoslow's Petal Whip]], [[Hoslow's Helm]], [[Hoslow's Armor]], [[Hoslow's Gauntlets]], [[Hoslow's Greaves]]. Afterwards report to [[Tanith]] at the Volcano Manor for the [[Taker's Cameo]] (Volcano Manor section, Rykard group step 9; if Rykard is already dead, it lies on the drawing-room table where the letter was)."
-            tags: [npc, boss, weapon, armor, gesture, missable]
+            tags: [npc, invader, weapon, armor, gesture, missable]
             get: [Hoslow's Oath, Hoslow's Petal Whip, Hoslow's Helm, Hoslow's Armor, Hoslow's Gauntlets, Hoslow's Greaves]
             missable: "Needs Tanith's Red Letter, which must be picked up before Rykard dies; with the letter in your inventory the sign stays available afterwards. If you attack Juno before he has finished his oath, the gesture is lost."
           - id: 7
@@ -551,6 +554,48 @@ sections:
             text: "[[Heretical Rise]]: an invisible bridge starts north-east of the Snow Valley Ruins Overlook grace. Cross it and follow the faint winding path up to the tower balcony (marking safe spots with Rainbow Stones or arrows helps); take the lift and stairs to the chest with [[Founding Rain of Stars]]."
             tags: [sorcery]
             get: [Founding Rain of Stars]
+      - id: volcano-manor-rykard
+        title: "Volcano Manor: Rykard and the end of the Manor"
+        wiki: Rykard, Lord of Blasphemy
+        note: "Warp back to the Volcano Manor once the Juno Hoslow contract (previous group) is done. Fight Rykard only after that contract and Bernahl's request (Leyndell, Fortified Manor) are done and reported. The waygate at the top of the serpent hall (or Tanith's offer after the third request) leads to the Audience Pathway grace."
+        items:
+          - id: 9
+            text: "Report the third request ([[Juno Hoslow, Knight of Blood]]) to [[Tanith]] at the Volcano Manor: [[Taker's Cameo]]. She then offers to take you to her lord (the same place as the waygate)."
+            tags: [npc, talisman]
+            get: ["Taker's Cameo"]
+            missable: "Needs the Red Letter picked up before Rykard dies. If Rykard is already dead when you finish the contract, the Taker's Cameo lies on the drawing-room table where the letter was."
+          - id: 1
+            text: "After all Manor requests: entering the boss arena, pick up the [[Serpent-Hunter]] on the left and use it. Boss: [[God-Devouring Serpent]] / [[Rykard, Lord of Blasphemy]]. Drops [[Rykard's Great Rune]] and the [[Remembrance of the Blasphemous]] (trade at [[Finger Reader Enia]]). Restore the rune at the Divine Tower of West Altus (Capital Outskirts section)."
+            tags: [boss, weapon, upgrade]
+            get: ["Serpent-Hunter", "Rykard's Great Rune", "Remembrance of the Blasphemous"]
+            missable: "Point of no return: killing Rykard ends the Volcano Manor. Before the fight, have Istvan and Rileigh reported to Tanith, the Red Letter picked up (best: Juno Hoslow killed and reported), Patches' reward for Tragoth collected, Bernahl's Leyndell request done (Raging Wolf Set) and Rya met in her hidden room. Letters that have not appeared by now never will."
+          - id: 8
+            text: "Trade the [[Remembrance of the Blasphemous]] with [[Finger Reader Enia]] for the [[Blasphemous Blade]] or [[Rykard's Rancor]]; a [[Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum) so you can take both."
+            tags: [npc]
+          - id: 2
+            text: "Pick up the [[Eye Surcoat]] on the ground on the right side of the arena."
+            tags: [armor]
+            get: ["Eye Surcoat"]
+          - id: 3
+            text: "Back in the manor's main hall, at the end of the hallway where the friendly ghost stood, pick up the [[My Thanks]] gesture."
+            tags: [gesture]
+            get: ["My Thanks"]
+          - id: 4
+            text: "Talk to Tanith, Patches and Bernahl about the Manor's end; after a reload they leave. Bernahl leaves his sword behind: his Ashes of War stay purchasable from it."
+            tags: [npc]
+          - id: 5
+            text: "Return to Rya: talk, reload, and pick up [[Daedicar's Woe]] (and her letter if you left her alone)."
+            tags: [npc, talisman]
+            get: ["Daedicar's Woe"]
+          - id: 6
+            text: "Patches waits in the hallway before Elemer's arena in the Shaded Castle: talk to him for the [[Dancer's Castanets]]. He then returns to Murkwater Cave in Limgrave for his final scene."
+            tags: [npc, key]
+            get: ["Dancer's Castanets"]
+          - id: 7
+            text: "In Rykard's arena, Tanith is feeding on his remains: give her the Dancer's Castanets, then attack her. [[Tanith's Knight]] invades: kill him for [[Aspects of the Crucible: Breath]]; Tanith leaves the [[Consort's Set]]."
+            tags: [npc, invader, incantation, armor]
+            get: ["Aspects of the Crucible: Breath", "Consort's Set"]
+            missable: "Kill Tanith only after Rya's quest and the Manor requests you want are finished."
       - id: mountaintops-lake
         title: "Freezing Lake & First Church of Marika"
         note: "Graces: Freezing Lake, First Church of Marika, Spiritcaller Cave, Whiteridge Road. The lake stays in a blizzard until Borealis dies."
@@ -594,7 +639,7 @@ sections:
             farm: "Low drop chance per piece; rest at the Whiteridge Road grace to respawn him and use Discovery. Two more Fire Prelates stand by the chain bridge outside the Giants' Mountaintop Catacombs and inside the Giant-Conquering Hero's Grave."
           - id: 2
             text: "Climb the garrison and defeat [[Chief Guardian Arghanthy]] for the [[One-Eyed Shield]]; the ladder behind him leads to a chest with the [[Giant's Prayerbook]] (give it to Corhyn or Miriel)."
-            tags: [boss, weapon, key]
+            tags: [invader, weapon, key]
             get: [One-Eyed Shield, Giant's Prayerbook]
           - id: 10
             text: "Hand the [[Giant's Prayerbook]] to [[Brother Corhyn]] or [[Miriel, Pastor of Vows]] and buy [[Giantsflame Take Thee]] (13,000) and [[Flame, Fall Upon Them]] (10,000)."
@@ -691,7 +736,7 @@ sections:
         items:
           - id: 1
             text: "On the road to the [[Church of Repose]], [[Bloody Finger Okina]] invades. Reward: [[Rivers of Blood]], [[Okina Mask]]."
-            tags: [boss, npc, weapon, armor]
+            tags: [npc, invader, weapon, armor]
             get: [Rivers of Blood, Okina Mask]
           - id: 2
             text: "Take the [[Sacred Tear]] from in front of the church statue."
@@ -784,16 +829,16 @@ sections:
             tags: [talisman]
             get: [Stalwart Horn Charm +1]
           - id: 8
-            text: "Two [[Rotten Duelist]]s give guaranteed one-time drops: the one among the stone coffins west (slightly north) of the Consecrated Snowfield grace drops the [[Rotten Battle Hammer]] and the [[Rotten Duelist Helm]]; the one facing the cliff edge a little north-west of Ordina drops the [[Rotten Greataxe]] and the [[Rotten Duelist Greaves]]."
+            text: "The [[Rotten Duelist]] among the stone coffins west (slightly north) of the Consecrated Snowfield grace gives a guaranteed one-time drop: the [[Rotten Battle Hammer]] and the [[Rotten Duelist Helm]]. A second one stands by Ordina (see that group)."
             tags: [weapon, armor]
-            get: ["Rotten Battle Hammer", "Rotten Greataxe", "Rotten Duelist Helm", "Rotten Duelist Greaves"]
+            get: ["Rotten Battle Hammer", "Rotten Duelist Helm"]
       - id: snowfield-west
         title: "Yelough Anix & the Mohgwyn waygate"
         note: "Grace: Yelough Anix Tunnel."
         items:
           - id: 1
             text: "[[Yelough Anix Tunnel]]: drop down the hole in the first cavern and use the ladder by the ice platform; the non-boss [[Alabaster Lord]] in the pit drops an [[Alabaster Lord's Sword]] (guaranteed, once; a second one besides the Lake of Rot sword), and past him a corpse by wooden planks on the wall holds an [[Ancient Dragon Smithing Stone]]."
-            tags: [weapon, smithing]
+            tags: [elite, weapon, smithing]
             get: ["Alabaster Lord's Sword", "Ancient Dragon Smithing Stone (Yelough Anix Tunnel)"]
           - id: 2
             text: "Boss: [[Astel, Stars of Darkness]]. Reward: 120,000 runes, [[Meteorite of Astel]]."
@@ -808,7 +853,7 @@ sections:
             tags: [key]
           - id: 5
             text: "North of the ruins (Runebears), near the white trees, a [[Sanguine Noble]] invades: defeat it for the [[Sanguine Noble Set]] (hood, robe and waistcloth; it may also drop Bloodrose). Continue past it to the blood-stained waygate that leads to [[Mohgwyn Palace]] (see the Mohgwyn section)."
-            tags: [boss, armor]
+            tags: [invader, armor]
             get: ["Sanguine Noble Set"]
       - id: snowfield-inner
         title: "Inner Snowfield, Albinauric Rise & Cave of the Forlorn"
@@ -816,7 +861,7 @@ sections:
         items:
           - id: 1
             text: "South-east of the Inner Consecrated Snowfield grace, three pilgrims stand in the snow; kill the one buried up to its chest. It turns into a [[Runebear]] that drops a [[Larval Tear]]."
-            tags: [upgrade]
+            tags: [elite, upgrade]
             get: ["Larval Tear (Inner Consecrated Snowfield)"]
           - id: 2
             text: "From the Inner Consecrated Snowfield grace ride exactly one notch north of west to a hill guarded by two lightning balls; the corpse in the chair on top holds a [[Stonesword Key]]."
@@ -855,7 +900,7 @@ sections:
             get: [Golden Order Greatsword, "Imp Seal: Cave of the Forlorn"]
           - id: 11
             text: "On the frozen river south of Ordina, near the wolves chasing a scarab, [[Anastasia, Tarnished-Eater]] invades. Reward: a [[Somber Ancient Dragon Smithing Stone]]."
-            tags: [boss, npc, smithing]
+            tags: [npc, invader, smithing]
             get: ["Somber Ancient Dragon Smithing Stone (Anastasia)"]
       - id: snowfield-ordina
         title: "Ordina, Apostate Derelict & the way to the Haligtree"
@@ -865,6 +910,10 @@ sections:
             text: "South-west of [[Ordina, Liturgical Town]], a [[Golden Seed]] lies under a golden tree."
             tags: [upgrade]
             get: ["Golden Seed (Ordina)"]
+          - id: 9
+            text: "A little north-west of Ordina a second [[Rotten Duelist]] faces the cliff edge: it drops the [[Rotten Greataxe]] and the [[Rotten Duelist Greaves]] (guaranteed, one time)."
+            tags: [weapon, armor]
+            get: ["Rotten Greataxe", "Rotten Duelist Greaves"]
           - id: 7
             text: "[[Albinauric Archer]]s, on foot or riding wolves, drop the [[Albinauric Bow]] and the [[Blue Silver Set]]: three sit on top of small cliffs just south of the Ordina grace."
             tags: [weapon, armor]
@@ -924,9 +973,9 @@ sections:
             tags: [armor]
             get: [Envoy Crown]
           - id: 2
-            text: "Further north down the wide Giant Ant branch, at the corpse lying on pink mushrooms, turn around and go up the thinner branch on the right: [[Prattling Pate \"My beloved\"]]."
+            text: "Further north down the wide Giant Ant branch, at the corpse lying on pink mushrooms, turn around and go up the thinner branch on the right: [[Prattling Pate \"My Beloved\"]]."
             tags: [misc]
-            get: ["Prattling Pate \"My beloved\""]
+            get: ["Prattling Pate \"My Beloved\""]
           - id: 5
             text: "Past the large Oracle Envoy on the thin branch, climb the branch going up behind the group of envoys to the [[Oracle Envoy Ashes]]."
             tags: [spirit]
@@ -1017,7 +1066,7 @@ sections:
             get: [Miquellan Knight's Sword]
           - id: 9
             text: "Drop from the bell tower to the long walkway below and kill the [[Putrid Avatar]] patrolling it for the [[Rotten Staff]]. At the walkway's southern end a corpse holds the second [[Somber Ancient Dragon Smithing Stone]]."
-            tags: [weapon, smithing]
+            tags: [elite, weapon, smithing]
             get: [Rotten Staff, "Somber Ancient Dragon Smithing Stone (Elphael Walkway)"]
           - id: 10
             text: "Drop from the southern end of the walkway to the lowest level (Revenants rise from the ground); right to the south an imp statue seals a room with [[Marika's Soreseal]]: open it with a [[Stonesword Key]]."
@@ -1039,11 +1088,11 @@ sections:
             farm: "8% each; rest at Elphael Inner Wall. Strike damage breaks their crystal guard."
           - id: 2
             text: "Cross the rot-filled lake (Lesser Kindred of Rot ambush you) to the Drainage Channel grace, then follow the branches south-west to the large lake: a [[Putrid Tree Spirit]] bursts out when you approach the Great Grave Glovewort. Reward: a [[Golden Seed]]."
-            tags: [boss, upgrade]
+            tags: [elite, upgrade]
             get: ["Golden Seed (Elphael)"]
           - id: 3
             text: "With the Putrid Tree Spirit dead, reload the area: two summon signs appear on the ledge above the rot pool. Optional first: once you have talked to Millicent at the Prayer Room, [[Gowry]] at [[Gowry's Shack]] in Caelid asks you to side with her sisters. Then pick a side. Gold sign: help Millicent beat her four sisters for the [[Rotten Winged Sword Insignia]], then talk to her beside the pool, reload the area and pick up the [[Unalloyed Gold Needle (Millicent)|Unalloyed Gold Needle]] where she lay. Red sign: invade and kill Millicent for [[Millicent's Prosthesis]] (no needle)."
-            tags: [npc, talisman, missable]
+            tags: [npc, invader, talisman, missable]
             get: [Rotten Winged Sword Insignia, Millicent's Prosthesis]
             missable: "The two talismans are mutually exclusive in one playthrough. Only the gold sign returns the Unalloyed Gold Needle: the red sign locks you out of [[Miquella's Needle]], the only way to undo the Frenzied Flame."
           - id: 4
@@ -1104,7 +1153,7 @@ sections:
         items:
           - id: 1
             text: "[[Crumbling Farum Azula]]: on the large curved bridge after the first grace a Farum Azula Dragon swoops down. Kill it for an [[Ancient Dragon Smithing Stone]]."
-            tags: [boss, smithing]
+            tags: [elite, smithing]
             get: ["Ancient Dragon Smithing Stone (Farum Azula Flying Dragon)"]
           - id: 2
             text: "In the main hall north-west of the Crumbling Beast Grave Depths grace, pick up the [[Ancient Dragon Prayerbook]] (give it to Corhyn or Miriel)."
@@ -1130,7 +1179,7 @@ sections:
             get: ["Glovewort Picker's Bell Bearing [3]"]
           - id: 5
             text: "The large [[Wormface]] at that lake has no boss bar but does not respawn once killed (6,812 runes, no unique drop)."
-            tags: [misc]
+            tags: [elite, misc]
       - id: farum-azula-temple
         title: "Dragon Temple & Godskin Duo"
         note: "Graces: Dragon Temple, Dragon Temple Transept, Dragon Temple Altar."
@@ -1169,7 +1218,7 @@ sections:
             get: ["Golden Seed (Dragon Temple)"]
           - id: 3
             text: "In the large open area to the west, [[Iron Fist Alexander]] waits for his final duel (after his Mt. Gelmir step). Reward: [[Shard of Alexander]], [[Alexander's Innards]]. Once [[Jar-Bairn]]'s own questline in Jarburg is finished (he talks about setting out to become a warrior jar), give him the Innards, exhaust his dialogue and reload: the [[Companion Jar]] lies where he sat."
-            tags: [npc, boss, talisman]
+            tags: [npc, invader, talisman]
             get: [Shard of Alexander, Alexander's Innards, Companion Jar]
             missable: "Only if Alexander's questline was followed; otherwise a dragon sits here. Killing Alexander before this duel ends his questline: he then drops the [[Warrior Jar Shard]] instead of the Shard of Alexander."
           - id: 4
@@ -1195,7 +1244,7 @@ sections:
             get: [Drake Knight Set]
           - id: 2
             text: "In the plaza south of the rooftop grace, a stationary Farum Azula Dragon rains red lightning while Warhawks attack. Killing it yields an [[Ancient Dragon Smithing Stone]]."
-            tags: [boss, smithing]
+            tags: [elite, smithing]
             get: ["Ancient Dragon Smithing Stone (Farum Azula Resting Dragon)"]
           - id: 3
             text: "The gazebo behind that dragon holds a [[Somber Ancient Dragon Smithing Stone]]."
@@ -1219,7 +1268,7 @@ sections:
             get: ["Somberstone Miner's Bell Bearing [5]"]
           - id: 8
             text: "From the Beside the Great Bridge grace go up to the Great Bridge, turn left (north) down to the terrace and climb down the ladder to the tower: [[Bernahl|Recusant Bernahl]] invades. Reward: [[Beast Champion Set]] (with the altered armor), [[Devourer's Scepter]], [[Blasphemous Claw]]."
-            tags: [npc, boss, armor, weapon, missable]
+            tags: [npc, invader, armor, weapon, missable]
             get: [Beast Champion Set, Devourer's Scepter, Blasphemous Claw]
             missable: "Bernahl only invades if he is alive, Rykard is dead and you have exhausted his dialogue in the Volcano Manor afterwards, so that he leaves the manor (if he does not invade, go back and talk to him there). On current patches he still invades after Maliketh."
             verify: "wiki.gg (Blasphemous Claw) says his Volcano Manor request must also be completed; Fextralife says the requests are not needed for the invasion."

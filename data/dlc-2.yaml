@@ -3,12 +3,12 @@ kind: steps
 sections:
   # ---------------------------------------------------------------------------
   - id: cerulean
-    title: "Charo's Hidden Grave, Cerulean Coast & Finger Ruins"
+    title: "Cerulean Coast & Finger Ruins of Rhia"
     wiki: Cerulean Coast
     order: 80
     dlc: true
-    level: "RL 150+, +22-24 / +9-10, Scadutree Blessing 10-12"
-    note: "From the Castle Front grace outside Castle Ensis, follow the Ellac River south (Ellac River Cave and Ellac River Downstream are in the Gravesite Plain section); the Cerulean Coast grace is through the large gap in the cliff past the river's Furnace Golem. Before coming here, meet [[Count Ymir]] at the [[Cathedral of Manus Metyr]] (Scadu Altus) for the Ruins Map and [[Hole-Laden Necklace]] so you can ring the Rhia bell on this trip. Charo's Hidden Grave and Lamenter's Gaol can only be entered from the Grand Altar of Dragon Communion, i.e. after clearing the Dragon's Pit (Gravesite Plain section) and reaching the Grand Altar (Jagged Peak section)."
+    level: "RL 150+, +22-24 / +9-10, Scadutree Blessing 14, Revered Spirit Ash Blessing 8"
+    note: "From the Castle Front grace outside Castle Ensis, follow the Ellac River south (Ellac River Cave and Ellac River Downstream are in the Gravesite Plain section); the Cerulean Coast grace is through the large gap in the cliff past the river's Furnace Golem. Before coming here, meet [[Count Ymir]] at the [[Cathedral of Manus Metyr]] (Scadu Altus) for the Ruins Map and [[Hole-Laden Necklace]] so you can ring the Rhia bell on this trip. Charo's Hidden Grave and Lamenter's Gaol lie south of here but cannot be entered from the coast: they are listed in the Jagged Peak section."
     groups:
       - id: cerulean-coast
         title: Cerulean Coast
@@ -103,10 +103,115 @@ sections:
             text: "Return to [[Count Ymir]] at the [[Cathedral of Manus Metyr]] and report the bell: he gives the [[Ruins Map (2nd)]] and the [[Beloved Stardust]] talisman, and adds [[Glintstone Nail]] and [[Glintstone Nails]] (12,000 runes each) to his shop. Talk to [[Jolán]], who leans against a pillar in the cathedral, for new dialogue. The next bell is in the [[Finger Ruins of Dheo]] (Scaduview section)."
             tags: [npc, key, talisman, sorcery]
             get: ["Ruins Map (2nd)", "Beloved Stardust", "Glintstone Nail", "Glintstone Nails"]
+
+  # ---------------------------------------------------------------------------
+  - id: stone-coffin
+    title: Stone Coffin Fissure
+    wiki: Stone Coffin Fissure
+    order: 90
+    dlc: true
+    level: "RL 150+, +22-24 / +9-10, Scadutree Blessing 14-15, Revered Spirit Ash Blessing 8"
+    note: "Enter from [[The Fissure]] grace at the bottom of the great hole in the Cerulean Coast. The tunnel is sealed (\"Sealed and obscured by Miquella\") until Miquella's charm is broken: the message \"Somewhere a great rune has been broken\" appears when you approach the Shadow Keep's main gate or ride north from the bridge east of Bonny Village. St. Trina's and Thiollier's questlines are finished here; Thiollier's invasion must be beaten before you fight Leda's group in Enir-Ilim."
+    groups:
+      - id: stone-coffin-upper
+        title: Stone Coffin Fissure to Fissure Waypoint
+        wiki: Stone Coffin Fissure
+        items:
+          - id: 1
+            text: "From The Fissure grace go east through the tunnel to the Stone Coffin Fissure grace, then head south across the platforms into the [[Stone Coffin Fissure]] and drop down the thick pillar to the north."
+          - id: 6
+            text: "The fork-carrying [[Bloodfiend]]s on the lower levels can drop the [[Bloodfiend's Fork]]."
+            tags: [weapon]
+            get: ["Bloodfiend's Fork"]
+            farm: "[[Bloodfiend's Fork]]: 3% drop from fork-carrying Bloodfiends here (also in Prospect Town, Rivermouth Cave and Rauh Base). Rest at the Stone Coffin Fissure or Fissure Cross grace to respawn them."
+          - id: 2
+            text: "Drop through the collapsing floor to the lower level, deal with the two Cursed Bloodfiends in the centre and head east to the Fissure Cross grace: [[Miquella's Cross]] (\"I abandon here my love\") with a [[Scadutree Fragment]]."
+            tags: [upgrade]
+            get: ["Scadutree Fragment (Fissure Cross)"]
+          - id: 3
+            text: "From Fissure Cross look over the cliff to the northwest beside the large collapsed stone (a tilted coffin) and drop to the ledge below; head east to the bottom: the short cave straight ahead (slimes drop from the ceiling) ends at the [[Velvet Sword of St. Trina]]."
+            tags: [weapon]
+            get: ["Velvet Sword of St. Trina"]
+          - id: 4
+            text: "Head north past the Gravebirds and the laser-firing Abnormal Stone Clusters to the Fissure Waypoint grace. From it jump to the platform to the northeast, drop to the level below and cross the bridge: the [[Mass of Putrescence]] lies on a corpse on the other side."
+            tags: [sorcery]
+            get: ["Mass of Putrescence"]
+          - id: 5
+            text: "Go up the ramp to the northeast (fire-throwing enemies) to the archway at the top and drop down past the giant slime; on the path to the left, defeat the spectral [[Misbegotten Crusader]] for [[Multilayered Ring of Light]]. Then cross the bridge to the southeast and follow the glow to the Fissure Depths grace."
+            tags: [elite, incantation]
+            get: ["Multilayered Ring of Light"]
+      - id: stone-coffin-putrescent-knight
+        title: Fissure Depths (Putrescent Knight)
+        wiki: Putrescent Knight
+        items:
+          - id: 1
+            text: "From the Fissure Depths grace walk up the ramp and jump off the head of the horned statue (a ghost hints at it) into the arena. Defeat the [[Putrescent Knight]]: [[Remembrance of Putrescence]] (trade at [[Enia]] for the [[Putrescence Cleaver]] or [[Vortex of Putrescence]]). The Garden of Deep Purple grace appears."
+            tags: [boss, upgrade]
+            get: ["Remembrance of Putrescence"]
+            note: "If [[Thiollier]] has already set off south, his summon sign is available for this fight (optional for his quest)."
+      - id: stone-coffin-garden
+        title: Garden of Deep Purple (St. Trina & Thiollier)
+        wiki: St. Trina
+        items:
+          - id: 1
+            text: "Enter the cave behind the Garden of Deep Purple grace: [[St. Trina Disciple's Cookbook [3]]] lies among the Nectarblood Burgeons."
+            tags: [cookbook]
+            get: ["St. Trina Disciple's Cookbook [3]"]
+          - id: 2
+            text: "Talk to [[St. Trina]] (the bright purple flower at the back) and choose to imbibe the nectar. Each drink kills you; keep drinking until you hear her voice on the death screen (about 4 drinks)."
+            tags: [npc]
+          - id: 3
+            text: "If [[Thiollier]] is not here yet, return to him at the Pillar Path Cross grace (Gravesite Plain) and tell him St. Trina's whereabouts; he moves here once you rest. He does not leave by himself: the Golden Hippopotamus's death, entering the Church District or finding the Fissure Depths grace only make him say he is heading south the next time you talk to him, and only burning the Sealing Tree moves him without a visit. Then talk to him lying beside St. Trina and exhaust his dialogue."
+            tags: [npc]
+            missable: "Get [[Thiollier's Concoction]] (give him Moore's [[Black Syrup]]) before he leaves the Pillar Path Cross: afterwards neither item can be obtained and the Dragon Communion Priestess's alternative rewards are lost."
+          - id: 4
+            text: "Talk to Thiollier: choose to pass on St. Trina's words, then to try again; he becomes angry."
+            tags: [npc]
+          - id: 5
+            text: "Rest at the grace or imbibe the nectar again: Thiollier invades. Defeat him for [[St. Trina's Smile]]."
+            tags: [npc, invader, talisman]
+            get: ["St. Trina's Smile"]
+            missable: "Thiollier's invasion must be beaten before you fight Leda's group in Enir-Ilim; otherwise he vanishes and his questline ends."
+          - id: 6
+            text: "Talk to Thiollier again, then imbibe the nectar until St. Trina has nothing new to say (six drinks in total, two more after the first four) and pass on her words; reload and talk to him until his dialogue is exhausted. He can now be summoned in Enir-Ilim. St. Trina's last reward comes after the final boss (Enir-Ilim section)."
+            tags: [npc]
+
+  # ---------------------------------------------------------------------------
+  - id: jagged-peak
+    title: "Jagged Peak & Charo's Hidden Grave"
+    wiki: Jagged Peak
+    order: 100
+    dlc: true
+    level: "RL 160+, +23-25 / +9-10, Scadutree Blessing 15, Revered Spirit Ash Blessing 8"
+    note: "Starts at the Dragon's Pit Terminus grace: the Pillar Path, Igon's first meeting and the Dragon's Pit itself are in the Gravesite Plain section. Beating the Ancient Dragon-Man opens the Foot of the Jagged Peak, the Grand Altar of Dragon Communion and the way into Charo's Hidden Grave and Lamenter's Gaol, which are done from the altar before the climb. Talk to the Dragon Communion Priestess and decide about [[Thiollier's Concoction]] before you kill Bayle the Dread."
+    groups:
+      - id: jagged-peak-grand-altar
+        title: Grand Altar of Dragon Communion
+        wiki: Grand Altar of Dragon Communion
+        items:
+          - id: 1
+            text: "East of the Dragon's Pit Terminus grace a [[Jagged Peak Drake]] rests in the open: defeat it for a [[Dragon Heart]] and [[Dragonscale Flesh]]."
+            tags: [boss, upgrade]
+            get: ["Dragon Heart (Jagged Peak Drake, Dragon's Pit Terminus)"]
+          - id: 2
+            text: "Ride south along the narrowing path: inside the broken watchtower on the right, north of the altar, a corpse holds [[Igon's Cookbook [1]]]."
+            tags: [cookbook]
+            get: ["Igon's Cookbook [1]"]
+          - id: 3
+            text: "Activate the [[Grand Altar of Dragon Communion]] grace. Talk to the [[Dragon Communion Priestess]], agree to devour the draconic essence (she gives the [[Ancient Dragon's Blessing]]) and exhaust her dialogue."
+            tags: [npc]
+          - id: 4
+            text: "Dragon Communion at the altar: [[Ghostflame Breath]] costs 3 [[Dragon Heart]]s. After Bayle, the [[Heart of Bayle]] is traded here as well (see below)."
+            tags: [incantation]
+            get: ["Ghostflame Breath"]
+          - id: 5
+            text: "Optional choice before killing Bayle: with [[Thiollier's Concoction]], pass time at another grace until night, return and give it to the Priestess while she speaks to Placidusax, then wait a full day until she wakes up. This unlocks [[Dragonbolt of Florissax]] and [[Ancient Dragon Florissax]] after Bayle; without it she leaves the [[Priestess Heart]] and [[Flowerstone Gavel]] instead."
+            tags: [npc]
+            missable: "The two reward sets are mutually exclusive. Giving the Concoction also ends her Ancient Dragon's Blessing offers. The Concoction is only obtainable before Thiollier leaves the Pillar Path Cross."
       - id: cerulean-charos-hidden-grave
         title: "Charo's Hidden Grave"
         wiki: "Charo's Hidden Grave"
-        note: "Only reachable after the Dragon's Pit (Gravesite Plain section): from the [[Grand Altar of Dragon Communion]] grace (Jagged Peak section) climb southwest up the giant dead dragon and drop into the red flower field."
+        note: "From the [[Grand Altar of Dragon Communion]] grace climb southwest up the giant dead dragon and drop into the red flower field."
         items:
           - id: 1
             text: "[[Charo's Hidden Grave]]: follow the path southwest between two rocks. Where you first reach the water, a corpse by the turtles and rocks holds [[Grave Keeper's Cookbook [2]]]."
@@ -130,7 +235,7 @@ sections:
             get: ["Greater Potentate's Cookbook [14]"]
           - id: 6
             text: "In the pond directly above the cookbook, kill the lone [[Hippopotamus]]: it drops a [[Scadutree Fragment]]."
-            tags: [upgrade]
+            tags: [elite, upgrade]
             get: ["Scadutree Fragment (Charo's Hidden Grave)"]
           - id: 7
             text: "From the grace go through the northwest arch, turn right and follow the ramp north along the ridge lined with Gravebird statues to the edge of the Gravesite Plain: the [[Spirit Glaive]] lies on a grave."
@@ -138,7 +243,7 @@ sections:
             get: ["Spirit Glaive"]
           - id: 8
             text: "On the western cliffs past the Death Rite Bird's lake stands a [[Furnace Golem]] with armored legs that ordinary attacks barely hurt: take the spiritspring to the high ground above it and throw [[Hefty Fire Pot]]s or [[Hefty Furnace Pot]]s into its basket. Drops the [[Glovewort Crystal Tear]] and a [[Furnace Visage]]."
-            tags: [boss, crystal]
+            tags: [elite, crystal]
             get: ["Glovewort Crystal Tear"]
           - id: 9
             text: "On the high ground above the golem (same spiritspring), the [[Gravebird Ashes]] lie among the gravestones."
@@ -180,111 +285,6 @@ sections:
             text: "In the northernmost jar room of the frozen area, open the locked gate with the Lower Level Key and climb down the ladder: defeat the [[Lamenter]] for the [[Lamenter's Mask]]. The exit is on the southeast side of the arena."
             tags: [boss, armor]
             get: ["Lamenter's Mask"]
-
-  # ---------------------------------------------------------------------------
-  - id: stone-coffin
-    title: Stone Coffin Fissure
-    wiki: Stone Coffin Fissure
-    order: 90
-    dlc: true
-    level: "RL 150+, +22-24 / +9-10, Scadutree Blessing 11-13"
-    note: "Enter from [[The Fissure]] grace at the bottom of the great hole in the Cerulean Coast. The tunnel is sealed (\"Sealed and obscured by Miquella\") until Miquella's charm is broken: the message \"Somewhere a great rune has been broken\" appears when you approach the Shadow Keep's main gate or ride north from the bridge east of Bonny Village. St. Trina's and Thiollier's questlines are finished here; Thiollier's invasion must be beaten before you fight Leda's group in Enir-Ilim."
-    groups:
-      - id: stone-coffin-upper
-        title: Stone Coffin Fissure to Fissure Waypoint
-        wiki: Stone Coffin Fissure
-        items:
-          - id: 1
-            text: "From The Fissure grace go east through the tunnel to the Stone Coffin Fissure grace, then head south across the platforms into the [[Stone Coffin Fissure]] and drop down the thick pillar to the north."
-          - id: 6
-            text: "The fork-carrying [[Bloodfiend]]s on the lower levels can drop the [[Bloodfiend's Fork]]."
-            tags: [weapon]
-            get: ["Bloodfiend's Fork"]
-            farm: "[[Bloodfiend's Fork]]: 3% drop from fork-carrying Bloodfiends here (also in Prospect Town, Rivermouth Cave and Rauh Base). Rest at the Stone Coffin Fissure or Fissure Cross grace to respawn them."
-          - id: 2
-            text: "Drop through the collapsing floor to the lower level, deal with the two Cursed Bloodfiends in the centre and head east to the Fissure Cross grace: [[Miquella's Cross]] (\"I abandon here my love\") with a [[Scadutree Fragment]]."
-            tags: [upgrade]
-            get: ["Scadutree Fragment (Fissure Cross)"]
-          - id: 3
-            text: "From Fissure Cross look over the cliff to the northwest beside the large collapsed stone (a tilted coffin) and drop to the ledge below; head east to the bottom: the short cave straight ahead (slimes drop from the ceiling) ends at the [[Velvet Sword of St. Trina]]."
-            tags: [weapon]
-            get: ["Velvet Sword of St. Trina"]
-          - id: 4
-            text: "Head north past the Gravebirds and the laser-firing Abnormal Stone Clusters to the Fissure Waypoint grace. From it jump to the platform to the northeast, drop to the level below and cross the bridge: the [[Mass of Putrescence]] lies on a corpse on the other side."
-            tags: [sorcery]
-            get: ["Mass of Putrescence"]
-          - id: 5
-            text: "Go up the ramp to the northeast (fire-throwing enemies) to the archway at the top and drop down past the giant slime; on the path to the left, defeat the spectral [[Misbegotten Crusader]] for [[Multilayered Ring of Light]]. Then cross the bridge to the southeast and follow the glow to the Fissure Depths grace."
-            tags: [incantation]
-            get: ["Multilayered Ring of Light"]
-      - id: stone-coffin-putrescent-knight
-        title: Fissure Depths (Putrescent Knight)
-        wiki: Putrescent Knight
-        items:
-          - id: 1
-            text: "From the Fissure Depths grace walk up the ramp and jump off the head of the horned statue (a ghost hints at it) into the arena. Defeat the [[Putrescent Knight]]: [[Remembrance of Putrescence]] (trade at [[Enia]] for the [[Putrescence Cleaver]] or [[Vortex of Putrescence]]). The Garden of Deep Purple grace appears."
-            tags: [boss, upgrade]
-            get: ["Remembrance of Putrescence"]
-            note: "If [[Thiollier]] has already set off south, his summon sign is available for this fight (optional for his quest)."
-      - id: stone-coffin-garden
-        title: Garden of Deep Purple (St. Trina & Thiollier)
-        wiki: St. Trina
-        items:
-          - id: 1
-            text: "Enter the cave behind the Garden of Deep Purple grace: [[St. Trina Disciple's Cookbook [3]]] lies among the Nectarblood Burgeons."
-            tags: [cookbook]
-            get: ["St. Trina Disciple's Cookbook [3]"]
-          - id: 2
-            text: "Talk to [[St. Trina]] (the bright purple flower at the back) and choose to imbibe the nectar. Each drink kills you; keep drinking until you hear her voice on the death screen (about 4 drinks)."
-            tags: [npc]
-          - id: 3
-            text: "If [[Thiollier]] is not here yet, return to him at the Pillar Path Cross grace (Gravesite Plain) and tell him St. Trina's whereabouts; he moves here once you rest. He does not leave by himself: the Golden Hippopotamus's death, entering the Church District or finding the Fissure Depths grace only make him say he is heading south the next time you talk to him, and only burning the Sealing Tree moves him without a visit. Then talk to him lying beside St. Trina and exhaust his dialogue."
-            tags: [npc]
-            missable: "Get [[Thiollier's Concoction]] (give him Moore's [[Black Syrup]]) before he leaves the Pillar Path Cross: afterwards neither item can be obtained and the Dragon Communion Priestess's alternative rewards are lost."
-          - id: 4
-            text: "Talk to Thiollier: choose to pass on St. Trina's words, then to try again; he becomes angry."
-            tags: [npc]
-          - id: 5
-            text: "Rest at the grace or imbibe the nectar again: Thiollier invades. Defeat him for [[St. Trina's Smile]]."
-            tags: [npc, talisman]
-            get: ["St. Trina's Smile"]
-            missable: "Thiollier's invasion must be beaten before you fight Leda's group in Enir-Ilim; otherwise he vanishes and his questline ends."
-          - id: 6
-            text: "Talk to Thiollier again, then imbibe the nectar until St. Trina has nothing new to say (six drinks in total, two more after the first four) and pass on her words; reload and talk to him until his dialogue is exhausted. He can now be summoned in Enir-Ilim. St. Trina's last reward comes after the final boss (Enir-Ilim section)."
-            tags: [npc]
-
-  # ---------------------------------------------------------------------------
-  - id: jagged-peak
-    title: Jagged Peak
-    wiki: Jagged Peak
-    order: 100
-    dlc: true
-    level: "RL 160+, +23-25 / +9-10, Scadutree Blessing 13-16"
-    note: "Starts at the Dragon's Pit Terminus grace: the Pillar Path, Igon's first meeting and the Dragon's Pit itself are in the Gravesite Plain section. Beating the Ancient Dragon-Man opens the Foot of the Jagged Peak, the Grand Altar of Dragon Communion and the way into Charo's Hidden Grave (Cerulean Coast section). Talk to the Dragon Communion Priestess and decide about [[Thiollier's Concoction]] before you kill Bayle the Dread."
-    groups:
-      - id: jagged-peak-grand-altar
-        title: Grand Altar of Dragon Communion
-        wiki: Grand Altar of Dragon Communion
-        items:
-          - id: 1
-            text: "East of the Dragon's Pit Terminus grace a [[Jagged Peak Drake]] rests in the open: defeat it for a [[Dragon Heart]] and [[Dragonscale Flesh]]."
-            tags: [boss, upgrade]
-            get: ["Dragon Heart (Jagged Peak Drake, Dragon's Pit Terminus)"]
-          - id: 2
-            text: "Ride south along the narrowing path: inside the broken watchtower on the right, north of the altar, a corpse holds [[Igon's Cookbook [1]]]."
-            tags: [cookbook]
-            get: ["Igon's Cookbook [1]"]
-          - id: 3
-            text: "Activate the [[Grand Altar of Dragon Communion]] grace. Talk to the [[Dragon Communion Priestess]], agree to devour the draconic essence (she gives the [[Ancient Dragon's Blessing]]) and exhaust her dialogue."
-            tags: [npc]
-          - id: 4
-            text: "Dragon Communion at the altar: [[Ghostflame Breath]] costs 3 [[Dragon Heart]]s. After Bayle, the [[Heart of Bayle]] is traded here as well (see below)."
-            tags: [incantation]
-            get: ["Ghostflame Breath"]
-          - id: 5
-            text: "Optional choice before killing Bayle: with [[Thiollier's Concoction]], pass time at another grace until night, return and give it to the Priestess while she speaks to Placidusax, then wait a full day until she wakes up. This unlocks [[Dragonbolt of Florissax]] and [[Ancient Dragon Florissax]] after Bayle; without it she leaves the [[Priestess Heart]] and [[Flowerstone Gavel]] instead."
-            tags: [npc]
-            missable: "The two reward sets are mutually exclusive. Giving the Concoction also ends her Ancient Dragon's Blessing offers. The Concoction is only obtainable before Thiollier leaves the Pillar Path Cross."
       - id: jagged-peak-foot
         title: Foot of the Jagged Peak
         wiki: Foot of the Jagged Peak
@@ -364,7 +364,7 @@ sections:
     wiki: Abyssal Woods
     order: 110
     dlc: true
-    level: "RL 150+, +22-24 / +9-10, Scadutree Blessing 12-14"
+    level: "RL 150+, +22-24 / +9-10, Scadutree Blessing 15-16, Revered Spirit Ash Blessing 8-9"
     note: "The Abyss can only be reached through the Darklight Catacombs at the end of Recluses' River, below the Shadow Keep (see the Shadow Keep section for the illusory wall and coffin ride). Torrent cannot be summoned in the Abyssal Woods. The one-eyed Aging Untouchables kill quickly once they spot you: crouch in the undergrowth to sneak past; they only take damage after you parry their grab."
     groups:
       - id: abyssal-darklight-catacombs
@@ -383,7 +383,7 @@ sections:
         items:
           - id: 1
             text: "From the Forsaken Graveyard grace go south into the [[Abyssal Woods]] and activate the Woodland Trail grace in front of the thick tree. South of it, the hostile [[Madding Hand]] NPC drops the [[Madding Hand]] fist weapon."
-            tags: [weapon]
+            tags: [invader, weapon]
             get: ["Madding Hand"]
           - id: 2
             text: "Follow the dirt path south, then east toward the church-like building: the stele with [[Map: Abyss]] stands by the road outside the front of the Abandoned Church."
@@ -416,7 +416,8 @@ sections:
         items:
           - id: 1
             text: "[[Midra's Manse]]: climb the stairs to the Manse Hall grace and hit the painting on the left wall (illusory wall). In the room on the left of the hidden hallway, a corpse holds a [[Torn Diary Page]]."
-            tags: [misc]
+            tags: [misc, key]
+            get: ["Torn Diary Page"]
           - id: 2
             text: "Go east past the Horned Warrior to the dining room, then southwest and pull the lever. Hug the east wall to a ladder; in the room above, cross to the far side of the balcony (via the chandelier) for 3 [[Surging Frenzied Flame]]."
             tags: [misc]
@@ -451,7 +452,7 @@ sections:
     wiki: Scaduview
     order: 120
     dlc: true
-    level: "RL 150+, +22-25 / +9-10, Scadutree Blessing 12-15"
+    level: "RL 150+, +22-25 / +9-10, Scadutree Blessing 16-18, Revered Spirit Ash Blessing 9"
     note: "Scaduview starts at the Shadow Keep, Back Gate grace, reached by the ladders and lifts down from the Storehouse, Loft (Shadow Keep section, which also covers the Scadutree Base and the Scadutree Avatar). The Hinterland needs the [[O Mother]] gesture from north of Bonny Village. Count Ymir's questline (Dheo and Miyr bells) finishes here; defeating Metyr removes Jolán's summon signs for good (see the Metyr step), so use them first if you want her help."
     groups:
       - id: scaduview-back-gate
@@ -534,7 +535,7 @@ sections:
             get: ["Ruins Map (3rd)", "Fleeting Microcosm"]
           - id: 2
             text: "Rest at a grace, then come back: Ymir has left the throne (he may stand by Yuri's grave outside; if he is still seated, exhaust his dialogue and rest again). Examine the throne to reveal a rope ladder and climb down into the [[Finger Ruins of Miyr]]: defeat the invader [[Swordhand of Night Anna]] for the [[Claws of Night]]. Telling Jolán about Anna afterwards is optional."
-            tags: [npc, weapon]
+            tags: [npc, invader, weapon]
             get: ["Claws of Night"]
           - id: 3
             text: "On the lower left walkway before the bell, a corpse holds [[Finger-Weaver's Cookbook [2]]]."
@@ -548,7 +549,7 @@ sections:
             verify: "Only Fextralife's Jolan page lists a summon sign for the Cerulean Coast Ghostflame Dragon; wiki.gg names only Messmer and the Hinterland Tree Sentinels."
           - id: 5
             text: "Back in the cathedral, touch the empty throne: Jolán invades first, then [[Count Ymir, Mother of Fingers]] attacks. He drops the [[High Priest Set]], [[Ymir's Bell Bearing]] and the [[Maternal Staff]]."
-            tags: [boss, npc, armor, bell, weapon]
+            tags: [npc, boss, invader, armor, bell, weapon]
             get: ["High Priest Set", "Ymir's Bell Bearing", "Maternal Staff"]
           - id: 6
             text: "In the small graveyard west of the cathedral, pick up [[Cherishing Fingers]]."
@@ -584,7 +585,7 @@ sections:
     wiki: Enir-Ilim
     order: 130
     dlc: true
-    level: "RL 175+, +24-25 / +10, Scadutree Blessing 17-20"
+    level: "RL 175+, +24-25 / +10, Scadutree Blessing 18-20, Revered Spirit Ash Blessing 9-10"
     note: "Needs Romina, Saint of the Bud defeated (Church of the Bud, Ancient Ruins of Rauh) and [[Messmer's Kindling]] from Messmer the Impaler. **Burning the Sealing Tree is a point of no return for several questlines**: before you burn it, finish what you can of Leda, Hornsent, Freyja, Moore, Ansbach, Thiollier, Dryleaf Dane and St. Trina (Moore's Forager Brood Cookbooks and Black Syrup, Thiollier's Concoction, Thiollier's invasion in the Garden of Deep Purple). Who fights for and against you at the Leda fight depends on your earlier choices in the Shadow Keep."
     groups:
       - id: enir-ilim-sealing-tree

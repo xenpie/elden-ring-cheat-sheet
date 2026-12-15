@@ -220,7 +220,7 @@ sections:
             get: ["Ash of War: Stamp (Sweep)"]
           - id: 2
             text: "From the [[Seaside Ruins]] grace, work down the cliffs to the beach toward the Stranded Graveyard and kill the gravity-casting [[Alabaster Lord]] there for [[Ash of War: Gravitas]]."
-            tags: [aow]
+            tags: [elite, aow]
             get: ["Ash of War: Gravitas"]
           - id: 3
             text: "On the same beach a cave leads back into the [[Stranded Graveyard]]: the corpse on the ledge behind the spot where you first woke holds the [[Haligdrake Talisman]]."
@@ -308,14 +308,14 @@ sections:
             get: ["Royal House Scroll"]
           - id: 3
             text: "On the raised ledge east of the grace, kill the lone [[Wandering Noble]]: it turns into a [[Runebear]] and drops a [[Larval Tear]]."
-            tags: [upgrade]
+            tags: [elite, upgrade]
             get: ["Larval Tear (Agheel Lake South)"]
           - id: 4
             text: "Kill the [[Scarab]] in the water at the south-east corner of Agheel Lake, among the giant crabs north-west of the grace, for [[Ash of War: Unsheathe]]."
             tags: [aow]
             get: ["Ash of War: Unsheathe"]
           - id: 5
-            text: "The horn- and banner-carrying Wandering Nobles near the grace drop the [[Old Aristocrat Set]]; the Noble Sorcerers here drop the [[Aristocrat Set]]."
+            text: "The horn- and banner-carrying Wandering Nobles near the grace drop the [[Old Aristocrat Set]]; the Noble Sorcerers here drop the [[Aristocrat Set]], and the plain nobles with a slender sword or no weapon (e.g. those escorting the troll carriage west of the Waypoint Ruins) the [[Aristocrat Garb (Altered)]]."
             tags: [armor]
             get: ["Old Aristocrat Set", "Aristocrat Set"]
             farm: "Nobles around the Agheel Lake South grace; rest there to respawn them. Low drop chance."
@@ -363,7 +363,7 @@ sections:
         items:
           - id: 1
             text: "Walk up the stream north of the lake: [[Bloody Finger Nerijus]] invades. Survive until Yura arrives to help, then kill Nerijus: drops [[Reduvia]] and a [[Furlcalling Finger Remedy]]."
-            tags: [boss, npc, weapon]
+            tags: [npc, invader, weapon]
             get: ["Reduvia"]
             missable: "Nerijus may never invade once Flying Dragon Agheel, the Mad Pumpkin Head, the Tibia Mariner, the Tree Sentinel and Margit are all dead."
             verify: "Only wiki.gg's Reduvia page states this for Nerijus; Fextralife says it of Recusant Henricus (\"as with most invader NPCs\") but not on its Nerijus page."
@@ -405,9 +405,9 @@ sections:
         note: "On the north-east side of Agheel Lake."
         items:
           - id: 1
-            text: "Defeat the [[Grave Warden Duelist]] at the end: drops the [[Banished Knight Engvall Ashes]]."
+            text: "Defeat the [[Grave Warden Duelist]] at the end: drops the [[Banished Knight Engvall]] spirit ashes."
             tags: [boss, spirit]
-            get: ["Banished Knight Engvall Ashes"]
+            get: ["Banished Knight Engvall"]
       - id: limgrave-artists-shack
         title: "Artist's Shack"
         wiki: Artist's Shack (Limgrave)
@@ -510,7 +510,7 @@ sections:
             verify: "The exact room: Fextralife says the dark room after the first set of stairs (its Cookbooks table: at the top of the main stairs); wiki.gg only says a room on the lower level of the fort."
           - id: 4
             text: "Defeat the blood-crazed [[Godrick Knight]] on top of the fort: drops [[Ash of War: Bloody Slash]]."
-            tags: [aow]
+            tags: [elite, aow]
             get: ["Ash of War: Bloody Slash"]
           - id: 5
             text: "Climb the ladder of the tower next to him: the chest at the top holds the [[Dectus Medallion (Left)]]."
@@ -733,7 +733,7 @@ sections:
         items:
           - id: 1
             text: "Ride toward the [[Limgrave Colosseum]]: [[Recusant Henricus]] invades. Kill him for the [[Hammer Talisman]] and a [[Furlcalling Finger Remedy]]."
-            tags: [boss, talisman]
+            tags: [invader, talisman]
             get: ["Hammer Talisman"]
             missable: "He does not invade once you have joined Volcano Manor, and may also stop appearing once the main Limgrave bosses and Margit are dead; do it early."
           - id: 2
@@ -766,9 +766,9 @@ sections:
             tags: [weapon]
             get: ["Dragon Communion Seal"]
           - id: 5
-            text: "Defeat the [[Ulcerated Tree Spirit]] at the end: drops a [[Golden Seed]] and the [[Banished Knight Oleg Ashes]]."
+            text: "Defeat the [[Ulcerated Tree Spirit]] at the end: drops a [[Golden Seed]] and the [[Banished Knight Oleg]] spirit ashes."
             tags: [boss, spirit, upgrade]
-            get: ["Banished Knight Oleg Ashes", "Golden Seed (Fringefolk Hero's Grave)"]
+            get: ["Banished Knight Oleg", "Golden Seed (Fringefolk Hero's Grave)"]
       - id: limgrave-divine-tower
         title: Divine Tower of Limgrave
         wiki: Divine Tower of Limgrave
@@ -801,7 +801,7 @@ sections:
             verify: "Only Fextralife's dialogue list for Blaidd names a message left at the Mistwood Ruins; neither wiki's quest steps mention it, so there may be nothing to read there. The evergaol part is confirmed by both."
           - id: 2
             text: "Later (after joining Volcano Manor and receiving Tanith's first request): ride past the troll toward the Limgrave Colosseum in Stormhill, use the red summon sign there and kill [[Old Knight Istvan]] in his world: drops the [[Scaled Set]], a [[Rune Arc]] and a [[Furlcalling Finger Remedy]]. Report back to Tanith."
-            tags: [boss, npc, armor]
+            tags: [npc, invader, armor]
             get: ["Scaled Set"]
           - id: 3
             text: "Later (end of Patches's questline, after his Shaded Castle step): he returns to Murkwater Cave as a boss. Open the chest and do not attack him: after a few seconds he recognizes you and gives up, and you learn [[Patches' Crouch]]. Reload the area to reopen his shop."
@@ -956,7 +956,7 @@ sections:
         items:
           - id: 1
             text: "Defeat the [[Demi-Human Queen]] in the middle of the ruins: drops the [[Demi-Human Queen's Staff]] and [[Crystal Burst]]."
-            tags: [boss, weapon, sorcery]
+            tags: [elite, weapon, sorcery]
             get: ["Demi-Human Queen's Staff", "Crystal Burst"]
           - id: 2
             text: "In the ruins' cellar, open the chest for the [[Shield of the Guilty]]."
@@ -1114,10 +1114,10 @@ sections:
       - id: weeping-isolated-merchant
         title: "Isolated Merchant's Shack"
         wiki: Isolated Merchant's Shack (Weeping Peninsula)
-        note: "On the far western beach. The peninsula's Wandering Mausoleum roams just east of the shack."
+        note: "On the far western beach. The peninsula's Walking Mausoleum roams just east of the shack."
         items:
           - id: 1
-            text: "[[Isolated Merchant Weeping Peninsula|Isolated Merchant]]: buy the [[Lantern]] (1,800), [[Zweihander]] (3,500) and [[Note: Wandering Mausoleum]]; he also stocks three [[Stonesword Key|Stonesword Keys]] (2,000 each), [[Sacrificial Twig|Sacrificial Twigs]] (3,000) and [[Lost Ashes of War]] (3,000)."
+            text: "[[Isolated Merchant Weeping Peninsula|Isolated Merchant]]: buy the [[Lantern]] (1,800), [[Zweihander]] (3,500) and [[Note: Walking Mausoleum]]; he also stocks three [[Stonesword Key|Stonesword Keys]] (2,000 each), [[Sacrificial Twig|Sacrificial Twigs]] (3,000) and [[Lost Ashes of War]] (3,000)."
             tags: [weapon, key, misc]
             get: ["Lantern", "Zweihander", "Lost Ashes of War (Weeping Peninsula Merchant)"]
           - id: 4
@@ -1131,7 +1131,7 @@ sections:
             get: ["Isolated Merchant's Bell Bearing [1]"]
             missable: "Closes his shop here for good; buy what you need first."
           - id: 2
-            text: "Stop the [[Walking Mausoleum|Wandering Mausoleum]] east of the shack by breaking the skull-like growths on it. Inside, it duplicates one boss Remembrance of your choice (this one has a bell, so any Remembrance works), now or at any later time."
+            text: "Stop the [[Walking Mausoleum|Walking Mausoleum]] east of the shack by breaking the skull-like growths on it. Inside, it duplicates one boss Remembrance of your choice (this one has a bell, so any Remembrance works), now or at any later time."
             tags: [misc]
       - id: weeping-tower-of-return
         title: Tower of Return
@@ -1277,7 +1277,7 @@ sections:
             get: ["Ash of War: Storm Assault"]
           - id: 3
             text: "A little further on, defeat the [[Crucible Knight]]: drops [[Aspects of the Crucible: Horns]]. Running past him first and riding the tower lift up gives you a short way back from the grace."
-            tags: [boss, incantation]
+            tags: [elite, incantation]
             get: ["Aspects of the Crucible: Horns"]
           - id: 4
             text: "From the top floor of the Rampart Tower, cross the rooftops along the ledges to the crumbling tower and drop inside: a corpse holds a [[Stonesword Key]]."
@@ -1310,7 +1310,7 @@ sections:
             get: ["Highland Axe"]
           - id: 4
             text: "Defeat the [[Grafted Scion]] in the hall (optional; it cannot follow you through the archways)."
-            tags: [boss]
+            tags: [elite]
           - id: 5
             text: "Upstairs in the assembly room east of the hall, a Banished Knight guards a chest on the podium: it holds the [[Mimic's Veil]]."
             tags: [key]
@@ -1366,7 +1366,7 @@ sections:
             get: ["Rancorcall"]
           - id: 2
             text: "Drop into the pit and defeat the [[Ulcerated Tree Spirit]]: a [[Golden Seed]]."
-            tags: [boss, upgrade]
+            tags: [elite, upgrade]
             get: ["Golden Seed (Stormveil Tree Spirit)"]
           - id: 3
             text: "In the pit, just past the first big roots on the left, a corpse holds a [[Stonesword Key]]."
@@ -1411,7 +1411,7 @@ sections:
         items:
           - id: 1
             text: "Run past the [[Lion Guardian]] into the room of kneeling knight statues to reach the Limgrave Tower Bridge grace first, then come back and defeat it (it cannot follow you through the archway)."
-            tags: [boss]
+            tags: [elite]
           - id: 2
             text: "In the Gateside Chamber near the main gate, a balcony corpse beyond the grace holds the [[Commoner's Simple Garb]]."
             tags: [armor]
@@ -1445,14 +1445,14 @@ sections:
         note: "All of these respawn at the castle graces; use Silver-Pickled Fowl Foot or Discovery for better odds."
         items:
           - id: 1
-            text: "[[Exile Soldier]]s drop the [[Exile Set]]; [[Commoner]]s drop the Commoner's Garb and Commoner's Shoes of the [[Commoner's Set]]."
+            text: "[[Exile Soldier]]s drop the [[Exile Set]]; [[Commoner]]s drop the Commoner's Garb, Commoner's Shoes and [[Commoner's Headband (Altered)]] of the [[Commoner's Set]]."
             tags: [armor]
-            get: ["Exile Set", "Commoner's Garb", "Commoner's Shoes"]
+            get: ["Exile Set", "Commoner's Garb", "Commoner's Shoes", "Commoner's Headband (Altered)"]
             farm: "Exile Soldiers in the courtyard (Liftside Chamber grace); Commoners in the wine cellar (Stormveil Cliffside grace). Low drop chance."
           - id: 2
-            text: "[[Banished Knight]]s drop the gauntlets and greaves of the [[Banished Knight Set]] (the helm and armor they drop here are the Altered versions), the [[Banished Knight's Greatsword]] and the [[Banished Knight's Halberd]]."
+            text: "[[Banished Knight]]s drop the gauntlets and greaves of the [[Banished Knight Set]], the [[Banished Knight Helm (Altered)]] and [[Banished Knight Armor (Altered)]] (the normal helm and armor do not drop here), the [[Banished Knight's Greatsword]] and the [[Banished Knight's Halberd]]."
             tags: [armor, weapon]
-            get: ["Banished Knight Gauntlets", "Banished Knight Greaves", "Banished Knight's Greatsword", "Banished Knight's Halberd"]
+            get: ["Banished Knight Gauntlets", "Banished Knight Greaves", "Banished Knight's Greatsword", "Banished Knight's Halberd", "Banished Knight Helm (Altered)", "Banished Knight Armor (Altered)"]
             farm: "Banished Knights around the Rampart Tower and the Grafted Scion's hall; the weapons drop from knights wielding them (greatsword about 4%)."
           - id: 3
             text: "The extra-large Exile Soldiers in the courtyard drop the [[Crescent Moon Axe]]; the bladed [[Warhawk]]s drop the [[Warhawk's Talon]]."
@@ -1552,7 +1552,7 @@ sections:
             get: ["Cipher Pata"]
           - id: 13
             text: "Walk toward the large doors in that hall: [[Mad Tongue Alberich]] invades and bows before attacking. Let him finish the bow to learn [[Reverential Bow]], then kill him for [[Taunter's Tongue]] and a [[Furlcalling Finger Remedy]]."
-            tags: [boss, gesture, misc]
+            tags: [invader, gesture, misc]
             get: ["Reverential Bow", "Taunter's Tongue"]
             missable: "The gesture is only learned if he completes his bow; he does not come back once killed."
           - id: 14
@@ -1580,7 +1580,7 @@ sections:
             tags: [npc, gesture]
             get: ["Rapture"]
           - id: 2
-            text: "Trade the [[Remembrance of the Grafted]] with [[Finger Reader Enia]] for the [[Axe of Godrick]] or the [[Grafted Dragon]]; a [[Walking Mausoleum|Wandering Mausoleum]] can duplicate the Remembrance (one use per mausoleum), so both are possible in one playthrough."
+            text: "Trade the [[Remembrance of the Grafted]] with [[Finger Reader Enia]] for the [[Axe of Godrick]] or the [[Grafted Dragon]]; a [[Walking Mausoleum|Walking Mausoleum]] can duplicate the Remembrance (one use per mausoleum), so both are possible in one playthrough."
             tags: [weapon]
           - id: 3
             text: "Talk to Gideon again: after the Two Fingers he stops sneering and tells you about the Shardbearers."
@@ -1629,6 +1629,6 @@ sections:
             get: ["Spellblade Set", "Rogier's Bell Bearing"]
           - id: 5
             text: "Later (after picking up either half of the Haligtree Secret Medallion): [[Ensha]] attacks you in the Hold. Defeat him for the [[Clinging Bone]], then loot the spot where he used to stand outside Gideon's study for the [[Royal Remains Set]]."
-            tags: [boss, weapon, armor, missable]
+            tags: [invader, weapon, armor, missable]
             get: ["Clinging Bone", "Royal Remains Set"]
             missable: "Ensha leaves the Hold for good if you hold neither medallion half when you rest at the Forge of the Giants grace after the Fire Giant: without his invasion both rewards are lost."

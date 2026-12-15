@@ -6,8 +6,8 @@ nav: Bosses
 kind: list
 tab_order: 40
 intro: >-
-  Every boss encounter in the base game and Shadow of the Erdtree: 220 checkboxes (176 base game,
-  44 DLC). A boss that appears in several places has one checkbox per place, and a fight against
+  Every boss encounter in the base game and Shadow of the Erdtree: 219 checkboxes (176 base game,
+  43 DLC). A boss that appears in several places has one checkbox per place, and a fight against
   several enemies at once (duos, phases such as Radagon and the Elden Beast) is one checkbox. Plain
   NPC invaders without a boss health bar are not listed. Tags: **remembrance** drops a Remembrance;
   **great-enemy** is a major named boss without a remembrance (Fextralife's Great Enemy and Greater
@@ -434,9 +434,9 @@ sections:
         tags: [field, optional]
         get: ["Gargoyle's Blackblade", "Gargoyle's Black Halberd"]
       - name: "Battlemage Hugues"
-        text: "[[Sellia Evergaol]]: on the Dragonbarrow cliff edge west of Sellia, overlooking the Swamp of Aeonia; from the Dragonbarrow West Site of Grace follow the crevasse east, then south to the end of the cliffside. Drops the [[Battlemage Hugues Ashes]]."
+        text: "[[Sellia Evergaol]]: on the Dragonbarrow cliff edge west of Sellia, overlooking the Swamp of Aeonia; from the Dragonbarrow West Site of Grace follow the crevasse east, then south to the end of the cliffside. Drops the [[Battlemage Hugues Ashes|Battlemage Hugues]] spirit ashes."
         tags: [evergaol, npc, optional]
-        get: ["Battlemage Hugues Ashes"]
+        get: ["Battlemage Hugues"]
       - name: "Bell Bearing Hunter"
         id: bell-bearing-hunter-isolated-merchant-s-shack
         text: "[[Isolated Merchant's Shack]] (Dragonbarrow): night only. Rest at the shack's Site of Grace, pass time to night and approach the shack (reload if he does not show). Drops [[Gravity Stone Peddler's Bell Bearing]]."
@@ -518,17 +518,12 @@ sections:
   - id: altus-plateau
     title: "Altus Plateau"
     order: 90
-    note: "Includes Wyndham Ruins, the Shaded Castle and the dungeons on the western edge below Mt. Gelmir."
+    note: "Includes the Shaded Castle. Wyndham Ruins and Wyndham Catacombs are listed under Mt. Gelmir."
     items:
       - name: "Ancient Dragon Lansseax"
         text: "[[Altus Plateau]]: first swoops down on the hill near the Abandoned Coffin Site of Grace and flies off when hurt; finish her on the ridge west of the Rampartside Path Site of Grace. Drops [[Lansseax's Glaive]]."
         tags: [field, dragon, great-enemy, optional]
         get: ["Lansseax's Glaive"]
-      - name: "Tibia Mariner"
-        id: tibia-mariner-wyndham-ruins
-        text: "[[Wyndham Ruins]]: in the water around the ruins, usually on the east side; nearest Site of Grace: Seethewater River. Drops [[Tibia's Summons]] and a [[Deathroot]]."
-        tags: [field, optional]
-        get: ["Tibia's Summons", "Deathroot (Wyndham Ruins)"]
       - name: "Demi-Human Queen Gilika"
         text: "[[Lux Ruins]]: in the cellar at the north-west end of the ruins, north of the Altus Plateau Site of Grace. A chest in the next room holds the [[Ritual Sword Talisman]]."
         tags: [dungeon, optional]
@@ -602,22 +597,27 @@ sections:
         tags: [dungeon, optional]
         get: ["Somberstone Miner's Bell Bearing [2]"]
         wiki: "Crystalians"
-      - name: "Erdtree Burial Watchdog"
-        id: erdtree-burial-watchdog-wyndham
-        text: "[[Wyndham Catacombs]]: end boss. Drops [[Glovewort Picker's Bell Bearing [1]]]."
-        tags: [dungeon, optional]
-        get: ["Glovewort Picker's Bell Bearing [1]"]
       - name: "Perfumer Tricia & Misbegotten Warrior"
-        text: "[[Unsightly Catacombs]]: end boss pair behind the last door on the lowest level. The catacombs are in the cliff below the Perfumer's Ruins and need two [[Stonesword Key]]s to enter. Drops the [[Perfumer Tricia Ashes]]."
+        text: "[[Unsightly Catacombs]]: end boss pair behind the last door on the lowest level. The catacombs are in the cliff below the Perfumer's Ruins and need two [[Stonesword Key]]s to enter. Drops the [[Perfumer Tricia Ashes|Perfumer Tricia]] spirit ashes."
         tags: [dungeon, optional]
-        get: ["Perfumer Tricia Ashes"]
+        get: ["Perfumer Tricia"]
         wiki: "Perfumer Tricia"
 
   - id: mt-gelmir
     title: "Mt. Gelmir"
     order: 100
-    note: "Includes Volcano Manor."
+    note: "Includes Volcano Manor, Wyndham Ruins and Wyndham Catacombs."
     items:
+      - name: "Tibia Mariner"
+        id: tibia-mariner-wyndham-ruins
+        text: "[[Wyndham Ruins]]: in the water around the ruins, usually on the east side; nearest Site of Grace: Seethewater River. Drops [[Tibia's Summons]] and a [[Deathroot]]."
+        tags: [field, optional]
+        get: ["Tibia's Summons", "Deathroot (Wyndham Ruins)"]
+      - name: "Erdtree Burial Watchdog"
+        id: erdtree-burial-watchdog-wyndham
+        text: "[[Wyndham Catacombs]]: end boss. Drops [[Glovewort Picker's Bell Bearing [1]]]."
+        tags: [dungeon, optional]
+        get: ["Glovewort Picker's Bell Bearing [1]"]
       - name: "Magma Wyrm"
         id: magma-wyrm-fort-laiedd
         text: "[[Mt. Gelmir]]: in the lava lake south-west of the Seethewater Terminus Site of Grace, past the army camp of [[Fort Laiedd]]. Drops a [[Dragon Heart]]."
@@ -988,7 +988,7 @@ sections:
         get: ["Black Steel Greatshield"]
       - name: "Ancient Dragon-Man"
         text: "[[Dragon's Pit]]: end boss; drop into the deep pit in the candle-lit room past the Dragon's Pit Site of Grace. Drops [[Dragon-Hunter's Great Katana]]."
-        tags: [dungeon, great-enemy, optional]
+        tags: [dungeon, optional]
         get: ["Dragon-Hunter's Great Katana"]
 
   - id: belurat
@@ -1200,14 +1200,9 @@ sections:
         text: "[[Scaduview]]: in the glowing crater up the hill north-east of the Fingerstone Hill Site of Grace. Drops [[Gravitational Missile]]."
         tags: [field, optional]
         get: ["Gravitational Missile"]
-      - name: "Tree Sentinel (Torch)"
-        id: tree-sentinel-hinterland-torch
-        text: "[[Hinterland]] (Scaduview): east of the Hinterland Site of Grace, riding down the path from Shaman Village. It and the shield Sentinel each have their own health bar and are easy to fight one at a time. Drops a [[Blessing of Marika]]."
-        tags: [field, optional]
-        wiki: "Tree Sentinel"
-      - name: "Tree Sentinel (Shield)"
-        id: tree-sentinel-hinterland-shield
-        text: "[[Hinterland]] (Scaduview): east of the Hinterland Site of Grace, on the path towards the bridge down to the Hinterland Bridge Site of Grace. Drops a [[Blessing of Marika]]."
+      - name: "Tree Sentinel Duo"
+        id: tree-sentinel-duo-hinterland
+        text: "[[Hinterland]] (Scaduview): two Tree Sentinels on the path east of the Hinterland Site of Grace, one with a torch riding down from Shaman Village, one with a shield further on towards the bridge down to the Hinterland Bridge Site of Grace. Each has its own health bar and they are easy to fight one at a time; each drops a [[Blessing of Marika]], and the runes are paid once both are dead."
         tags: [field, optional]
         wiki: "Tree Sentinel"
 
