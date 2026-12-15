@@ -157,8 +157,7 @@ sections:
             text: "Same as Blaidd's Armor."
           - name: Blaidd's Greaves
             text: "Same as Blaidd's Armor."
-        note: "Armor, gauntlets and greaves only drop from the hostile Blaidd in front of [[Ranni's Rise]] late in Ranni's questline (Dark Moon Ring step). If you kill him anywhere earlier he drops nothing then; the game places the pieces at the entrance of Ranni's Rise at that same late point instead."
-        note: "The armor also has an (Altered) version."
+        note: "Armor, gauntlets and greaves only drop from the hostile Blaidd in front of [[Ranni's Rise]] late in Ranni's questline (Dark Moon Ring step). If you kill him anywhere earlier he drops nothing then; the game places the pieces at the entrance of Ranni's Rise at that same late point instead. The armor also has an (Altered) version."
 
       - name: Bloodhound Knight Set
         text: "[[Gelmir Hero's Grave]] ([[Mt. Gelmir]]): dropped by the [[Bloodhound Knight]] who guards the Gelmir Knight Set corpse (drop into the pit beside the first chariot corridor, go through the small window and down the ladder)."
@@ -795,8 +794,7 @@ sections:
           - name: Mausoleum Knight Gauntlets
           - name: Mausoleum Knight Greaves
         farm: "The Mausoleum Knight right outside the [[Black Knife Catacombs]] entrance (Liurnia), reset at that grace; about 3% per piece, use Discovery."
-        note: "Only the Deeproot Depths escort vanishes once its mausoleum is brought down; the Liurnia knights (including the lone one outside the Black Knife Catacombs) and the Snowfield knights stay."
-        note: "No helmet exists for this set. The armor also has an (Altered) version."
+        note: "Only the Deeproot Depths escort vanishes once its mausoleum is brought down; the Liurnia knights (including the lone one outside the Black Knife Catacombs) and the Snowfield knights stay. No helmet exists for this set. The armor also has an (Altered) version."
 
       - name: Mausoleum Soldier Set
         text: "Enemy drop from the headless Mausoleum Soldiers escorting [[Walking Mausoleum]]s ([[Liurnia of the Lakes]], [[Consecrated Snowfield]], [[Deeproot Depths]], [[Weeping Peninsula]])."
@@ -805,8 +803,7 @@ sections:
           - name: Mausoleum Gauntlets
           - name: Mausoleum Greaves
         farm: "[[Liurnia of the Lakes]]: about 20 Mausoleum Soldiers patrol the Walking Mausoleum east of the [[East Gate Bridge Trestle]] grace; about 1.5% per piece, use Discovery."
-        note: "The escorts of the Weeping Peninsula (Tombsward) and Deeproot Depths mausoleums vanish for good once their mausoleum is brought down. The Liurnia and Snowfield escorts and the five soldiers outside the [[Fourth Church of Marika]] stay."
-        note: "No helmet exists for this set."
+        note: "The escorts of the Weeping Peninsula (Tombsward) and Deeproot Depths mausoleums vanish for good once their mausoleum is brought down. The Liurnia and Snowfield escorts and the five soldiers outside the [[Fourth Church of Marika]] stay. No helmet exists for this set."
 
       - name: Mushroom Set
         text: "[[Seethewater Cave]] ([[Mt. Gelmir]]): Head, Body, Arms and Legs are on one corpse in the cavern full of mushroom people and a giant poison flower."
