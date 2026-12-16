@@ -217,7 +217,7 @@ sections:
             tags: [aow]
             get: ["Ash of War: Stamp (Sweep)"]
           - id: 2
-            text: "Ride to the [[Seaside Ruins]] grace, about 290 m east-south-east of The First Step. From there, work down the cliffs about 80 m west-north-west to the beach toward the Stranded Graveyard (about 60 m lower) and kill the gravity-casting [[Alabaster Lord]] there for [[Ash of War: Gravitas]]."
+            text: "Ride to the [[Seaside Ruins]] grace, about 290 m east-south-east of The First Step. Follow the cliff edge south from the grace, past a crumbling archway, to a spiritspring and jump down to the beach on Torrent. Then go back north-west along the beach: about 80 m west-north-west of the grace (about 60 m lower), by a stone arch with a campfire, kill the gravity-casting [[Alabaster Lord]] there for [[Ash of War: Gravitas]]."
             tags: [elite, aow]
             get: ["Ash of War: Gravitas"]
           - id: 3
@@ -302,7 +302,7 @@ sections:
             tags: [weapon]
             get: ["Great Épée"]
           - id: 2
-            text: "On the hill directly east of the grace, a corpse on top of a small stone ruin holds the [[Royal House Scroll]]. Now show it to Sellen and buy Glintblade Phalanx (2,500) and Carian Slicer (1,500): Waypoint Ruins, step 5."
+            text: "On the hill directly east of the grace, Noble Sorcerers stand on top of two small stone ruins: climb the eastern one, where a corpse holds the [[Royal House Scroll]]. Now show it to Sellen and buy Glintblade Phalanx (2,500) and Carian Slicer (1,500): Waypoint Ruins, step 5."
             tags: [key]
             get: ["Royal House Scroll"]
           - id: 3
@@ -319,9 +319,8 @@ sections:
             get: ["Old Aristocrat Set", "Aristocrat Set"]
             farm: "Nobles around the Agheel Lake South grace; rest there to respawn them. Low drop chance."
           - id: 6
-            text: "On the cliff top about 75 m south-south-east of the Royal House Scroll corpse (step 2) and level with it, pick up the [[Starlight Shards]] in front of a stone astrolabe, for Seluvis's puppets."
+            text: "From the grace, head south-east to the spiritspring and jump onto the cliff top on Torrent. Up there, about 75 m south-south-east of the Royal House Scroll corpse (step 2) and level with it, pick up the [[Starlight Shards]] in front of a stone astrolabe, for Seluvis's puppets."
             tags: [misc]
-            verify: "The way up is not in the game files. Fextralife says to head south-east from the grace and take a spiritspring jump onto the cliff."
       - id: limgrave-dragon-burnt-ruins
         title: "Dragon-Burnt Ruins & Flying Dragon Agheel"
         wiki: Dragon-Burnt Ruins
@@ -568,7 +567,7 @@ sections:
         note: "North-east Limgrave, where the road crosses into Stormhill: about 310 m north-north-west of the Murkwater Coast grace and about 70 m higher."
         items:
           - id: 1
-            text: "On the cliffs above the Saintsbridge grace, [[Iron Fist Alexander]] is stuck in the ground. Hit him until he pops free: [[Triumphant Delight]] gesture and an [[Exalted Flesh]]. He next appears at the Gael Tunnel (Caelid part)."
+            text: "About 160 m south-west of the Saintsbridge grace, up on the cliff top (about 30 m higher, on the way toward the Warmaster's Shack), [[Iron Fist Alexander]] is stuck in the ground. Hit him until he pops free: [[Triumphant Delight]] gesture and an [[Exalted Flesh]]. He next appears at the Gael Tunnel (Caelid part)."
             tags: [npc, gesture]
             get: ["Triumphant Delight"]
             missable: "Triumphant Delight is lost if the Radahn Festival starts before you free him here and you then reach Mt. Gelmir before finding him stuck again west of Jarburg in Liurnia."
@@ -613,7 +612,7 @@ sections:
       - id: limgrave-highroad-cave
         title: Highroad Cave
         wiki: Highroad Cave
-        note: "At the far north of Stormhill. The cave's grace lies about 100 m north-north-east of the Saintsbridge grace, about 60 m lower."
+        note: "At the far north of Stormhill, in the river gorge under Saintsbridge. From the Saintsbridge grace, drop off the south side of the bridge into the gorge (land octopuses wait below) and follow the river north under the bridge: the unmarked entrance is a dark tunnel in the west cliff wall. The cave's grace lies about 100 m north-north-east of the Saintsbridge grace, about 60 m lower."
         items:
           - id: 1
             text: "In the flooded chamber, a corpse on the biggest pillar (guarded by giant bats) holds the [[Shamshir]]."
@@ -658,7 +657,7 @@ sections:
         wiki: Stormhill
         items:
           - id: 1
-            text: "In the cemetery full of [[Spirit Jellyfish]] about 150 m south-south-west of the Stormhill Shack (about 20 m lower), loot the [[Godrick Soldier Ashes]]."
+            text: "In the cemetery full of [[Spirit Jellyfish]] about 150 m south-south-west of the Stormhill Shack (about 20 m lower), loot the [[Godrick Soldier Ashes]]. If you cannot get in from the shack side, Fextralife's way in: south, then west along the cliff edge to a rocky path leading north, then east into the cemetery."
             tags: [spirit]
             get: ["Godrick Soldier Ashes"]
           - id: 2
@@ -688,7 +687,7 @@ sections:
             tags: [boss, talisman]
             get: ["Blue-Feathered Branchsword"]
           - id: 4
-            text: "On the clifftop about 120 m north-west of the Warmaster's Shack (about 40 m higher, north-east of the Stormhill Shack), a stone bowl guarded by a [[Troll]] holds the [[Strength-knot Crystal Tear]]."
+            text: "On the clifftop about 120 m north-west of the Warmaster's Shack (about 40 m higher; walk up from the Stormhill Shack side, about 210 m north-east of it, as the Warmaster's Shack side ends in a rock step), a stone bowl guarded by a [[Troll]] holds the [[Strength-knot Crystal Tear]]."
             tags: [crystal]
             get: ["Strength-knot Crystal Tear"]
           - id: 5
@@ -714,7 +713,7 @@ sections:
         note: "West of Saintsbridge, below the Golden Vow knight's hill."
         items:
           - id: 1
-            text: "About 110 m west-south-west of the Deathtouched Catacombs grace and about 20 m lower, on the raised platform with a skeleton archer near the lever, a corpse holds the [[Uchigatana]]."
+            text: "Pull the lever, then go back to the stairs where the first skeleton stood: a narrow passage beside them (on the right) is now open; if it is still shut, hit the wall. Follow it left onto the raised platform where the skeleton archer shot at you earlier: at its end, about 110 m west-south-west of the Deathtouched Catacombs grace and about 20 m lower, a hanging corpse holds the [[Uchigatana]]."
             tags: [weapon]
             get: ["Uchigatana"]
           - id: 2
@@ -907,6 +906,9 @@ sections:
             text: "With the seal broken, climb the tower and open the chest at the top for a [[Memory Stone]]."
             tags: [upgrade]
             get: ["Memory Stone (Oridys's Rise)"]
+          - id: 3
+            text: "Back on the plateau, keep east to the cliff edge, about 180 m east of the Castle Morne Rampart grace (about 70 m higher): pick up the [[Starlight Shards]] in front of a stone astrolabe, for Seluvis's puppets."
+            tags: [misc]
       - id: weeping-ailing-village
         title: "Ailing Village & Callu Baptismal Church"
         wiki: Ailing Village
@@ -945,10 +947,6 @@ sections:
           - id: 1
             text: "From the Beside the Crater-Pocked Glade grace, head north to the tip of the high ledge overlooking the Mistwood: a corpse sitting in a chair holds a [[Stonesword Key]]."
             tags: [key]
-          - id: 2
-            text: "On the cliff top about 160 m south-south-east of the Beside the Crater-Pocked Glade grace (about 40 m higher), pick up the [[Starlight Shards]] in front of a stone astrolabe, for Seluvis's puppets."
-            tags: [misc]
-            verify: "The way up is not in the game files. Fextralife says it is reached from the Castle Morne Rampart side (that grace is about 180 m west and 70 m lower) with a spiritspring and a jump on Torrent."
       - id: weeping-earthbore-cave
         title: Earthbore Cave
         wiki: Earthbore Cave
@@ -972,7 +970,7 @@ sections:
             tags: [weapon]
             get: ["Shield of the Guilty"]
           - id: 3
-            text: "About 140 m north of the ruins, under a tree surrounded by poisonous flowers, take the [[Faith-knot Crystal Tear]] from the stone basin."
+            text: "About 140 m north of the ruins, by the cliff edge, in a hollow under a tree surrounded by poisonous flowers, take the [[Faith-knot Crystal Tear]] from the stone basin. If you cannot get down into the hollow from this side, come back from the Church of Pilgrimage (later group): it lies just east of the church, down the cliff."
             tags: [crystal]
             get: ["Faith-knot Crystal Tear"]
       - id: weeping-morne-tunnel
@@ -1018,7 +1016,7 @@ sections:
       - id: weeping-tombsward-catacombs
         title: Tombsward Catacombs
         wiki: Tombsward Catacombs
-        note: "About 260 m south of the Church of Pilgrimage, toward the Minor Erdtree."
+        note: "About 260 m south of the Church of Pilgrimage, toward the Minor Erdtree: doors into the mountainside, hidden behind a stone pillar."
         items:
           - id: 2
             text: "Right after the grace, open the imp-statue seal with 1 [[Stonesword Key]]: the room behind it holds [[Nomadic Warrior's Cookbook [9]]]."
@@ -1124,7 +1122,7 @@ sections:
       - id: weeping-isolated-merchant
         title: "Isolated Merchant's Shack"
         wiki: Isolated Merchant's Shack (Weeping Peninsula)
-        note: "On the far western beach, about 160 m south-south-west of the Witchbane Ruins. The peninsula's Walking Mausoleum roams just east of the shack."
+        note: "On the far western edge of the peninsula, in an open field, about 160 m south-south-west of the Witchbane Ruins. The peninsula's Walking Mausoleum roams just east of the shack."
         items:
           - id: 1
             text: "[[Isolated Merchant Weeping Peninsula|Isolated Merchant]]: buy the [[Lantern]] (1,800), [[Zweihander]] (3,500) and [[Note: Walking Mausoleum]]; he also stocks three [[Stonesword Key|Stonesword Keys]] (2,000 each), [[Sacrificial Twig|Sacrificial Twigs]] (3,000) and [[Lost Ashes of War]] (3,000)."
@@ -1165,18 +1163,18 @@ sections:
             tags: [npc, talisman]
             get: ["Sacrificial Twig"]
           - id: 3
-            text: "On the upper ramparts about 50 m west of the Castle Morne Lift grace and about 100 m higher, a corpse guarded by two [[Misbegotten]] holds the [[Steel-Wire Torch]]."
+            text: "Past the Claymore building, go down the stairs and outside where Misbegotten fight Godrick soldiers, and climb the ladder to the upper ramparts (about 50 m west of the Castle Morne Lift grace and about 100 m higher): left of the execution podium, a corpse guarded by two [[Misbegotten]] holds the [[Steel-Wire Torch]]."
             tags: [weapon]
             get: ["Steel-Wire Torch"]
           - id: 5
-            text: "The Behind the Castle grace is about 110 m south of the Steel-Wire Torch corpse, at about the same height. From the Behind the Castle grace, descend a couple of ledges to the first rooftop and drop onto the wooden platform halfway down: a corpse there holds a [[Stonesword Key]]."
+            text: "On to the Behind the Castle grace (about 110 m south of the Steel-Wire Torch corpse, about the same height): from the lift, take the narrow path on the right (one Misbegotten), climb the stairs and ladder, and go up past the hanging bodies and two winged Misbegotten to a Smoldering Butterfly; look right for a broken stretch of stone fence and jump down. From the grace, descend a couple of ledges to the first rooftop and drop onto the wooden platform halfway down, on the left by the broken fence: a corpse there holds a [[Stonesword Key]]."
             tags: [key]
           - id: 6
-            text: "Drop down to the west of the Behind the Castle grace to the top of a tower: the chest there holds the [[Twinblade Talisman]]."
+            text: "From the Stonesword Key platform, drop down, go through the open gate on the right into the prison cell, then follow the runway along the outer wall north-west. Past a large [[Misbegotten]], climb the ladder at the westernmost corner up the tower and walk around it: the chest there holds the [[Twinblade Talisman]]."
             tags: [talisman]
             get: ["Twinblade Talisman"]
           - id: 4
-            text: "Further east, drop through the square opening onto the wooden beams: a corpse on the ground floor of that cell (rats and a Misbegotten) holds the [[Whip]]. The Beside the Rampart Gaol grace is just around the corner."
+            text: "Climb back down from the tower and walk the runway south-east. Jump onto the blue-roofed gazebo on the right, drop to the ground and continue east to a square opening in the ground. Drop onto the wooden beams (stop at the second one): a corpse on the ground floor of the cell below (rats and a Misbegotten) holds the [[Whip]]. The Beside the Rampart Gaol grace is just around the corner to the left."
             tags: [weapon]
             get: ["Whip"]
           - id: 7
@@ -1188,7 +1186,7 @@ sections:
             tags: [npc]
             missable: "Do not kill Irina (Edgar turns hostile and Hyetta never appears) or Edgar here. If you already killed Edgar the Revenger at the Revenger's Shack in Liurnia before the Leonine Misbegotten, his summon and this scene are skipped. His Shabriri Grape drops where he dies (reload the area)."
           - id: 9
-            text: "The castle's soldiers and Misbegotten drop the [[Iron Cleaver]], [[Longhaft Axe]] and (winged Misbegotten) the [[Misbegotten Shortbow]]."
+            text: "The castle's Misbegotten drop the [[Iron Cleaver]], the scaly Misbegotten the [[Longhaft Axe]] and the winged Misbegotten the [[Misbegotten Shortbow]] (2% each)."
             tags: [weapon]
             get: ["Iron Cleaver", "Longhaft Axe", "Misbegotten Shortbow"]
             farm: "Castle Morne, nearest graces Castle Morne Lift and Behind the Castle; about 2% each."
@@ -1407,7 +1405,7 @@ sections:
             tags: [misc]
             get: ["Cracked Pot (Stormveil Castle 1)", "Cracked Pot (Stormveil Castle 2)"]
           - id: 3
-            text: "In a small side room on the way toward the main gate, about 100 m south of the Secluded Cell grace (about 90 m east-south-east of the Liftside Chamber grace, same height), talk to [[Nepheli Loux]] until her dialogue runs out: her summon sign appears at Godrick's fog."
+            text: "Past the small golden tree from step 2, in a small side room on the left of the open area where a Warhawk circles, about 100 m south of the Secluded Cell grace (about 90 m east-south-east of the Liftside Chamber grace, same height), talk to [[Nepheli Loux]] until her dialogue runs out: her summon sign appears at Godrick's fog."
             tags: [npc, missable]
             missable: "Talk to her before you defeat Godrick, and do not talk to her at the Roundtable Hold until Godrick is dead (she can be there early): otherwise she does not give you the [[Arsenal Charm]]."
           - id: 4
