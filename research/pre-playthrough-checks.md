@@ -91,6 +91,20 @@ checklist's NG+ tracking is for. Owner's decision: this is as intended.
 - New steps located by coordinates only, way in not in the data: the Stonesword Key below the
   Ruined Labyrinth; the Starlight Shards above the Gate Town Bridge grace, the two at Castle
   Ensis, and whether any of the eleven at the Cathedral of Manus Celes lie inside the building.
+- Starlight Shards at stone astrolabes (2026-12-16, owner could not find the Stormfoot one from
+  "270 m from the Church of Elleh"): the treasure names mark the three Limgrave-page shards as
+  star-viewing spots, and an astrolabe asset (AEG099_375) stands 1.2 m from each. The steps now
+  name the astrolabe and a near landmark: Stormfoot about 320 m almost due south of the
+  Stormhill Shack grace, downhill all the way (ground heights of the placed rocks fall evenly from
+  205 to 144), about 70 m west-south-west of the catacombs entrance and 30 m above it. A first
+  rewording measured from the catacombs grace and said "same height": wrong, because the
+  dungeon's x/z line up with tile 60_41_37 but its heights do not (grace y 145, entrance assets
+  in the overworld y 115). The section note's height was corrected from 50 m to 25 m. The step
+  moved from Stormfoot Catacombs (step 6) to Western Stormhill (step 3), because its way down
+  starts beside the Stormhill Shack grace, which the list reaches later: 180 m south of the
+  jellyfish cemetery, 42 m lower. Agheel
+  about 75 m south-south-east of the Royal House Scroll corpse, same height. The way up at
+  Agheel Lake and on the Weeping Peninsula (a spiritspring, per Fextralife) is marked unverified.
 - Converted Tower: whether the Torrent double-jump onto the balcony works.
 - Corhyn at the Roundtable Hold: if he says nothing new after an Altus grace, rest and retry.
 - Diallos: when exactly he leaves for Jarburg. Bernahl: whether he sells before the first

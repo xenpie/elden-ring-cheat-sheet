@@ -184,7 +184,7 @@ sections:
       - id: limgrave-stormfoot-catacombs
         title: Stormfoot Catacombs
         wiki: Stormfoot Catacombs
-        note: "About 240 m north-west of the Church of Elleh, on the cliffs above the west coast (about 50 m higher than the church)."
+        note: "About 240 m north-west of the Church of Elleh, on the cliffs above the west coast (about 25 m higher than the church)."
         items:
           - id: 1
             text: "Behind the first flame-spewing pillar, pick up [[Prattling Pate \"Hello\"]]."
@@ -208,9 +208,6 @@ sections:
             tags: [weapon]
             get: ["Forked Hatchet"]
             farm: "2% per kill; rest at the Stormfoot Catacombs grace to respawn them. Murkwater Catacombs has another pair in the corridor just past its entrance."
-          - id: 6
-            text: "Outside, about 270 m west-north-west of the Church of Elleh grace (about 50 m higher, near the catacombs), pick up [[Starlight Shards]]. Keep every Starlight Shard for Seluvis's puppets in Liurnia."
-            tags: [misc]
       - id: limgrave-west-coast
         title: "Western coast & Seaside Ruins"
         wiki: Limgrave
@@ -322,8 +319,9 @@ sections:
             get: ["Old Aristocrat Set", "Aristocrat Set"]
             farm: "Nobles around the Agheel Lake South grace; rest there to respawn them. Low drop chance."
           - id: 6
-            text: "About 180 m east-south-east of the Agheel Lake South grace (about 40 m higher), pick up [[Starlight Shards]] for Seluvis's puppets."
+            text: "On the cliff top about 75 m south-south-east of the Royal House Scroll corpse (step 2) and level with it, pick up the [[Starlight Shards]] in front of a stone astrolabe, for Seluvis's puppets."
             tags: [misc]
+            verify: "The way up is not in the game files. Fextralife says to head south-east from the grace and take a spiritspring jump onto the cliff."
       - id: limgrave-dragon-burnt-ruins
         title: "Dragon-Burnt Ruins & Flying Dragon Agheel"
         wiki: Dragon-Burnt Ruins
@@ -668,6 +666,9 @@ sections:
             tags: [boss, incantation]
             get: ["Aspects of the Crucible: Tail"]
             note: "A hard duel for this stage; it can wait until you are stronger."
+          - id: 3
+            text: "From the jellyfish cemetery (step 1), head about 180 m south, downhill all the way, to the cliff edge above the sea: the [[Starlight Shards]] lie in front of a stone astrolabe. This is the cliff top above the Stormfoot Catacombs, about 30 m higher than their entrance. Keep every Starlight Shard for Seluvis's puppets in Liurnia."
+            tags: [misc]
       - id: limgrave-warmasters-shack
         title: "Warmaster's Shack"
         wiki: Warmaster's Shack
@@ -945,8 +946,9 @@ sections:
             text: "From the Beside the Crater-Pocked Glade grace, head north to the tip of the high ledge overlooking the Mistwood: a corpse sitting in a chair holds a [[Stonesword Key]]."
             tags: [key]
           - id: 2
-            text: "About 160 m south-south-east of the Beside the Crater-Pocked Glade grace (about 40 m higher), pick up [[Starlight Shards]] for Seluvis's puppets."
+            text: "On the cliff top about 160 m south-south-east of the Beside the Crater-Pocked Glade grace (about 40 m higher), pick up the [[Starlight Shards]] in front of a stone astrolabe, for Seluvis's puppets."
             tags: [misc]
+            verify: "The way up is not in the game files. Fextralife says it is reached from the Castle Morne Rampart side (that grace is about 180 m west and 70 m lower) with a spiritspring and a jump on Torrent."
       - id: weeping-earthbore-cave
         title: Earthbore Cave
         wiki: Earthbore Cave
